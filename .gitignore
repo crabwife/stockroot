@@ -1,0 +1,15 @@
+# Local Python and Jupyter files
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Generated pipeline outputs and private local inputs
+**/output/
+**/input/local/
+run_status.csv
+
+# macOS and editor files
+.DS_Store
+*~
+\#*\#

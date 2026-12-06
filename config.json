@@ -1,0 +1,80 @@
+{
+  "seed": 63,
+  "public": {
+    "doi": "10.5281/zenodo.22099839",
+    "release": "v2026.08",
+    "archive": "hiring-v2026.08.zip",
+    "field_examples": [
+      "Computer Science",
+      "Electrical Engineering",
+      "Economics",
+      "Political Science",
+      "History",
+      "Physics",
+      "Ecology",
+      "Chemistry"
+    ],
+    "prominence_edges": [
+      0,
+      4,
+      15,
+      60,
+      240,
+      960,
+      10000000
+    ]
+  },
+  "origins_research": {
+    "source_class": "United States",
+    "heldout_min_field_memberships": 80,
+    "shock_probability": 0.05,
+    "shock_thresholds": [
+      0.05,
+      0.1,
+      0.15
+    ],
+    "region_correlation": 0.35,
+    "perturbation_removals": [
+      1,
+      5,
+      10,
+      20,
+      50
+    ],
+    "cohort_years": [
+      2011,
+      2020
+    ],
+    "cohort_width": 4,
+    "cohort_min_field_memberships": 100,
+    "profiles": {
+      "research": {
+        "label_draws": 1999,
+        "margin_draws": 1999,
+        "stratified_draws": 999,
+        "bootstrap_draws": 999,
+        "shock_draws": 12000,
+        "shock_networks": 160,
+        "repeated_splits": 48
+      },
+      "quick": {
+        "label_draws": 199,
+        "margin_draws": 199,
+        "stratified_draws": 99,
+        "bootstrap_draws": 199,
+        "shock_draws": 2000,
+        "shock_networks": 28,
+        "repeated_splits": 12
+      },
+      "fixture": {
+        "label_draws": 39,
+        "margin_draws": 39,
+        "stratified_draws": 29,
+        "bootstrap_draws": 39,
+        "shock_draws": 600,
+        "shock_networks": 8,
+        "repeated_splits": 4
+      }
+    }
+  }
+}

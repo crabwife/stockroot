@@ -1,0 +1,17 @@
+# Execution and validation inventory
+
+| Analysis | Implementation and execution | Primary exported evidence |
+|---|---|---|
+| Corrected release intake and grain | Executed on the pinned public ZIP and IPEDS. SHA-256 checks, unique positive scope edges and nonconflicting public labels passed. | Prepared scope reconciliation, annual bounds, country and geography coverage, complete campus crosswalk. |
+| Concentration and cross-field exposure | Executed on all 107 domestic fields. Toy example, PSD check, no-replacement identity, exact sum checks for all weights and every rank-one source. | Fields, observed and cosine matrices, count and profile cache, domain matrices, area comparisons and origin contributions. |
+| Uniform and stratified source permutations | Executed on public profiles. Count multisets checked, exact off-diagonal means and small-example variances. | Exact means, simulated ranges and pairwise reference results. |
+| National, employer and three stratified count references | Executed on public network. Exact permutations of slot labels. Checked block margins and membership aggregate, verified tiny table moments by enumeration. | Seven reference ledgers, exact matrices, joint spectra, domain and pairwise test references, 10,993 summaries of complete draws. |
+| Source contributions under margins | Executed for employer and employer–source region. Summing exact per-source moments recovers both reference matrices' component contractions. | 930 × 4 × 2 rows allocated to sources. |
+| Robustness and residual geometry | Executed on public network. Validated signed Gram decomposition and zero row sums after removing additive field effects. | 999 employer-block draws, 48 size-balanced splits, pair sensitivities, signed eigenvalues and centered coordinates. |
+| Influence and geography | Executed on public network. 361 single-employer omissions and 930 single-origin omissions, only supported cases reported. | Leave-one results, tested scope changes and gap benchmarks. |
+| Perturbation mathematics | Executed on the observed public network and 160 employer-margin redraws. Exact fixed-number covariance matched exhaustive tiny draws. Mean exposures matched analytic expectations within simulation error and covariance comparisons are exported. | Five stochastic scenario rules with 12,000 draws each, selected deterministic removals, pair differences, joint exceedance and paired simulation SEs. |
+| Graphics | Eleven PDF/PNG pairs from empirical public outputs, with the first being an analytical illustration. | Figure inventory gives input tables and scientific interpretation. |
+| Native cohort workflow | Blocked empirically at authorized source intake. Complete synthetic canonical and emulated native-format CSV runs validated both reading paths. No empirical annual claims. | Synthetic workflows are reproducible with the fixture profile. Native outputs remain private. |
+| Historical degree-program constraints and replacement model | Actual degree-production capacity, terminal program fields and eligible substitutions unavailable in the placement exports. Opportunity adjustment is limited to observed geography, prominence and domain controls. | Data audit and publication assessment. |
+
+The public research run used Python 3.12, NumPy 2.3.5, SciPy 1.17.0, pandas 2.2.3, Matplotlib 3.10.8 and seaborn 0.13.2. It took about four minutes with one BLAS thread and peak RSS about 1.2 GiB. The standalone pipeline includes the figure and source attribution stages.
