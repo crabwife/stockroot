@@ -91,6 +91,18 @@ Removing the ten largest-load sources exposes **23.20%** of membership-weighted 
 
 ![Joint shocks](../../h_figures/output/shared-origins/09_joint_shocks.png)
 
+### One source at a time, with source geography held fixed
+
+The [regional overlap figure](../../h_figures/output/empirical/13_regional_overlap.pdf) uses the same ordering and color scale for the observed and expected field matrices. Its difference panel localizes the excess overlap.
+
+For the perturbation comparison, let $M$ average field profiles within each domain, weighted by memberships and allocating multiple labels fractionally. Removing origin $j$ gives domain exposure shares $(MP)_{cdot j}$. The shuffle preserves each origin's total membership count, so the membership-weighted system exposure $w^\top P_{\cdot j}$ is identical for every source and every shuffle. This also holds for any common set of removed sources.
+
+Across all 930 possible one-source removals and all 28 unordered domain pairs, the root mean squared gap in domain exposure is **0.255 percentage points** in the observed network, **0.125** under the employer–source-region reference, and **0.069** under the employer-only reference. The observed gap is **2.03 times** the regional reference. The reference averages squared gaps over shuffled networks before taking the square root. It uses the exact domain second-moment matrix $M\,\mathbb{E}[PP^\top]M^\top$.
+
+UC Berkeley is the largest recorded doctoral source by membership count. Its system exposure is **3.26%** in every network. In the observed placement data its share is **4.53%** in Engineering and **1.28%** in Medicine and Health, versus **3.98%** and **2.19%** expected under the regional shuffle. The [example figure](../../h_figures/output/empirical/14_single_source_exposure.pdf) shows all eight domains and pointwise 95% ranges from 999 one-source shuffles. This is an exposure calculation on historical doctoral-origin shares. Hiring responses and substitution after a disruption remain unmeasured.
+
+[Exact comparison](../../f_perturbations/output/empirical/single_source_spread.csv) · [UC Berkeley example](../../f_perturbations/output/empirical/single_source_example.csv)
+
 ## Robustness and limitations
 
 The employer-conditioned residual gap is **+0.237 points** across all recorded origin IDs and **+0.315** after excluding self-hires. The regional reference on the two-end matched geographic sample leaves **+0.251**, while fixing observed self-loop composition within every employer leaves **+0.300**. Excluding the five or twenty largest contributors and renormalizing the remaining probabilities gives **+0.368 or +0.351**. For origins omitted without renormalization, the proper calculation removes the original rank-one contribution. These analyses capture different changes in the population experiment. Merging positive administrative-system codes gives **+0.363**. Omitting one employer at a time gives little movement compared with the overall gap.
