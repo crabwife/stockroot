@@ -1,0 +1,15 @@
+{
+  "field_memberships": 278949,
+  "origins": 930,
+  "fields": 107,
+  "employers": 361,
+  "fields_multidomain": 8,
+  "within_pairs": 699,
+  "between_pairs": 4152,
+  "mean_pair_overlap": 0.011611715918337647,
+  "within_mean": 0.014571680715560269,
+  "between_mean": 0.011135045484898952,
+  "dominant_gram_eigen_share": 0.5786380503060911,
+  "effective_sources_median": 53.59029044478742,
+  "load_shared_rank_spearman": 0.9666177096230416
+}

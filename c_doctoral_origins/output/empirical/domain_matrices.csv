@@ -1,0 +1,109 @@
+estimand,domain_a,domain_b,overlap
+Direct published domain edges,Applied Sciences,Applied Sciences,0.012979251819712528
+Direct published domain edges,Applied Sciences,Education,0.010552304689916307
+Direct published domain edges,Applied Sciences,Engineering,0.012905455219621739
+Direct published domain edges,Applied Sciences,Humanities,0.011532170304313428
+Direct published domain edges,Applied Sciences,Mathematics and Computing,0.012350059631749871
+Direct published domain edges,Applied Sciences,Medicine and Health,0.00898131537609443
+Direct published domain edges,Applied Sciences,Natural Sciences,0.01076665994167116
+Direct published domain edges,Applied Sciences,Social Sciences,0.011570086456540443
+Direct published domain edges,Education,Education,0.011775952448183455
+Direct published domain edges,Education,Engineering,0.009681460829943873
+Direct published domain edges,Education,Humanities,0.010243147846851573
+Direct published domain edges,Education,Mathematics and Computing,0.009537559076091199
+Direct published domain edges,Education,Medicine and Health,0.008354879771058955
+Direct published domain edges,Education,Natural Sciences,0.008749118458811492
+Direct published domain edges,Education,Social Sciences,0.010277289312004823
+Direct published domain edges,Engineering,Engineering,0.018566311574235075
+Direct published domain edges,Engineering,Humanities,0.011806091737250994
+Direct published domain edges,Engineering,Mathematics and Computing,0.016061351368778055
+Direct published domain edges,Engineering,Medicine and Health,0.008380844932255145
+Direct published domain edges,Engineering,Natural Sciences,0.012409308068130363
+Direct published domain edges,Engineering,Social Sciences,0.011995656602505955
+Direct published domain edges,Humanities,Humanities,0.018890210618978474
+Direct published domain edges,Humanities,Mathematics and Computing,0.013464742386722265
+Direct published domain edges,Humanities,Medicine and Health,0.009772689512786226
+Direct published domain edges,Humanities,Natural Sciences,0.012820613053147524
+Direct published domain edges,Humanities,Social Sciences,0.014803100260453948
+Direct published domain edges,Mathematics and Computing,Mathematics and Computing,0.015558415402664541
+Direct published domain edges,Mathematics and Computing,Medicine and Health,0.008562910945261931
+Direct published domain edges,Mathematics and Computing,Natural Sciences,0.012303446637161737
+Direct published domain edges,Mathematics and Computing,Social Sciences,0.012617210234395552
+Direct published domain edges,Medicine and Health,Medicine and Health,0.008781412172524834
+Direct published domain edges,Medicine and Health,Natural Sciences,0.00877443423932888
+Direct published domain edges,Medicine and Health,Social Sciences,0.00923861509875259
+Direct published domain edges,Natural Sciences,Natural Sciences,0.011886880912382004
+Direct published domain edges,Natural Sciences,Social Sciences,0.011787227412526968
+Direct published domain edges,Social Sciences,Social Sciences,0.013314643054663665
+Membership-weighted field mixture,Applied Sciences,Applied Sciences,0.012819013796719715
+Membership-weighted field mixture,Applied Sciences,Education,0.010282733138512386
+Membership-weighted field mixture,Applied Sciences,Engineering,0.012720109626893046
+Membership-weighted field mixture,Applied Sciences,Humanities,0.011045672241240388
+Membership-weighted field mixture,Applied Sciences,Mathematics and Computing,0.011945317237016431
+Membership-weighted field mixture,Applied Sciences,Medicine and Health,0.008830457160812957
+Membership-weighted field mixture,Applied Sciences,Natural Sciences,0.010672946456600699
+Membership-weighted field mixture,Applied Sciences,Social Sciences,0.011196318799597146
+Membership-weighted field mixture,Education,Education,0.011728476351387202
+Membership-weighted field mixture,Education,Engineering,0.009548827622184227
+Membership-weighted field mixture,Education,Humanities,0.010065012996496436
+Membership-weighted field mixture,Education,Mathematics and Computing,0.009437526508829893
+Membership-weighted field mixture,Education,Medicine and Health,0.00824830113364566
+Membership-weighted field mixture,Education,Natural Sciences,0.008721942469457135
+Membership-weighted field mixture,Education,Social Sciences,0.010082423705236643
+Membership-weighted field mixture,Engineering,Engineering,0.01885065307563481
+Membership-weighted field mixture,Engineering,Humanities,0.011972191935626701
+Membership-weighted field mixture,Engineering,Mathematics and Computing,0.015427381379917999
+Membership-weighted field mixture,Engineering,Medicine and Health,0.008381931228730292
+Membership-weighted field mixture,Engineering,Natural Sciences,0.012441937929625418
+Membership-weighted field mixture,Engineering,Social Sciences,0.012035329845962863
+Membership-weighted field mixture,Humanities,Humanities,0.01962077989200967
+Membership-weighted field mixture,Humanities,Mathematics and Computing,0.013552383466054854
+Membership-weighted field mixture,Humanities,Medicine and Health,0.009747982615753784
+Membership-weighted field mixture,Humanities,Natural Sciences,0.013156145925328645
+Membership-weighted field mixture,Humanities,Social Sciences,0.015163564392179382
+Membership-weighted field mixture,Mathematics and Computing,Mathematics and Computing,0.014660140445807138
+Membership-weighted field mixture,Mathematics and Computing,Medicine and Health,0.008674906049676924
+Membership-weighted field mixture,Mathematics and Computing,Natural Sciences,0.012186997742031004
+Membership-weighted field mixture,Mathematics and Computing,Social Sciences,0.012601756509509517
+Membership-weighted field mixture,Medicine and Health,Medicine and Health,0.008898190072343245
+Membership-weighted field mixture,Medicine and Health,Natural Sciences,0.008729377105955347
+Membership-weighted field mixture,Medicine and Health,Social Sciences,0.009263511835907482
+Membership-weighted field mixture,Natural Sciences,Natural Sciences,0.012083835617453258
+Membership-weighted field mixture,Natural Sciences,Social Sciences,0.011977156710364834
+Membership-weighted field mixture,Social Sciences,Social Sciences,0.013486840007979369
+Equal-field mixture,Applied Sciences,Applied Sciences,0.01432897682550131
+Equal-field mixture,Applied Sciences,Education,0.01009717056392788
+Equal-field mixture,Applied Sciences,Engineering,0.01286109256221724
+Equal-field mixture,Applied Sciences,Humanities,0.010942452405482353
+Equal-field mixture,Applied Sciences,Mathematics and Computing,0.011458590957270906
+Equal-field mixture,Applied Sciences,Medicine and Health,0.009362714154196162
+Equal-field mixture,Applied Sciences,Natural Sciences,0.011276481440457637
+Equal-field mixture,Applied Sciences,Social Sciences,0.010996720964297636
+Equal-field mixture,Education,Education,0.011527131407619833
+Equal-field mixture,Education,Engineering,0.009192987383543615
+Equal-field mixture,Education,Humanities,0.009803056815010223
+Equal-field mixture,Education,Mathematics and Computing,0.009080127199586783
+Equal-field mixture,Education,Medicine and Health,0.008432290050067641
+Equal-field mixture,Education,Natural Sciences,0.008430602250149504
+Equal-field mixture,Education,Social Sciences,0.009615167897928637
+Equal-field mixture,Engineering,Engineering,0.01844255738484586
+Equal-field mixture,Engineering,Humanities,0.012814072515377431
+Equal-field mixture,Engineering,Mathematics and Computing,0.014190589831559023
+Equal-field mixture,Engineering,Medicine and Health,0.008953592994005622
+Equal-field mixture,Engineering,Natural Sciences,0.012107350346118704
+Equal-field mixture,Engineering,Social Sciences,0.01193439604380304
+Equal-field mixture,Humanities,Humanities,0.024910210420320128
+Equal-field mixture,Humanities,Mathematics and Computing,0.014030057736872893
+Equal-field mixture,Humanities,Medicine and Health,0.010463022070751917
+Equal-field mixture,Humanities,Natural Sciences,0.013775192534022318
+Equal-field mixture,Humanities,Social Sciences,0.016270692556385913
+Equal-field mixture,Mathematics and Computing,Mathematics and Computing,0.013292182737568395
+Equal-field mixture,Mathematics and Computing,Medicine and Health,0.00915101924880736
+Equal-field mixture,Mathematics and Computing,Natural Sciences,0.011337912190917655
+Equal-field mixture,Mathematics and Computing,Social Sciences,0.012038201685102218
+Equal-field mixture,Medicine and Health,Medicine and Health,0.009166112623688157
+Equal-field mixture,Medicine and Health,Natural Sciences,0.009068867781778239
+Equal-field mixture,Medicine and Health,Social Sciences,0.009481519502540607
+Equal-field mixture,Natural Sciences,Natural Sciences,0.012013855647397651
+Equal-field mixture,Natural Sciences,Social Sciences,0.011653038867123159
+Equal-field mixture,Social Sciences,Social Sciences,0.013291626173058561

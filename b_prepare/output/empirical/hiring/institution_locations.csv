@@ -1,0 +1,973 @@
+institution,label,UNITID,match_basis,matched_name,state,system_name,system,LONGITUD,LATITUDE,region
+1,Alfred,188641,normalized degree campus,Alfred University,NY,-2,-2.0,-77.788106,42.254476,Mid East
+2,Air Force Institute of Technology,,unmatched,,Unmatched,,,,,Unmatched
+3,Alabama A&M,100654,normalized degree campus,Alabama A & M University,AL,-2,-2.0,-86.568502,34.783368,Southeast
+4,Albany Medical College,188580,exact,Albany Medical College,NY,Albany Medical Center,200030.0,-73.777289,42.65382,Mid East
+5,Albert Einstein College of Medicine,385415,exact,Albert Einstein College of Medicine,NY,-2,-2.0,-73.846327,40.852847,Mid East
+6,Alfred,188641,normalized degree campus,Alfred University,NY,-2,-2.0,-77.788106,42.254476,Mid East
+7,Alliant International,,unmatched,,Unmatched,,,,,Unmatched
+8,American,131159,normalized degree campus,American University,DC,-2,-2.0,-77.088875,38.936005,Mid East
+9,Andrews,168740,unique alias,Andrews University,MI,-2,-2.0,-86.355815,41.963859,Great Lakes
+10,Antioch (New England),,unmatched,,Unmatched,,,,,Unmatched
+12,Arizona State,104151,reviewed,Arizona State University Campus Immersion,AZ,Arizona Board of Regents,104010.0,-111.934383,33.417721,Southwest
+13,Arkansas State,106458,normalized degree campus,Arkansas State University,AR,Arkansas State University System,105010.0,-90.679988,35.842388,Southeast
+15,Auburn,100858,normalized degree campus,Auburn University,AL,Auburn University,101040.0,-85.488258,32.599378,Southeast
+16,Azusa Pacific,109785,normalized degree campus,Azusa Pacific University,CA,-2,-2.0,-117.888375,34.130047,Far West
+17,Ball State,150136,normalized degree campus,Ball State University,IN,-2,-2.0,-85.409043,40.203431,Great Lakes
+18,Barry,132471,normalized degree campus,Barry University,FL,-2,-2.0,-80.198925,25.878908,Southeast
+19,Baylor College of Medicine,223223,exact,Baylor College of Medicine,TX,-2,-2.0,-95.395743,29.7106,Southwest
+20,Baylor,223232,normalized degree campus,Baylor University,TX,-2,-2.0,-97.121041,31.546872,Southwest
+22,Biola,110097,normalized degree campus,Biola University,CA,-2,-2.0,-118.014374,33.906203,Far West
+23,Boston College,164924,exact,Boston College,MA,-2,-2.0,-71.169242,42.336213,New England
+24,Boston University,164988,exact,Boston University,MA,-2,-2.0,-71.107942,42.351118,New England
+25,Bowling Green State,201441,normalized degree campus,Bowling Green State University-Main Campus,OH,-2,-2.0,-83.640896,41.375513,Great Lakes
+26,Brandeis,165015,normalized degree campus,Brandeis University,MA,-2,-2.0,-71.260155,42.365727,New England
+27,Brigham Young,230038,normalized degree campus,Brigham Young University,UT,-2,-2.0,-111.649281,40.250851,Rocky Mountains
+28,Brown,217156,normalized degree campus,Brown University,RI,-2,-2.0,-71.40385,41.82617,New England
+29,Bryn Mawr,,unmatched,,Unmatched,,,,,Unmatched
+30,California Institute of Integral Studies,110316,exact,California Institute of Integral Studies,CA,-2,-2.0,-122.416102,37.774924,Far West
+31,Caltech,110404,unique alias,California Institute of Technology,CA,-2,-2.0,-118.125878,34.137349,Far West
+32,Calvin Theological Seminary,169099,exact,Calvin Theological Seminary,MI,-2,-2.0,-85.586439,42.927951,Great Lakes
+34,Carnegie Mellon,211440,normalized degree campus,Carnegie Mellon University,PA,-2,-2.0,-79.941993,40.44357,Mid East
+35,Case Western Reserve,201645,unique alias,Case Western Reserve University,OH,-2,-2.0,-81.609596,41.507419,Great Lakes
+36,Catholic University of America,131283,normalized degree campus,The Catholic University of America,DC,-2,-2.0,-76.997909,38.933651,Mid East
+37,Central Michigan,169248,normalized degree campus,Central Michigan University,MI,-2,-2.0,-84.77525,43.591203,Great Lakes
+38,Chicago Theological Seminary,144014,exact,Chicago Theological Seminary,IL,-2,-2.0,-87.591178,41.785701,Great Lakes
+39,Claremont Graduate,112251,normalized degree campus,Claremont Graduate University,CA,-2,-2.0,-117.713703,34.103585,Far West
+40,Claremont School of Theology,124283,exact,Claremont School of Theology,CA,-2,-2.0,-117.715256,34.107602,Far West
+41,Clark Atlanta,138947,normalized degree campus,Clark Atlanta University,GA,-2,-2.0,-84.412584,33.747628,Southeast
+42,Clark,165334,normalized degree campus,Clark University,MA,-2,-2.0,-71.823356,42.249987,New England
+43,Clarkson,190044,normalized degree campus,Clarkson University,NY,-2,-2.0,-74.999359,44.662716,Mid East
+44,Clemson,217882,normalized degree campus,Clemson University,SC,-2,-2.0,-82.835114,34.679381,Southeast
+45,Cleveland State,202134,normalized degree campus,Cleveland State University,OH,-2,-2.0,-81.674355,41.502281,Great Lakes
+46,William & Mary,231624,exact,William & Mary,VA,-2,-2.0,-76.708214,37.269489,Southeast
+47,Colorado School of Mines,126775,exact,Colorado School of Mines,CO,-2,-2.0,-105.223364,39.751443,Rocky Mountains
+48,Colorado State,126818,reviewed,Colorado State University-Fort Collins,CO,Colorado State University System,108020.0,-105.080732,40.574805,Rocky Mountains
+49,Columbia,190150,reviewed,Columbia University in the City of New York,NY,-2,-2.0,-73.961885,40.808286,Mid East
+50,Concordia Seminary,177092,exact,Concordia Seminary,MO,-2,-2.0,-90.311324,38.637181,Plains
+51,Cornell,190415,reviewed,Cornell University,NY,Cornell University,200475.0,-76.483084,42.4472,Mid East
+52,Creighton,181002,normalized degree campus,Creighton University,NE,-2,-2.0,-95.947811,41.265361,Plains
+53,"City University of New York, The",,unmatched,,Unmatched,,,,,Unmatched
+54,Dallas Theological Seminary,224305,exact,Dallas Theological Seminary,TX,-2,-2.0,-96.780497,32.795361,Southwest
+55,Dartmouth,182670,reviewed,Dartmouth College,NH,-2,-2.0,-72.289949,43.704115,New England
+57,DePaul,144740,normalized degree campus,DePaul University,IL,-2,-2.0,-87.62724,41.877618,Great Lakes
+58,Drew,184348,normalized degree campus,Drew University,NJ,-2,-2.0,-74.424584,40.761829,Mid East
+59,Drexel,212054,unique alias,Drexel University,PA,-2,-2.0,-75.190051,39.955217,Mid East
+60,Duke,198419,normalized degree campus,Duke University,NC,-2,-2.0,-78.937624,36.001135,Southeast
+61,Duquesne,212106,normalized degree campus,Duquesne University,PA,-2,-2.0,-79.993123,40.43589,Mid East
+63,East Tennessee State,220075,normalized degree campus,East Tennessee State University,TN,-2,-2.0,-82.366954,36.301643,Southeast
+64,Texas A&M University-Commerce,224554,exact,Texas A & M University-Commerce,TX,Texas A&M University System,148020.0,-95.908451,33.243745,Southwest
+65,Eastern Michigan,169798,normalized degree campus,Eastern Michigan University,MI,-2,-2.0,-83.627443,42.251675,Great Lakes
+66,Emory,139658,normalized degree campus,Emory University,GA,-2,-2.0,-84.325512,33.790183,Southeast
+67,Fairleigh Dickinson,,unmatched,,Unmatched,,,,,Unmatched
+68,Fielding Graduate,114549,normalized degree campus,Fielding Graduate University,CA,-2,-2.0,-119.717161,34.42941,Far West
+69,Florida A&M,133650,reviewed,Florida Agricultural and Mechanical University,FL,State University System of Florida,112090.0,-84.290226,30.428504,Southeast
+70,Florida Atlantic,133669,normalized degree campus,Florida Atlantic University,FL,State University System of Florida,112090.0,-80.102978,26.372421,Southeast
+71,Florida Institute of Technology,133881,exact,Florida Institute of Technology,FL,-2,-2.0,-80.622893,28.065815,Southeast
+72,Florida International,133951,normalized degree campus,Florida International University,FL,State University System of Florida,112090.0,-80.373928,25.75732,Southeast
+73,Florida State,134097,unique alias,Florida State University,FL,State University System of Florida,112090.0,-84.291921,30.440756,Southeast
+74,Fordham,191241,normalized degree campus,Fordham University,NY,-2,-2.0,-73.882705,40.859354,Mid East
+75,Fuller Theological Seminary,114840,exact,Fuller Theological Seminary,CA,-2,-2.0,-118.140261,34.14778,Far West
+76,Gallaudet,131450,normalized degree campus,Gallaudet University,DC,-2,-2.0,-76.993675,38.907371,Mid East
+78,Garrett Evangelical Theological Seminary,145275,exact,Garrett-Evangelical Theological Seminary,IL,-2,-2.0,-87.675497,42.056221,Great Lakes
+79,George Mason,232186,normalized degree campus,George Mason University,VA,-2,-2.0,-77.307428,38.829976,Southeast
+80,George Washington,131469,normalized degree campus,George Washington University,DC,-2,-2.0,-77.048363,38.89923,Mid East
+81,Georgetown,131496,unique alias,Georgetown University,DC,-2,-2.0,-77.073463,38.908809,Mid East
+82,Georgia Tech,139755,unique alias,Georgia Institute of Technology-Main Campus,GA,University System of Georgia,113020.0,-84.394832,33.77242,Southeast
+83,Georgia State,139940,normalized degree campus,Georgia State University,GA,University System of Georgia,113020.0,-84.38667,33.7527,Southeast
+85,Graduate Theological Union,115214,exact,Graduate Theological Union,CA,-2,-2.0,-122.261847,37.87554,Far West
+86,Hampton,232265,normalized degree campus,Hampton University,VA,-2,-2.0,-76.339161,37.019944,Southeast
+87,Harvard,166027,reviewed,Harvard University,MA,-2,-2.0,-71.118313,42.374471,New England
+90,Howard,131520,normalized degree campus,Howard University,DC,-2,-2.0,-77.018966,38.922392,Mid East
+91,Idaho State,142276,normalized degree campus,Idaho State University,ID,-2,-2.0,-112.432312,42.863832,Rocky Mountains
+92,Illinois Tech,145725,unique alias,Illinois Institute of Technology,IL,-2,-2.0,-87.627321,41.8313,Great Lakes
+93,Illinois State,145813,normalized degree campus,Illinois State University,IL,-2,-2.0,-88.990058,40.509403,Great Lakes
+94,Indiana State,151324,unique alias,Indiana State University,IN,-2,-2.0,-87.407846,39.469073,Great Lakes
+95,Indiana University of Pennsylvania,213020,normalized degree campus,Indiana University of Pennsylvania-Main Campus,PA,Pennsylvania State System of Higher Education,142050.0,-79.159332,40.617531,Mid East
+96,Indiana University Bloomington,151351,exact,Indiana University-Bloomington,IN,Indiana University,118020.0,-86.526559,39.16609,Great Lakes
+97,IUPUI,151111,unique alias,Indiana University-Purdue University-Indianapolis,IN,Indiana University-Purdue University,118030.0,-86.172217,39.772948,Great Lakes
+98,Institute for Clinical Social Work,145886,exact,Institute for Clinical Social Work,IL,-2,-2.0,-87.662806,41.972414,Great Lakes
+99,Iowa State,153603,normalized degree campus,Iowa State University,IA,-2,-2.0,-93.648504,42.026212,Plains
+100,Jackson State,175856,normalized degree campus,Jackson State University,MS,Mississippi Institutions of Higher Learning,128010.0,-90.207405,32.296105,Southeast
+101,Jewish Theological Seminary,,unmatched,,Unmatched,,,,,Unmatched
+102,Johns Hopkins,162928,unique alias,Johns Hopkins University,MD,-2,-2.0,-76.621595,39.328977,Mid East
+103,Kansas State,155399,normalized degree campus,Kansas State University,KS,Kansas State University System,120010.0,-96.581077,39.188648,Plains
+104,Kent State,203517,reviewed,Kent State University at Kent,OH,The University System of Ohio,139090.0,-81.342533,41.146653,Great Lakes
+105,Lehigh,213543,normalized degree campus,Lehigh University,PA,-2,-2.0,-75.380236,40.606822,Mid East
+106,Loma Linda,117636,normalized degree campus,Loma Linda University,CA,-2,-2.0,-117.260605,34.051241,Far West
+107,Long Island University Brooklyn,,unmatched,,Unmatched,,,,,Unmatched
+109,LSU,159391,reviewed,Louisiana State University and Agricultural & Mechanical College,LA,Louisiana State University System,122020.0,-91.178921,30.414986,Southeast
+110,LSU Health New Orleans,,unmatched,,Unmatched,,,,,Unmatched
+111,LSU Health Shreveport,,unmatched,,Unmatched,,,,,Unmatched
+112,Louisiana Tech,159647,normalized degree campus,Louisiana Tech University,LA,The University of Louisiana System,122040.0,-92.649963,32.528297,Southeast
+113,Loyola University Maryland,163046,exact,Loyola University Maryland,MD,-2,-2.0,-76.621872,39.346358,Mid East
+114,Loyola University Chicago,146719,exact,Loyola University Chicago,IL,-2,-2.0,-87.656872,42.000765,Great Lakes
+116,Lutheran School of Theology at Chicago,146728,exact,Lutheran School of Theology at Chicago,IL,-2,-2.0,-87.598978,41.79563,Great Lakes
+118,Maharishi University of Management,,unmatched,,Unmatched,,,,,Unmatched
+119,Marquette,239105,normalized degree campus,Marquette University,WI,-2,-2.0,-87.927961,43.03903,Great Lakes
+120,Marshall,237525,normalized degree campus,Marshall University,WV,West Virginia Higher Education Policy Commission,154080.0,-82.428964,38.422482,Southeast
+121,Marywood,213826,unique alias,Marywood University,PA,-2,-2.0,-75.634142,41.434587,Mid East
+122,Massachusetts College of Pharmacy and Health Sciences,,unmatched,,Unmatched,,,,,Unmatched
+123,MIT,166683,reviewed,Massachusetts Institute of Technology,MA,-2,-2.0,-71.093226,42.359243,New England
+124,"Mayo Clinic Graduate School of Biomedical Sciences, The",,unmatched,,Unmatched,,,,,Unmatched
+125,Augusta,482149,normalized degree campus,Augusta University,GA,University System of Georgia,113020.0,-81.989071,33.47037,Southeast
+127,Medical College of Wisconsin,239169,exact,Medical College of Wisconsin,WI,-2,-2.0,-88.022674,43.044527,Great Lakes
+128,Medical University of South Carolina,218335,exact,Medical University of South Carolina,SC,-2,-2.0,-79.947158,32.784363,Southeast
+129,Meharry Medical College,220792,exact,Meharry Medical College,TN,-2,-2.0,-86.807371,36.165458,Southeast
+130,Mercer,140447,normalized degree campus,Mercer University,GA,-2,-2.0,-83.648295,32.831787,Southeast
+131,Miami University,204024,reviewed,Miami University-Oxford,OH,-2,-2.0,-84.732954,39.507757,Great Lakes
+132,Michigan State,171100,reviewed,Michigan State University,MI,-2,-2.0,-84.476111,42.73212,Great Lakes
+133,Michigan Technological,171128,normalized degree campus,Michigan Technological University,MI,-2,-2.0,-88.548092,47.11866,Great Lakes
+134,Mid-America Baptist Theological Seminary,,unmatched,,Unmatched,,,,,Unmatched
+135,Middle Tennessee State,220978,normalized degree campus,Middle Tennessee State University,TN,-2,-2.0,-86.360618,35.848005,Southeast
+136,Mississippi State,176080,normalized degree campus,Mississippi State University,MS,Mississippi Institutions of Higher Learning,128010.0,-88.790139,33.454852,Southeast
+137,Montana State,180461,normalized degree campus,Montana State University,MT,Montana University System,130020.0,-111.048812,45.666726,Rocky Mountains
+138,Morehouse School of Medicine,140562,exact,Morehouse School of Medicine,GA,-2,-2.0,-84.41186,33.742888,Southeast
+139,Morgan State,163453,normalized degree campus,Morgan State University,MD,-2,-2.0,-76.585565,39.344161,Mid East
+140,Icahn School of Medicine,,unmatched,,Unmatched,,,,,Unmatched
+141,New Jersey Institute of Technology,185828,exact,New Jersey Institute of Technology,NJ,-2,-2.0,-74.177113,40.741997,Mid East
+142,New Mexico Tech,187967,unique alias,New Mexico Institute of Mining and Technology,NM,-2,-2.0,-106.905211,34.067041,Southwest
+143,New Mexico State,188030,normalized degree campus,New Mexico State University-Main Campus,NM,New Mexico State University System,135020.0,-106.752069,32.281568,Southwest
+144,New Orleans Baptist Theological Seminary,159948,exact,New Orleans Baptist Theological Seminary,LA,-2,-2.0,-90.043439,30.004336,Southeast
+145,New York Medical College,193830,exact,New York Medical College,NY,Touro College and University System,201500.0,-73.810042,41.085031,Mid East
+146,NYU,193900,reviewed,New York University,NY,-2,-2.0,-73.997264,40.729452,Mid East
+147,North Carolina A&T,,unmatched,,Unmatched,,,,,Unmatched
+148,North Carolina State,199193,reviewed,North Carolina State University at Raleigh,NC,University of North Carolina,137030.0,-78.674517,35.785111,Southeast
+149,North Dakota State,200332,normalized degree campus,North Dakota State University-Main Campus,ND,North Dakota University System,138010.0,-96.800838,46.893127,Plains
+150,Northeastern,127732,unique alias,Northeastern Junior College,CO,Colorado Community College System,108010.0,-103.197329,40.637215,Rocky Mountains
+151,Northern Arizona,105330,normalized degree campus,Northern Arizona University,AZ,Arizona Board of Regents,104010.0,-111.653724,35.188449,Southwest
+152,Northern Illinois,147703,normalized degree campus,Northern Illinois University,IL,-2,-2.0,-88.766428,41.933869,Great Lakes
+153,Northwestern,147767,normalized degree campus,Northwestern University,IL,-2,-2.0,-87.679858,42.050356,Great Lakes
+154,Nova Southeastern,136215,normalized degree campus,Nova Southeastern University,FL,-2,-2.0,-80.24248,26.079337,Southeast
+155,Oakland University,171571,exact,Oakland University,MI,-2,-2.0,-83.216418,42.674573,Great Lakes
+156,Ohio State University,204796,reviewed,Ohio State University-Main Campus,OH,The Ohio State University-Main Campus,139065.0,-83.014853,39.999324,Great Lakes
+157,Ohio University,204857,normalized degree campus,Ohio University-Main Campus,OH,-2,-2.0,-82.100985,39.326798,Great Lakes
+158,Oklahoma State,207388,normalized degree campus,Oklahoma State University-Main Campus,OK,Oklahoma State System of Higher Education,140030.0,-97.069743,36.123085,Southwest
+159,Old Dominion,232982,normalized degree campus,Old Dominion University,VA,-2,-2.0,-76.30666,36.886418,Southeast
+160,Oregon Health & Science,209490,normalized degree campus,Oregon Health & Science University,OR,-2,-2.0,-122.686096,45.498772,Far West
+161,Oregon State,209542,normalized degree campus,Oregon State University,OR,-2,-2.0,-123.274723,44.56395,Far West
+162,Palo Alto University,120698,exact,Palo Alto University,CA,-2,-2.0,-122.187437,37.382216,Far West
+163,Penn State,214777,reviewed,Pennsylvania State University-Main Campus,PA,-2,-2.0,-77.862848,40.7965,Mid East
+165,Portland State,209807,normalized degree campus,Portland State University,OR,-2,-2.0,-122.686289,45.511601,Far West
+166,Princeton Theological Seminary,186122,exact,Princeton Theological Seminary,NJ,-2,-2.0,-74.66645,40.345849,Mid East
+167,Princeton,186131,normalized degree campus,Princeton University,NJ,-2,-2.0,-74.659365,40.348732,Mid East
+168,Purdue,243780,reviewed,Purdue University-Main Campus,IN,Purdue University,118070.0,-86.914435,40.428206,Great Lakes
+169,Pardee Rand Graduate School,121628,exact,Pardee RAND Graduate School,CA,The RAND Corporation,201480.0,-118.490655,34.00973,Far West
+170,Regent University,231651,exact,Regent University,VA,-2,-2.0,-76.194627,36.801173,Southeast
+171,Rensselaer Polytechnic Institute,194824,exact,Rensselaer Polytechnic Institute,NY,-2,-2.0,-73.676646,42.729978,Mid East
+172,Rice,227757,normalized degree campus,Rice University,TX,-2,-2.0,-95.402035,29.717897,Southwest
+174,Rockefeller University,195049,exact,Rockefeller University,NY,-2,-2.0,-73.955198,40.762489,Mid East
+175,Rosalind Franklin,,unmatched,,Unmatched,,,,,Unmatched
+176,Rush,148511,normalized degree campus,Rush University,IL,-2,-2.0,-87.668581,41.874742,Great Lakes
+177,Rutgers - New Brunswick,186380,unique alias,Rutgers University-New Brunswick,NJ,-2,-2.0,-74.446251,40.498769,Mid East
+178,Saint Louis University,179159,exact,Saint Louis University,MO,-2,-2.0,-90.2351,38.636801,Plains
+180,Sam Houston State,227881,normalized degree campus,Sam Houston State University,TX,Texas State University System,148040.0,-95.546205,30.714738,Southwest
+181,San Diego State,122409,normalized degree campus,San Diego State University,CA,California State University,106020.0,-117.071228,32.77525,Far West
+182,Santa Clara University,122931,exact,Santa Clara University,CA,-2,-2.0,-121.93784,37.348362,Far West
+183,Saybrook,123095,normalized degree campus,Saybrook University,CA,-2,-2.0,-118.152155,34.153103,Far West
+184,Scripps Research (California),,unmatched,,Unmatched,,,,,Unmatched
+185,Seattle Pacific,236577,normalized degree campus,Seattle Pacific University,WA,-2,-2.0,-122.361667,47.650214,Far West
+187,Seton Hall,186584,normalized degree campus,Seton Hall University,NJ,-2,-2.0,-74.246027,40.742336,Mid East
+188,Smith College,167835,exact,Smith College,MA,-2,-2.0,-72.638097,42.318111,New England
+189,South Dakota Mines,219347,unique alias,South Dakota School of Mines and Technology,SD,South Dakota Board of Regents,146020.0,-103.205753,44.075439,Plains
+190,South Dakota State,219356,normalized degree campus,South Dakota State University,SD,South Dakota Board of Regents,146020.0,-96.782139,44.317485,Plains
+191,Southeastern Baptist Theological Seminary,199759,exact,Southeastern Baptist Theological Seminary,NC,-2,-2.0,-78.513755,35.981858,Southeast
+192,Southern Illinois University Carbondale,149222,exact,Southern Illinois University-Carbondale,IL,Southern Illinois University,117030.0,-89.217273,37.714193,Great Lakes
+193,Southern Methodist,228246,normalized degree campus,Southern Methodist University,TX,-2,-2.0,-96.783365,32.843612,Southwest
+195,Southern University and A&M College,160621,exact,Southern University and A & M College,LA,Southern University System,122030.0,-91.190105,30.524558,Southeast
+196,Southwestern Baptist Theological Seminary,494603,exact,Southwestern Baptist Theological Seminary,TX,-2,-2.0,-97.348233,32.681685,Southwest
+197,St. John's,,unmatched,,Unmatched,,,,,Unmatched
+198,Stanford,243744,reviewed,Stanford University,CA,-2,-2.0,-122.167359,37.429434,Far West
+199,Stephen F. Austin State,228431,normalized degree campus,Stephen F Austin State University,TX,-2,-2.0,-94.64908,31.621056,Southwest
+200,Stevens Institute of Technology,186867,exact,Stevens Institute of Technology,NJ,-2,-2.0,-74.025334,40.744776,Mid East
+201,Suffolk,168005,normalized degree campus,Suffolk University,MA,-2,-2.0,-71.060917,42.357945,New England
+202,University at Albany (SUNY),196060,unique alias,SUNY at Albany,NY,State University of New York System,136040.0,-73.824662,42.685489,Mid East
+203,SUNY Binghamton,196079,reviewed,Binghamton University,NY,State University of New York System,136040.0,-75.966889,42.087868,Mid East
+204,University at Buffalo (SUNY),196088,reviewed,University at Buffalo,NY,State University of New York System,136040.0,-78.789458,43.000942,Mid East
+205,SUNY Stony Brook,196097,unique alias,Stony Brook University,NY,State University of New York System,136040.0,-73.12046,40.91476,Mid East
+206,SUNY College of Environmental Science and Forestry,196103,exact,SUNY College of Environmental Science and Forestry,NY,State University of New York System,136040.0,-76.138724,43.034765,Mid East
+208,SUNY Downstate Health Sciences,196255,normalized degree campus,SUNY Downstate Health Sciences University,NY,State University of New York System,136040.0,-73.945535,40.653855,Mid East
+209,SUNY Upstate Medical,,unmatched,,Unmatched,,,,,Unmatched
+210,Syracuse,196413,normalized degree campus,Syracuse University,NY,-2,-2.0,-76.136975,43.040176,Mid East
+211,Teachers College Columbia,,unmatched,,Unmatched,,,,,Unmatched
+212,Temple,216339,unique alias,Temple University,PA,-2,-2.0,-75.156859,39.980546,Mid East
+213,Tennessee State,221838,normalized degree campus,Tennessee State University,TN,-2,-2.0,-86.828275,36.166321,Southeast
+214,Tennessee Tech,221847,unique alias,Tennessee Technological University,TN,-2,-2.0,-85.504039,36.174754,Southeast
+215,Texas A&M,228723,reviewed,Texas A & M University-College Station,TX,Texas A&M University System,148020.0,-96.336475,30.618726,Southwest
+216,Texas A&M Health Science Center,,unmatched,,Unmatched,,,,,Unmatched
+217,Texas A&M Corpus Christi,224147,reviewed,Texas A & M University-Corpus Christi,TX,Texas A&M University System,148020.0,-97.32395,27.713723,Southwest
+218,Texas A&M Kingsville,228705,unique alias,Texas A & M University-Kingsville,TX,Texas A&M University System,148020.0,-97.882387,27.525168,Southwest
+219,Texas Christian,228875,normalized degree campus,Texas Christian University,TX,-2,-2.0,-97.364758,32.70961,Southwest
+221,Texas State,228459,unique alias,Texas State University,TX,Texas State University System,148040.0,-97.943029,29.888885,Southwest
+222,Texas Tech,229115,normalized degree campus,Texas Tech University,TX,Texas Tech University System,148050.0,-101.874783,33.583448,Southwest
+223,Texas Tech University Health Sciences Center,229337,exact,Texas Tech University Health Sciences Center,TX,Texas Tech University System,148050.0,-101.891915,33.589284,Southwest
+224,Texas Woman's,229179,normalized degree campus,Texas Woman's University,TX,-2,-2.0,-97.127842,33.226211,Southwest
+225,University of Montana,180489,unique alias,The University of Montana,MT,Montana University System,130020.0,-113.982912,46.859312,Rocky Mountains
+226,University of Tennessee,221759,reviewed,The University of Tennessee-Knoxville,TN,The University of Tennessee System,147020.0,-83.925852,35.952082,Southeast
+227,University of Tennessee Health Science Center,487010,normalized degree campus,The University of Tennessee Health Science Center,TN,The University of Tennessee System,147020.0,-90.033138,35.140231,Southeast
+228,UT Arlington,228769,unique alias,The University of Texas at Arlington,TX,The University of Texas System,148060.0,-97.11296,32.729718,Southwest
+229,UT Austin,228778,reviewed,The University of Texas at Austin,TX,The University of Texas System,148060.0,-97.738273,30.282825,Southwest
+230,UT Dallas,228787,unique alias,The University of Texas at Dallas,TX,The University of Texas System,148060.0,-96.749702,32.984673,Southwest
+231,UT El Paso,228796,reviewed,The University of Texas at El Paso,TX,The University of Texas System,148060.0,-106.504098,31.77015,Southwest
+232,UT San Antonio,229027,reviewed,The University of Texas at San Antonio,TX,The University of Texas System,148060.0,-98.620657,29.583709,Southwest
+233,UT Health Science Center at San Antonio,228644,reviewed,The University of Texas Health Science Center at San Antonio,TX,The University of Texas System,148060.0,-98.575655,29.508107,Southwest
+234,UT Medical Branch,228653,reviewed,The University of Texas Medical Branch at Galveston,TX,The University of Texas System,148060.0,-94.775956,29.310758,Southwest
+235,University of Texas-Pan American,,unmatched,,Unmatched,,,,,Unmatched
+236,Thomas Jefferson,216366,normalized degree campus,Thomas Jefferson University,PA,-2,-2.0,-75.158266,39.948274,Mid East
+237,Tufts,168148,normalized degree campus,Tufts University,MA,-2,-2.0,-71.118293,42.40855,New England
+238,Tulane,160755,reviewed,Tulane University of Louisiana,LA,-2,-2.0,-90.122144,29.940069,Southeast
+239,Uniformed Services University,,unmatched,,Unmatched,,,,,Unmatched
+240,Union Theological Seminary,196884,unique alias,Union Theological Seminary in the City of New York,NY,-2,-2.0,-73.961549,40.811823,Mid East
+241,Union Presbyterian Seminary,233842,exact,Union Presbyterian Seminary,VA,-2,-2.0,-77.449314,37.578928,Southeast
+242,University of Akron,200800,normalized degree campus,University of Akron Main Campus,OH,-2,-2.0,-81.511679,41.078551,Great Lakes
+243,University of Alabama,100751,normalized degree campus,The University of Alabama,AL,The University of Alabama System,101050.0,-87.545978,33.211875,Southeast
+244,University of Alabama at Birmingham,100663,exact,University of Alabama at Birmingham,AL,The University of Alabama System,101050.0,-86.799345,33.505697,Southeast
+245,University of Alabama in Huntsville,100706,exact,University of Alabama in Huntsville,AL,The University of Alabama System,101050.0,-86.640449,34.724557,Southeast
+246,University of Alaska Fairbanks,102614,exact,University of Alaska Fairbanks,AK,University of Alaska System of Higher Education,102010.0,-147.823146,64.85756,Far West
+247,University of Arizona,104179,exact,University of Arizona,AZ,Arizona Board of Regents,104010.0,-110.950815,32.232672,Southwest
+249,University of Arkansas for Medical Sciences,106263,exact,University of Arkansas for Medical Sciences,AR,University of Arkansas System,105030.0,-92.320046,34.749048,Southeast
+250,University of Arkansas,106397,exact,University of Arkansas,AR,University of Arkansas System,105030.0,-94.176981,36.070009,Southeast
+251,UC Berkeley,110635,reviewed,University of California-Berkeley,CA,University of California,106080.0,-122.260463,37.871918,Far West
+252,UC Davis,110644,reviewed,University of California-Davis,CA,University of California,106080.0,-121.749567,38.539667,Far West
+253,UC Irvine,110653,reviewed,University of California-Irvine,CA,University of California,106080.0,-117.841248,33.648434,Far West
+254,UCLA,110662,reviewed,University of California-Los Angeles,CA,University of California,106080.0,-118.442179,34.07178,Far West
+255,UC Riverside,110671,reviewed,University of California-Riverside,CA,University of California,106080.0,-117.32741,33.97246,Far West
+256,UC San Diego,110680,reviewed,University of California-San Diego,CA,University of California,106080.0,-117.235866,32.877749,Far West
+257,UC San Francisco,110699,reviewed,University of California-San Francisco,CA,University of California,106080.0,-122.458489,37.763737,Far West
+258,UC Santa Barbara,110705,reviewed,University of California-Santa Barbara,CA,University of California,106080.0,-119.846426,34.416297,Far West
+259,UC Santa Cruz,110714,reviewed,University of California-Santa Cruz,CA,University of California,106080.0,-122.058801,36.995584,Far West
+260,University of Central Florida,132903,exact,University of Central Florida,FL,State University System of Florida,112090.0,-81.200889,28.602159,Southeast
+261,University of Chicago,144050,exact,University of Chicago,IL,-2,-2.0,-87.599539,41.787994,Great Lakes
+262,University of Cincinnati,201885,normalized degree campus,University of Cincinnati-Main Campus,OH,The University System of Ohio,139090.0,-84.51428,39.131159,Great Lakes
+263,CU Boulder,126614,unique alias,University of Colorado Boulder,CO,University of Colorado,108040.0,-105.270823,40.008781,Rocky Mountains
+264,University of Colorado Colorado Springs,126580,exact,University of Colorado Colorado Springs,CO,University of Colorado,108040.0,-104.800296,38.892735,Rocky Mountains
+266,CU Denver,126562,reviewed,University of Colorado Denver/Anschutz Medical Campus,CO,University of Colorado,108040.0,-104.837722,39.745149,Rocky Mountains
+267,UConn,129020,reviewed,University of Connecticut,CT,-2,-2.0,-72.249948,41.809098,New England
+268,University of Dallas,224323,exact,University of Dallas,TX,-2,-2.0,-96.919512,32.846221,Southwest
+269,University of Dayton,202480,exact,University of Dayton,OH,-2,-2.0,-84.176113,39.739547,Great Lakes
+270,University of Delaware,130943,exact,University of Delaware,DE,-2,-2.0,-75.752822,39.679577,Mid East
+271,University of Denver,127060,exact,University of Denver,CO,-2,-2.0,-104.963259,39.678005,Rocky Mountains
+272,University of Detroit Mercy,169716,exact,University of Detroit Mercy,MI,-2,-2.0,-83.139158,42.414222,Great Lakes
+273,University of Florida,134130,exact,University of Florida,FL,State University System of Florida,112090.0,-82.347911,29.64629,Southeast
+274,University of Georgia,139959,exact,University of Georgia,GA,University System of Georgia,113020.0,-83.374039,33.956262,Southeast
+276,University of Hawaii,141574,reviewed,University of Hawaii at Manoa,HI,University of Hawaii Board of Regents,115010.0,-157.818979,21.298598,Far West
+277,University of Houston,225511,exact,University of Houston,TX,University of Houston System,148070.0,-95.343537,29.720393,Southwest
+278,University of Idaho,142285,exact,University of Idaho,ID,-2,-2.0,-117.014167,46.727406,Rocky Mountains
+279,University of Illinois Chicago,145600,exact,University of Illinois Chicago,IL,University of Illinois Board of Trustees,117040.0,-87.650503,41.871837,Great Lakes
+280,University of Illinois Urbana-Champaign,145637,exact,University of Illinois Urbana-Champaign,IL,University of Illinois Board of Trustees,117040.0,-88.229114,40.104718,Great Lakes
+281,University of Iowa,153658,exact,University of Iowa,IA,-2,-2.0,-91.536425,41.661935,Plains
+282,University of Kansas,155317,exact,University of Kansas,KS,Kansas State University System,120010.0,-95.247567,38.958549,Plains
+283,University of Kentucky,157085,exact,University of Kentucky,KY,-2,-2.0,-84.504747,38.038911,Southeast
+284,University of Louisiana at Lafayette,160658,exact,University of Louisiana at Lafayette,LA,The University of Louisiana System,122040.0,-92.020165,30.212191,Southeast
+285,University of Louisiana Monroe,,unmatched,,Unmatched,,,,,Unmatched
+286,University of Louisville,157289,exact,University of Louisville,KY,-2,-2.0,-85.760412,38.216862,Southeast
+287,University of Maine,161253,exact,University of Maine,ME,University of Maine System,123020.0,-68.669332,44.899257,New England
+288,University of Maryland Baltimore County,163268,exact,University of Maryland-Baltimore County,MD,University System of Maryland,124010.0,-76.711607,39.256686,Mid East
+289,University of Maryland College Park,163286,exact,University of Maryland-College Park,MD,University System of Maryland,124010.0,-76.944721,38.988178,Mid East
+290,University of Maryland Eastern Shore,163338,exact,University of Maryland Eastern Shore,MD,University System of Maryland,124010.0,-75.686852,38.207386,Mid East
+292,UMass Medical School,,unmatched,,Unmatched,,,,,Unmatched
+293,UMass Amherst,166629,unique alias,University of Massachusetts-Amherst,MA,University of Massachusetts,125030.0,-72.526728,42.385999,New England
+294,UMass Boston,,unmatched,,Unmatched,,,,,Unmatched
+295,UMass Dartmouth,167987,unique alias,University of Massachusetts-Dartmouth,MA,University of Massachusetts,125030.0,-71.004552,41.62869,New England
+296,UMass Lowell,,unmatched,,Unmatched,,,,,Unmatched
+297,University of Medicine and Dentistry of New Jersey,,unmatched,,Unmatched,,,,,Unmatched
+298,University of Memphis,220862,exact,University of Memphis,TN,-2,-2.0,-89.938068,35.118878,Southeast
+299,University of Miami,135726,exact,University of Miami,FL,-2,-2.0,-80.278662,25.72126,Southeast
+300,University of Michigan,170976,reviewed,University of Michigan-Ann Arbor,MI,-2,-2.0,-83.742769,42.275921,Great Lakes
+301,University of Minnesota Twin Cities,174066,exact,University of Minnesota-Twin Cities,MN,University of Minnesota,127020.0,-93.235464,44.972851,Plains
+302,University of Mississippi,176017,exact,University of Mississippi,MS,Mississippi Institutions of Higher Learning,128010.0,-89.537434,34.365529,Southeast
+303,University of Mississippi Medical Center,,unmatched,,Unmatched,,,,,Unmatched
+304,University of Missouri,178396,reviewed,University of Missouri-Columbia,MO,University of Missouri System,129160.0,-92.328843,38.94531,Plains
+305,University of Missouri - Kansas City,178402,exact,University of Missouri-Kansas City,MO,University of Missouri System,129160.0,-94.582141,39.034179,Plains
+306,Missouri S&T,178411,reviewed,Missouri University of Science and Technology,MO,University of Missouri System,129160.0,-91.775583,37.953426,Plains
+307,University of Missouri - St. Louis,178420,exact,University of Missouri-St Louis,MO,University of Missouri System,129160.0,-90.311091,38.710312,Plains
+308,University of Nebraska-Lincoln,181464,exact,University of Nebraska-Lincoln,NE,University of Nebraska,131020.0,-96.700508,40.817598,Plains
+309,University of Nebraska Omaha,,unmatched,,Unmatched,,,,,Unmatched
+310,University of Nebraska Medical Center,181428,exact,University of Nebraska Medical Center,NE,University of Nebraska,131020.0,-95.973966,41.256312,Plains
+311,"University of Nevada, Las Vegas",182281,exact,University of Nevada-Las Vegas,NV,Nevada System of Higher Education,132010.0,-115.138462,36.106047,Far West
+312,"University of Nevada, Reno",182290,exact,University of Nevada-Reno,NV,Nevada System of Higher Education,132010.0,-119.815377,39.543642,Far West
+313,University of New Hampshire,183044,normalized degree campus,University of New Hampshire-Main Campus,NH,University System of New Hampshire,133020.0,-70.932465,43.135934,New England
+314,University of New Mexico,187985,normalized degree campus,University of New Mexico-Main Campus,NM,University of New Mexico,135030.0,-106.620155,35.083868,Southwest
+315,University of New Orleans,159939,exact,University of New Orleans,LA,The University of Louisiana System,122040.0,-90.067142,30.027704,Southeast
+316,UNC,199120,reviewed,University of North Carolina at Chapel Hill,NC,University of North Carolina,137030.0,-79.050969,35.911769,Southeast
+317,UNC Charlotte,199139,unique alias,University of North Carolina at Charlotte,NC,University of North Carolina,137030.0,-80.730919,35.306022,Southeast
+318,UNC Greensboro,199148,reviewed,University of North Carolina at Greensboro,NC,University of North Carolina,137030.0,-79.809414,36.068236,Southeast
+319,University of North Dakota,200280,exact,University of North Dakota,ND,North Dakota University System,138010.0,-97.071738,47.921654,Plains
+320,University of North Texas,227216,exact,University of North Texas,TX,University of North Texas System,148080.0,-97.148422,33.211178,Southwest
+321,University of North Texas Health Science Center,228909,exact,University of North Texas Health Science Center,TX,University of North Texas System,148080.0,-97.369138,32.749907,Southwest
+322,University of Northern Colorado,127741,exact,University of Northern Colorado,CO,-2,-2.0,-104.692777,40.410855,Rocky Mountains
+323,University of Notre Dame,152080,exact,University of Notre Dame,IN,-2,-2.0,-86.238959,41.703058,Great Lakes
+324,University of Oklahoma,207500,unique alias,University of Oklahoma-Norman Campus,OK,-2,-2.0,-97.444211,35.209407,Southwest
+325,University of Oregon,209551,exact,University of Oregon,OR,-2,-2.0,-123.075792,44.045146,Far West
+326,UPenn,215062,reviewed,University of Pennsylvania,PA,-2,-2.0,-75.19391,39.950929,Mid East
+327,University of Pittsburgh,215293,reviewed,University of Pittsburgh-Pittsburgh Campus,PA,University of Pittsburgh,142070.0,-79.953254,40.444388,Mid East
+328,University of Rhode Island,217484,exact,University of Rhode Island,RI,Rhode Island Board of Education,144010.0,-71.527356,41.484691,New England
+329,University of Rochester,195030,exact,University of Rochester,NY,-2,-2.0,-77.631202,43.126397,Mid East
+330,University of San Diego,122436,exact,University of San Diego,CA,-2,-2.0,-117.192073,32.770816,Far West
+331,University of South Alabama,102094,exact,University of South Alabama,AL,-2,-2.0,-88.178711,30.696033,Southeast
+332,University of South Carolina,218663,reviewed,University of South Carolina-Columbia,SC,University of South Carolina,145030.0,-81.026935,33.996788,Southeast
+333,University of South Dakota,219471,exact,University of South Dakota,SD,South Dakota Board of Regents,146020.0,-96.925283,42.786019,Plains
+334,University of South Florida,137351,exact,University of South Florida,FL,State University System of Florida,112090.0,-82.413232,28.061458,Southeast
+335,University of Southern California,123961,exact,University of Southern California,CA,-2,-2.0,-118.284169,34.021281,Far West
+336,University of Southern Mississippi,176372,exact,University of Southern Mississippi,MS,Mississippi Institutions of Higher Learning,128010.0,-89.331236,31.32661,Southeast
+337,UT Southwestern Medical Center at Dallas,228635,reviewed,University of Texas Southwestern Medical Center,TX,The University of Texas System,148060.0,-96.841156,32.812307,Southwest
+338,University of the Incarnate Word,225627,exact,University of the Incarnate Word,TX,-2,-2.0,-98.46583,29.46708,Southwest
+339,University of the Pacific,120883,exact,University of the Pacific,CA,-2,-2.0,-121.312301,37.981424,Far West
+340,University of the Sciences,215132,exact,University of the Sciences,PA,-2,-2.0,-75.207001,39.946412,Mid East
+341,University of Toledo,206084,exact,University of Toledo,OH,-2,-2.0,-83.614714,41.660572,Great Lakes
+342,University of Tulsa,207971,exact,University of Tulsa,OK,-2,-2.0,-95.945941,36.152324,Southwest
+343,University of Utah,230764,exact,University of Utah,UT,Utah System of Higher Education,149020.0,-111.846044,40.762484,Rocky Mountains
+344,University of Vermont,231174,exact,University of Vermont,VT,-2,-2.0,-73.196646,44.477325,New England
+345,University of Virginia,234076,unique alias,University of Virginia-Main Campus,VA,-2,-2.0,-78.503428,38.035665,Southeast
+346,UW,236948,reviewed,University of Washington-Seattle Campus,WA,University of Washington,153010.0,-122.30514,47.65538,Far West
+347,University of Wisconsin-Madison,240444,exact,University of Wisconsin-Madison,WI,University of Wisconsin System,155010.0,-89.404098,43.075409,Great Lakes
+348,University of Wisconsin-Milwaukee,240453,exact,University of Wisconsin-Milwaukee,WI,University of Wisconsin System,155010.0,-87.880488,43.076848,Great Lakes
+349,University of Wyoming,240727,exact,University of Wyoming,WY,-2,-2.0,-105.57931,41.311773,Rocky Mountains
+350,Utah State,230728,normalized degree campus,Utah State University,UT,Utah System of Higher Education,149020.0,-111.81391,41.740748,Rocky Mountains
+351,Vanderbilt,221999,normalized degree campus,Vanderbilt University,TN,-2,-2.0,-86.803369,36.14659,Southeast
+352,Villanova,216597,normalized degree campus,Villanova University,PA,-2,-2.0,-75.345457,40.039388,Mid East
+353,Virginia Commonwealth,234030,normalized degree campus,Virginia Commonwealth University,VA,-2,-2.0,-77.452697,37.54962,Southeast
+354,Virginia Tech,233921,unique alias,Virginia Polytechnic Institute and State University,VA,-2,-2.0,-80.423675,37.229012,Southeast
+355,Wake Forest,199847,normalized degree campus,Wake Forest University,NC,-2,-2.0,-80.277446,36.133609,Southeast
+357,Washington State,206446,unique alias,Washington State Community College,OH,-2,-2.0,-81.43392,39.430824,Great Lakes
+358,Washington University St. Louis,179867,reviewed,Washington University in St Louis,MO,-2,-2.0,-90.310604,38.647929,Plains
+359,Wayne State,172644,normalized degree campus,Wayne State University,MI,-2,-2.0,-83.068998,42.358994,Great Lakes
+360,Weill Cornell Medicine,190424,reviewed,Weill Medical College of Cornell University,NY,Cornell University,200475.0,-73.954839,40.764738,Mid East
+361,Wesleyan,130697,normalized degree campus,Wesleyan University,CT,-2,-2.0,-72.657146,41.554665,New England
+362,West Virginia,238032,normalized degree campus,West Virginia University,WV,West Virginia Higher Education Policy Commission,154080.0,-79.954391,39.634371,Southeast
+363,Western Michigan,172699,normalized degree campus,Western Michigan University,MI,-2,-2.0,-85.613759,42.282194,Great Lakes
+364,Westminster Theological Seminary,216816,exact,Westminster Theological Seminary,PA,-2,-2.0,-75.176327,40.09815,Mid East
+365,Wichita State,156125,normalized degree campus,Wichita State University,KS,Kansas State University System,120010.0,-97.292361,37.718882,Plains
+366,Worcester Polytechnic Institute,168421,exact,Worcester Polytechnic Institute,MA,-2,-2.0,-71.808339,42.274853,New England
+367,Wright State,206604,normalized degree campus,Wright State University-Main Campus,OH,-2,-2.0,-84.064881,39.780634,Great Lakes
+368,Yale,130794,reviewed,Yale University,CT,-2,-2.0,-72.926688,41.311158,New England
+369,Rutgers - Newark,186399,reviewed,Rutgers University-Newark,NJ,-2,-2.0,-74.175809,40.739122,Mid East
+370,Cold Spring Harbor,,unmatched,,Unmatched,,,,,Unmatched
+371,Prairie View A&M,227526,normalized degree campus,Prairie View A & M University,TX,Texas A&M University System,148020.0,-95.989475,30.092425,Southwest
+372,Asbury Theological Seminary,156222,exact,Asbury Theological Seminary,KY,-2,-2.0,-84.660127,37.861561,Southeast
+374,Bard College,189088,exact,Bard College,NY,-2,-2.0,-73.909927,42.020386,Mid East
+376,Benedictine,145619,normalized degree campus,Benedictine University,IL,-2,-2.0,-88.097307,41.777569,Great Lakes
+377,Boise State,142115,unique alias,Boise State University,ID,Idaho State Board of Education,116010.0,-116.203301,43.604284,Rocky Mountains
+380,Cardinal Stritch,238430,normalized degree campus,Cardinal Stritch University,WI,-2,-2.0,-87.909045,43.139752,Great Lakes
+381,Gannon,212601,normalized degree campus,Gannon University,PA,-2,-2.0,-80.087166,42.128403,Mid East
+382,Gonzaga,235316,normalized degree campus,Gonzaga University,WA,-2,-2.0,-117.400625,47.666531,Far West
+383,Hofstra,191649,normalized degree campus,Hofstra University,NY,-2,-2.0,-73.60078,40.715959,Mid East
+386,Naval Postgraduate School,119678,reviewed,Naval Postgraduate School,CA,-2,-2.0,-121.874248,36.597159,Far West
+387,Norfolk State,232937,normalized degree campus,Norfolk State University,VA,-2,-2.0,-76.261375,36.848429,Southeast
+388,RIT,,unmatched,,Unmatched,,,,,Unmatched
+389,Salve Regina,217536,normalized degree campus,Salve Regina University,RI,-2,-2.0,-71.30124,41.471545,New England
+390,Simmons,167783,normalized degree campus,Simmons University,MA,-2,-2.0,-71.099967,42.3393,New England
+393,Springfield College,167899,exact,Springfield College,MA,-2,-2.0,-72.556751,42.101576,New England
+394,SUNY College of Optometry,196228,exact,SUNY College of Optometry,NY,State University of New York System,136040.0,-73.982236,40.754465,Mid East
+395,Texas Southern,229063,normalized degree campus,Texas Southern University,TX,-2,-2.0,-95.361113,29.721046,Southwest
+396,New School,193654,normalized degree campus,The New School,NY,-2,-2.0,-73.997114,40.735508,Mid East
+397,University of Arkansas at Little Rock,106245,exact,University of Arkansas at Little Rock,AR,University of Arkansas System,105030.0,-92.339778,34.723254,Southeast
+398,University of Hartford,129525,exact,University of Hartford,CT,-2,-2.0,-72.715213,41.798591,New England
+399,UNC Wilmington,199218,unique alias,University of North Carolina Wilmington,NC,University of North Carolina,137030.0,-77.875527,34.225223,Southeast
+401,University of Tennessee at Chattanooga,,unmatched,,Unmatched,,,,,Unmatched
+404,Yeshiva,197708,normalized degree campus,Yeshiva University,NY,-2,-2.0,-73.929873,40.850605,Mid East
+406,University of Southern Maine,161554,exact,University of Southern Maine,ME,University of Maine System,123020.0,-70.274247,43.662863,New England
+407,East Carolina,198464,normalized degree campus,East Carolina University,NC,University of North Carolina,137030.0,-77.368291,35.607186,Southeast
+408,University of Maryland Baltimore,163259,exact,"University of Maryland, Baltimore",MD,University System of Maryland,124010.0,-76.623983,39.286864,Mid East
+409,Long Island University Post,,unmatched,,Unmatched,,,,,Unmatched
+410,Scripps Research (Florida),,unmatched,,Unmatched,,,,,Unmatched
+411,UT Health Science Center at Houston,229300,reviewed,The University of Texas Health Science Center at Houston,TX,The University of Texas System,148060.0,-95.403183,29.702873,Southwest
+412,Brite Divinity School,450304,exact,Brite Divinity School,TX,-2,-2.0,-97.359137,32.710145,Southwest
+415,Gerstner Sloan-Kettering Graduate School,,unmatched,,Unmatched,,,,,Unmatched
+416,Richard Gilder Graduate School at the AMNH,,unmatched,,Unmatched,,,,,Unmatched
+505,Bentley,164739,unique alias,Bentley University,MA,-2,-2.0,-71.222839,42.385995,New England
+507,St Mary's,228149,normalized degree campus,St. Mary's University,TX,-2,-2.0,-98.562778,29.453244,Southwest
+509,Toyota Technological Institute at Chicago,445054,exact,Toyota Technological Institute at Chicago,IL,-2,-2.0,-87.592682,41.784721,Great Lakes
+510,Southern Baptist Theological Seminary,157748,normalized degree campus,The Southern Baptist Theological Seminary,KY,-2,-2.0,-85.687649,38.248216,Southeast
+512,Trinity International,,unmatched,,Unmatched,,,,,Unmatched
+513,West Texas A&M,229814,normalized degree campus,West Texas A & M University,TX,Texas A&M University System,148020.0,-101.914736,34.982789,Southwest
+515,"Wheaton College, IL",,unmatched,,Unmatched,,,,,Unmatched
+517,UC Merced,445188,unique alias,University of California-Merced,CA,University of California,106080.0,-120.424944,37.366237,Far West
+519,City of Hope Graduate School,,unmatched,,Unmatched,,,,,Unmatched
+521,Delaware State University,130934,exact,Delaware State University,DE,-2,-2.0,-75.54053,39.187173,Mid East
+522,Eastern University,212133,exact,Eastern University,PA,-2,-2.0,-75.370316,40.050448,Mid East
+523,Emporia State,155025,normalized degree campus,Emporia State University,KS,Kansas State University System,120010.0,-96.179021,38.414784,Plains
+524,Sofia University,110778,exact,Sofia University,CA,-2,-2.0,-122.10866,37.430325,Far West
+525,James Madison University,232423,exact,James Madison University,VA,-2,-2.0,-78.870484,38.436311,Southeast
+527,Lesley,166452,normalized degree campus,Lesley University,MA,-2,-2.0,-71.117303,42.38012,New England
+528,Philadelphia University,,unmatched,,Unmatched,,,,,Unmatched
+530,Prescott College,105589,exact,Prescott College,AZ,-2,-2.0,-112.477185,34.5452,Southwest
+532,Robert Morris,215655,normalized degree campus,Robert Morris University,PA,-2,-2.0,-80.210468,40.520415,Mid East
+533,Saint Thomas,,unmatched,,Unmatched,,,,,Unmatched
+600,Alabama State,100724,normalized degree campus,Alabama State University,AL,-2,-2.0,-86.295677,32.364317,Southeast
+3191,University of Central Arkansas,106704,exact,University of Central Arkansas,AR,-2,-2.0,-92.457672,35.077945,Southeast
+536253,Chapman University,111948,exact,Chapman University,CA,Chapman University,200380.0,-117.852518,33.79302,Far West
+536887,"University of Arizona South, The",,unmatched,,Unmatched,,,,,Unmatched
+536970,Utah State University - Brigham City Campus,,unmatched,,Unmatched,,,,,Unmatched
+537121,Amherst College,164465,exact,Amherst College,MA,-2,-2.0,-72.518493,42.372459,New England
+537122,Appalachian State University,197869,exact,Appalachian State University,NC,University of North Carolina,137030.0,-81.680583,36.215536,Southeast
+537125,Western Washington University,237011,exact,Western Washington University,WA,-2,-2.0,-122.485734,48.737812,Far West
+537127,Williams College,168342,exact,Williams College,MA,-2,-2.0,-73.203132,42.712725,New England
+537130,Valparaiso University,152600,exact,Valparaiso University,IN,-2,-2.0,-87.040172,41.462239,Great Lakes
+537133,Webster University,179894,exact,Webster University,MO,-2,-2.0,-90.345151,38.588875,Plains
+537135,Western Illinois University,149772,exact,Western Illinois University,IL,-2,-2.0,-90.686899,40.468086,Great Lakes
+537136,University of Northern Iowa,154095,exact,University of Northern Iowa,IA,"Board of Regents, State of Iowa",119010.0,-92.459703,42.514923,Plains
+537138,University of Richmond,233374,exact,University of Richmond,VA,-2,-2.0,-77.538806,37.577393,Southeast
+537146,University of New England,161457,exact,University of New England,ME,-2,-2.0,-70.38535,43.458591,New England
+537159,Swarthmore College,216287,exact,Swarthmore College,PA,-2,-2.0,-75.354278,39.905159,Mid East
+537161,San Francisco State University,122597,exact,San Francisco State University,CA,California State University,106020.0,-122.476799,37.721224,Far West
+537163,Scripps College,123165,exact,Scripps College,CA,-2,-2.0,-117.711294,34.104147,Far West
+537169,Rhode Island College,217420,exact,Rhode Island College,RI,Rhode Island Board of Education,144010.0,-71.46556,41.842415,New England
+537171,Rowan University,184782,exact,Rowan University,NJ,-2,-2.0,-75.119119,39.709108,Mid East
+537172,Montclair State University,185590,exact,Montclair State University,NJ,-2,-2.0,-74.198141,40.860414,Mid East
+537174,Northeast Ohio Medical University,204477,exact,Northeast Ohio Medical University,OH,-2,-2.0,-81.245302,41.102919,Great Lakes
+537181,Middlebury College,230959,exact,Middlebury College,VT,Middlebury College,200913.0,-73.176068,44.009117,New England
+537185,Lafayette College,213385,exact,Lafayette College,PA,-2,-2.0,-75.209786,40.69956,Mid East
+537187,Lamar University,226091,exact,Lamar University,TX,Texas State University System,148040.0,-94.072244,30.042738,Southwest
+537189,Macalester College,173902,exact,Macalester College,MN,-2,-2.0,-93.168053,44.938565,Plains
+537194,Ithaca College,191968,exact,Ithaca College,NY,-2,-2.0,-76.494136,42.422154,Mid East
+537195,Kenyon College,203535,exact,Kenyon College,OH,-2,-2.0,-82.397977,40.374408,Great Lakes
+537201,Haverford College,212911,exact,Haverford College,PA,-2,-2.0,-75.305207,40.007452,Mid East
+537205,Drake University,153269,exact,Drake University,IA,-2,-2.0,-93.652163,41.60129,Plains
+537212,College of The Holy Cross,166124,exact,College of the Holy Cross,MA,-2,-2.0,-71.808214,42.23752,New England
+537213,Columbia College Chicago,144281,exact,Columbia College Chicago,IL,-2,-2.0,-87.624667,41.874261,Great Lakes
+537215,Bucknell University,211291,exact,Bucknell University,PA,-2,-2.0,-76.882616,40.954317,Mid East
+537219,Claremont Mckenna College,112260,exact,Claremont McKenna College,CA,-2,-2.0,-117.711188,34.102154,Far West
+537408,Rutgers University - Camden,186371,exact,Rutgers University-Camden,NJ,-2,-2.0,-75.12224,39.948064,Mid East
+537869,University of California System,,unmatched,,Unmatched,,,,,Unmatched
+537873,California State University System,,unmatched,,Unmatched,,,,,Unmatched
+537878,University of Texas System,,unmatched,,Unmatched,,,,,Unmatched
+537881,Kennesaw State University,486840,exact,Kennesaw State University,GA,University System of Georgia,113020.0,-84.583052,34.038807,Southeast
+537882,Texas A&M International University,226152,exact,Texas A & M International University,TX,Texas A&M University System,148020.0,-99.436043,27.571172,Southwest
+537883,University of West Georgia,141334,exact,University of West Georgia,GA,University System of Georgia,113020.0,-85.097762,33.573621,Southeast
+537886,State University of New York System,,unmatched,,Unmatched,,,,,Unmatched
+537888,West Virginia State University,237899,exact,West Virginia State University,WV,-2,-2.0,-81.765034,38.380541,Southeast
+537891,Southern University at New Orleans,160630,exact,Southern University at New Orleans,LA,Southern University System,122030.0,-90.044912,30.026162,Southeast
+537919,University of Minnesota - Duluth,174233,exact,University of Minnesota-Duluth,MN,University of Minnesota,127020.0,-92.084385,46.817126,Plains
+538126,Medical College of Pennsylvania,,unmatched,,Unmatched,,,,,Unmatched
+538136,Capella University,413413,exact,Capella University,MN,"Strategic Education, Inc.",304370.0,-93.268796,44.976286,Plains
+538184,Philadelphia College of Pharmacy and Science,,unmatched,,Unmatched,,,,,Unmatched
+538202,Illinois School of Professional Psychology,,unmatched,,Unmatched,,,,,Unmatched
+538227,Memphis State University,,unmatched,,Unmatched,,,,,Unmatched
+538239,Carnegie Institute of Technology,,unmatched,,Unmatched,,,,,Unmatched
+538254,SLAC National Accelerator Laboratory,,unmatched,,Unmatched,,,,,Unmatched
+538837,"Union College, KY",,unmatched,,Unmatched,,,,,Unmatched
+539109,Cambridge College,165167,exact,Cambridge College,MA,-2,-2.0,-71.072646,42.381091,New England
+539121,UT Permian Basin,229018,unique alias,The University of Texas Permian Basin,TX,The University of Texas System,148060.0,-102.329634,31.889509,Southwest
+539123,UT Tyler,228802,unique alias,The University of Texas at Tyler,TX,The University of Texas System,148060.0,-95.254337,32.315772,Southwest
+539130,UT Brownsville,,unmatched,,Unmatched,,,,,Unmatched
+539230,Medical College of Ohio,,unmatched,,Unmatched,,,,,Unmatched
+539613,St. Andrew's University,199698,exact,St. Andrews University,NC,-2,-2.0,-79.478567,34.74563,Southeast
+539790,Virginia State University,234155,exact,Virginia State University,VA,-2,-2.0,-77.419026,37.234692,Southeast
+540062,Trident University,,unmatched,,Unmatched,,,,,Unmatched
+540076,Walla Walla University,236896,exact,Walla Walla University,WA,-2,-2.0,-118.389555,46.048088,Far West
+540116,"Sanford School of Medicine, Vermillion",,unmatched,,Unmatched,,,,,Unmatched
+540188,Oregon Graduate Institute of Science and Technology,,unmatched,,Unmatched,,,,,Unmatched
+540530,Ohio Northern University,204635,exact,Ohio Northern University,OH,-2,-2.0,-83.827441,40.7662,Great Lakes
+540820,Pacific Graduate School of Psychology,120698,unique alias,Palo Alto University,CA,-2,-2.0,-122.187437,37.382216,Far West
+540827,University of Southwestern Louisiana,,unmatched,,Unmatched,,,,,Unmatched
+540829,Kennedy-Western University,,unmatched,,Unmatched,,,,,Unmatched
+541046,Virginia/Maryland Regional College of Veterinary Medicine,,unmatched,,Unmatched,,,,,Unmatched
+541390,Heidelberg University,203085,exact,Heidelberg University,OH,-2,-2.0,-83.168387,41.114833,Great Lakes
+541481,Rush Medical College,,unmatched,,Unmatched,,,,,Unmatched
+541492,University of Puerto Rico,,unmatched,,Unmatched,,,,,Unmatched
+541588,North Texas State University,,unmatched,,Unmatched,,,,,Unmatched
+541657,Aquinas Institute of Philosophy,,unmatched,,Unmatched,,,,,Unmatched
+541707,Tuskegee University,102377,exact,Tuskegee University,AL,-2,-2.0,-85.708492,32.4309,Southeast
+541771,Ross University School of Medicine,,unmatched,,Unmatched,,,,,Unmatched
+541796,Eastern Virginia Medical School,231970,exact,Eastern Virginia Medical School,VA,-2,-2.0,-76.300694,36.861232,Southeast
+541853,University of Indianapolis,151263,exact,University of Indianapolis,IN,-2,-2.0,-86.133969,39.709571,Great Lakes
+541950,St. Thomas Institute,,unmatched,,Unmatched,,,,,Unmatched
+541962,"Medical College of Virginia, Richmond",,unmatched,,Unmatched,,,,,Unmatched
+542229,C.N.Yang Institute for Theoretical Physics,,unmatched,,Unmatched,,,,,Unmatched
+543250,"St. John's College, MD",,unmatched,,Unmatched,,,,,Unmatched
+543317,Pittsburg State University,155681,exact,Pittsburg State University,KS,Kansas State University System,120010.0,-94.702473,37.392071,Plains
+543390,Woods Hole Oceanographic Institute,,unmatched,,Unmatched,,,,,Unmatched
+543632,Pacific School of Dentistry,,unmatched,,Unmatched,,,,,Unmatched
+543947,Campbell University,198136,exact,Campbell University,NC,-2,-2.0,-78.738238,35.409149,Southeast
+544245,Brescia University,156356,exact,Brescia University,KY,-2,-2.0,-87.111639,37.769041,Southeast
+544254,East Texas State University,,unmatched,,Unmatched,,,,,Unmatched
+544285,Trinity Evangelical Divinity School,,unmatched,,Unmatched,,,,,Unmatched
+544321,US International University,,unmatched,,Unmatched,,,,,Unmatched
+544361,"California School of Professional Psychology, Los Angeles",,unmatched,,Unmatched,,,,,Unmatched
+544382,"California School of Professional Psychology, Fresno",,unmatched,,Unmatched,,,,,Unmatched
+544390,"California School of Professional Psychology, Alameda",,unmatched,,Unmatched,,,,,Unmatched
+544394,"California School of Professional Psychology, San Diego",,unmatched,,Unmatched,,,,,Unmatched
+544395,"California School of Professional Psychology, San Francisco",,unmatched,,Unmatched,,,,,Unmatched
+544435,Howe School of Technology Management,,unmatched,,Unmatched,,,,,Unmatched
+544627,"Pacific Western University, Los Angeles",,unmatched,,Unmatched,,,,,Unmatched
+544647,Lynn University,132657,exact,Lynn University,FL,-2,-2.0,-80.122806,26.385985,Southeast
+544738,"California School of Professional Psychology, Berkeley",,unmatched,,Unmatched,,,,,Unmatched
+545171,Western Psychiatric Institute and Clinic,,unmatched,,Unmatched,,,,,Unmatched
+545441,Rhode Island School of Design,217493,exact,Rhode Island School of Design,RI,-2,-2.0,-71.407692,41.825935,New England
+545468,National Cardiology Research Center,,unmatched,,Unmatched,,,,,Unmatched
+546090,Northeastern Ohio Universities,,unmatched,,Unmatched,,,,,Unmatched
+546413,Oregon Graduate Center,,unmatched,,Unmatched,,,,,Unmatched
+546430,Washington College,164216,exact,Washington College,MD,-2,-2.0,-76.06878,39.217329,Mid East
+546760,"University of California, Hastings College of Law",110398,exact,University of California-Hastings College of Law,CA,-2,-2.0,-122.4157,37.781137,Far West
+548225,Midwestern University-Glendale,423643,exact,Midwestern University-Glendale,AZ,-2,-2.0,-112.183633,33.663853,Southwest
+548252,William Mitchell College of Law,,unmatched,,Unmatched,,,,,Unmatched
+548342,Virginia Consortium for Professional Psychology,,unmatched,,Unmatched,,,,,Unmatched
+548555,California Graduate School of Theology,,unmatched,,Unmatched,,,,,Unmatched
+548626,The School of Theology at Claremont,,unmatched,,Unmatched,,,,,Unmatched
+549139,Huntsman Cancer Institute,,unmatched,,Unmatched,,,,,Unmatched
+549220,Colorado College,126678,exact,Colorado College,CO,-2,-2.0,-104.822697,38.84886,Rocky Mountains
+549350,Vollum Institute,,unmatched,,Unmatched,,,,,Unmatched
+549550,Medical University of Ohio at Toledo,,unmatched,,Unmatched,,,,,Unmatched
+550034,Golden Gate University,,unmatched,,Unmatched,,,,,Unmatched
+550737,Rio Piedras - University of Puerto Rico,,unmatched,,Unmatched,,,,,Unmatched
+550848,Texas College of Osteopathic Medicine,228909,unique alias,University of North Texas Health Science Center,TX,University of North Texas System,148080.0,-97.369138,32.749907,Southwest
+550885,Delta State University,175616,exact,Delta State University,MS,Mississippi Institutions of Higher Learning,128010.0,-90.735365,33.744745,Southeast
+551527,Hahnemann University Hospital,,unmatched,,Unmatched,,,,,Unmatched
+551538,New England Conservatory of Music,167057,normalized degree campus,The New England Conservatory of Music,MA,-2,-2.0,-71.08629,42.340946,New England
+551594,Gulf Coast Research Laboratory,,unmatched,,Unmatched,,,,,Unmatched
+551702,American College of Veterinary,,unmatched,,Unmatched,,,,,Unmatched
+551878,Carlos Albizu University,,unmatched,,Unmatched,,,,,Unmatched
+551887,Golden State University,,unmatched,,Unmatched,,,,,Unmatched
+552810,Kentucky State University,157058,exact,Kentucky State University,KY,-2,-2.0,-84.855402,38.201427,Southeast
+553365,Reformed Theological Seminary,,unmatched,,Unmatched,,,,,Unmatched
+553505,Madonna University,170806,exact,Madonna University,MI,-2,-2.0,-83.404722,42.384323,Great Lakes
+553514,Dropsie University,,unmatched,,Unmatched,,,,,Unmatched
+553518,Pennsylvania Counseling Association,,unmatched,,Unmatched,,,,,Unmatched
+553650,The Hartt School University,,unmatched,,Unmatched,,,,,Unmatched
+553705,United States National Institutes of Health (NIH),,unmatched,,Unmatched,,,,,Unmatched
+554517,A. T. Still University,,unmatched,,Unmatched,,,,,Unmatched
+554525,Art Institute of Chicago,,unmatched,,Unmatched,,,,,Unmatched
+554527,Ashland University,201104,exact,Ashland University,OH,-2,-2.0,-82.321061,40.861755,Great Lakes
+554535,Butler University,150163,exact,Butler University,IN,-2,-2.0,-86.172167,39.8374,Great Lakes
+554536,California Institute of The Arts,111081,exact,California Institute of the Arts,CA,-2,-2.0,-118.566837,34.39327,Far West
+554543,Chatham University,211556,exact,Chatham University,PA,-2,-2.0,-79.926083,40.448432,Mid East
+554553,Corpus Christi State University,,unmatched,,Unmatched,,,,,Unmatched
+554555,Curtis Institute of Music,211893,exact,Curtis Institute of Music,PA,-2,-2.0,-75.170727,39.948857,Mid East
+554556,Daemen College,190725,exact,Daemen College,NY,-2,-2.0,-78.788111,42.965605,Mid East
+554560,Dowling College,,unmatched,,Unmatched,,,,,Unmatched
+554571,Gardner-Webb University,198561,exact,Gardner-Webb University,NC,-2,-2.0,-81.668141,35.24732,Southeast
+554573,Georgia Southern,139931,normalized degree campus,Georgia Southern University,GA,University System of Georgia,113020.0,-81.784045,32.426153,Southeast
+554577,Hardin-Simmons University,225247,exact,Hardin-Simmons University,TX,-2,-2.0,-99.73564,32.476434,Southwest
+554612,Juilliard School,192110,normalized degree campus,The Juilliard School,NY,-2,-2.0,-73.982913,40.773725,Mid East
+554619,Manhattan School of Music,192712,exact,Manhattan School of Music,NY,-2,-2.0,-73.961334,40.812312,Mid East
+554620,Mannes College The New School For Music,,unmatched,,Unmatched,,,,,Unmatched
+554621,"Marian University, IN",,unmatched,,Unmatched,,,,,Unmatched
+554628,Medical College of Alabama,,unmatched,,Unmatched,,,,,Unmatched
+554636,Minnesota State University-Mankato,173920,exact,Minnesota State University-Mankato,MN,Minnesota State Colleges and Universities,127010.0,-93.99945,44.146712,Plains
+554639,National Naval Medical Center Bethesda,,unmatched,,Unmatched,,,,,Unmatched
+554648,National-Louis University,147536,exact,National Louis University,IL,-2,-2.0,-87.624699,41.880093,Great Lakes
+554655,New York Law School,193821,exact,New York Law School,NY,-2,-2.0,-74.006969,40.717998,Mid East
+554662,Otterbein University,204936,exact,Otterbein University,OH,-2,-2.0,-82.936444,40.125327,Great Lakes
+554667,Polytechnic Institute of Brooklyn,,unmatched,,Unmatched,,,,,Unmatched
+554671,Quinnipiac University,130226,exact,Quinnipiac University,CT,-2,-2.0,-72.894117,41.418915,New England
+554672,Regis University,127918,exact,Regis University,CO,Regis Corporation,201160.0,-105.030756,39.788175,Rocky Mountains
+554687,Samford University,102049,exact,Samford University,AL,-2,-2.0,-86.791799,33.464128,Southeast
+554689,San Francisco Art Institute,122454,exact,San Francisco Art Institute,CA,-2,-2.0,-122.417,37.803575,Far West
+554727,Transilvania University,,unmatched,,Unmatched,,,,,Unmatched
+554728,Trevecca Nazarene University,221892,exact,Trevecca Nazarene University,TN,-2,-2.0,-86.754238,36.141324,Southeast
+554729,Union University,221971,exact,Union University,TN,-2,-2.0,-88.858524,35.676896,Southeast
+554758,University of Baltimore,161873,exact,University of Baltimore,MD,University System of Maryland,124010.0,-76.616591,39.305834,Mid East
+554775,University of Southern Nevada,445735,unique alias,Roseman University of Health Sciences,NV,-2,-2.0,-115.064633,36.073182,Far West
+554776,University of St. Francis,148584,exact,University of St Francis,IL,-2,-2.0,-88.096057,41.532225,Great Lakes
+554779,"University of Wisconsin, Eau Claire",240268,exact,University of Wisconsin-Eau Claire,WI,University of Wisconsin System,155010.0,-91.501906,44.798284,Great Lakes
+554783,Western New England University,168254,exact,Western New England University,MA,-2,-2.0,-72.520466,42.115017,New England
+554784,Western Seminary,210368,exact,Western Seminary,OR,-2,-2.0,-122.606374,45.512091,Far West
+555010,Albany State University,138716,exact,Albany State University,GA,University System of Georgia,113020.0,-84.141825,31.56928,Southeast
+555017,American College of Veterinary Anesthesiologists,,unmatched,,Unmatched,,,,,Unmatched
+555018,American College of Veterinary Clinical Pharmacology,,unmatched,,Unmatched,,,,,Unmatched
+555019,American College of Veterinary Internal Medicine,,unmatched,,Unmatched,,,,,Unmatched
+555023,American College of Veterinary Surgeons,,unmatched,,Unmatched,,,,,Unmatched
+555024,American College of Zoological Medicine,,unmatched,,Unmatched,,,,,Unmatched
+555026,"American University of the Caribbean, Miami",,unmatched,,Unmatched,,,,,Unmatched
+555033,Argosy University-Orange County,,unmatched,,Unmatched,,,,,Unmatched
+555049,Beckman Research Institute of City of Hope,,unmatched,,Unmatched,,,,,Unmatched
+555074,Brookings Institution,,unmatched,,Unmatched,,,,,Unmatched
+555082,California Southern University,,unmatched,,Unmatched,,,,,Unmatched
+555084,"California State University, Los Angeles",110592,exact,California State University-Los Angeles,CA,California State University,106020.0,-118.168965,34.066927,Far West
+555088,Capital University,201548,exact,Capital University,OH,-2,-2.0,-82.937867,39.954875,Great Lakes
+555107,Chicago College of Osteopathic Medicine,,unmatched,,Unmatched,,,,,Unmatched
+555108,"Chicago Medical School, Chicago, IL",,unmatched,,Unmatched,,,,,Unmatched
+555119,Cleveland Clinic,,unmatched,,Unmatched,,,,,Unmatched
+555121,Cleveland-Marshall College of Law,,unmatched,,Unmatched,,,,,Unmatched
+555138,Connecticut State University,,unmatched,,Unmatched,,,,,Unmatched
+555146,Cumberland School of Law,,unmatched,,Unmatched,,,,,Unmatched
+555159,Denver Seminary,126979,exact,Denver Seminary,CO,-2,-2.0,-105.022363,39.600595,Rocky Mountains
+555169,Dropsie College,,unmatched,,Unmatched,,,,,Unmatched
+555174,Eastern Illinois University,144892,exact,Eastern Illinois University,IL,-2,-2.0,-88.175658,39.479843,Great Lakes
+555200,Fayetteville State University,198543,exact,Fayetteville State University,NC,University of North Carolina,137030.0,-78.891696,35.073641,Southeast
+555205,Finch University,,unmatched,,Unmatched,,,,,Unmatched
+555213,Franklin Pierce Law Center,,unmatched,,Unmatched,,,,,Unmatched
+555221,George Fox Evangelical Seminary,,unmatched,,Unmatched,,,,,Unmatched
+555227,Gordon-Conwell Theological Seminary,165945,exact,Gordon-Conwell Theological Seminary,MA,-2,-2.0,-70.846387,42.613475,New England
+555261,Illinois Medical Center,,unmatched,,Unmatched,,,,,Unmatched
+555373,McNeese State University,159717,exact,McNeese State University,LA,The University of Louisiana System,122040.0,-93.217222,30.178187,Southeast
+555382,Midwestern Baptist Theological Seminary,178208,exact,Midwestern Baptist Theological Seminary,MO,-2,-2.0,-94.573185,39.185691,Plains
+555404,Nasson College,,unmatched,,Unmatched,,,,,Unmatched
+555459,Peabody Conservatory of Music,,unmatched,,Unmatched,,,,,Unmatched
+555488,San Francisco Theological Seminary,,unmatched,,Unmatched,,,,,Unmatched
+555492,South Carolina State University,218733,exact,South Carolina State University,SC,-2,-2.0,-80.848722,33.497968,Southeast
+555494,Southern Connecticut State University,130493,exact,Southern Connecticut State University,CT,Connecticut State Colleges and Universities,109010.0,-72.947897,41.333225,New England
+555499,Southwestern Seminary,,unmatched,,Unmatched,,,,,Unmatched
+555500,Southwestern University,228343,exact,Southwestern University,TX,-2,-2.0,-97.665738,30.634341,Southwest
+555506,Stetson University,137546,exact,Stetson University,FL,-2,-2.0,-81.300746,29.035475,Southeast
+555513,"Touro University, Vallejo",,unmatched,,Unmatched,,,,,Unmatched
+555632,University of Saint Thomas,174914,unique alias,University of St Thomas,MN,-2,-2.0,-93.188986,44.943439,Plains
+555665,Waynesburg University,216694,exact,Waynesburg University,PA,-2,-2.0,-80.186205,39.899871,Mid East
+555668,Wesley Theological Seminary,131973,exact,Wesley Theological Seminary,DC,-2,-2.0,-77.08996,38.939606,Mid East
+555672,West Virginia School of Osteopathic Medicine,237880,exact,West Virginia School of Osteopathic Medicine,WV,West Virginia Higher Education Policy Commission,154080.0,-80.43782,37.804273,Southeast
+555681,Weston Jesuit School of Theology,,unmatched,,Unmatched,,,,,Unmatched
+555738,Albany College of Pharmacy and Health Sciences,188526,exact,Albany College of Pharmacy and Health Sciences,NY,-2,-2.0,-73.779063,42.650371,Mid East
+555755,"American Conservatory Theater, San Francisco",,unmatched,,Unmatched,,,,,Unmatched
+555758,"American School of Professional Psychology, Honolulu Hawaii",,unmatched,,Unmatched,,,,,Unmatched
+555759,"American Sentinel University, Denver, Colorado",,unmatched,,Unmatched,,,,,Unmatched
+555764,Andover Newton Seminary,,unmatched,,Unmatched,,,,,Unmatched
+555770,Antioch School of Law,,unmatched,,Unmatched,,,,,Unmatched
+555774,"Argosy University, Atlanta",,unmatched,,Unmatched,,,,,Unmatched
+555775,"Argosy University, Sarasota",,unmatched,,Unmatched,,,,,Unmatched
+555813,Bellarmine University,156286,exact,Bellarmine University,KY,-2,-2.0,-85.704997,38.219279,Southeast
+555818,Berklee College of Music,164748,exact,Berklee College of Music,MA,-2,-2.0,-71.089405,42.346646,New England
+555821,Bernard University,,unmatched,,Unmatched,,,,,Unmatched
+555854,California Western School of Law,111391,exact,California Western School of Law,CA,-2,-2.0,-117.162416,32.722192,Far West
+555860,Cappella University,,unmatched,,Unmatched,,,,,Unmatched
+555862,Carleton College,173258,exact,Carleton College,MN,-2,-2.0,-93.154666,44.462318,Plains
+555864,"Catholic Theological Union, Chicago",,unmatched,,Unmatched,,,,,Unmatched
+555893,Chase College of Law Highland Heights,,unmatched,,Unmatched,,,,,Unmatched
+555904,"Christ Seminary Seminex, St. Louis",,unmatched,,Unmatched,,,,,Unmatched
+555905,Christian Bible College of Louisiana,,unmatched,,Unmatched,,,,,Unmatched
+555914,Clarkson College,180832,exact,Clarkson College,NE,-2,-2.0,-95.974847,41.259165,Plains
+555926,College Of Wooster,,unmatched,,Unmatched,,,,,Unmatched
+555929,Colorado Technical University,,unmatched,,Unmatched,,,,,Unmatched
+555930,Columbia Theological Seminary,139348,exact,Columbia Theological Seminary,GA,-2,-2.0,-84.281695,33.764292,Southeast
+555932,"Concordia College, Moorhead",,unmatched,,Unmatched,,,,,Unmatched
+555941,Dakota State University,219082,exact,Dakota State University,SD,South Dakota Board of Regents,146020.0,-97.113358,44.013014,Plains
+555952,Dickinson College,212009,exact,Dickinson College,PA,-2,-2.0,-77.197854,40.202796,Mid East
+555953,American College of Veterinary Pathologists,,unmatched,,Unmatched,,,,,Unmatched
+555957,"Dominion University, Urban",,unmatched,,Unmatched,,,,,Unmatched
+556000,"Finch University of Health Sciences, Chicago",,unmatched,,Unmatched,,,,,Unmatched
+556018,"Fuller Graduate School of Psychology, Pasadena, CA",,unmatched,,Unmatched,,,,,Unmatched
+556031,Gestalt Institute,,unmatched,,Unmatched,,,,,Unmatched
+556040,"Golden Gate Baptist Theological Seminary, Simi Valley",,unmatched,,Unmatched,,,,,Unmatched
+556041,Goucher College,162654,exact,Goucher College,MD,-2,-2.0,-76.594843,39.410175,Mid East
+556054,Grand Canyon University,104717,exact,Grand Canyon University,AZ,-2,-2.0,-112.129929,33.513231,Southwest
+556066,"Hahnemann Medical College, Philadelphia",,unmatched,,Unmatched,,,,,Unmatched
+556069,Hanover College,150756,exact,Hanover College,IN,-2,-2.0,-85.460051,38.715642,Great Lakes
+556072,"Hartford Seminary College, Hartford",,unmatched,,Unmatched,,,,,Unmatched
+556076,Health Policy Institute,,unmatched,,Unmatched,,,,,Unmatched
+556084,Highland University,,unmatched,,Unmatched,,,,,Unmatched
+556105,Illinois Wesleyan University,145646,exact,Illinois Wesleyan University,IL,-2,-2.0,-88.992014,40.489901,Great Lakes
+556128,Institute for Computational Engineering and Sciences,,unmatched,,Unmatched,,,,,Unmatched
+556150,Institute for Theoretical Physics,,unmatched,,Unmatched,,,,,Unmatched
+556154,Institute for Worship Studies,,unmatched,,Unmatched,,,,,Unmatched
+556158,Institute of Agroecology and Biotechnology,,unmatched,,Unmatched,,,,,Unmatched
+556182,Institute of Child Psychology at the University of Minnesota,,unmatched,,Unmatched,,,,,Unmatched
+556197,Institute of Fine Arts of New York University,,unmatched,,Unmatched,,,,,Unmatched
+556210,"Institute of Higher Education, University of Georgia, Athens, Georgia",,unmatched,,Unmatched,,,,,Unmatched
+556218,Institute of Mathematics and Physical Sciences,,unmatched,,Unmatched,,,,,Unmatched
+556245,Institute of Paper Chemistry,,unmatched,,Unmatched,,,,,Unmatched
+556290,"International College, Los Angeles",,unmatched,,Unmatched,,,,,Unmatched
+556317,John Marshall Law School,146241,normalized degree campus,The John Marshall Law School,IL,-2,-2.0,-87.628567,41.877966,Great Lakes
+556328,Kansas City University of Medicine and Biosciences,179812,exact,Kansas City University of Medicine and Biosciences,MO,Kansas City University of Medicine and Biosciences,200787.0,-94.561374,39.107553,Plains
+556331,"Kaplan University, Chicago",,unmatched,,Unmatched,,,,,Unmatched
+556358,Kirksville College of Osteopathic Medicine,,unmatched,,Unmatched,,,,,Unmatched
+556374,La Salle University,213367,exact,La Salle University,PA,-2,-2.0,-75.153061,40.037979,Mid East
+556393,Lewis and Clark College,209056,unique alias,Lewis & Clark College,OR,-2,-2.0,-122.669137,45.450882,Far West
+556396,"Lincoln University, California",,unmatched,,Unmatched,,,,,Unmatched
+556398,Lipscomb University,219976,exact,Lipscomb University,TN,-2,-2.0,-86.799791,36.106253,Southeast
+556413,Loyola Marymount University,117946,exact,Loyola Marymount University,CA,-2,-2.0,-118.415744,33.97085,Far West
+556414,Loyola University New Orleans,159656,exact,Loyola University New Orleans,LA,-2,-2.0,-90.120417,29.936141,Southeast
+556415,"Loyola Law School, Los Angeles",,unmatched,,Unmatched,,,,,Unmatched
+556417,Luther College,153834,exact,Luther College,IA,-2,-2.0,-91.802809,43.312304,Plains
+556418,Luther Rice University,,unmatched,,Unmatched,,,,,Unmatched
+556447,Massachusetts General Hospital Institute of Health Professions,,unmatched,,Unmatched,,,,,Unmatched
+556448,Massachusetts School of Law,369002,exact,Massachusetts School of Law,MA,-2,-2.0,-71.19954,42.682106,New England
+556452,McArdle Laboratory for Cancer Research,,unmatched,,Unmatched,,,,,Unmatched
+556476,Mills College,118888,exact,Mills College,CA,-2,-2.0,-122.182294,37.781425,Far West
+556481,Mississippi College,176053,exact,Mississippi College,MS,-2,-2.0,-90.329821,32.335515,Southeast
+556482,Mississippi Medical Center,,unmatched,,Unmatched,,,,,Unmatched
+556521,Nashville School of Law,,unmatched,,Unmatched,,,,,Unmatched
+556523,National Academy of Sciences,,unmatched,,Unmatched,,,,,Unmatched
+556543,National Institute of Public Health,,unmatched,,Unmatched,,,,,Unmatched
+556546,"National Louis University, Chicago",,unmatched,,Unmatched,,,,,Unmatched
+556550,National Research Institute,,unmatched,,Unmatched,,,,,Unmatched
+556586,"New York Chiropractic College, Old Brookville",,unmatched,,Unmatched,,,,,Unmatched
+556588,New York College of Osteopathic Medicine,,unmatched,,Unmatched,,,,,Unmatched
+556589,New York College of Podiatric Medicine,194073,exact,New York College of Podiatric Medicine,NY,-2,-2.0,-73.940496,40.805037,Mid East
+556602,North Carolina Central University,199157,exact,North Carolina Central University,NC,University of North Carolina,137030.0,-78.898602,35.974237,Southeast
+556605,North Park University,147679,exact,North Park University,IL,-2,-2.0,-87.709948,41.975268,Great Lakes
+556607,"Northcentral University, Prescott Valley",,unmatched,,Unmatched,,,,,Unmatched
+556624,Oberlin College And New England Conservatory of Music,,unmatched,,Unmatched,,,,,Unmatched
+556628,Ola Grimsby Institute,,unmatched,,Unmatched,,,,,Unmatched
+556631,"Oral Roberts University School of Medicine, Tulsa",,unmatched,,Unmatched,,,,,Unmatched
+556638,Our Lady of the Lake University,227331,exact,Our Lady of the Lake University,TX,-2,-2.0,-98.54365,29.426194,Southwest
+556642,Pacific University,209612,exact,Pacific University,OR,-2,-2.0,-123.108777,45.521394,Far West
+556656,Pennsylvania College School of Audiology,,unmatched,,Unmatched,,,,,Unmatched
+556678,Ponce Health Sciences University,,unmatched,,Unmatched,,,,,Unmatched
+556695,Professional School Of Psychology,,unmatched,,Unmatched,,,,,Unmatched
+556705,Quillen College of Medicine,,unmatched,,Unmatched,,,,,Unmatched
+556715,Regis College,167598,exact,Regis College,MA,-2,-2.0,-71.310561,42.351291,New England
+556730,Rockefeller Institute,,unmatched,,Unmatched,,,,,Unmatched
+556740,Roseman University of Health Sciences,445735,exact,Roseman University of Health Sciences,NV,-2,-2.0,-115.064633,36.073182,Far West
+556761,St. Augustine College,148876,unique alias,Saint Augustine College,IL,-2,-2.0,-87.662806,41.972414,Great Lakes
+556764,"Saint Mary's College, Notre Dame",,unmatched,,Unmatched,,,,,Unmatched
+556784,"Saybrook University, San Francisco",,unmatched,,Unmatched,,,,,Unmatched
+556855,South Eastern Institute of Technology,,unmatched,,Unmatched,,,,,Unmatched
+556856,South Texas College of Law,,unmatched,,Unmatched,,,,,Unmatched
+556858,Southeastern Nova University,,unmatched,,Unmatched,,,,,Unmatched
+556859,Southeastern University,137564,exact,Southeastern University,FL,-2,-2.0,-81.918382,28.029733,Southeast
+556862,"Southern Illinois University, Edwardsville",149231,exact,Southern Illinois University-Edwardsville,IL,Southern Illinois University,117030.0,-89.997779,38.793949,Great Lakes
+556863,"Southern Illinois University, Springfield",,unmatched,,Unmatched,,,,,Unmatched
+556868,Southwest Texas State University,228459,unique alias,Texas State University,TX,Texas State University System,148040.0,-97.943029,29.888885,Southwest
+556869,Southwestern Oklahoma State University,207865,exact,Southwestern Oklahoma State University,OK,-2,-2.0,-98.707768,35.535281,Southwest
+556870,Southwestern University School of Law,,unmatched,,Unmatched,,,,,Unmatched
+556873,"Spalding University, Kentucky",,unmatched,,Unmatched,,,,,Unmatched
+556881,St John Fisher College,,unmatched,,Unmatched,,,,,Unmatched
+556923,"New Paltz, State University of New York",,unmatched,,Unmatched,,,,,Unmatched
+556924,"Potsdam, State University of New York",,unmatched,,Unmatched,,,,,Unmatched
+556977,"Texas A&M University, Galveston",,unmatched,,Unmatched,,,,,Unmatched
+556978,Texas Wesleyan University,229160,exact,Texas Wesleyan University,TX,-2,-2.0,-97.279613,32.732962,Southwest
+556986,Thomas Cooley Law School,,unmatched,,Unmatched,,,,,Unmatched
+556987,Thomas J. Long School of Pharmacy and Health Sciences,,unmatched,,Unmatched,,,,,Unmatched
+556988,Thomas Jefferson School of Law,126049,exact,Thomas Jefferson School of Law,CA,-2,-2.0,-117.157862,32.717595,Far West
+557001,Touro University International,,unmatched,,Unmatched,,,,,Unmatched
+557002,Trinity College and Theological Seminary,,unmatched,,Unmatched,,,,,Unmatched
+557110,University of Brescia,,unmatched,,Unmatched,,,,,Unmatched
+557129,University of Findlay,202763,normalized degree campus,The University of Findlay,OH,-2,-2.0,-83.652313,41.053344,Great Lakes
+557141,University of Health Sciences College of Osteopathy,,unmatched,,Unmatched,,,,,Unmatched
+557147,University of Illinois at Springfield,,unmatched,,Unmatched,,,,,Unmatched
+557148,"University of Illinois, Peoria",,unmatched,,Unmatched,,,,,Unmatched
+557162,University of La Verne,117140,exact,University of La Verne,CA,-2,-2.0,-117.773262,34.100855,Far West
+557172,University of Mary Hardin-Baylor,226471,exact,University of Mary Hardin-Baylor,TX,-2,-2.0,-97.463471,31.066793,Southwest
+557193,University of North Florida,136172,exact,University of North Florida,FL,State University System of Florida,112090.0,-81.509144,30.27194,Southeast
+557196,Des Moines University,154156,unique alias,Des Moines University-Osteopathic Medical Center,IA,-2,-2.0,-93.661686,41.583325,Plains
+557207,"University of Portland, Portland, Oregon",,unmatched,,Unmatched,,,,,Unmatched
+557222,University of Sarasota,,unmatched,,Unmatched,,,,,Unmatched
+557226,University of Sciences,,unmatched,,Unmatched,,,,,Unmatched
+557231,University of St. Mary of the Lake,148885,unique alias,University of Saint Mary of the Lake,IL,-2,-2.0,-88.000262,42.280702,Great Lakes
+557232,"University of St. Thomas, MN",,unmatched,,Unmatched,,,,,Unmatched
+557238,University of Texas Health Science Center - Campus Unknown,,unmatched,,Unmatched,,,,,Unmatched
+557247,University of the Rockies,,unmatched,,Unmatched,,,,,Unmatched
+557260,"University of Wisconsin, Oshkosh",240365,exact,University of Wisconsin-Oshkosh,WI,University of Wisconsin System,155010.0,-88.549369,44.026206,Great Lakes
+557261,"University of Wisconsin, Stout",240417,exact,University of Wisconsin-Stout,WI,University of Wisconsin System,155010.0,-91.926653,44.873187,Great Lakes
+557276,Vermont Law School,231147,exact,Vermont Law School,VT,-2,-2.0,-72.520919,43.821406,New England
+557291,Walden University,125231,exact,Walden University,MN,Laureate Education Inc.,302810.0,-93.265738,44.98125,Plains
+557295,"Washburn University, Topeka",,unmatched,,Unmatched,,,,,Unmatched
+557296,Washington and Lee University,234207,exact,Washington and Lee University,VA,-2,-2.0,-79.443018,37.788939,Southeast
+557302,Western State University College of Law,,unmatched,,Unmatched,,,,,Unmatched
+557306,Whittier College,125763,exact,Whittier College,CA,-2,-2.0,-118.032299,33.978773,Far West
+557309,"Wilkes University, Wilkes-Barre",,unmatched,,Unmatched,,,,,Unmatched
+557310,William Carey University,176479,exact,William Carey University,MS,-2,-2.0,-89.291815,31.305264,Southeast
+557312,Wilmer Eye Institute,,unmatched,,Unmatched,,,,,Unmatched
+557313,Wilmington College,206507,exact,Wilmington College,OH,-2,-2.0,-83.818342,39.444744,Great Lakes
+557317,Woodrow Wilson College of Law,,unmatched,,Unmatched,,,,,Unmatched
+557319,"Wright Institute, Berkeley, CA",,unmatched,,Unmatched,,,,,Unmatched
+557321,"Xavier University, Cincinnati",,unmatched,,Unmatched,,,,,Unmatched
+557338,Ross University,,unmatched,,Unmatched,,,,,Unmatched
+557341,California University of Pennsylvania,211361,exact,California University of Pennsylvania,PA,Pennsylvania State System of Higher Education,142050.0,-79.88679,40.064964,Mid East
+557362,Brooklyn Law School,189501,exact,Brooklyn Law School,NY,-2,-2.0,-73.989623,40.691836,Mid East
+557363,Seattle University,236595,exact,Seattle University,WA,-2,-2.0,-122.318851,47.608859,Far West
+557368,Rutgers Biomedical and Health Sciences,,unmatched,,Unmatched,,,,,Unmatched
+557370,San Juan Bautista School of Medicine,,unmatched,,Unmatched,,,,,Unmatched
+557372,Universidad Central del Caribe,,unmatched,,Unmatched,,,,,Unmatched
+557373,"California State University, Fresno",110556,exact,California State University-Fresno,CA,California State University,106020.0,-119.744569,36.811154,Far West
+557390,Alderson Broaddus College,237118,unique alias,Alderson Broaddus University,WV,-2,-2.0,-80.047728,39.158067,Southeast
+557392,Arcadia University,211088,exact,Arcadia University,PA,-2,-2.0,-75.163876,40.092606,Mid East
+557393,"Argosy University, Phoenix",,unmatched,,Unmatched,,,,,Unmatched
+557395,"Augsburg University, Minneapolis",,unmatched,,Unmatched,,,,,Unmatched
+557396,Austin Peay State University,219602,exact,Austin Peay State University,TN,-2,-2.0,-87.354081,36.533319,Southeast
+557401,Baptist University,,unmatched,,Unmatched,,,,,Unmatched
+557404,Belmont University,219709,exact,Belmont University,TN,-2,-2.0,-86.794807,36.135589,Southeast
+557409,"California State Polytechnic University, Pomona",110529,exact,California State Polytechnic University-Pomona,CA,California State University,106020.0,-117.821476,34.057912,Far West
+557410,Central Connecticut State University,128771,exact,Central Connecticut State University,CT,Connecticut State Colleges and Universities,109010.0,-72.765991,41.692502,New England
+557419,Columbia Pacific University,,unmatched,,Unmatched,,,,,Unmatched
+557421,Covenant Theological Seminary,177126,exact,Covenant Theological Seminary,MO,-2,-2.0,-90.451323,38.643066,Plains
+557423,Cranbrook Academy of Art,169424,exact,Cranbrook Academy of Art,MI,Cranbrook Educational Community,200490.0,-83.250681,42.568904,Great Lakes
+557432,Eastern Kentucky University,156620,exact,Eastern Kentucky University,KY,-2,-2.0,-84.300796,37.740845,Southeast
+557447,George Fox University,208822,exact,George Fox University,OR,-2,-2.0,-122.967494,45.303629,Far West
+557454,Grace College & Theological Seminary,,unmatched,,Unmatched,,,,,Unmatched
+557455,Grambling State University,159009,exact,Grambling State University,LA,The University of Louisiana System,122040.0,-92.713245,32.523797,Southeast
+557457,Grinnell College,153384,exact,Grinnell College,IA,-2,-2.0,-92.722094,41.747952,Plains
+557461,Hamline University,173665,exact,Hamline University,MN,-2,-2.0,-93.164479,44.966246,Plains
+557462,Harrison College,,unmatched,,Unmatched,,,,,Unmatched
+557469,Indiana Wesleyan University,,unmatched,,Unmatched,,,,,Unmatched
+557486,Interdenominational Theological Center,140146,exact,Interdenominational Theological Center,GA,-2,-2.0,-84.409207,33.752338,Southeast
+557502,La Sierra University,117627,exact,La Sierra University,CA,-2,-2.0,-117.500054,33.910704,Far West
+557504,Lake Erie College of Osteopathic Medicine,407629,exact,Lake Erie College of Osteopathic Medicine,PA,LECOM Health System,200910.0,-80.105969,42.080699,Mid East
+557506,Lawrence Technological University,170675,exact,Lawrence Technological University,MI,-2,-2.0,-83.25003,42.474072,Great Lakes
+557509,Liberty University,232557,exact,Liberty University,VA,-2,-2.0,-79.18222,37.350232,Southeast
+557514,Lowell Technological Institute,,unmatched,,Unmatched,,,,,Unmatched
+557549,New York Institute of Technology,194091,exact,New York Institute of Technology,NY,-2,-2.0,-73.6078,40.812447,Mid East
+557550,Northern Kentucky University,157447,exact,Northern Kentucky University,KY,-2,-2.0,-84.463483,39.029714,Southeast
+557553,Northwestern State University,160038,unique alias,Northwestern State University of Louisiana,LA,The University of Louisiana System,122040.0,-93.097797,31.750666,Southeast
+557556,Oak Ridge National Laboratory,,unmatched,,Unmatched,,,,,Unmatched
+557558,Oklahoma City University,207458,exact,Oklahoma City University,OK,-2,-2.0,-97.541242,35.495271,Southwest
+557562,Pepperdine University,121150,exact,Pepperdine University,CA,-2,-2.0,-118.707077,34.037786,Far West
+557572,Roosevelt University,148487,exact,Roosevelt University,IL,-2,-2.0,-87.624952,41.876055,Great Lakes
+557591,Shenandoah University,233541,exact,Shenandoah University,VA,-2,-2.0,-78.157433,39.167355,Southeast
+557604,St. Luke's Roosevelt Hospital Center,,unmatched,,Unmatched,,,,,Unmatched
+557619,"Trinity College, Hartford",,unmatched,,Unmatched,,,,,Unmatched
+557622,United Theological Seminary,206288,exact,United Theological Seminary,OH,-2,-2.0,-84.276913,39.813423,Great Lakes
+557667,University Of Phoenix,,unmatched,,Unmatched,,,,,Unmatched
+557676,University of San Francisco,122612,exact,University of San Francisco,CA,-2,-2.0,-122.450477,37.776618,Far West
+557699,"University of West Florida, Pensacola, FL",,unmatched,,Unmatched,,,,,Unmatched
+557708,Western University of Health Sciences,112525,exact,Western University of Health Sciences,CA,-2,-2.0,-117.747732,34.058092,Far West
+557710,Widener University,216852,exact,Widener University,PA,-2,-2.0,-75.355363,39.861689,Mid East
+557764,"Chicago School of Professional Psychology, LA Campus",,unmatched,,Unmatched,,,,,Unmatched
+557791,University of Pikeville,157535,exact,University of Pikeville,KY,-2,-2.0,-82.521063,37.479232,Southeast
+557807,Baruch College (CUNY),,unmatched,,Unmatched,,,,,Unmatched
+557808,Brooklyn College (CUNY),,unmatched,,Unmatched,,,,,Unmatched
+557809,City College (CUNY),,unmatched,,Unmatched,,,,,Unmatched
+557811,Graduate School and University Center (CUNY),,unmatched,,Unmatched,,,,,Unmatched
+557812,Hunter College (CUNY),,unmatched,,Unmatched,,,,,Unmatched
+557813,John Jay College of Criminal Justice (CUNY),,unmatched,,Unmatched,,,,,Unmatched
+557815,Lehman College (CUNY),,unmatched,,Unmatched,,,,,Unmatched
+557818,Queens College (CUNY),,unmatched,,Unmatched,,,,,Unmatched
+557821,Sackler School of Medicine,,unmatched,,Unmatched,,,,,Unmatched
+557830,International Monetary Fund,,unmatched,,Unmatched,,,,,Unmatched
+557853,Pennsylvania College of Optometry,,unmatched,,Unmatched,,,,,Unmatched
+557854,University of Central Missouri,176965,exact,University of Central Missouri,MO,-2,-2.0,-93.737428,38.759111,Plains
+557855,Northeast Louisiana University,,unmatched,,Unmatched,,,,,Unmatched
+557856,Frontier Nursing University,156727,exact,Frontier Nursing University,KY,-2,-2.0,-84.692791,38.051018,Southeast
+557885,Ursuline College,206349,exact,Ursuline College,OH,-2,-2.0,-81.465118,41.497035,Great Lakes
+557946,California College of the Arts,110370,exact,California College of the Arts,CA,-2,-2.0,-122.399451,37.767485,Far West
+557949,California Coast University,,unmatched,,Unmatched,,,,,Unmatched
+557968,"University of Michigan, Dearborn",171137,exact,University of Michigan-Dearborn,MI,University of Michigan,126010.0,-83.231417,42.317287,Great Lakes
+557973,Xavier University of Louisiana,160904,exact,Xavier University of Louisiana,LA,-2,-2.0,-90.107307,29.964162,Southeast
+557985,University of Texas Rio Grande Valley,227368,unique alias,The University of Texas Rio Grande Valley,TX,The University of Texas System,148060.0,-98.173567,26.306759,Southwest
+557987,University of Southern Indiana,151306,exact,University of Southern Indiana,IN,-2,-2.0,-87.677214,37.962374,Great Lakes
+558009,Central Penn College,211477,exact,Central Penn College,PA,-2,-2.0,-76.934461,40.3049,Mid East
+558026,Slippery Rock State University,,unmatched,,Unmatched,,,,,Unmatched
+558027,Touro College,196592,exact,Touro College,NY,Touro College and University System,201500.0,-73.989404,40.753199,Mid East
+558034,Chicago-Kent College of Law,,unmatched,,Unmatched,,,,,Unmatched
+558036,Ferris State University,169910,exact,Ferris State University,MI,-2,-2.0,-85.481925,43.687724,Great Lakes
+558076,College of Saint Mary,181604,exact,College of Saint Mary,NE,-2,-2.0,-96.021425,41.240028,Plains
+558077,College of Saint Scholastica,174899,normalized degree campus,The College of Saint Scholastica,MN,-2,-2.0,-92.106134,46.816082,Plains
+558080,EIM Institute of Health Professions,,unmatched,,Unmatched,,,,,Unmatched
+558109,Kansas City College of Osteopathic Medicine,,unmatched,,Unmatched,,,,,Unmatched
+558116,Massachusetts College of Art and Design,166674,exact,Massachusetts College of Art and Design,MA,-2,-2.0,-71.099275,42.336862,New England
+558123,Middle Tennessee School of Anesthesia,,unmatched,,Unmatched,,,,,Unmatched
+558131,Neumann University,214272,exact,Neumann University,PA,-2,-2.0,-75.440022,39.874876,Mid East
+558136,Radford University,233277,exact,Radford University,VA,-2,-2.0,-80.549728,37.136907,Southeast
+558163,United States Sports Academy,102395,exact,United States Sports Academy,AL,-2,-2.0,-87.91163,30.639329,Southeast
+558195,"Chicago School of Professional Psychology, Chicago Campus",,unmatched,,Unmatched,,,,,Unmatched
+558203,Towson University,164076,exact,Towson University,MD,University System of Maryland,124010.0,-76.611164,39.393622,Mid East
+558209,Wilmington University,131113,exact,Wilmington University,DE,-2,-2.0,-75.586998,39.682299,Mid East
+558231,Chamberlain University-Illinois,454227,exact,Chamberlain University-Illinois,IL,Adtalem Global Education,300012.0,-88.038558,41.949727,Great Lakes
+558243,Touro University College Of Osteopathic Medicine,,unmatched,,Unmatched,,,,,Unmatched
+558244,Lincoln Memorial University,220631,exact,Lincoln Memorial University,TN,-2,-2.0,-83.660198,36.578508,Southeast
+558245,Northwest Nazarene University,142461,exact,Northwest Nazarene University,ID,-2,-2.0,-116.565783,43.562411,Rocky Mountains
+558301,"California Polytechnic State University, San Luis Obispo",110422,exact,California Polytechnic State University-San Luis Obispo,CA,California State University,106020.0,-120.657311,35.299513,Far West
+558346,Lynchburg College,,unmatched,,Unmatched,,,,,Unmatched
+558355,Missouri State University-Springfield,179566,exact,Missouri State University-Springfield,MO,Missouri State University,129080.0,-93.281281,37.199258,Plains
+558356,Morehouse College,140553,exact,Morehouse College,GA,-2,-2.0,-84.414917,33.745982,Southeast
+558357,Mount St. Mary's University,163462,exact,Mount St. Mary's University,MD,-2,-2.0,-77.351887,39.681705,Mid East
+558363,Notre Dame de Namur University,120184,exact,Notre Dame de Namur University,CA,-2,-2.0,-122.284794,37.517111,Far West
+558379,Saint Peter's University,186432,exact,Saint Peter's University,NJ,-2,-2.0,-74.071541,40.727105,Mid East
+558421,"Bloodcenter of Wisconsin, Inc.",,unmatched,,Unmatched,,,,,Unmatched
+558429,Cedars-Sinai Medical Center,,unmatched,,Unmatched,,,,,Unmatched
+558515,University of Maryland Center for Environmental Science,,unmatched,,Unmatched,,,,,Unmatched
+558517,"University of Texas MD Anderson Cancer Center, The",,unmatched,,Unmatched,,,,,Unmatched
+558518,University of West Alabama,101587,exact,University of West Alabama,AL,-2,-2.0,-88.186329,32.588132,Southeast
+558520,Van andel Research Institute,,unmatched,,Unmatched,,,,,Unmatched
+558548,DeSales University,210739,exact,DeSales University,PA,-2,-2.0,-75.375608,40.539091,Mid East
+558551,Elon University,198516,exact,Elon University,NC,-2,-2.0,-79.50344,36.104148,Southeast
+558583,MGH Institute of Health Professions,166869,exact,MGH Institute of Health Professions,MA,Partners Health Care,201050.0,-71.054002,42.375018,New England
+558591,"New School for Social Research, The",,unmatched,,Unmatched,,,,,Unmatched
+558607,St. Catherine University,175005,exact,St Catherine University,MN,-2,-2.0,-93.183761,44.924926,Plains
+558613,State University of New York College at Plattsburgh,,unmatched,,Unmatched,,,,,Unmatched
+558617,"University of Houston, Clear Lake",225414,exact,University of Houston-Clear Lake,TX,University of Houston System,148070.0,-95.098129,29.582523,Southwest
+558619,University of Saint Joseph,130314,exact,University of Saint Joseph,CT,-2,-2.0,-72.72965,41.781041,New England
+558643,Salus University,214564,exact,Salus University,PA,-2,-2.0,-75.129511,40.085774,Mid East
+558650,Virginia University of Lynchburg,234137,exact,Virginia University of Lynchburg,VA,-2,-2.0,-79.151615,37.395187,Southeast
+558669,"Anderson University, IN",,unmatched,,Unmatched,,,,,Unmatched
+558737,Southern Illinois University School of Medicine,,unmatched,,Unmatched,,,,,Unmatched
+558760,Ohio State University at Newark,,unmatched,,Unmatched,,,,,Unmatched
+558771,Radcliffe College,,unmatched,,Unmatched,,,,,Unmatched
+558776,"California State University, Channel Islands",441937,exact,California State University-Channel Islands,CA,California State University,106020.0,-119.04356,34.162949,Far West
+558821,Rhodes College,221351,exact,Rhodes College,TN,-2,-2.0,-89.990803,35.154405,Southeast
+558824,Stowers Institute for Medical Research,,unmatched,,Unmatched,,,,,Unmatched
+558841,Walter Reed National Military Medical Center,,unmatched,,Unmatched,,,,,Unmatched
+558870,Rutgers University - Campus Unknown,,unmatched,,Unmatched,,,,,Unmatched
+558874,University of Minnesota School of Public Health,,unmatched,,Unmatched,,,,,Unmatched
+558923,California Lutheran University,110413,exact,California Lutheran University,CA,-2,-2.0,-118.878924,34.224566,Far West
+558934,"Mayo Clinic College of Medicine, Rochester",,unmatched,,Unmatched,,,,,Unmatched
+558937,Concordia University-Wisconsin,238616,exact,Concordia University-Wisconsin,WI,Concordia University System,200450.0,-87.91552,43.253387,Great Lakes
+558958,Maryville University,,unmatched,,Unmatched,,,,,Unmatched
+558962,"University of Minnesota, Morris",174251,exact,University of Minnesota-Morris,MN,University of Minnesota,127020.0,-95.899729,45.589775,Plains
+559038,University of Library and Information Science,,unmatched,,Unmatched,,,,,Unmatched
+559043,University of Minnesota Medical School,,unmatched,,Unmatched,,,,,Unmatched
+559055,Governors State University,145336,exact,Governors State University,IL,-2,-2.0,-87.716441,41.449103,Great Lakes
+559140,Courant Institute of Mathematical Sciences,,unmatched,,Unmatched,,,,,Unmatched
+559169,IMMACULATA UNIVERSITY,213011,exact,Immaculata University,PA,-2,-2.0,-75.570711,40.027981,Mid East
+559192,Philadelphia College of Osteopathic Medicine,215123,exact,Philadelphia College of Osteopathic Medicine,PA,-2,-2.0,-75.216092,40.004885,Mid East
+559244,Chestnut Hill College,211583,exact,Chestnut Hill College,PA,-2,-2.0,-75.228742,40.08678,Mid East
+559274,Utica College,197045,exact,Utica College,NY,-2,-2.0,-75.272916,43.096213,Mid East
+559282,Appalachian College of Pharmacy,449922,exact,Appalachian College of Pharmacy,VA,-2,-2.0,-82.006195,37.211629,Southeast
+559342,Mount Sinai School of Medicine,,unmatched,,Unmatched,,,,,Unmatched
+559730,Allegheny University of the Health Sciences,,unmatched,,Unmatched,,,,,Unmatched
+559732,Alvernia University,210775,exact,Alvernia University,PA,-2,-2.0,-75.936754,40.310028,Mid East
+559788,Cornish College of the Arts,235024,exact,Cornish College of the Arts,WA,-2,-2.0,-122.336238,47.618174,Far West
+559930,Polytechnic University,,unmatched,,Unmatched,,,,,Unmatched
+559932,Pontifical Catholic University,,unmatched,,Unmatched,,,,,Unmatched
+559992,Touro University of Nevada,,unmatched,,Unmatched,,,,,Unmatched
+560000,Union Institute & University,206279,exact,Union Institute & University,OH,-2,-2.0,-84.500166,39.126921,Great Lakes
+560032,University of Charleston,237312,exact,University of Charleston,WV,-2,-2.0,-81.616244,38.333367,Southeast
+560042,University of Lowa,,unmatched,,Unmatched,,,,,Unmatched
+560048,University of Oklahoma Health Sciences Center,207342,exact,University of Oklahoma-Health Sciences Center,OK,-2,-2.0,-97.496289,35.47928,Southwest
+560071,Western Connecticut State University,130776,exact,Western Connecticut State University,CT,Connecticut State Colleges and Universities,109010.0,-73.444264,41.400365,New England
+600056,East-West Center,,unmatched,,Unmatched,,,,,Unmatched
+600124,National Agricultural Research Institute,,unmatched,,Unmatched,,,,,Unmatched
+600212,Roswell Park Cancer Institute,,unmatched,,Unmatched,,,,,Unmatched
+600875,Houston Independent School District,,unmatched,,Unmatched,,,,,Unmatched
+607883,"Scripps Research Institute, Campus Unknown",,unmatched,,Unmatched,,,,,Unmatched
+607977,University Hospitals of Cleveland,,unmatched,,Unmatched,,,,,Unmatched
+608025,Scripps Institution of Oceanography,,unmatched,,Unmatched,,,,,Unmatched
+608929,Columbia University Medical Center,,unmatched,,Unmatched,,,,,Unmatched
+612695,Weitzman Institute,,unmatched,,Unmatched,,,,,Unmatched
+612771,Sanford-Burnham Medical Research Institute,,unmatched,,Unmatched,,,,,Unmatched
+612834,Keck Medical Center,,unmatched,,Unmatched,,,,,Unmatched
+613201,City of Hope National Medical Center,,unmatched,,Unmatched,,,,,Unmatched
+614314,Albertus Magnus College,128498,exact,Albertus Magnus College,CT,-2,-2.0,-72.923848,41.332519,New England
+614333,"Argosy University, Chicago",,unmatched,,Unmatched,,,,,Unmatched
+614336,"Argosy University, Washington DC",,unmatched,,Unmatched,,,,,Unmatched
+614409,Carlow University,211431,exact,Carlow University,PA,-2,-2.0,-79.963448,40.439293,Mid East
+614438,Cleveland Institute of Music,202073,exact,Cleveland Institute of Music,OH,-2,-2.0,-81.608878,41.512444,Great Lakes
+614463,Concordia University-Chicago,144351,exact,Concordia University-Chicago,IL,Concordia University System,200450.0,-87.809482,41.898696,Great Lakes
+614487,Delaware Valley University,211981,exact,Delaware Valley University,PA,-2,-2.0,-75.158452,40.298659,Mid East
+614540,Georgia College and State University,,unmatched,,Unmatched,,,,,Unmatched
+614576,Indiana Institute of Technology,151290,exact,Indiana Institute of Technology,IN,-2,-2.0,-85.116479,41.078365,Great Lakes
+614600,Johnson & Wales University-Providence,217235,exact,Johnson & Wales University-Providence,RI,Johnson & Wales University,200780.0,-71.41277,41.819956,New England
+614631,Lenoir-Rhyne University,198835,exact,Lenoir-Rhyne University,NC,-2,-2.0,-81.327598,35.739968,Southeast
+614660,Manchester University,151777,exact,Manchester University,IN,-2,-2.0,-85.762643,41.010549,Great Lakes
+614721,Mount Mary University,239390,exact,Mount Mary University,WI,-2,-2.0,-88.030732,43.072507,Great Lakes
+614730,National University of Health Sciences,147590,exact,National University of Health Sciences,IL,-2,-2.0,-88.013171,41.861697,Great Lakes
+614739,New England Law-Boston,167215,exact,New England Law-Boston,MA,New England School of Law Corporation,200960.0,-71.0665,42.350833,New England
+614755,Northwest University,236133,exact,Northwest University,WA,-2,-2.0,-122.192763,47.657945,Far West
+614784,Pace University-New York,,unmatched,,Unmatched,,,,,Unmatched
+614799,Pennsylvania State University-College of Medicine,214616,exact,Pennsylvania State University-College of Medicine,PA,-2,-2.0,-76.67408,40.264245,Mid East
+614851,Rocky Mountain College,180595,exact,Rocky Mountain College,MT,-2,-2.0,-108.554075,45.796522,Rocky Mountains
+614859,Saint Augustine's University,199582,exact,Saint Augustine's University,NC,-2,-2.0,-78.621301,35.785468,Southeast
+614903,Slippery Rock University of Pennsylvania,216038,exact,Slippery Rock University of Pennsylvania,PA,Pennsylvania State System of Higher Education,142050.0,-80.045965,41.062719,Mid East
+614922,St Bonaventure University,195164,exact,St Bonaventure University,NY,-2,-2.0,-78.481107,42.080191,Mid East
+614926,St. Louis College of Pharmacy,179265,unique alias,University of Health Sciences and Pharmacy in St. Louis,MO,-2,-2.0,-90.260617,38.636904,Plains
+614936,Sullivan University,157793,exact,Sullivan University,KY,Sullivan University System,304420.0,-85.670489,38.212824,Southeast
+614995,University of Holy Cross,160065,exact,University of Holy Cross,LA,-2,-2.0,-89.99445,29.912003,Southeast
+614996,University of Houston-Downtown,225432,exact,University of Houston-Downtown,TX,University of Houston System,148070.0,-95.359338,29.7661,Southwest
+615007,University of Nebraska at Kearney,181215,exact,University of Nebraska at Kearney,NE,University of Nebraska,131020.0,-99.098699,40.701452,Plains
+615045,Walsh University,206437,exact,Walsh University,OH,-2,-2.0,-81.369931,40.873908,Great Lakes
+615059,West Virginia University Institute of Technology,237950,exact,West Virginia University Institute of Technology,WV,West Virginia Higher Education Policy Commission,154080.0,-81.184072,37.775924,Southeast
+615063,Western New Mexico University,188304,exact,Western New Mexico University,NM,-2,-2.0,-108.283284,32.7767,Southwest
+619406,Mayo Clinic Health System,,unmatched,,Unmatched,,,,,Unmatched
+622941,Rocky Mountain University of Health Professions,475495,exact,Rocky Mountain University of Health Professions,UT,-2,-2.0,-111.656188,40.211724,Rocky Mountains
+622975,South Florida Bible College and Theological Seminary,366003,exact,South Florida Bible College and Theological Seminary,FL,-2,-2.0,-80.134508,26.30294,Southeast
+622999,Southern University Law Center,440916,exact,Southern University Law Center,LA,Southern University System,122030.0,-91.194417,30.523898,Southeast
+623084,Touro University California,459736,exact,Touro University California,CA,Touro College and University System,201500.0,-122.263949,38.085479,Far West
+623118,University of North Texas at Dallas,484905,exact,University of North Texas at Dallas,TX,University of North Texas System,148080.0,-96.803446,32.659588,Southwest
+623158,University of St. Augustine for Health Sciences,367954,exact,University of St. Augustine for Health Sciences,CA,-2,-2.0,-117.165964,33.151849,Far West
+623162,University of Washington-Bothell Campus,377555,exact,University of Washington-Bothell Campus,WA,University of Washington,153010.0,-122.191293,47.759773,Far West
+624290,Muskegon Community College,171304,exact,Muskegon Community College,MI,-2,-2.0,-86.196384,43.250329,Great Lakes
+624436,Richard Bland College of William and Mary,,unmatched,,Unmatched,,,,,Unmatched
+624708,Aquinas Institute of Theology,176600,exact,Aquinas Institute of Theology,MO,-2,-2.0,-90.237795,38.634329,Plains
+624723,Argosy University-Twin Cities,,unmatched,,Unmatched,,,,,Unmatched
+624932,Edward Via College of Osteopathic Medicine,442806,exact,Edward Via College of Osteopathic Medicine,VA,-2,-2.0,-80.406018,37.199659,Southeast
+625073,Midwestern University-Downers Grove,143853,exact,Midwestern University-Downers Grove,IL,-2,-2.0,-87.998342,41.828115,Great Lakes
+625129,Northcentral University,,unmatched,,Unmatched,,,,,Unmatched
+625159,Pacifica Graduate Institute,115746,exact,Pacifica Graduate Institute,CA,-2,-2.0,-119.580414,34.420881,Far West
+629458,"University of Colorado, Anschutz Medical Campus",126562,unique alias,University of Colorado Denver/Anschutz Medical Campus,CO,University of Colorado,108040.0,-104.837722,39.745149,Rocky Mountains
+633967,Touro College of Osteopathic Medicine,,unmatched,,Unmatched,,,,,Unmatched
+634032,University of Maryland Medical Center,,unmatched,,Unmatched,,,,,Unmatched
+637365,"National Cancer Institute, Bethesda",,unmatched,,Unmatched,,,,,Unmatched
+647811,Oberlin College and Conservatory,,unmatched,,Unmatched,,,,,Unmatched
+647931,Eastman Music Company,,unmatched,,Unmatched,,,,,Unmatched
+650242,NBS,,unmatched,,Unmatched,,,,,Unmatched
+676241,Queens University,,unmatched,,Unmatched,,,,,Unmatched

@@ -1,0 +1,406 @@
+scenario,domain_a,domain_b,analytic_cov,empirical_cov
+Independent sources,System,System,0.0005406000546338563,0.0005443870115944496
+Independent sources,System,Applied Sciences,0.0005246213818058584,0.0005281351435990878
+Independent sources,System,Education,0.00044915502396011494,0.0004520419899103838
+Independent sources,System,Engineering,0.0005978076548235513,0.0006004515536450331
+Independent sources,System,Humanities,0.0006265030187013216,0.0006349184043466963
+Independent sources,System,Mathematics and Computing,0.0005833870195613983,0.0005859233586984325
+Independent sources,System,Medicine and Health,0.0004224408110990428,0.00042489239183082724
+Independent sources,System,Natural Sciences,0.000541487225571752,0.0005442977572686958
+Independent sources,System,Social Sciences,0.0005706937949450467,0.0005758427680631266
+Independent sources,Applied Sciences,System,0.0005246213818058584,0.0005281351435990878
+Independent sources,Applied Sciences,Applied Sciences,0.0006089031553441863,0.0006119685450729717
+Independent sources,Applied Sciences,Education,0.0004884298240793384,0.0004894182441807184
+Independent sources,Applied Sciences,Engineering,0.0006042052072774196,0.0006064989223406467
+Independent sources,Applied Sciences,Humanities,0.0005246694314589186,0.0005324216651502591
+Independent sources,Applied Sciences,Mathematics and Computing,0.0005674025687582805,0.0005688149621816414
+Independent sources,Applied Sciences,Medicine and Health,0.00041944671513861545,0.00042252494288158045
+Independent sources,Applied Sciences,Natural Sciences,0.0005069649566885331,0.0005102382109112119
+Independent sources,Applied Sciences,Social Sciences,0.0005318251429808643,0.0005360413070223925
+Independent sources,Education,System,0.00044915502396011494,0.0004520419899103838
+Independent sources,Education,Applied Sciences,0.0004884298240793384,0.0004894182441807184
+Independent sources,Education,Education,0.0005571026266908922,0.0005550512402125595
+Independent sources,Education,Engineering,0.0004535693120537508,0.00045415300962831664
+Independent sources,Education,Humanities,0.0004780881173335808,0.00048668588968997034
+Independent sources,Education,Mathematics and Computing,0.0004482825091694198,0.00044857161014981943
+Independent sources,Education,Medicine and Health,0.00039179430384816895,0.00039403015211836523
+Independent sources,Education,Natural Sciences,0.0004142922672992138,0.0004173228403462561
+Independent sources,Education,Social Sciences,0.00047891512599874047,0.00048409840609763195
+Independent sources,Engineering,System,0.0005978076548235513,0.0006004515536450331
+Independent sources,Engineering,Applied Sciences,0.0006042052072774196,0.0006064989223406467
+Independent sources,Engineering,Education,0.0004535693120537508,0.00045415300962831664
+Independent sources,Engineering,Engineering,0.0008954060210926533,0.0008935564967671778
+Independent sources,Engineering,Humanities,0.0005686791169422681,0.0005783709992860762
+Independent sources,Engineering,Mathematics and Computing,0.0007328006155461051,0.0007334158724562575
+Independent sources,Engineering,Medicine and Health,0.0003981417333646889,0.0003995049761298179
+Independent sources,Engineering,Natural Sciences,0.0005909920516572073,0.0005932438227087668
+Independent sources,Engineering,Social Sciences,0.0005716781676832357,0.0005764027729723253
+Independent sources,Humanities,System,0.0006265030187013216,0.0006349184043466963
+Independent sources,Humanities,Applied Sciences,0.0005246694314589186,0.0005324216651502591
+Independent sources,Humanities,Education,0.0004780881173335808,0.00048668588968997034
+Independent sources,Humanities,Engineering,0.0005686791169422681,0.0005783709992860762
+Independent sources,Humanities,Humanities,0.0009319870448704595,0.0009461130918629278
+Independent sources,Humanities,Mathematics and Computing,0.0006437382146376057,0.0006526534404026259
+Independent sources,Humanities,Medicine and Health,0.0004630291742483047,0.00046730609954377726
+Independent sources,Humanities,Natural Sciences,0.0006249169314531106,0.000630983408798564
+Independent sources,Humanities,Social Sciences,0.0007202693086285209,0.0007314235822338725
+Independent sources,Mathematics and Computing,System,0.0005833870195613983,0.0005859233586984325
+Independent sources,Mathematics and Computing,Applied Sciences,0.0005674025687582805,0.0005688149621816414
+Independent sources,Mathematics and Computing,Education,0.0004482825091694198,0.00044857161014981943
+Independent sources,Mathematics and Computing,Engineering,0.0007328006155461051,0.0007334158724562575
+Independent sources,Mathematics and Computing,Humanities,0.0006437382146376057,0.0006526534404026259
+Independent sources,Mathematics and Computing,Mathematics and Computing,0.0006963566711758389,0.0006981143599159351
+Independent sources,Mathematics and Computing,Medicine and Health,0.00041205803735965354,0.00041278128472143136
+Independent sources,Mathematics and Computing,Natural Sciences,0.0005788823927464726,0.0005805707647158398
+Independent sources,Mathematics and Computing,Social Sciences,0.0005985834342017022,0.0006027703901141064
+Independent sources,Medicine and Health,System,0.0004224408110990428,0.00042489239183082724
+Independent sources,Medicine and Health,Applied Sciences,0.00041944671513861545,0.00042252494288158045
+Independent sources,Medicine and Health,Education,0.00039179430384816895,0.00039403015211836523
+Independent sources,Medicine and Health,Engineering,0.0003981417333646889,0.0003995049761298179
+Independent sources,Medicine and Health,Humanities,0.0004630291742483047,0.00046730609954377726
+Independent sources,Medicine and Health,Mathematics and Computing,0.00041205803735965354,0.00041278128472143136
+Independent sources,Medicine and Health,Medicine and Health,0.0004226640284363053,0.0004254495097229056
+Independent sources,Medicine and Health,Natural Sciences,0.00041464541253287884,0.00041661209463800253
+Independent sources,Medicine and Health,Social Sciences,0.00044001681220560523,0.000442863455970201
+Independent sources,Natural Sciences,System,0.000541487225571752,0.0005442977572686958
+Independent sources,Natural Sciences,Applied Sciences,0.0005069649566885331,0.0005102382109112119
+Independent sources,Natural Sciences,Education,0.0004142922672992138,0.0004173228403462561
+Independent sources,Natural Sciences,Engineering,0.0005909920516572073,0.0005932438227087668
+Independent sources,Natural Sciences,Humanities,0.0006249169314531106,0.000630983408798564
+Independent sources,Natural Sciences,Mathematics and Computing,0.0005788823927464726,0.0005805707647158398
+Independent sources,Natural Sciences,Medicine and Health,0.00041464541253287884,0.00041661209463800253
+Independent sources,Natural Sciences,Natural Sciences,0.0005739821918290296,0.0005757685752855683
+Independent sources,Natural Sciences,Social Sciences,0.0005689149437423297,0.0005722336276990256
+Independent sources,Social Sciences,System,0.0005706937949450467,0.0005758427680631266
+Independent sources,Social Sciences,Applied Sciences,0.0005318251429808643,0.0005360413070223925
+Independent sources,Social Sciences,Education,0.00047891512599874047,0.00048409840609763195
+Independent sources,Social Sciences,Engineering,0.0005716781676832357,0.0005764027729723253
+Independent sources,Social Sciences,Humanities,0.0007202693086285209,0.0007314235822338725
+Independent sources,Social Sciences,Mathematics and Computing,0.0005985834342017022,0.0006027703901141064
+Independent sources,Social Sciences,Medicine and Health,0.00044001681220560523,0.000442863455970201
+Independent sources,Social Sciences,Natural Sciences,0.0005689149437423297,0.0005722336276990256
+Independent sources,Social Sciences,Social Sciences,0.0006406249003790199,0.0006478272195638396
+Fixed number of sources,System,System,0.00048505670312500704,0.0004909364358140682
+Fixed number of sources,System,Applied Sciences,0.00046922387384480647,0.00047179562203432103
+Fixed number of sources,System,Education,0.0003944463267335992,0.00039714806809664117
+Fixed number of sources,System,Engineering,0.0005417421473470289,0.0005486796767790078
+Fixed number of sources,System,Humanities,0.0005701755975027822,0.0005782370208430741
+Fixed number of sources,System,Mathematics and Computing,0.000527453134819177,0.0005337662593547021
+Fixed number of sources,System,Medicine and Health,0.0003679759448603828,0.0003719216819161885
+Fixed number of sources,System,Natural Sciences,0.00048593577650946535,0.0004929793491054598
+Fixed number of sources,System,Social Sciences,0.0005148757661898002,0.000521626586517651
+Fixed number of sources,Applied Sciences,System,0.00046922387384480647,0.00047179562203432103
+Fixed number of sources,Applied Sciences,Applied Sciences,0.0005527363749285446,0.0005537016923511484
+Fixed number of sources,Applied Sciences,Education,0.00043336265051063344,0.0004331099960394918
+Fixed number of sources,Applied Sciences,Engineering,0.0005480813068569314,0.0005536708483601492
+Fixed number of sources,Applied Sciences,Humanities,0.00046927148493003634,0.00047275166969755353
+Fixed number of sources,Applied Sciences,Mathematics and Computing,0.0005116145803016778,0.0005155802471114989
+Fixed number of sources,Applied Sciences,Medicine and Health,0.00036500917717571487,0.00036559358693044657
+Fixed number of sources,Applied Sciences,Natural Sciences,0.0004517286057715141,0.00045426075940265036
+Fixed number of sources,Applied Sciences,Social Sciences,0.00047636188349598087,0.0004792384117981502
+Fixed number of sources,Education,System,0.0003944463267335992,0.00039714806809664117
+Fixed number of sources,Education,Applied Sciences,0.00043336265051063344,0.0004331099960394918
+Fixed number of sources,Education,Education,0.0005014086498026709,0.0005015057188186826
+Fixed number of sources,Education,Engineering,0.00039882032390673724,0.0004031114703638732
+Fixed number of sources,Education,Humanities,0.0004231153365356846,0.00042791390518848903
+Fixed number of sources,Education,Mathematics and Computing,0.0003935817757239985,0.00039603968105499646
+Fixed number of sources,Education,Medicine and Health,0.0003376091601742786,0.00033918761523601536
+Fixed number of sources,Education,Natural Sciences,0.000359901775982047,0.0003632915343563885
+Fixed number of sources,Education,Social Sciences,0.0004239347967718174,0.0004268416092947272
+Fixed number of sources,Engineering,System,0.0005417421473470289,0.0005486796767790078
+Fixed number of sources,Engineering,Applied Sciences,0.0005480813068569314,0.0005536708483601492
+Fixed number of sources,Engineering,Education,0.00039882032390673724,0.0004031114703638732
+Fixed number of sources,Engineering,Engineering,0.0008366242178372142,0.0008449281354346683
+Fixed number of sources,Engineering,Humanities,0.0005128794769349959,0.0005220891066371109
+Fixed number of sources,Engineering,Mathematics and Computing,0.0006755029749299048,0.0006841941912503488
+Fixed number of sources,Engineering,Medicine and Health,0.0003438986542383334,0.0003481884286816316
+Fixed number of sources,Engineering,Natural Sciences,0.0005349887528357377,0.0005418687349407217
+Fixed number of sources,Engineering,Social Sciences,0.0005158511541759991,0.0005236751591230415
+Fixed number of sources,Humanities,System,0.0005701755975027822,0.0005782370208430741
+Fixed number of sources,Humanities,Applied Sciences,0.00046927148493003634,0.00047275166969755353
+Fixed number of sources,Humanities,Education,0.0004231153365356846,0.00042791390518848903
+Fixed number of sources,Humanities,Engineering,0.0005128794769349959,0.0005220891066371109
+Fixed number of sources,Humanities,Humanities,0.000872871352414882,0.000881801266189931
+Fixed number of sources,Humanities,Mathematics and Computing,0.0005872534811172367,0.0005955808720800584
+Fixed number of sources,Humanities,Medicine and Health,0.00040819384226792153,0.0004145101472045555
+Fixed number of sources,Humanities,Natural Sciences,0.000568603987088404,0.0005790591042598138
+Fixed number of sources,Humanities,Social Sciences,0.0006630860461136231,0.0006719855553786034
+Fixed number of sources,Mathematics and Computing,System,0.000527453134819177,0.0005337662593547021
+Fixed number of sources,Mathematics and Computing,Applied Sciences,0.0005116145803016778,0.0005155802471114989
+Fixed number of sources,Mathematics and Computing,Education,0.0003935817757239985,0.00039603968105499646
+Fixed number of sources,Mathematics and Computing,Engineering,0.0006755029749299048,0.0006841941912503488
+Fixed number of sources,Mathematics and Computing,Humanities,0.0005872534811172367,0.0005955808720800584
+Fixed number of sources,Mathematics and Computing,Mathematics and Computing,0.0006393916685828277,0.0006476541976348514
+Fixed number of sources,Mathematics and Computing,Medicine and Health,0.00035768793872619,0.0003610130036747793
+Fixed number of sources,Mathematics and Computing,Natural Sciences,0.0005229896234813163,0.0005298683224731367
+Fixed number of sources,Mathematics and Computing,Social Sciences,0.0005425108458857361,0.0005494815516873543
+Fixed number of sources,Medicine and Health,System,0.0003679759448603828,0.0003719216819161885
+Fixed number of sources,Medicine and Health,Applied Sciences,0.00036500917717571487,0.00036559358693044657
+Fixed number of sources,Medicine and Health,Education,0.0003376091601742786,0.00033918761523601536
+Fixed number of sources,Medicine and Health,Engineering,0.0003438986542383334,0.0003481884286816316
+Fixed number of sources,Medicine and Health,Humanities,0.00040819384226792153,0.0004145101472045555
+Fixed number of sources,Medicine and Health,Mathematics and Computing,0.00035768793872619,0.0003610130036747793
+Fixed number of sources,Medicine and Health,Medicine and Health,0.0003681971248063833,0.0003705055833178671
+Fixed number of sources,Medicine and Health,Natural Sciences,0.0003602516979221181,0.00036573930773122
+Fixed number of sources,Medicine and Health,Social Sciences,0.00038539152298406893,0.0003900920574981193
+Fixed number of sources,Natural Sciences,System,0.00048593577650946535,0.0004929793491054598
+Fixed number of sources,Natural Sciences,Applied Sciences,0.0004517286057715141,0.00045426075940265036
+Fixed number of sources,Natural Sciences,Education,0.000359901775982047,0.0003632915343563885
+Fixed number of sources,Natural Sciences,Engineering,0.0005349887528357377,0.0005418687349407217
+Fixed number of sources,Natural Sciences,Humanities,0.000568603987088404,0.0005790591042598138
+Fixed number of sources,Natural Sciences,Mathematics and Computing,0.0005229896234813163,0.0005298683224731367
+Fixed number of sources,Natural Sciences,Medicine and Health,0.0003602516979221181,0.00036573930773122
+Fixed number of sources,Natural Sciences,Natural Sciences,0.0005181341485992841,0.0005265417735831995
+Fixed number of sources,Natural Sciences,Social Sciences,0.0005131131512523351,0.0005216918149129079
+Fixed number of sources,Social Sciences,System,0.0005148757661898002,0.000521626586517651
+Fixed number of sources,Social Sciences,Applied Sciences,0.00047636188349598087,0.0004792384117981502
+Fixed number of sources,Social Sciences,Education,0.0004239347967718174,0.0004268416092947272
+Fixed number of sources,Social Sciences,Engineering,0.0005158511541759991,0.0005236751591230415
+Fixed number of sources,Social Sciences,Humanities,0.0006630860461136231,0.0006719855553786034
+Fixed number of sources,Social Sciences,Mathematics and Computing,0.0005425108458857361,0.0005494815516873543
+Fixed number of sources,Social Sciences,Medicine and Health,0.00038539152298406893,0.0003900920574981193
+Fixed number of sources,Social Sciences,Natural Sciences,0.0005131131512523351,0.0005216918149129079
+Fixed number of sources,Social Sciences,Social Sciences,0.0005841685832860832,0.0005916416542308253
+Region correlated,System,System,0.0027953113003960865,0.00278356037354506
+Region correlated,System,Applied Sciences,0.0027774610585926526,0.002787599970860605
+Region correlated,System,Education,0.0027122835973285345,0.0027556119868372402
+Region correlated,System,Engineering,0.0028736294638269464,0.002861101149031388
+Region correlated,System,Humanities,0.0029357269911294425,0.002900499377822198
+Region correlated,System,Mathematics and Computing,0.0028622590506681496,0.0028324255264626725
+Region correlated,System,Medicine and Health,0.0026670653248804764,0.0026708682160425327
+Region correlated,System,Natural Sciences,0.0027440507218754033,0.002718639939329877
+Region correlated,System,Social Sciences,0.002838866882577021,0.0028284520235652903
+Region correlated,Applied Sciences,System,0.0027774610585926526,0.002787599970860605
+Region correlated,Applied Sciences,Applied Sciences,0.0029465703609625566,0.002973962062886979
+Region correlated,Applied Sciences,Education,0.002916916206834481,0.0029776865921764084
+Region correlated,Applied Sciences,Engineering,0.002856865541781561,0.00286592787572586
+Region correlated,Applied Sciences,Humanities,0.002761144311224562,0.002749262601173016
+Region correlated,Applied Sciences,Mathematics and Computing,0.0028002472269263,0.0027927881614185045
+Region correlated,Applied Sciences,Medicine and Health,0.0027446609318394453,0.002770748728909711
+Region correlated,Applied Sciences,Natural Sciences,0.00265267466202031,0.0026512654283511183
+Region correlated,Applied Sciences,Social Sciences,0.002775094771845895,0.002786319885273251
+Region correlated,Education,System,0.0027122835973285345,0.0027556119868372402
+Region correlated,Education,Applied Sciences,0.002916916206834481,0.0029776865921764084
+Region correlated,Education,Education,0.003098705923146903,0.0031953559854110453
+Region correlated,Education,Engineering,0.0027624343795148837,0.00280088089258837
+Region correlated,Education,Humanities,0.002624973826596593,0.0026511122246236753
+Region correlated,Education,Mathematics and Computing,0.002670379309287116,0.002695531178443868
+Region correlated,Education,Medicine and Health,0.0027436053128401575,0.002804223418835064
+Region correlated,Education,Natural Sciences,0.002551530539621729,0.0025803289492843844
+Region correlated,Education,Social Sciences,0.0027090641629327204,0.002755084966897846
+Region correlated,Engineering,System,0.0028736294638269464,0.002861101149031388
+Region correlated,Engineering,Applied Sciences,0.002856865541781561,0.00286592787572586
+Region correlated,Engineering,Education,0.0027624343795148837,0.00280088089258837
+Region correlated,Engineering,Engineering,0.0031256391665301524,0.0031084952285623272
+Region correlated,Engineering,Humanities,0.0029359884469237364,0.002904368438139222
+Region correlated,Engineering,Mathematics and Computing,0.0030006568856368876,0.0029707324521065738
+Region correlated,Engineering,Medicine and Health,0.0026726136840918824,0.0026763590581916096
+Region correlated,Engineering,Natural Sciences,0.002825223855087543,0.002798102256621782
+Region correlated,Engineering,Social Sciences,0.00288720279701381,0.002877407646215119
+Region correlated,Humanities,System,0.0029357269911294425,0.002900499377822198
+Region correlated,Humanities,Applied Sciences,0.002761144311224562,0.002749262601173016
+Region correlated,Humanities,Education,0.002624973826596593,0.0026511122246236753
+Region correlated,Humanities,Engineering,0.0029359884469237364,0.002904368438139222
+Region correlated,Humanities,Humanities,0.003368644589815517,0.0033077426033800285
+Region correlated,Humanities,Mathematics and Computing,0.003038511657032722,0.0029846163787421863
+Region correlated,Humanities,Medicine and Health,0.0026930622587271313,0.0026687314815671487
+Region correlated,Humanities,Natural Sciences,0.002906985488629138,0.0028573914931664898
+Region correlated,Humanities,Social Sciences,0.003061983168237685,0.0030301009986432163
+Region correlated,Mathematics and Computing,System,0.0028622590506681496,0.0028324255264626725
+Region correlated,Mathematics and Computing,Applied Sciences,0.0028002472269263,0.0027927881614185045
+Region correlated,Mathematics and Computing,Education,0.002670379309287116,0.002695531178443868
+Region correlated,Mathematics and Computing,Engineering,0.0030006568856368876,0.0029707324521065738
+Region correlated,Mathematics and Computing,Humanities,0.003038511657032722,0.0029846163787421863
+Region correlated,Mathematics and Computing,Mathematics and Computing,0.0029968540316249776,0.0029491359093291726
+Region correlated,Mathematics and Computing,Medicine and Health,0.0026664376216809795,0.002651393472399449
+Region correlated,Mathematics and Computing,Natural Sciences,0.002823726437890719,0.002780399105400679
+Region correlated,Mathematics and Computing,Social Sciences,0.0029097286865648908,0.0028813506051823235
+Region correlated,Medicine and Health,System,0.0026670653248804764,0.0026708682160425327
+Region correlated,Medicine and Health,Applied Sciences,0.0027446609318394453,0.002770748728909711
+Region correlated,Medicine and Health,Education,0.0027436053128401575,0.002804223418835064
+Region correlated,Medicine and Health,Engineering,0.0026726136840918824,0.0026763590581916096
+Region correlated,Medicine and Health,Humanities,0.0026930622587271313,0.0026687314815671487
+Region correlated,Medicine and Health,Mathematics and Computing,0.0026664376216809795,0.002651393472399449
+Region correlated,Medicine and Health,Medicine and Health,0.002703235246318168,0.0027251041653239445
+Region correlated,Medicine and Health,Natural Sciences,0.0025703856163949816,0.00256215849596501
+Region correlated,Medicine and Health,Social Sciences,0.0026689888706391347,0.0026714744243492177
+Region correlated,Natural Sciences,System,0.0027440507218754033,0.002718639939329877
+Region correlated,Natural Sciences,Applied Sciences,0.00265267466202031,0.0026512654283511183
+Region correlated,Natural Sciences,Education,0.002551530539621729,0.0025803289492843844
+Region correlated,Natural Sciences,Engineering,0.002825223855087543,0.002798102256621782
+Region correlated,Natural Sciences,Humanities,0.002906985488629138,0.0028573914931664898
+Region correlated,Natural Sciences,Mathematics and Computing,0.002823726437890719,0.002780399105400679
+Region correlated,Natural Sciences,Medicine and Health,0.0025703856163949816,0.00256215849596501
+Region correlated,Natural Sciences,Natural Sciences,0.0027614473813416546,0.002721872272125161
+Region correlated,Natural Sciences,Social Sciences,0.0027925045343779567,0.0027673312742067043
+Region correlated,Social Sciences,System,0.002838866882577021,0.0028284520235652903
+Region correlated,Social Sciences,Applied Sciences,0.002775094771845895,0.002786319885273251
+Region correlated,Social Sciences,Education,0.0027090641629327204,0.002755084966897846
+Region correlated,Social Sciences,Engineering,0.00288720279701381,0.002877407646215119
+Region correlated,Social Sciences,Humanities,0.003061983168237685,0.0030301009986432163
+Region correlated,Social Sciences,Mathematics and Computing,0.0029097286865648908,0.0028813506051823235
+Region correlated,Social Sciences,Medicine and Health,0.0026689888706391347,0.0026714744243492177
+Region correlated,Social Sciences,Natural Sciences,0.0027925045343779567,0.0027673312742067043
+Region correlated,Social Sciences,Social Sciences,0.002926373004879421,0.002918925516328423
+System correlated,System,System,0.0006678296934891928,0.000650853737165264
+System correlated,System,Applied Sciences,0.0006231790845236717,0.0006080383012700012
+System correlated,System,Education,0.0005459730515234663,0.0005253695431156275
+System correlated,System,Engineering,0.0007236822274881341,0.0007103113788067116
+System correlated,System,Humanities,0.000754275262176725,0.0007356310146347622
+System correlated,System,Mathematics and Computing,0.0007166741671516327,0.0006971708515132553
+System correlated,System,Medicine and Health,0.0005333179969669749,0.0005169047033380473
+System correlated,System,Natural Sciences,0.0006910232262457926,0.0006744926625645864
+System correlated,System,Social Sciences,0.0007109100906049483,0.0006922473542255339
+System correlated,Applied Sciences,System,0.0006231790845236717,0.0006080383012700012
+System correlated,Applied Sciences,Applied Sciences,0.0006919261560889185,0.0006757663505603816
+System correlated,Applied Sciences,Education,0.0005799529934765125,0.0005596999877286507
+System correlated,Applied Sciences,Engineering,0.0007027657796064141,0.0006904026578341783
+System correlated,Applied Sciences,Humanities,0.0006159453932111516,0.0006021057963677536
+System correlated,Applied Sciences,Mathematics and Computing,0.000670203190621916,0.0006521331489159125
+System correlated,Applied Sciences,Medicine and Health,0.0005137427337267683,0.000497627837913991
+System correlated,Applied Sciences,Natural Sciences,0.0006164217701157762,0.0006026199905264224
+System correlated,Applied Sciences,Social Sciences,0.0006361335904038554,0.0006207006056579898
+System correlated,Education,System,0.0005459730515234663,0.0005253695431156275
+System correlated,Education,Applied Sciences,0.0005799529934765125,0.0005596999877286507
+System correlated,Education,Education,0.000648787010928971,0.0006253497922934929
+System correlated,Education,Engineering,0.0005557461270185896,0.0005357194177398542
+System correlated,Education,Humanities,0.0005588906917858059,0.0005391404026594891
+System correlated,Education,Mathematics and Computing,0.0005503821770513265,0.0005260618335256792
+System correlated,Education,Medicine and Health,0.0004872404850239285,0.000467513135511581
+System correlated,Education,Natural Sciences,0.0005189701814884396,0.0004989877739751595
+System correlated,Education,Social Sciences,0.0005769687831361424,0.0005560466651812462
+System correlated,Engineering,System,0.0007236822274881341,0.0007103113788067116
+System correlated,Engineering,Applied Sciences,0.0007027657796064141,0.0006904026578341783
+System correlated,Engineering,Education,0.0005557461270185896,0.0005357194177398542
+System correlated,Engineering,Engineering,0.001005844856049488,0.0009968090564635894
+System correlated,Engineering,Humanities,0.0006935518441558374,0.0006778777638675561
+System correlated,Engineering,Mathematics and Computing,0.0008591973227721216,0.0008435233781102809
+System correlated,Engineering,Medicine and Health,0.0005165931338157447,0.0005026702287675317
+System correlated,Engineering,Natural Sciences,0.0007407190648818635,0.0007288070475423618
+System correlated,Engineering,Social Sciences,0.0007112805681952473,0.0006974586264855399
+System correlated,Humanities,System,0.000754275262176725,0.0007356310146347622
+System correlated,Humanities,Applied Sciences,0.0006159453932111516,0.0006021057963677536
+System correlated,Humanities,Education,0.0005588906917858059,0.0005391404026594891
+System correlated,Humanities,Engineering,0.0006935518441558374,0.0006778777638675561
+System correlated,Humanities,Humanities,0.0010634345825317976,0.0010422795185511668
+System correlated,Humanities,Mathematics and Computing,0.000776515494034198,0.0007545379628872267
+System correlated,Humanities,Medicine and Health,0.0005701030639063475,0.0005531741041362445
+System correlated,Humanities,Natural Sciences,0.0007831333361089545,0.0007639373620625489
+System correlated,Humanities,Social Sciences,0.0008639494180315431,0.0008425126676870283
+System correlated,Mathematics and Computing,System,0.0007166741671516327,0.0006971708515132553
+System correlated,Mathematics and Computing,Applied Sciences,0.000670203190621916,0.0006521331489159125
+System correlated,Mathematics and Computing,Education,0.0005503821770513265,0.0005260618335256792
+System correlated,Mathematics and Computing,Engineering,0.0008591973227721216,0.0008435233781102809
+System correlated,Mathematics and Computing,Humanities,0.000776515494034198,0.0007545379628872267
+System correlated,Mathematics and Computing,Mathematics and Computing,0.0008327557640419855,0.0008108632642589665
+System correlated,Mathematics and Computing,Medicine and Health,0.0005324058987035363,0.0005142337321975325
+System correlated,Mathematics and Computing,Natural Sciences,0.0007373099909616798,0.0007184103053967886
+System correlated,Mathematics and Computing,Social Sciences,0.0007454968805142106,0.0007243091591369271
+System correlated,Medicine and Health,System,0.0005333179969669749,0.0005169047033380473
+System correlated,Medicine and Health,Applied Sciences,0.0005137427337267683,0.000497627837913991
+System correlated,Medicine and Health,Education,0.0004872404850239285,0.000467513135511581
+System correlated,Medicine and Health,Engineering,0.0005165931338157447,0.0005026702287675317
+System correlated,Medicine and Health,Humanities,0.0005701030639063475,0.0005531741041362445
+System correlated,Medicine and Health,Mathematics and Computing,0.0005324058987035363,0.0005142337321975325
+System correlated,Medicine and Health,Medicine and Health,0.0005182292998133743,0.0005019708460946806
+System correlated,Medicine and Health,Natural Sciences,0.0005378766143313934,0.0005223451179297875
+System correlated,Medicine and Health,Social Sciences,0.0005581725457420061,0.0005403583683669017
+System correlated,Natural Sciences,System,0.0006910232262457926,0.0006744926625645864
+System correlated,Natural Sciences,Applied Sciences,0.0006164217701157762,0.0006026199905264224
+System correlated,Natural Sciences,Education,0.0005189701814884396,0.0004989877739751595
+System correlated,Natural Sciences,Engineering,0.0007407190648818635,0.0007288070475423618
+System correlated,Natural Sciences,Humanities,0.0007831333361089545,0.0007639373620625489
+System correlated,Natural Sciences,Mathematics and Computing,0.0007373099909616798,0.0007184103053967886
+System correlated,Natural Sciences,Medicine and Health,0.0005378766143313934,0.0005223451179297875
+System correlated,Natural Sciences,Natural Sciences,0.0007516261527934343,0.0007351388820068098
+System correlated,Natural Sciences,Social Sciences,0.0007372907987995541,0.0007183517003468311
+System correlated,Social Sciences,System,0.0007109100906049483,0.0006922473542255339
+System correlated,Social Sciences,Applied Sciences,0.0006361335904038554,0.0006207006056579898
+System correlated,Social Sciences,Education,0.0005769687831361424,0.0005560466651812462
+System correlated,Social Sciences,Engineering,0.0007112805681952473,0.0006974586264855399
+System correlated,Social Sciences,Humanities,0.0008639494180315431,0.0008425126676870283
+System correlated,Social Sciences,Mathematics and Computing,0.0007454968805142106,0.0007243091591369271
+System correlated,Social Sciences,Medicine and Health,0.0005581725457420061,0.0005403583683669017
+System correlated,Social Sciences,Natural Sciences,0.0007372907987995541,0.0007183517003468311
+System correlated,Social Sciences,Social Sciences,0.0007971223076426909,0.0007759483630029828
+Heterogeneous independent sources,System,System,0.0011398169299534728,0.00114617476587454
+Heterogeneous independent sources,System,Applied Sciences,0.001106150787691892,0.0011114413654447178
+Heterogeneous independent sources,System,Education,0.0009392414443113901,0.0009634365594444218
+Heterogeneous independent sources,System,Engineering,0.0012647521174110458,0.0012569021317372301
+Heterogeneous independent sources,System,Humanities,0.0013271922613090252,0.0013376597747277324
+Heterogeneous independent sources,System,Mathematics and Computing,0.0012336533727410675,0.001230575607102587
+Heterogeneous independent sources,System,Medicine and Health,0.0008823735711356583,0.0008993774718267406
+Heterogeneous independent sources,System,Natural Sciences,0.0011411480435388865,0.001145682258929165
+Heterogeneous independent sources,System,Social Sciences,0.001205134431658607,0.0012108907609843821
+Heterogeneous independent sources,Applied Sciences,System,0.001106150787691892,0.0011114413654447178
+Heterogeneous independent sources,Applied Sciences,Applied Sciences,0.0012769810339665342,0.0012824823556257027
+Heterogeneous independent sources,Applied Sciences,Education,0.0010180311881867606,0.0010428952561443929
+Heterogeneous independent sources,Applied Sciences,Engineering,0.001277439396843201,0.0012697710644690439
+Heterogeneous independent sources,Applied Sciences,Humanities,0.0011117597474180271,0.0011171795408713256
+Heterogeneous independent sources,Applied Sciences,Mathematics and Computing,0.0011988568111827205,0.0011960535883083648
+Heterogeneous independent sources,Applied Sciences,Medicine and Health,0.0008800440706966061,0.0008950255731936947
+Heterogeneous independent sources,Applied Sciences,Natural Sciences,0.0010708563987152269,0.0010745801389849536
+Heterogeneous independent sources,Applied Sciences,Social Sciences,0.0011231636086398936,0.0011287462404078804
+Heterogeneous independent sources,Education,System,0.0009392414443113901,0.0009634365594444218
+Heterogeneous independent sources,Education,Applied Sciences,0.0010180311881867606,0.0010428952561443929
+Heterogeneous independent sources,Education,Education,0.0011355154949329069,0.0011685854911574025
+Heterogeneous independent sources,Education,Engineering,0.0009554479568401091,0.000976097751719395
+Heterogeneous independent sources,Education,Humanities,0.0010064408107868079,0.0010321620240085509
+Heterogeneous independent sources,Education,Mathematics and Computing,0.0009410832300206064,0.0009611905064690687
+Heterogeneous independent sources,Education,Medicine and Health,0.0008118055620986555,0.0008413504824771976
+Heterogeneous independent sources,Education,Natural Sciences,0.0008700663235815299,0.0008915790214383582
+Heterogeneous independent sources,Education,Social Sciences,0.0010027678224941061,0.0010255284760734846
+Heterogeneous independent sources,Engineering,System,0.0012647521174110458,0.0012569021317372301
+Heterogeneous independent sources,Engineering,Applied Sciences,0.001277439396843201,0.0012697710644690439
+Heterogeneous independent sources,Engineering,Education,0.000955447956840109,0.000976097751719395
+Heterogeneous independent sources,Engineering,Engineering,0.0018910120231530657,0.001861144872818698
+Heterogeneous independent sources,Engineering,Humanities,0.0012084507566692871,0.001206259916561894
+Heterogeneous independent sources,Engineering,Mathematics and Computing,0.001550861952035419,0.0015310599113724003
+Heterogeneous independent sources,Engineering,Medicine and Health,0.0008394712518975237,0.0008482589294479316
+Heterogeneous independent sources,Engineering,Natural Sciences,0.0012508941146488106,0.001239467905036329
+Heterogeneous independent sources,Engineering,Social Sciences,0.0012119968213242934,0.0012014706154892733
+Heterogeneous independent sources,Humanities,System,0.0013271922613090252,0.0013376597747277324
+Heterogeneous independent sources,Humanities,Applied Sciences,0.0011117597474180271,0.0011171795408713256
+Heterogeneous independent sources,Humanities,Education,0.0010064408107868079,0.0010321620240085509
+Heterogeneous independent sources,Humanities,Engineering,0.0012084507566692871,0.001206259916561894
+Heterogeneous independent sources,Humanities,Humanities,0.001973626299027801,0.001990620517437545
+Heterogeneous independent sources,Humanities,Mathematics and Computing,0.0013661701382449687,0.001367611553022481
+Heterogeneous independent sources,Humanities,Medicine and Health,0.000977286225253224,0.0009972064214558776
+Heterogeneous independent sources,Humanities,Natural Sciences,0.0013250914882420182,0.0013343790232763057
+Heterogeneous independent sources,Humanities,Social Sciences,0.0015258852318346281,0.001536231866250743
+Heterogeneous independent sources,Mathematics and Computing,System,0.0012336533727410675,0.001230575607102587
+Heterogeneous independent sources,Mathematics and Computing,Applied Sciences,0.0011988568111827207,0.0011960535883083648
+Heterogeneous independent sources,Mathematics and Computing,Education,0.0009410832300206064,0.0009611905064690687
+Heterogeneous independent sources,Mathematics and Computing,Engineering,0.001550861952035419,0.0015310599113724003
+Heterogeneous independent sources,Mathematics and Computing,Humanities,0.0013661701382449687,0.001367611553022481
+Heterogeneous independent sources,Mathematics and Computing,Mathematics and Computing,0.0014725648196388854,0.0014576529835484847
+Heterogeneous independent sources,Mathematics and Computing,Medicine and Health,0.000867554266587229,0.0008785525650423146
+Heterogeneous independent sources,Mathematics and Computing,Natural Sciences,0.0012247889479522498,0.001218563819707384
+Heterogeneous independent sources,Mathematics and Computing,Social Sciences,0.0012668952892592247,0.0012616341496510628
+Heterogeneous independent sources,Medicine and Health,System,0.0008823735711356583,0.0008993774718267406
+Heterogeneous independent sources,Medicine and Health,Applied Sciences,0.0008800440706966061,0.0008950255731936947
+Heterogeneous independent sources,Medicine and Health,Education,0.0008118055620986555,0.0008413504824771976
+Heterogeneous independent sources,Medicine and Health,Engineering,0.0008394712518975237,0.0008482589294479316
+Heterogeneous independent sources,Medicine and Health,Humanities,0.000977286225253224,0.0009972064214558776
+Heterogeneous independent sources,Medicine and Health,Mathematics and Computing,0.000867554266587229,0.0008785525650423146
+Heterogeneous independent sources,Medicine and Health,Medicine and Health,0.0008635479658385119,0.0008855989006172054
+Heterogeneous independent sources,Medicine and Health,Natural Sciences,0.0008646268521147053,0.0008810384644829099
+Heterogeneous independent sources,Medicine and Health,Social Sciences,0.0009236675868761358,0.0009410488866443867
+Heterogeneous independent sources,Natural Sciences,System,0.0011411480435388865,0.001145682258929165
+Heterogeneous independent sources,Natural Sciences,Applied Sciences,0.0010708563987152267,0.0010745801389849536
+Heterogeneous independent sources,Natural Sciences,Education,0.0008700663235815299,0.0008915790214383582
+Heterogeneous independent sources,Natural Sciences,Engineering,0.0012508941146488106,0.001239467905036329
+Heterogeneous independent sources,Natural Sciences,Humanities,0.0013250914882420182,0.0013343790232763057
+Heterogeneous independent sources,Natural Sciences,Mathematics and Computing,0.0012247889479522498,0.001218563819707384
+Heterogeneous independent sources,Natural Sciences,Medicine and Health,0.0008646268521147053,0.0008810384644829099
+Heterogeneous independent sources,Natural Sciences,Natural Sciences,0.0012045935879183296,0.0012075443434994373
+Heterogeneous independent sources,Natural Sciences,Social Sciences,0.0012024216126875539,0.0012063879109842604
+Heterogeneous independent sources,Social Sciences,System,0.001205134431658607,0.0012108907609843821
+Heterogeneous independent sources,Social Sciences,Applied Sciences,0.0011231636086398936,0.0011287462404078804
+Heterogeneous independent sources,Social Sciences,Education,0.0010027678224941061,0.0010255284760734846
+Heterogeneous independent sources,Social Sciences,Engineering,0.0012119968213242934,0.0012014706154892733
+Heterogeneous independent sources,Social Sciences,Humanities,0.0015258852318346281,0.001536231866250743
+Heterogeneous independent sources,Social Sciences,Mathematics and Computing,0.0012668952892592247,0.0012616341496510628
+Heterogeneous independent sources,Social Sciences,Medicine and Health,0.0009236675868761358,0.0009410488866443867
+Heterogeneous independent sources,Social Sciences,Natural Sciences,0.0012024216126875539,0.0012063879109842604
+Heterogeneous independent sources,Social Sciences,Social Sciences,0.0013499692184560665,0.0013559520076639182

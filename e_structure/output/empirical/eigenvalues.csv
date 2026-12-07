@@ -1,0 +1,536 @@
+matrix,rank,eigenvalue
+Observed,1,1.3189162835758108
+Observed,2,0.295942925376376
+Observed,3,0.12092961342777835
+Observed,4,0.09161851771239501
+Observed,5,0.05304976237731077
+Observed,6,0.03292327258237647
+Observed,7,0.0300956871358991
+Observed,8,0.028584510674951748
+Observed,9,0.021495844123885135
+Observed,10,0.019595071851375215
+Observed,11,0.01719750990276283
+Observed,12,0.01514382551988629
+Observed,13,0.013597848231668059
+Observed,14,0.013236013870317179
+Observed,15,0.012678534585467685
+Observed,16,0.011156370837717667
+Observed,17,0.010846718969800478
+Observed,18,0.010156373692229569
+Observed,19,0.009899173144455143
+Observed,20,0.008971240787538533
+Observed,21,0.008199152732037496
+Observed,22,0.007945620839652945
+Observed,23,0.0074223279155999616
+Observed,24,0.006941628232397192
+Observed,25,0.006714301808024025
+Observed,26,0.006260704370917914
+Observed,27,0.005734623232983324
+Observed,28,0.005577958837644448
+Observed,29,0.005135742968298561
+Observed,30,0.0044213349460214615
+Observed,31,0.004173525140189805
+Observed,32,0.004007786840365751
+Observed,33,0.003979765640908447
+Observed,34,0.003929268018756933
+Observed,35,0.0035055219024594264
+Observed,36,0.003383185549120135
+Observed,37,0.0031193331083891798
+Observed,38,0.002953336265904422
+Observed,39,0.0028033529913900055
+Observed,40,0.002548210773646008
+Observed,41,0.0024366445350457924
+Observed,42,0.002353655278007423
+Observed,43,0.0022947807758620965
+Observed,44,0.0021698351424419286
+Observed,45,0.0018926013246793325
+Observed,46,0.00172327654924304
+Observed,47,0.0016574754444156864
+Observed,48,0.0015682662841836877
+Observed,49,0.0014976296823018122
+Observed,50,0.0014389033508116372
+Observed,51,0.001393986074217066
+Observed,52,0.001295521016991127
+Observed,53,0.0012510378065622206
+Observed,54,0.0012060675823788074
+Observed,55,0.0011806256090541019
+Observed,56,0.0010552634369201633
+Observed,57,0.0010183482879030433
+Observed,58,0.0009782196790829166
+Observed,59,0.0009272328454844814
+Observed,60,0.0008844391116572534
+Observed,61,0.0008574052484001147
+Observed,62,0.0007707631941401122
+Observed,63,0.0007546309470404056
+Observed,64,0.000702599854511674
+Observed,65,0.000694713032445367
+Observed,66,0.0006718658471991432
+Observed,67,0.0006409940934260005
+Observed,68,0.0005855446306252297
+Observed,69,0.0005504877543031929
+Observed,70,0.0005308731190984309
+Observed,71,0.0005188451984280391
+Observed,72,0.0004904197089213893
+Observed,73,0.000441607644262415
+Observed,74,0.0004245587654191206
+Observed,75,0.0004130043275667854
+Observed,76,0.00037253199519521514
+Observed,77,0.00035408070005269707
+Observed,78,0.0003229811305363178
+Observed,79,0.0003067287873224534
+Observed,80,0.0002913391209300139
+Observed,81,0.0002741264141090151
+Observed,82,0.00026861212759084256
+Observed,83,0.00024761698484001226
+Observed,84,0.00024092027490917584
+Observed,85,0.0002330956066466445
+Observed,86,0.00020811899768632386
+Observed,87,0.00019153015569499802
+Observed,88,0.0001852392022740679
+Observed,89,0.00017601417774041746
+Observed,90,0.0001726424315402837
+Observed,91,0.0001579590475959729
+Observed,92,0.0001466654771866615
+Observed,93,0.0001333750138864246
+Observed,94,0.00012559171216491763
+Observed,95,0.00011325073648160997
+Observed,96,0.00010258696091626749
+Observed,97,9.61108288144228e-05
+Observed,98,9.075488016047827e-05
+Observed,99,8.29936447046679e-05
+Observed,100,6.995775734530367e-05
+Observed,101,6.76080886131654e-05
+Observed,102,6.372090228045825e-05
+Observed,103,5.102509726993769e-05
+Observed,104,4.5601864103410284e-05
+Observed,105,3.676810372300661e-05
+Observed,106,3.3605907060070034e-05
+Observed,107,1.8869890040837674e-05
+Employer reference,1,1.2541550947428264
+Employer reference,2,0.05392256349687754
+Employer reference,3,0.01202604012962706
+Employer reference,4,0.00846436503586625
+Employer reference,5,0.006189346435256587
+Employer reference,6,0.0037799112075269934
+Employer reference,7,0.0031606917652980925
+Employer reference,8,0.002637963497068565
+Employer reference,9,0.002335430895661828
+Employer reference,10,0.0021247628929701094
+Employer reference,11,0.002060426829046893
+Employer reference,12,0.0020219432419003916
+Employer reference,13,0.0017919719837714344
+Employer reference,14,0.0017370805819056075
+Employer reference,15,0.0017032571182971014
+Employer reference,16,0.0016070475350254837
+Employer reference,17,0.001575694978173626
+Employer reference,18,0.0015646887917725868
+Employer reference,19,0.00152444109150245
+Employer reference,20,0.0014986366291280073
+Employer reference,21,0.0014524124613910195
+Employer reference,22,0.0014045987407513487
+Employer reference,23,0.001329260685405706
+Employer reference,24,0.0012719575518527182
+Employer reference,25,0.0012551186624448663
+Employer reference,26,0.0012161848475065829
+Employer reference,27,0.0011746871004873407
+Employer reference,28,0.0011718491964065978
+Employer reference,29,0.001124549904371933
+Employer reference,30,0.0011008041376889906
+Employer reference,31,0.0010799207154773651
+Employer reference,32,0.0010570129534876356
+Employer reference,33,0.0010556129401556357
+Employer reference,34,0.001037656289956014
+Employer reference,35,0.001023946304789243
+Employer reference,36,0.0010136043323857409
+Employer reference,37,0.001010274019103326
+Employer reference,38,0.0009674346753659516
+Employer reference,39,0.0009306802733217119
+Employer reference,40,0.0009255856648625173
+Employer reference,41,0.0009103375089255888
+Employer reference,42,0.0008777578854585558
+Employer reference,43,0.0008759834249377728
+Employer reference,44,0.0008579627137061681
+Employer reference,45,0.0008470440983679341
+Employer reference,46,0.0008315487741022404
+Employer reference,47,0.0008045184805258503
+Employer reference,48,0.00078356356883307
+Employer reference,49,0.0007500490978796198
+Employer reference,50,0.0007475168395582743
+Employer reference,51,0.0007134164496984632
+Employer reference,52,0.0006939835018155562
+Employer reference,53,0.0006854335916959718
+Employer reference,54,0.0006610822053245428
+Employer reference,55,0.0006462276578313123
+Employer reference,56,0.0006384982243009417
+Employer reference,57,0.0006210227805117837
+Employer reference,58,0.0006056032106174935
+Employer reference,59,0.0005888729068265168
+Employer reference,60,0.0005701290973246897
+Employer reference,61,0.0005581098574853426
+Employer reference,62,0.0005470210202938694
+Employer reference,63,0.0005372330781175635
+Employer reference,64,0.000515807895879986
+Employer reference,65,0.0005128112700161025
+Employer reference,66,0.0005049562522006543
+Employer reference,67,0.00048620954469913777
+Employer reference,68,0.0004736073451887938
+Employer reference,69,0.0004652593287302858
+Employer reference,70,0.0004600034868010455
+Employer reference,71,0.00044782286262082585
+Employer reference,72,0.0004276920256213945
+Employer reference,73,0.0004172099161356805
+Employer reference,74,0.0004104063997186714
+Employer reference,75,0.00039821009581811166
+Employer reference,76,0.0003902627409307611
+Employer reference,77,0.0003792044452085352
+Employer reference,78,0.0003699158916586876
+Employer reference,79,0.00036352497020339337
+Employer reference,80,0.0003556683292327536
+Employer reference,81,0.00034702155605454224
+Employer reference,82,0.00034317263199594976
+Employer reference,83,0.00033793109862294084
+Employer reference,84,0.0003279936300967384
+Employer reference,85,0.0003197143961526615
+Employer reference,86,0.0003010309549431298
+Employer reference,87,0.00029826450089835607
+Employer reference,88,0.00029226699557753275
+Employer reference,89,0.00027916371962783684
+Employer reference,90,0.00026874885327434286
+Employer reference,91,0.00026397612385608345
+Employer reference,92,0.00025639936024963046
+Employer reference,93,0.0002429595337957191
+Employer reference,94,0.00023769732923408638
+Employer reference,95,0.00022077603503627797
+Employer reference,96,0.00020744108740068767
+Employer reference,97,0.00019388589267260086
+Employer reference,98,0.00018858755558969224
+Employer reference,99,0.00018365993272016578
+Employer reference,100,0.00018161793094902007
+Employer reference,101,0.00017163703591075664
+Employer reference,102,0.00017065991689322818
+Employer reference,103,0.00015808034996157388
+Employer reference,104,0.00015682097661340113
+Employer reference,105,0.0001529743574075125
+Employer reference,106,0.00014383683799409103
+Employer reference,107,0.0001378238862353489
+Observed minus employer reference,1,0.33659540177225505
+Observed minus employer reference,2,0.16432210722663654
+Observed minus employer reference,3,0.11528827669961102
+Observed minus employer reference,4,0.05144018517532823
+Observed minus employer reference,5,0.03160112371912457
+Observed minus employer reference,6,0.029705065243384204
+Observed minus employer reference,7,0.026378901636000526
+Observed minus employer reference,8,0.019509393317507413
+Observed minus employer reference,9,0.01905618918946555
+Observed minus employer reference,10,0.017837978110379068
+Observed minus employer reference,11,0.014980618837314011
+Observed minus employer reference,12,0.01246414374710437
+Observed minus employer reference,13,0.01200211774647882
+Observed minus employer reference,14,0.010895421770617992
+Observed minus employer reference,15,0.01037245621447753
+Observed minus employer reference,16,0.009308757670350637
+Observed minus employer reference,17,0.009059868520306389
+Observed minus employer reference,18,0.008544110950166717
+Observed minus employer reference,19,0.007922644739844905
+Observed minus employer reference,20,0.007028150731756287
+Observed minus employer reference,21,0.006945294290904462
+Observed minus employer reference,22,0.006240232204187877
+Observed minus employer reference,23,0.006088219570118783
+Observed minus employer reference,24,0.005450172497582155
+Observed minus employer reference,25,0.005129827771612688
+Observed minus employer reference,26,0.004625063124254198
+Observed minus employer reference,27,0.004157920674957953
+Observed minus employer reference,28,0.003924409147140359
+Observed minus employer reference,29,0.0036068219300171966
+Observed minus employer reference,30,0.0033546114299267717
+Observed minus employer reference,31,0.003315521854227834
+Observed minus employer reference,32,0.00310281247107611
+Observed minus employer reference,33,0.003084520384040782
+Observed minus employer reference,34,0.002767398532894145
+Observed minus employer reference,35,0.0026177083677524004
+Observed minus employer reference,36,0.002120099225847136
+Observed minus employer reference,37,0.001968836845946983
+Observed minus employer reference,38,0.0017766589344379545
+Observed minus employer reference,39,0.0017054380059824052
+Observed minus employer reference,40,0.0015913173417310958
+Observed minus employer reference,41,0.0015417803241395778
+Observed minus employer reference,42,0.0015096693436154787
+Observed minus employer reference,43,0.0012295793756837822
+Observed minus employer reference,44,0.0011981781568754003
+Observed minus employer reference,45,0.0010404129420157756
+Observed minus employer reference,46,0.0009959135977189383
+Observed minus employer reference,47,0.0008451706859924253
+Observed minus employer reference,48,0.0008062387880397624
+Observed minus employer reference,49,0.0007508923858034614
+Observed minus employer reference,50,0.0006440090777375945
+Observed minus employer reference,51,0.0005817056823840468
+Observed minus employer reference,52,0.000564052591318935
+Observed minus employer reference,53,0.0005018739039500493
+Observed minus employer reference,54,0.00046596797680519795
+Observed minus employer reference,55,0.00039946117728114093
+Observed minus employer reference,56,0.00034637903100054264
+Observed minus employer reference,57,0.0002813283130799414
+Observed minus employer reference,58,0.0002513165680395859
+Observed minus employer reference,59,0.000217935101672169
+Observed minus employer reference,60,0.0001623977391234552
+Observed minus employer reference,61,0.0001254491405047712
+Observed minus employer reference,62,8.751383645832543e-05
+Observed minus employer reference,63,6.403490981781744e-05
+Observed minus employer reference,64,1.5520708232720558e-05
+Observed minus employer reference,65,3.7158848541960176e-06
+Observed minus employer reference,66,-8.695864160150158e-06
+Observed minus employer reference,67,-3.010497452475337e-05
+Observed minus employer reference,68,-5.6169464222825854e-05
+Observed minus employer reference,69,-6.186210230078367e-05
+Observed minus employer reference,70,-7.631100047177642e-05
+Observed minus employer reference,71,-0.00011546467592727536
+Observed minus employer reference,72,-0.0001451669992535433
+Observed minus employer reference,73,-0.0001573016060926088
+Observed minus employer reference,74,-0.0001624880806177419
+Observed minus employer reference,75,-0.0001869647142787534
+Observed minus employer reference,76,-0.0002049419070802992
+Observed minus employer reference,77,-0.00022415677405089623
+Observed minus employer reference,78,-0.0002450114086502916
+Observed minus employer reference,79,-0.00025961237004670004
+Observed minus employer reference,80,-0.00028738959244549054
+Observed minus employer reference,81,-0.00030822599212137645
+Observed minus employer reference,82,-0.00032073595523645845
+Observed minus employer reference,83,-0.0003264493861712781
+Observed minus employer reference,84,-0.0003344758885951426
+Observed minus employer reference,85,-0.0003687195652952681
+Observed minus employer reference,86,-0.0003809804679986253
+Observed minus employer reference,87,-0.0004109425732968027
+Observed minus employer reference,88,-0.00043565930012989
+Observed minus employer reference,89,-0.00045881409796305096
+Observed minus employer reference,90,-0.0005101308798982663
+Observed minus employer reference,91,-0.000530967634094618
+Observed minus employer reference,92,-0.0005632440664496464
+Observed minus employer reference,93,-0.0006053152284041367
+Observed minus employer reference,94,-0.0006294728699599258
+Observed minus employer reference,95,-0.0006748146721866567
+Observed minus employer reference,96,-0.0007077022530605393
+Observed minus employer reference,97,-0.0007335087436407723
+Observed minus employer reference,98,-0.0007481050571069009
+Observed minus employer reference,99,-0.0007944947402135261
+Observed minus employer reference,100,-0.0008694570855398184
+Observed minus employer reference,101,-0.0009324032904123151
+Observed minus employer reference,102,-0.0010083126670110876
+Observed minus employer reference,103,-0.0011709033139920815
+Observed minus employer reference,104,-0.0012217798244811297
+Observed minus employer reference,105,-0.001549253248530474
+Observed minus employer reference,106,-0.0045905874843821986
+Observed minus employer reference,107,-0.11836341093872557
+Observed minus employer × domain reference,1,0.19077781911619587
+Observed minus employer × domain reference,2,0.13027627350914223
+Observed minus employer × domain reference,3,0.06517829087330508
+Observed minus employer × domain reference,4,0.037737581143041043
+Observed minus employer × domain reference,5,0.027644829409470904
+Observed minus employer × domain reference,6,0.024404772543069886
+Observed minus employer × domain reference,7,0.021384700339795643
+Observed minus employer × domain reference,8,0.01776706665363162
+Observed minus employer × domain reference,9,0.016435958038233386
+Observed minus employer × domain reference,10,0.01428947535577296
+Observed minus employer × domain reference,11,0.012313579373326057
+Observed minus employer × domain reference,12,0.010681434461443956
+Observed minus employer × domain reference,13,0.010364047138472957
+Observed minus employer × domain reference,14,0.010122744472048828
+Observed minus employer × domain reference,15,0.008639480304120761
+Observed minus employer × domain reference,16,0.008494084968759624
+Observed minus employer × domain reference,17,0.007805172074300923
+Observed minus employer × domain reference,18,0.0074923326559545485
+Observed minus employer × domain reference,19,0.006618322964157484
+Observed minus employer × domain reference,20,0.006232915789325102
+Observed minus employer × domain reference,21,0.005900261791835511
+Observed minus employer × domain reference,22,0.005494494982688888
+Observed minus employer × domain reference,23,0.004977602817727755
+Observed minus employer × domain reference,24,0.004670375448450285
+Observed minus employer × domain reference,25,0.004293283390269418
+Observed minus employer × domain reference,26,0.0037412506044179105
+Observed minus employer × domain reference,27,0.003399546030843505
+Observed minus employer × domain reference,28,0.003339089160389285
+Observed minus employer × domain reference,29,0.0029826759101974605
+Observed minus employer × domain reference,30,0.002852248252865456
+Observed minus employer × domain reference,31,0.002701152197045803
+Observed minus employer × domain reference,32,0.00256787923363762
+Observed minus employer × domain reference,33,0.002349882620484186
+Observed minus employer × domain reference,34,0.0021959055810352865
+Observed minus employer × domain reference,35,0.00204946537605704
+Observed minus employer × domain reference,36,0.0019069649954029616
+Observed minus employer × domain reference,37,0.001537292876776645
+Observed minus employer × domain reference,38,0.0014298627787056272
+Observed minus employer × domain reference,39,0.0013493517430007982
+Observed minus employer × domain reference,40,0.0012592315619403026
+Observed minus employer × domain reference,41,0.0010995827837678353
+Observed minus employer × domain reference,42,0.001086684456383574
+Observed minus employer × domain reference,43,0.0009886911336690872
+Observed minus employer × domain reference,44,0.0008629586899224434
+Observed minus employer × domain reference,45,0.0007701784814885918
+Observed minus employer × domain reference,46,0.0006433806455775989
+Observed minus employer × domain reference,47,0.0005560717282980167
+Observed minus employer × domain reference,48,0.000496187058628624
+Observed minus employer × domain reference,49,0.0004785529421367865
+Observed minus employer × domain reference,50,0.00043677231104018616
+Observed minus employer × domain reference,51,0.0004026769140113873
+Observed minus employer × domain reference,52,0.0003586574306525043
+Observed minus employer × domain reference,53,0.00032568967397765514
+Observed minus employer × domain reference,54,0.00023140555088695702
+Observed minus employer × domain reference,55,0.0001360868111065625
+Observed minus employer × domain reference,56,0.0001306003433100694
+Observed minus employer × domain reference,57,0.0001064097432401332
+Observed minus employer × domain reference,58,8.754142544755617e-05
+Observed minus employer × domain reference,59,5.7041285241777204e-05
+Observed minus employer × domain reference,60,2.5844258235034398e-05
+Observed minus employer × domain reference,61,-4.71768412081343e-06
+Observed minus employer × domain reference,62,-4.262345214187232e-05
+Observed minus employer × domain reference,63,-6.602446160948224e-05
+Observed minus employer × domain reference,64,-0.00010073666300143214
+Observed minus employer × domain reference,65,-0.00010969994565950077
+Observed minus employer × domain reference,66,-0.00011772920861986609
+Observed minus employer × domain reference,67,-0.00013892003203514586
+Observed minus employer × domain reference,68,-0.0001646516424690149
+Observed minus employer × domain reference,69,-0.00019119529318620463
+Observed minus employer × domain reference,70,-0.0002068861658858059
+Observed minus employer × domain reference,71,-0.00020969916693594755
+Observed minus employer × domain reference,72,-0.0002308568755599909
+Observed minus employer × domain reference,73,-0.0002606143855787413
+Observed minus employer × domain reference,74,-0.0002675289006313667
+Observed minus employer × domain reference,75,-0.0002911259073752138
+Observed minus employer × domain reference,76,-0.0002969020930730657
+Observed minus employer × domain reference,77,-0.00034015564272713884
+Observed minus employer × domain reference,78,-0.00035358798061185283
+Observed minus employer × domain reference,79,-0.00037222143289471476
+Observed minus employer × domain reference,80,-0.00038977191155716554
+Observed minus employer × domain reference,81,-0.00041170900311718426
+Observed minus employer × domain reference,82,-0.0004343620781596673
+Observed minus employer × domain reference,83,-0.0004388202362405248
+Observed minus employer × domain reference,84,-0.0004911723016752039
+Observed minus employer × domain reference,85,-0.000534021528502625
+Observed minus employer × domain reference,86,-0.0005872466130702839
+Observed minus employer × domain reference,87,-0.0006173294254254771
+Observed minus employer × domain reference,88,-0.0006664262398424439
+Observed minus employer × domain reference,89,-0.0007113699765906517
+Observed minus employer × domain reference,90,-0.0007970686618984081
+Observed minus employer × domain reference,91,-0.000856818639847689
+Observed minus employer × domain reference,92,-0.0008936330716370852
+Observed minus employer × domain reference,93,-0.0009521958683297311
+Observed minus employer × domain reference,94,-0.0009832916523797304
+Observed minus employer × domain reference,95,-0.0010390081632712601
+Observed minus employer × domain reference,96,-0.0010912269619464403
+Observed minus employer × domain reference,97,-0.0012147570482282616
+Observed minus employer × domain reference,98,-0.0014324113220471944
+Observed minus employer × domain reference,99,-0.0015600888500629608
+Observed minus employer × domain reference,100,-0.002195790441891426
+Observed minus employer × domain reference,101,-0.002386141204525046
+Observed minus employer × domain reference,102,-0.004317677565263366
+Observed minus employer × domain reference,103,-0.005745146776048065
+Observed minus employer × domain reference,104,-0.007649759233816181
+Observed minus employer × domain reference,105,-0.02035220470627373
+Observed minus employer × domain reference,106,-0.03205666950478055
+Observed minus employer × domain reference,107,-0.08988574794363827
+Centered origin profiles,1,0.15559378966001497
+Centered origin profiles,2,0.08996513522429127
+Centered origin profiles,3,0.06460211914976471
+Centered origin profiles,4,0.03087244426650651
+Centered origin profiles,5,0.026122181352976524
+Centered origin profiles,6,0.024561884166978132
+Centered origin profiles,7,0.01889528099655201
+Centered origin profiles,8,0.016694750986958724
+Centered origin profiles,9,0.015492289125172662
+Centered origin profiles,10,0.013270324494008598
+Centered origin profiles,11,0.012233235515216729
+Centered origin profiles,12,0.011389777479057688
+Centered origin profiles,13,0.010900500853783588
+Centered origin profiles,14,0.009878442353514882
+Centered origin profiles,15,0.009177996112290357
+Centered origin profiles,16,0.008650865955217744
+Centered origin profiles,17,0.00857030169993668
+Centered origin profiles,18,0.0076278099402813495
+Centered origin profiles,19,0.007029747523224335
+Centered origin profiles,20,0.006625821497886129
+Centered origin profiles,21,0.006283511277057746
+Centered origin profiles,22,0.0060050546548408084
+Centered origin profiles,23,0.005422671892764588
+Centered origin profiles,24,0.005088471481793945
+Centered origin profiles,25,0.0048549227794015565
+Centered origin profiles,26,0.00451820866225938
+Centered origin profiles,27,0.004413067945699137
+Centered origin profiles,28,0.003972345688196854
+Centered origin profiles,29,0.0037113186094510156
+Centered origin profiles,30,0.003501630968444431
+Centered origin profiles,31,0.0034329060646784934
+Centered origin profiles,32,0.003169254730306114
+Centered origin profiles,33,0.003070499766124841
+Centered origin profiles,34,0.0029300956403467164
+Centered origin profiles,35,0.0027461632788924875
+Centered origin profiles,36,0.0024203430577409866
+Centered origin profiles,37,0.0023448807251676518
+Centered origin profiles,38,0.0021767806803535627
+Centered origin profiles,39,0.002128654511579242
+Centered origin profiles,40,0.001962863823891263
+Centered origin profiles,41,0.0019393777514034696
+Centered origin profiles,42,0.0017042447045007496
+Centered origin profiles,43,0.0016008646728179281
+Centered origin profiles,44,0.0014841075581673712
+Centered origin profiles,45,0.0014243351876332111
+Centered origin profiles,46,0.0013405589099227816
+Centered origin profiles,47,0.0012617484782151236
+Centered origin profiles,48,0.0011892865319877623
+Centered origin profiles,49,0.0011110007568244154
+Centered origin profiles,50,0.0010641304573506972
+Centered origin profiles,51,0.001046050029077249
+Centered origin profiles,52,0.00096977316577145
+Centered origin profiles,53,0.0009180491194651567
+Centered origin profiles,54,0.0008798289977144448
+Centered origin profiles,55,0.0008190599758416845
+Centered origin profiles,56,0.0007774392742410749
+Centered origin profiles,57,0.0006990071835630169
+Centered origin profiles,58,0.0006791368732514292
+Centered origin profiles,59,0.0006726387790838681
+Centered origin profiles,60,0.0006424041743882179
+Centered origin profiles,61,0.0006246762722435949
+Centered origin profiles,62,0.0005829196000666582
+Centered origin profiles,63,0.0005402726311654853
+Centered origin profiles,64,0.0005301083917555195
+Centered origin profiles,65,0.0005059558269801449
+Centered origin profiles,66,0.00044856951580124027
+Centered origin profiles,67,0.0004295888728005835
+Centered origin profiles,68,0.00041336155802912264
+Centered origin profiles,69,0.00038943222036433235
+Centered origin profiles,70,0.0003640189733510311
+Centered origin profiles,71,0.0003214595504814352
+Centered origin profiles,72,0.00029551241589789994
+Centered origin profiles,73,0.00028761515074767966
+Centered origin profiles,74,0.00027951658069062086
+Centered origin profiles,75,0.0002658545471341707
+Centered origin profiles,76,0.00024435490137345364
+Centered origin profiles,77,0.00024419599335887715
+Centered origin profiles,78,0.00021852536185090803
+Centered origin profiles,79,0.00021118534450523515
+Centered origin profiles,80,0.00019948304661196998
+Centered origin profiles,81,0.00019335639335237427
+Centered origin profiles,82,0.0001911262725128265
+Centered origin profiles,83,0.0001872277795606621
+Centered origin profiles,84,0.00016859396735368926
+Centered origin profiles,85,0.00015733043659142695
+Centered origin profiles,86,0.00015445041610107863
+Centered origin profiles,87,0.00013996718959234238
+Centered origin profiles,88,0.00012419787743336836
+Centered origin profiles,89,0.0001149875559233452
+Centered origin profiles,90,0.00010926808087702906
+Centered origin profiles,91,0.00010539227465117807
+Centered origin profiles,92,9.807153706786433e-05
+Centered origin profiles,93,9.053024805736252e-05
+Centered origin profiles,94,8.760655454516421e-05
+Centered origin profiles,95,8.259341755552214e-05
+Centered origin profiles,96,7.192904040226885e-05
+Centered origin profiles,97,6.521324321352227e-05
+Centered origin profiles,98,6.126509713778937e-05
+Centered origin profiles,99,5.549138957613436e-05
+Centered origin profiles,100,5.340711706156644e-05
+Centered origin profiles,101,4.810590658472689e-05
+Centered origin profiles,102,3.678739488621454e-05
+Centered origin profiles,103,3.306567864164074e-05
+Centered origin profiles,104,2.90246972401967e-05
+Centered origin profiles,105,2.3424993166611426e-05
+Centered origin profiles,106,1.0397410064195022e-05
+Centered origin profiles,107,-2.7062102934835407e-19

@@ -1,0 +1,117 @@
+level,group,memberships,origins,employers,us,release_no_doctorate,release_us_doctorate,release_non_us_doctorate,us_edges_less_release_stat
+Academia,Academia,274474,3282,368,243406,21407.0,242693.0,52610.0,713.0
+Domain,Applied Sciences,27335,953,217,25282,3423.0,25195.0,5478.0,87.0
+Domain,Education,13580,519,215,13299,418.0,13282.0,699.0,17.0
+Domain,Engineering,28811,1092,216,25283,723.0,25203.0,4281.0,80.0
+Domain,Humanities,41096,914,258,37751,9607.0,37665.0,12958.0,86.0
+Domain,Mathematics and Computing,25412,1022,245,21656,606.0,21614.0,4409.0,42.0
+Domain,Medicine and Health,51103,1844,272,44959,3896.0,44819.0,10069.0,140.0
+Domain,Natural Sciences,69014,2136,299,55773,1909.0,55668.0,15158.0,105.0
+Domain,Social Sciences,37554,841,268,35442,545.0,35367.0,2700.0,75.0
+Field,Accounting,2899,228,152,2791,116.0,2773.0,222.0,18.0
+Field,Aerospace Engineering,2471,339,68,2172,92.0,2166.0,392.0,6.0
+Field,Agricultural Economics,1190,131,40,1152,,,,
+Field,Agricultural Engineering,2559,358,81,2238,41.0,2236.0,364.0,2.0
+Field,Agronomy,1087,163,22,988,34.0,986.0,133.0,2.0
+Field,Anatomy,1999,499,56,1479,110.0,1479.0,635.0,0.0
+Field,Animal Sciences,1867,229,52,1681,50.0,1677.0,236.0,4.0
+Field,Anthropology,3839,272,173,3597,31.0,3589.0,276.0,8.0
+Field,Architecture,1274,246,87,1065,1628.0,1063.0,1837.0,2.0
+Field,Art History and Criticism,1713,211,120,1559,,,,
+Field,Asian Languages,635,102,40,584,,,,
+Field,Asian Studies,758,104,46,686,,,,
+Field,Astronomy,3343,467,94,2582,60.0,2580.0,823.0,2.0
+Field,Atmospheric Sciences and Meteorology,1525,260,50,1292,25.0,1292.0,257.0,0.0
+Field,Biochemistry,6239,766,174,4800,185.0,4796.0,1628.0,4.0
+Field,Biological Sciences,8471,734,207,7162,179.0,7156.0,1491.0,6.0
+Field,Biomedical Engineering,2655,433,94,2229,56.0,2211.0,480.0,18.0
+Field,Biophysics,1509,441,46,1101,56.0,1101.0,464.0,0.0
+Field,Biostatistics,2013,303,66,1834,57.0,1833.0,236.0,1.0
+Field,Business Administration,3077,278,59,2874,,,,
+Field,Cell Biology,4126,648,99,3135,138.0,3133.0,1128.0,2.0
+Field,Chemical Engineering,3032,368,130,2665,35.0,2657.0,405.0,8.0
+Field,Chemistry,6972,652,229,5705,84.0,5696.0,1352.0,9.0
+Field,Civil Engineering,4345,368,154,3968,84.0,3954.0,463.0,14.0
+Field,Classics and Classical Languages,1574,187,102,1361,,,,
+Field,Communication Disorders and Sciences,1216,210,70,1154,,,,
+Field,Comparative Literature,698,132,39,651,55.0,651.0,102.0,0.0
+Field,Computer Engineering,6706,582,151,5797,116.0,5783.0,1044.0,14.0
+Field,Computer Science,7927,595,221,6867,,,,
+Field,Counselor Education,1660,221,69,1652,,,,
+Field,Criminal Justice and Criminology,1548,220,79,1484,,,,
+Field,Curriculum and Instruction,3475,267,104,3413,76.0,3410.0,138.0,3.0
+Field,Ecology,1367,230,43,1219,15.0,1219.0,163.0,0.0
+Field,Economics,6010,330,202,5582,,,,
+Field,Education,3148,284,78,3076,,,,
+Field,Education Administration,3298,292,129,3242,,,,
+Field,Educational Psychology,1867,229,61,1823,,,,
+Field,Electrical Engineering,7306,588,184,6317,118.0,6300.0,1126.0,17.0
+Field,English Language and Literature,7971,319,207,7594,,,,
+Field,Entomology,1096,186,35,982,25.0,982.0,139.0,0.0
+Field,Environmental Engineering,3561,344,121,3247,71.0,3234.0,386.0,13.0
+Field,Environmental Health Sciences,1259,346,51,1064,42.0,1058.0,237.0,6.0
+Field,Environmental Sciences,2941,392,103,2619,73.0,2619.0,395.0,0.0
+Field,Epidemiology,2604,368,68,2349,109.0,2348.0,363.0,1.0
+Field,Evolutionary Biology,1011,197,31,892,9.0,892.0,128.0,0.0
+Field,"Exercise Science, Kinesiology, Rehab, Health",5178,517,146,4881,295.0,4875.0,594.0,6.0
+Field,Finance,3211,280,146,3026,74.0,3020.0,257.0,6.0
+Field,Food Science,1331,244,50,1170,,,,
+Field,Forestry and Forest Resources,1404,203,30,1281,41.0,1280.0,165.0,1.0
+Field,French Language and Literature,798,144,52,693,,,,
+Field,Gender Studies,630,138,55,592,18.0,592.0,59.0,0.0
+Field,Genetics,1221,358,31,907,45.0,907.0,360.0,0.0
+Field,Geography,2201,280,100,1966,30.0,1963.0,265.0,3.0
+Field,Geology,4228,407,163,3652,61.0,3650.0,637.0,2.0
+Field,Germanic Languages and Literatures,705,125,61,613,,,,
+Field,"Health, Physical Education, Recreation",1348,225,59,1282,,,,
+Field,History,7193,346,211,6627,,,,
+Field,Horticulture,846,151,22,759,61.0,759.0,148.0,0.0
+Field,Human Development and Family Sciences,2076,263,69,2006,,,,
+Field,Immunology,3210,644,81,2381,122.0,2379.0,952.0,2.0
+Field,Industrial Engineering,1740,255,75,1594,,,,
+Field,Information Science,1831,325,67,1610,87.0,1607.0,315.0,3.0
+Field,Information Technology,1671,317,69,1487,,,,
+Field,International Affairs,1648,214,41,1502,69.0,1502.0,215.0,0.0
+Field,Linguistics,1174,160,68,1072,,,,
+Field,Management,5372,392,164,5027,179.0,5012.0,527.0,15.0
+Field,Management Information Systems,1827,242,80,1706,,,,
+Field,Marine Sciences,1501,278,36,1260,,,,
+Field,Marketing,2619,259,141,2478,77.0,2464.0,218.0,14.0
+Field,Materials Engineering,2478,391,90,2015,41.0,2013.0,504.0,2.0
+Field,Mathematics,8738,658,223,7110,197.0,7100.0,1833.0,10.0
+Field,Mechanical Engineering,6230,519,177,5460,113.0,5438.0,891.0,22.0
+Field,Microbiology,4401,693,117,3369,150.0,3365.0,1185.0,4.0
+Field,Molecular Biology,3867,607,94,2962,141.0,2960.0,1047.0,2.0
+Field,Music,4425,241,177,4272,,,,
+Field,Natural Resources,1727,241,42,1583,,,,
+Field,Near and Middle Eastern Languages and Cultures,532,112,37,438,,,,
+Field,Neuroscience,3311,589,86,2614,96.0,2611.0,799.0,3.0
+Field,Nursing,6722,480,163,6608,1250.0,6567.0,1375.0,41.0
+Field,Nutrition Sciences,2053,345,87,1843,109.0,1842.0,320.0,1.0
+Field,Operations Research,1368,201,51,1261,,,,
+Field,Pathology,6156,1012,89,4372,378.0,4369.0,2161.0,3.0
+Field,Pharmaceutical Sciences,2487,555,63,1928,82.0,1927.0,647.0,1.0
+Field,Pharmacology,3160,640,96,2345,103.0,2343.0,918.0,2.0
+Field,Pharmacy,1958,317,48,1809,111.0,1809.0,263.0,0.0
+Field,Philosophy,3672,288,199,3226,51.0,3221.0,497.0,5.0
+Field,Physics,7532,696,221,5733,156.0,5725.0,1959.0,8.0
+Field,Physiology,3466,654,108,2594,137.0,2594.0,1009.0,0.0
+Field,Plant Pathology,1047,176,31,929,26.0,929.0,144.0,0.0
+Field,Plant Sciences,1558,240,36,1389,54.0,1388.0,223.0,1.0
+Field,Political Science,5661,281,200,5425,,,,
+Field,Psychology,8866,516,242,8332,112.0,8317.0,660.0,15.0
+Field,Public Health,5562,551,110,5152,324.0,5148.0,737.0,4.0
+Field,Religious Studies,1846,252,103,1634,,,,
+Field,Slavic Languages and Literatures,519,104,51,458,,,,
+Field,Social Work,3390,263,129,3327,,,,
+Field,Sociology,4676,249,193,4558,,,,
+Field,Soil Science,1195,188,30,1078,42.0,1076.0,159.0,2.0
+Field,Spanish Language and Literature,1159,156,65,1074,32.0,1074.0,117.0,0.0
+Field,Special Education,1282,176,49,1270,,,,
+Field,Speech and Hearing Sciences,918,170,54,874,83.0,865.0,131.0,9.0
+Field,Statistics,3365,418,122,2890,43.0,2884.0,520.0,6.0
+Field,Systems Engineering,1328,209,52,1224,,,,
+Field,"Theatre Literature, History and Criticism",698,149,102,664,,,,
+Field,Theological Studies,2052,287,43,1723,80.0,1722.0,409.0,1.0
+Field,Urban and Regional Planning,1144,193,61,1078,225.0,1078.0,292.0,0.0
+Field,Veterinary Medical Sciences,3656,457,43,3032,262.0,3029.0,887.0,3.0

@@ -5,7 +5,6 @@ __pycache__/
 *.py[cod]
 
 # Generated pipeline outputs and private local inputs
-**/output/
 **/input/local/
 run_status.csv
 

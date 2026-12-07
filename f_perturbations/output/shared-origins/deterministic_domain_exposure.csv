@@ -1,0 +1,241 @@
+rule,removed,domain,share
+Largest origin load,1,Applied Sciences,0.021541399062662732
+Largest origin load,1,Education,0.013712263629326553
+Largest origin load,1,Engineering,0.04525168655941879
+Largest origin load,1,Humanities,0.045091471270291165
+Largest origin load,1,Mathematics and Computing,0.04129607434975504
+Largest origin load,1,Medicine and Health,0.012759135628952917
+Largest origin load,1,Natural Sciences,0.03641287034087289
+Largest origin load,1,Social Sciences,0.0375776180841415
+Largest cross-field contribution,1,Applied Sciences,0.021541399062662732
+Largest cross-field contribution,1,Education,0.013712263629326553
+Largest cross-field contribution,1,Engineering,0.04525168655941879
+Largest cross-field contribution,1,Humanities,0.045091471270291165
+Largest cross-field contribution,1,Mathematics and Computing,0.04129607434975504
+Largest cross-field contribution,1,Medicine and Health,0.012759135628952917
+Largest cross-field contribution,1,Natural Sciences,0.03641287034087289
+Largest cross-field contribution,1,Social Sciences,0.0375776180841415
+Largest cross-domain contribution,1,Applied Sciences,0.021541399062662732
+Largest cross-domain contribution,1,Education,0.013712263629326553
+Largest cross-domain contribution,1,Engineering,0.04525168655941879
+Largest cross-domain contribution,1,Humanities,0.045091471270291165
+Largest cross-domain contribution,1,Mathematics and Computing,0.04129607434975504
+Largest cross-domain contribution,1,Medicine and Health,0.012759135628952917
+Largest cross-domain contribution,1,Natural Sciences,0.03641287034087289
+Largest cross-domain contribution,1,Social Sciences,0.0375776180841415
+Physics highest field share,1,Applied Sciences,0.021541399062662732
+Physics highest field share,1,Education,0.013712263629326553
+Physics highest field share,1,Engineering,0.04525168655941879
+Physics highest field share,1,Humanities,0.045091471270291165
+Physics highest field share,1,Mathematics and Computing,0.04129607434975504
+Physics highest field share,1,Medicine and Health,0.012759135628952917
+Physics highest field share,1,Natural Sciences,0.03641287034087289
+Physics highest field share,1,Social Sciences,0.0375776180841415
+Computer Science highest field share,1,Applied Sciences,0.0227391077937858
+Computer Science highest field share,1,Education,0.0011426886357772126
+Computer Science highest field share,1,Engineering,0.05482986136852249
+Computer Science highest field share,1,Humanities,0.006642045291877809
+Computer Science highest field share,1,Mathematics and Computing,0.04058117285897516
+Computer Science highest field share,1,Medicine and Health,0.004501932536893886
+Computer Science highest field share,1,Natural Sciences,0.027046830200700863
+Computer Science highest field share,1,Social Sciences,0.016228284378706485
+Uniform expected,1,Applied Sciences,0.001075268817204301
+Uniform expected,1,Education,0.001075268817204301
+Uniform expected,1,Engineering,0.001075268817204301
+Uniform expected,1,Humanities,0.001075268817204301
+Uniform expected,1,Mathematics and Computing,0.001075268817204301
+Uniform expected,1,Medicine and Health,0.001075268817204301
+Uniform expected,1,Natural Sciences,0.001075268817204301
+Uniform expected,1,Social Sciences,0.001075268817204301
+Largest origin load,5,Applied Sciences,0.10362784238847424
+Largest origin load,5,Education,0.10726528806811898
+Largest origin load,5,Engineering,0.14866928608495814
+Largest origin load,5,Humanities,0.1790775573305849
+Largest origin load,5,Mathematics and Computing,0.14119304442902497
+Largest origin load,5,Medicine and Health,0.08279163738580464
+Largest origin load,5,Natural Sciences,0.1386906658171392
+Largest origin load,5,Social Sciences,0.15458033907765298
+Largest cross-field contribution,5,Applied Sciences,0.10362784238847424
+Largest cross-field contribution,5,Education,0.107265288068119
+Largest cross-field contribution,5,Engineering,0.1486692860849581
+Largest cross-field contribution,5,Humanities,0.1790775573305849
+Largest cross-field contribution,5,Mathematics and Computing,0.141193044429025
+Largest cross-field contribution,5,Medicine and Health,0.08279163738580463
+Largest cross-field contribution,5,Natural Sciences,0.1386906658171392
+Largest cross-field contribution,5,Social Sciences,0.15458033907765298
+Largest cross-domain contribution,5,Applied Sciences,0.10362784238847424
+Largest cross-domain contribution,5,Education,0.107265288068119
+Largest cross-domain contribution,5,Engineering,0.1486692860849581
+Largest cross-domain contribution,5,Humanities,0.1790775573305849
+Largest cross-domain contribution,5,Mathematics and Computing,0.141193044429025
+Largest cross-domain contribution,5,Medicine and Health,0.08279163738580463
+Largest cross-domain contribution,5,Natural Sciences,0.1386906658171392
+Largest cross-domain contribution,5,Social Sciences,0.15458033907765298
+Physics highest field share,5,Applied Sciences,0.09017531678528033
+Physics highest field share,5,Education,0.05698698809392164
+Physics highest field share,5,Engineering,0.16678775298391282
+Physics highest field share,5,Humanities,0.1613845228892897
+Physics highest field share,5,Mathematics and Computing,0.158771210496436
+Physics highest field share,5,Medicine and Health,0.04815969782150385
+Physics highest field share,5,Natural Sciences,0.13457311245619624
+Physics highest field share,5,Social Sciences,0.13183562408428104
+Computer Science highest field share,5,Applied Sciences,0.1021350459989585
+Computer Science highest field share,5,Education,0.0625529875778687
+Computer Science highest field share,5,Engineering,0.19943657795240563
+Computer Science highest field share,5,Humanities,0.09776976151621862
+Computer Science highest field share,5,Mathematics and Computing,0.1643642633360668
+Computer Science highest field share,5,Medicine and Health,0.0394852424455376
+Computer Science highest field share,5,Natural Sciences,0.1071439949028353
+Computer Science highest field share,5,Social Sciences,0.09926742482383312
+Uniform expected,5,Applied Sciences,0.005376344086021506
+Uniform expected,5,Education,0.005376344086021506
+Uniform expected,5,Engineering,0.005376344086021506
+Uniform expected,5,Humanities,0.005376344086021506
+Uniform expected,5,Mathematics and Computing,0.005376344086021506
+Uniform expected,5,Medicine and Health,0.005376344086021506
+Uniform expected,5,Natural Sciences,0.005376344086021506
+Uniform expected,5,Social Sciences,0.005376344086021506
+Largest origin load,10,Applied Sciences,0.2048602673147023
+Largest origin load,10,Education,0.17409414279921856
+Largest origin load,10,Engineering,0.3001705093038772
+Largest origin load,10,Humanities,0.28391880672220793
+Largest origin load,10,Mathematics and Computing,0.26653209697428454
+Largest origin load,10,Medicine and Health,0.14283204497540408
+Largest origin load,10,Natural Sciences,0.2387384517362217
+Largest origin load,10,Social Sciences,0.23922416800390708
+Largest cross-field contribution,10,Applied Sciences,0.19590348897760806
+Largest cross-field contribution,10,Education,0.14858638357477238
+Largest cross-field contribution,10,Engineering,0.28074727555786194
+Largest cross-field contribution,10,Humanities,0.3070800767270749
+Largest cross-field contribution,10,Mathematics and Computing,0.25860510103240186
+Largest cross-field contribution,10,Medicine and Health,0.13843991567111735
+Largest cross-field contribution,10,Natural Sciences,0.24324625676967188
+Largest cross-field contribution,10,Social Sciences,0.24211260726993653
+Largest cross-domain contribution,10,Applied Sciences,0.2096858184342996
+Largest cross-domain contribution,10,Education,0.16089793210217848
+Largest cross-domain contribution,10,Engineering,0.2931425606049373
+Largest cross-domain contribution,10,Humanities,0.27155086031664233
+Largest cross-domain contribution,10,Mathematics and Computing,0.26537563868037595
+Largest cross-domain contribution,10,Medicine and Health,0.14858573436401964
+Largest cross-domain contribution,10,Natural Sciences,0.23787034087288944
+Largest cross-domain contribution,10,Social Sciences,0.24078699504639645
+Physics highest field share,10,Applied Sciences,0.16806110050338485
+Physics highest field share,10,Education,0.10608573850860702
+Physics highest field share,10,Engineering,0.26482318926532733
+Physics highest field share,10,Humanities,0.2423201351312663
+Physics highest field share,10,Mathematics and Computing,0.25099350280703964
+Physics highest field share,10,Medicine and Health,0.091927266338721
+Physics highest field share,10,Natural Sciences,0.21838165020707231
+Physics highest field share,10,Social Sciences,0.20604200097676692
+Computer Science highest field share,10,Applied Sciences,0.17830237805936466
+Computer Science highest field share,10,Education,0.10291569906741864
+Computer Science highest field share,10,Engineering,0.3244866187263696
+Computer Science highest field share,10,Humanities,0.1793065933751324
+Computer Science highest field share,10,Mathematics and Computing,0.2668264681763704
+Computer Science highest field share,10,Medicine and Health,0.07949754040758959
+Computer Science highest field share,10,Natural Sciences,0.17492035680152915
+Computer Science highest field share,10,Social Sciences,0.15759436265959673
+Uniform expected,10,Applied Sciences,0.010752688172043012
+Uniform expected,10,Education,0.010752688172043012
+Uniform expected,10,Engineering,0.010752688172043012
+Uniform expected,10,Humanities,0.010752688172043012
+Uniform expected,10,Mathematics and Computing,0.010752688172043012
+Uniform expected,10,Medicine and Health,0.010752688172043012
+Uniform expected,10,Natural Sciences,0.010752688172043012
+Uniform expected,10,Social Sciences,0.010752688172043012
+Largest origin load,20,Applied Sciences,0.35210900885262963
+Largest origin load,20,Education,0.2878100925209186
+Largest origin load,20,Engineering,0.4388019868040625
+Largest origin load,20,Humanities,0.4962065905121819
+Largest origin load,20,Mathematics and Computing,0.43184255345991285
+Largest origin load,20,Medicine and Health,0.2670414617006325
+Largest origin load,20,Natural Sciences,0.38384039503026446
+Largest origin load,20,Social Sciences,0.41346542942859144
+Largest cross-field contribution,20,Applied Sciences,0.3521090088526297
+Largest cross-field contribution,20,Education,0.28781009252091855
+Largest cross-field contribution,20,Engineering,0.4388019868040625
+Largest cross-field contribution,20,Humanities,0.4962065905121819
+Largest cross-field contribution,20,Mathematics and Computing,0.4318425534599129
+Largest cross-field contribution,20,Medicine and Health,0.2670414617006325
+Largest cross-field contribution,20,Natural Sciences,0.3838403950302645
+Largest cross-field contribution,20,Social Sciences,0.41346542942859144
+Largest cross-domain contribution,20,Applied Sciences,0.3697969102586356
+Largest cross-domain contribution,20,Education,0.30966862029562464
+Largest cross-domain contribution,20,Engineering,0.43098821261768844
+Largest cross-domain contribution,20,Humanities,0.4728449139683359
+Largest cross-domain contribution,20,Mathematics and Computing,0.41853276982274645
+Largest cross-domain contribution,20,Medicine and Health,0.2764845397048489
+Largest cross-domain contribution,20,Natural Sciences,0.38118827652118514
+Largest cross-domain contribution,20,Social Sciences,0.4113584036838067
+Physics highest field share,20,Applied Sciences,0.2792223572296476
+Physics highest field share,20,Education,0.2314866010542224
+Physics highest field share,20,Engineering,0.39298687819704947
+Physics highest field share,20,Humanities,0.4623092559191504
+Physics highest field share,20,Mathematics and Computing,0.39500410017031473
+Physics highest field share,20,Medicine and Health,0.21080024595924104
+Physics highest field share,20,Natural Sciences,0.37161516406498885
+Physics highest field share,20,Social Sciences,0.37472964487546234
+Computer Science highest field share,20,Applied Sciences,0.33605276861655964
+Computer Science highest field share,20,Education,0.2645508496442921
+Computer Science highest field share,20,Engineering,0.4695677959819111
+Computer Science highest field share,20,Humanities,0.3836640041226488
+Computer Science highest field share,20,Mathematics and Computing,0.44027418574822846
+Computer Science highest field share,20,Medicine and Health,0.23680165144061843
+Computer Science highest field share,20,Natural Sciences,0.33917648932781136
+Computer Science highest field share,20,Social Sciences,0.3558919974883137
+Uniform expected,20,Applied Sciences,0.021505376344086023
+Uniform expected,20,Education,0.021505376344086023
+Uniform expected,20,Engineering,0.021505376344086023
+Uniform expected,20,Humanities,0.021505376344086023
+Uniform expected,20,Mathematics and Computing,0.021505376344086023
+Uniform expected,20,Medicine and Health,0.021505376344086023
+Uniform expected,20,Natural Sciences,0.021505376344086023
+Uniform expected,20,Social Sciences,0.021505376344086023
+Largest origin load,50,Applied Sciences,0.6638604408956778
+Largest origin load,50,Education,0.5446570091046483
+Largest origin load,50,Engineering,0.7251538290458891
+Largest origin load,50,Humanities,0.7263878152824302
+Largest origin load,50,Mathematics and Computing,0.703189722239744
+Largest origin load,50,Medicine and Health,0.5131105059732959
+Largest origin load,50,Natural Sciences,0.6420993947116918
+Largest origin load,50,Social Sciences,0.6750575594781275
+Largest cross-field contribution,50,Applied Sciences,0.6720534629404615
+Largest cross-field contribution,50,Education,0.5701647683290944
+Largest cross-field contribution,50,Engineering,0.6844539995551929
+Largest cross-field contribution,50,Humanities,0.7256720776432192
+Largest cross-field contribution,50,Mathematics and Computing,0.6713555793856049
+Largest cross-field contribution,50,Medicine and Health,0.5278680604356992
+Largest cross-field contribution,50,Natural Sciences,0.639773813316343
+Largest cross-field contribution,50,Social Sciences,0.6763552640759087
+Largest cross-domain contribution,50,Applied Sciences,0.6772608922062142
+Largest cross-domain contribution,50,Education,0.5758413505842458
+Largest cross-domain contribution,50,Engineering,0.6697308918377936
+Largest cross-domain contribution,50,Humanities,0.7314838672736123
+Largest cross-domain contribution,50,Mathematics and Computing,0.6713135263567355
+Largest cross-domain contribution,50,Medicine and Health,0.5305692199578353
+Largest cross-domain contribution,50,Natural Sciences,0.6283370500159287
+Largest cross-domain contribution,50,Social Sciences,0.6803321007465291
+Physics highest field share,50,Applied Sciences,0.5913556674188508
+Physics highest field share,50,Education,0.49050831213830226
+Physics highest field share,50,Engineering,0.6626881162428643
+Physics highest field share,50,Humanities,0.7446820693406625
+Physics highest field share,50,Mathematics and Computing,0.6889337454530158
+Physics highest field share,50,Medicine and Health,0.4739766338721012
+Physics highest field share,50,Natural Sciences,0.6279388340235741
+Physics highest field share,50,Social Sciences,0.6679550687225285
+Computer Science highest field share,50,Applied Sciences,0.6003645200486025
+Computer Science highest field share,50,Education,0.5119245088281914
+Computer Science highest field share,50,Engineering,0.7328489880643483
+Computer Science highest field share,50,Humanities,0.6810673079675914
+Computer Science highest field share,50,Mathematics and Computing,0.704241047961479
+Computer Science highest field share,50,Medicine and Health,0.47766602248770196
+Computer Science highest field share,50,Natural Sciences,0.6004778591908252
+Computer Science highest field share,50,Social Sciences,0.6250610479313472
+Uniform expected,50,Applied Sciences,0.053763440860215055
+Uniform expected,50,Education,0.053763440860215055
+Uniform expected,50,Engineering,0.053763440860215055
+Uniform expected,50,Humanities,0.053763440860215055
+Uniform expected,50,Mathematics and Computing,0.053763440860215055
+Uniform expected,50,Medicine and Health,0.053763440860215055
+Uniform expected,50,Natural Sciences,0.053763440860215055
+Uniform expected,50,Social Sciences,0.053763440860215055

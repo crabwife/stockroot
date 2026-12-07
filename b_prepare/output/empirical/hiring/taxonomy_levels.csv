@@ -1,0 +1,118 @@
+field,domain,area
+Music,Humanities,Arts
+History,Humanities,History
+Asian Studies,Humanities,"Language, Literature, Culture"
+English Language and Literature,Humanities,"Language, Literature, Culture"
+Art History and Criticism,Humanities,"Language, Literature, Culture"
+Comparative Literature,Humanities,"Language, Literature, Culture"
+"Theatre Literature, History and Criticism",Humanities,"Language, Literature, Culture"
+Asian Languages,Humanities,"Language, Literature, Culture"
+Classics and Classical Languages,Humanities,"Language, Literature, Culture"
+French Language and Literature,Humanities,"Language, Literature, Culture"
+Germanic Languages and Literatures,Humanities,"Language, Literature, Culture"
+Near and Middle Eastern Languages and Cultures,Humanities,"Language, Literature, Culture"
+Slavic Languages and Literatures,Humanities,"Language, Literature, Culture"
+Spanish Language and Literature,Humanities,"Language, Literature, Culture"
+Linguistics,Humanities,Linguistics
+Philosophy,Humanities,Philosophy
+Religious Studies,Humanities,Theology and Religion
+Theological Studies,Humanities,Theology and Religion
+Anthropology,Social Sciences,Anthropology
+Economics,Social Sciences,Economics
+Agricultural Economics,Social Sciences,Economics
+Geography,Social Sciences,Geography
+Gender Studies,Social Sciences,Gender Studies
+Political Science,Social Sciences,Political Science
+International Affairs,Social Sciences,Political Science
+Psychology,Social Sciences,Psychological Sciences
+Educational Psychology,Social Sciences,Psychological Sciences
+Neuroscience,Social Sciences,Psychological Sciences
+Sociology,Social Sciences,Sociology
+Criminal Justice and Criminology,Social Sciences,Sociology
+Biological Sciences,Natural Sciences,Biological Sciences
+Anatomy,Natural Sciences,Biological Sciences
+Biochemistry,Natural Sciences,Biological Sciences
+Biochemistry,Natural Sciences,Chemical Sciences
+Biophysics,Natural Sciences,Biological Sciences
+Biophysics,Natural Sciences,Chemical Sciences
+Biostatistics,Natural Sciences,Biological Sciences
+Ecology,Natural Sciences,Biological Sciences
+Evolutionary Biology,Natural Sciences,Biological Sciences
+Entomology,Natural Sciences,Biological Sciences
+Cell Biology,Natural Sciences,Biological Sciences
+Microbiology,Natural Sciences,Biological Sciences
+Molecular Biology,Natural Sciences,Biological Sciences
+Neuroscience,Natural Sciences,Biological Sciences
+Pathology,Natural Sciences,Biological Sciences
+Plant Pathology,Natural Sciences,Biological Sciences
+Biomedical Engineering,Natural Sciences,Biological Sciences
+Chemistry,Natural Sciences,Chemical Sciences
+Chemical Engineering,Natural Sciences,Chemical Sciences
+Geology,Natural Sciences,Earth Sciences
+Environmental Sciences,Natural Sciences,Earth Sciences
+Forestry and Forest Resources,Natural Sciences,Earth Sciences
+Marine Sciences,Natural Sciences,Earth Sciences
+Natural Resources,Natural Sciences,Earth Sciences
+Physics,Natural Sciences,Physical Sciences
+Astronomy,Natural Sciences,Physical Sciences
+Atmospheric Sciences and Meteorology,Natural Sciences,Physical Sciences
+Computer Science,Mathematics and Computing,Computational Sciences
+Computer Engineering,Mathematics and Computing,Computational Sciences
+Information Science,Mathematics and Computing,Computational Sciences
+Information Technology,Mathematics and Computing,Computational Sciences
+Mathematics,Mathematics and Computing,Mathematical Sciences
+Statistics,Mathematics and Computing,Mathematical Sciences
+Biostatistics,Mathematics and Computing,Mathematical Sciences
+Agricultural Economics,Applied Sciences,Agriculture
+Agricultural Engineering,Applied Sciences,Agriculture
+Animal Sciences,Applied Sciences,Agriculture
+Agronomy,Applied Sciences,Agriculture
+Horticulture,Applied Sciences,Agriculture
+Plant Sciences,Applied Sciences,Agriculture
+Soil Science,Applied Sciences,Agriculture
+Food Science,Applied Sciences,Agriculture
+Architecture,Applied Sciences,"Architecture, Design, Planning"
+Urban and Regional Planning,Applied Sciences,"Architecture, Design, Planning"
+Accounting,Applied Sciences,Business
+Business Administration,Applied Sciences,Business
+Finance,Applied Sciences,Business
+Management,Applied Sciences,Business
+Management Information Systems,Applied Sciences,Business
+Marketing,Applied Sciences,Business
+Human Development and Family Sciences,Medicine and Health,Health
+Communication Disorders and Sciences,Medicine and Health,Health
+Speech and Hearing Sciences,Medicine and Health,Health
+Nursing,Medicine and Health,Health
+"Exercise Science, Kinesiology, Rehab, Health",Medicine and Health,Health
+"Health, Physical Education, Recreation",Medicine and Health,Health
+Nutrition Sciences,Medicine and Health,Health
+Public Health,Medicine and Health,Health
+Environmental Health Sciences,Medicine and Health,Health
+Social Work,Medicine and Health,Health
+Epidemiology,Medicine and Health,Medical Sciences
+Genetics,Medicine and Health,Medical Sciences
+Immunology,Medicine and Health,Medical Sciences
+Pharmacology,Medicine and Health,Medical Sciences
+Pharmacy,Medicine and Health,Medical Sciences
+Pharmaceutical Sciences,Medicine and Health,Medical Sciences
+Physiology,Medicine and Health,Medical Sciences
+Veterinary Medical Sciences,Medicine and Health,Medical Sciences
+Aerospace Engineering,Engineering,Engineering
+Agricultural Engineering,Engineering,Engineering
+Biomedical Engineering,Engineering,Engineering
+Chemical Engineering,Engineering,Engineering
+Civil Engineering,Engineering,Engineering
+Electrical Engineering,Engineering,Engineering
+Computer Engineering,Engineering,Engineering
+Environmental Engineering,Engineering,Engineering
+Industrial Engineering,Engineering,Engineering
+Materials Engineering,Engineering,Engineering
+Mechanical Engineering,Engineering,Engineering
+Operations Research,Engineering,Engineering
+Systems Engineering,Engineering,Engineering
+Education,Education,Education
+Curriculum and Instruction,Education,Education
+Educational Psychology,Education,Education
+Education Administration,Education,Education
+Counselor Education,Education,Education
+Special Education,Education,Education

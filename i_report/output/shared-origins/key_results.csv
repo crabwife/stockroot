@@ -1,0 +1,37 @@
+quantity,estimate,unit,upstream
+field_memberships,278949.0,count,c_doctoral_origins/summary.json
+fields,107.0,count,c_doctoral_origins/summary.json
+origins,930.0,count,c_doctoral_origins/summary.json
+employers,361.0,count,c_doctoral_origins/summary.json
+within_pairs,699.0,count,c_doctoral_origins/summary.json
+between_pairs,4152.0,count,c_doctoral_origins/summary.json
+Employer margins / All pairs / observed,1.16117159183376,percentage points,d_null_models/null_summary.csv
+Employer margins / All pairs / expected,1.15961282669956,percentage points,d_null_models/null_summary.csv
+Employer margins / All pairs / residual,0.001558765134198302,percentage points,d_null_models/null_summary.csv
+Employer margins / All pairs / null_lo,1.1550841726027299,percentage points,d_null_models/null_summary.csv
+Employer margins / All pairs / null_hi,1.16459561002379,percentage points,d_null_models/null_summary.csv
+Employer margins / Within minus between / observed,0.34366352306613,percentage points,d_null_models/null_summary.csv
+Employer margins / Within minus between / expected,0.03632527687994,percentage points,d_null_models/null_summary.csv
+Employer margins / Within minus between / residual,0.30733824618618,percentage points,d_null_models/null_summary.csv
+Employer margins / Within minus between / null_lo,0.03215825581598,percentage points,d_null_models/null_summary.csv
+Employer margins / Within minus between / null_hi,0.04059910210823,percentage points,d_null_models/null_summary.csv
+Employer × source region / Within minus between / observed,0.34366352306613,percentage points,d_null_models/null_summary.csv
+Employer × source region / Within minus between / expected,0.09862067922977,percentage points,d_null_models/null_summary.csv
+Employer × source region / Within minus between / residual,0.24504284383635003,percentage points,d_null_models/null_summary.csv
+Employer × source region / Within minus between / null_lo,0.09385359179347,percentage points,d_null_models/null_summary.csv
+Employer × source region / Within minus between / null_hi,0.10333143573768,percentage points,d_null_models/null_summary.csv
+Employer resampling / residual gap / lo,0.28793238496521,percentage points,e_structure/employer_bootstrap_intervals.csv
+Employer resampling / residual gap / hi,0.33882103970923,percentage points,e_structure/employer_bootstrap_intervals.csv
+Median cross-domain pair-interaction rank correlation,0.8854983143162911,correlation,e_structure/employer_split_correlations.csv
+Independent sources / all domains ≥ 10% / observed,0.43333333333333,percentage points,f_perturbations/shock_network_comparison.csv
+Independent sources / all domains ≥ 10% / reference_mean,1.62057291666666,percentage points,f_perturbations/shock_network_comparison.csv
+Independent sources / all domains ≥ 10% / difference,-1.18723958333333,percentage points,f_perturbations/shock_network_comparison.csv
+Independent sources / all domains ≥ 10% / shock_mc_se_paired_difference,0.09416661485627,percentage points,f_perturbations/shock_network_comparison.csv
+Fixed number of sources / all domains ≥ 10% / observed,0.18333333333333,percentage points,f_perturbations/shock_network_comparison.csv
+Fixed number of sources / all domains ≥ 10% / reference_mean,1.03739583333333,percentage points,f_perturbations/shock_network_comparison.csv
+Fixed number of sources / all domains ≥ 10% / difference,-0.8540625,percentage points,f_perturbations/shock_network_comparison.csv
+Fixed number of sources / all domains ≥ 10% / shock_mc_se_paired_difference,0.07932302657198,percentage points,f_perturbations/shock_network_comparison.csv
+Region correlated / all domains ≥ 10% / observed,7.8916666666666595,percentage points,f_perturbations/shock_network_comparison.csv
+Region correlated / all domains ≥ 10% / reference_mean,9.425,percentage points,f_perturbations/shock_network_comparison.csv
+Region correlated / all domains ≥ 10% / difference,-1.5333333333333299,percentage points,f_perturbations/shock_network_comparison.csv
+Region correlated / all domains ≥ 10% / shock_mc_se_paired_difference,0.10844314260531,percentage points,f_perturbations/shock_network_comparison.csv

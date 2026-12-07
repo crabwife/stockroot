@@ -1,0 +1,353 @@
+level,country,edge_rows,memberships,origins,employers,groups
+Academia,Afghanistan,3,3,1,3,1
+Academia,Albania,2,2,1,2,1
+Academia,Algeria,1,1,1,1,1
+Academia,Antigua and Barbuda,3,4,1,3,1
+Academia,Argentina,199,279,25,141,1
+Academia,Armenia,17,18,3,16,1
+Academia,Australia,749,957,35,239,1
+Academia,Austria,181,215,21,122,1
+Academia,Azerbaijan,1,1,1,1,1
+Academia,Bahrain,1,2,1,1,1
+Academia,Bangladesh,4,4,1,4,1
+Academia,Belarus,33,37,13,28,1
+Academia,Belgium,253,283,13,147,1
+Academia,Bolivia,1,1,1,1,1
+Academia,Bosnia and Herzegovina,5,5,1,5,1
+Academia,Brazil,219,262,46,126,1
+Academia,Bulgaria,70,78,11,58,1
+Academia,Canada,2377,5161,44,313,1
+Academia,Chile,47,53,7,40,1
+Academia,China,1305,1636,128,247,1
+Academia,Colombia,32,35,11,29,1
+Academia,Costa Rica,2,2,2,2,1
+Academia,Could not determine,38,38,21,32,1
+Academia,Croatia,39,46,2,38,1
+Academia,Cuba,15,17,3,14,1
+Academia,Cyprus,5,6,3,5,1
+Academia,Czech Republic,93,100,14,76,1
+Academia,Denmark,128,142,13,92,1
+Academia,Dominican Republic,6,6,4,6,1
+Academia,Ecuador,5,5,3,5,1
+Academia,Egypt,53,56,8,45,1
+Academia,El Salvador,1,1,1,1,1
+Academia,Estonia,6,6,3,6,1
+Academia,Ethiopia,3,3,3,3,1
+Academia,Fiji,1,1,1,1,1
+Academia,Finland,90,98,13,77,1
+Academia,France,1062,1238,153,234,1
+Academia,Georgia,17,17,3,17,1
+Academia,Germany,2074,2570,143,270,1
+Academia,Ghana,2,2,1,2,1
+Academia,Greece,125,145,14,87,1
+Academia,Grenada,26,32,2,26,1
+Academia,Guatemala,4,4,2,4,1
+Academia,Haiti,2,2,1,2,1
+Academia,Honduras,1,1,1,1,1
+Academia,Hungary,172,186,23,119,1
+Academia,Iceland,4,4,1,4,1
+Academia,India,1250,1526,190,250,1
+Academia,Indonesia,1,1,1,1,1
+Academia,Iran,69,74,20,55,1
+Academia,Iraq,7,7,4,7,1
+Academia,Ireland,175,198,8,124,1
+Academia,Israel,458,798,10,199,1
+Academia,Italy,718,876,80,209,1
+Academia,Jamaica,15,20,1,15,1
+Academia,Japan,674,828,95,201,1
+Academia,Jordan,9,9,2,9,1
+Academia,Kazakhstan,4,4,3,4,1
+Academia,Kenya,6,6,2,6,1
+Academia,"Korea, South",181,211,27,119,1
+Academia,Kuwait,1,1,1,1,1
+Academia,Latvia,8,8,5,7,1
+Academia,Lebanon,29,37,8,25,1
+Academia,Liberia,1,1,1,1,1
+Academia,Libya,1,1,1,1,1
+Academia,Liechtenstein,1,2,1,1,1
+Academia,Lithuania,14,14,5,14,1
+Academia,Malaysia,12,13,3,12,1
+Academia,Mauritius,1,1,1,1,1
+Academia,Mexico,94,99,25,76,1
+Academia,Montenegro,1,1,1,1,1
+Academia,Morocco,4,4,4,4,1
+Academia,Netherlands,498,648,20,194,1
+Academia,New Zealand,182,206,6,129,1
+Academia,Nigeria,34,34,9,30,1
+Academia,North Macedonia,4,4,1,4,1
+Academia,Norway,50,53,9,44,1
+Academia,Other,49,57,2,49,1
+Academia,Pakistan,42,48,12,35,1
+Academia,Panama,1,1,1,1,1
+Academia,Papua New Guinea,1,1,1,1,1
+Academia,Paraguay,4,4,1,4,1
+Academia,Peru,4,4,3,4,1
+Academia,Philippines,38,42,9,29,1
+Academia,Poland,295,343,44,164,1
+Academia,Portugal,46,49,11,41,1
+Academia,Romania,83,91,26,69,1
+Academia,Russia,667,900,154,223,1
+Academia,Senegal,1,1,1,1,1
+Academia,Serbia,45,61,4,41,1
+Academia,Singapore,94,122,3,83,1
+Academia,Slovakia,14,14,5,14,1
+Academia,Slovenia,17,19,2,17,1
+Academia,South Africa,169,199,14,121,1
+Academia,Spain,451,520,63,188,1
+Academia,Sri Lanka,3,3,2,3,1
+Academia,Sudan,5,5,2,5,1
+Academia,Suriname,1,1,1,1,1
+Academia,Sweden,275,315,17,156,1
+Academia,Switzerland,529,807,19,210,1
+Academia,Syria,5,6,2,5,1
+Academia,Taiwan,45,46,10,35,1
+Academia,Tanzania,1,1,1,1,1
+Academia,Thailand,17,17,8,16,1
+Academia,Trinidad and Tobago,8,10,1,8,1
+Academia,Tunisia,1,1,1,1,1
+Academia,Turkey,92,98,21,73,1
+Academia,Ukraine,91,95,26,74,1
+Academia,United Arab Emirates,1,1,1,1,1
+Academia,United Kingdom,2414,4915,126,313,1
+Academia,United States,40219,243406,970,368,1
+Academia,Unresolved,2195,2787,355,293,1
+Academia,Uruguay,1,1,1,1,1
+Academia,Uzbekistan,4,4,3,4,1
+Academia,Vanuatu,1,1,1,1,1
+Academia,Venezuela,21,21,6,19,1
+Academia,Vietnam,2,2,2,2,1
+Academia,Zimbabwe,5,5,2,5,1
+Domain,Afghanistan,4,4,1,3,2
+Domain,Albania,3,3,1,2,3
+Domain,Algeria,1,1,1,1,1
+Domain,Antigua and Barbuda,4,5,1,3,2
+Domain,Argentina,262,319,25,141,7
+Domain,Armenia,20,21,3,16,5
+Domain,Australia,960,1057,34,239,8
+Domain,Austria,214,224,20,122,8
+Domain,Azerbaijan,1,1,1,1,1
+Domain,Bahrain,1,2,1,1,1
+Domain,Bangladesh,4,4,1,4,3
+Domain,Belarus,38,42,13,28,7
+Domain,Belgium,290,306,13,146,8
+Domain,Bolivia,1,1,1,1,1
+Domain,Bosnia and Herzegovina,6,6,1,5,3
+Domain,Brazil,261,288,46,125,8
+Domain,Bulgaria,83,89,11,58,7
+Domain,Canada,4174,5634,44,313,8
+Domain,Chile,63,67,7,40,6
+Domain,China,1685,1905,128,246,8
+Domain,Colombia,36,39,11,29,5
+Domain,Costa Rica,2,2,2,2,2
+Domain,Could not determine,44,44,21,31,6
+Domain,Croatia,48,53,2,38,7
+Domain,Cuba,18,20,3,14,3
+Domain,Cyprus,5,6,3,5,2
+Domain,Czech Republic,106,110,14,75,7
+Domain,Denmark,154,159,13,90,8
+Domain,Dominican Republic,6,6,4,6,2
+Domain,Ecuador,5,5,3,5,2
+Domain,Egypt,58,59,8,43,6
+Domain,El Salvador,1,1,1,1,1
+Domain,Estonia,6,6,3,6,4
+Domain,Ethiopia,3,3,3,3,2
+Domain,Fiji,1,1,1,1,1
+Domain,Finland,105,109,13,73,8
+Domain,France,1284,1381,153,233,8
+Domain,Georgia,20,20,3,17,5
+Domain,Germany,2539,2811,142,270,8
+Domain,Ghana,2,2,1,2,2
+Domain,Greece,152,167,14,86,8
+Domain,Grenada,28,32,2,26,3
+Domain,Guatemala,4,4,2,4,2
+Domain,Haiti,2,2,1,2,2
+Domain,Honduras,1,1,1,1,1
+Domain,Hungary,197,210,22,117,8
+Domain,Iceland,6,6,1,4,4
+Domain,India,1583,1795,190,249,8
+Domain,Indonesia,1,1,1,1,1
+Domain,Iran,81,82,20,54,7
+Domain,Iraq,9,9,4,7,3
+Domain,Ireland,211,221,8,122,8
+Domain,Israel,691,877,10,199,8
+Domain,Italy,874,970,80,208,8
+Domain,Jamaica,18,20,1,14,6
+Domain,Japan,853,950,94,200,8
+Domain,Jordan,9,9,2,9,3
+Domain,Kazakhstan,4,4,3,4,2
+Domain,Kenya,7,7,2,6,4
+Domain,"Korea, South",234,253,27,115,8
+Domain,Kuwait,1,1,1,1,1
+Domain,Latvia,9,9,5,7,3
+Domain,Lebanon,35,42,8,25,5
+Domain,Liberia,1,1,1,1,1
+Domain,Libya,1,1,1,1,1
+Domain,Liechtenstein,1,2,1,1,1
+Domain,Lithuania,15,15,5,14,4
+Domain,Malaysia,15,16,3,12,5
+Domain,Mauritius,1,1,1,1,1
+Domain,Mexico,109,115,25,76,8
+Domain,Montenegro,1,1,1,1,1
+Domain,Morocco,5,5,4,4,3
+Domain,Netherlands,610,681,20,192,8
+Domain,New Zealand,220,233,6,128,8
+Domain,Nigeria,36,36,9,30,6
+Domain,North Macedonia,6,6,1,4,3
+Domain,Norway,55,55,9,43,7
+Domain,Other,56,62,2,48,7
+Domain,Pakistan,52,55,12,35,4
+Domain,Panama,1,1,1,1,1
+Domain,Papua New Guinea,1,1,1,1,1
+Domain,Paraguay,6,6,1,4,2
+Domain,Peru,4,4,3,4,2
+Domain,Philippines,40,44,9,29,5
+Domain,Poland,373,401,44,164,8
+Domain,Portugal,55,57,11,40,8
+Domain,Romania,91,98,26,69,8
+Domain,Russia,856,1005,153,223,8
+Domain,Senegal,1,1,1,1,1
+Domain,Serbia,67,77,4,41,7
+Domain,Singapore,134,143,3,83,7
+Domain,Slovakia,15,15,5,14,4
+Domain,Slovenia,19,20,2,16,8
+Domain,South Africa,198,213,14,119,8
+Domain,Spain,553,601,63,187,8
+Domain,Sri Lanka,4,4,2,3,2
+Domain,Sudan,5,5,2,5,1
+Domain,Suriname,1,1,1,1,1
+Domain,Sweden,339,361,17,154,8
+Domain,Switzerland,752,908,19,206,8
+Domain,Syria,5,6,2,5,2
+Domain,Taiwan,52,54,10,34,6
+Domain,Tanzania,1,1,1,1,1
+Domain,Thailand,20,20,8,16,5
+Domain,Trinidad and Tobago,10,11,1,8,3
+Domain,Tunisia,1,1,1,1,1
+Domain,Turkey,109,114,21,72,7
+Domain,Ukraine,107,109,26,74,7
+Domain,United Arab Emirates,2,2,1,1,2
+Domain,United Kingdom,3705,5272,124,312,8
+Domain,United States,99240,259445,960,367,8
+Domain,Unresolved,2788,3095,352,293,8
+Domain,Uruguay,2,2,1,1,2
+Domain,Uzbekistan,4,4,3,4,3
+Domain,Vanuatu,1,1,1,1,1
+Domain,Venezuela,21,21,6,19,4
+Domain,Vietnam,3,3,2,2,3
+Domain,Zimbabwe,5,5,2,4,3
+Field,Afghanistan,3,3,1,3,3
+Field,Albania,1,1,1,1,1
+Field,Algeria,1,1,1,1,1
+Field,Antigua and Barbuda,5,6,1,3,3
+Field,Argentina,332,371,25,134,59
+Field,Armenia,21,22,3,16,13
+Field,Australia,1112,1157,33,231,101
+Field,Austria,245,247,20,114,75
+Field,Azerbaijan,1,1,1,1,1
+Field,Bahrain,1,2,1,1,1
+Field,Bangladesh,4,4,1,4,3
+Field,Belarus,37,38,12,24,21
+Field,Belgium,326,336,13,139,81
+Field,Bolivia,1,1,1,1,1
+Field,Bosnia and Herzegovina,7,7,1,5,6
+Field,Brazil,294,305,43,118,61
+Field,Bulgaria,94,99,10,56,37
+Field,Canada,5607,6185,44,307,107
+Field,Chile,80,81,6,39,32
+Field,China,2029,2123,125,238,82
+Field,Colombia,36,36,11,25,18
+Field,Costa Rica,2,2,2,2,2
+Field,Could not determine,44,44,19,25,22
+Field,Croatia,55,58,2,37,27
+Field,Cuba,20,20,3,14,11
+Field,Cyprus,4,4,3,4,4
+Field,Czech Republic,126,129,14,72,44
+Field,Denmark,173,179,13,86,67
+Field,Dominican Republic,6,6,4,5,3
+Field,Ecuador,6,6,3,4,5
+Field,Egypt,63,63,8,39,33
+Field,El Salvador,1,1,1,1,1
+Field,Estonia,7,7,3,6,6
+Field,Ethiopia,3,3,3,3,3
+Field,Fiji,1,1,1,1,1
+Field,Finland,105,108,13,67,51
+Field,France,1466,1523,151,228,98
+Field,Georgia,21,21,3,15,15
+Field,Germany,3016,3157,137,262,103
+Field,Ghana,3,3,1,2,3
+Field,Greece,178,185,14,83,53
+Field,Grenada,27,30,2,24,8
+Field,Guatemala,3,3,2,3,3
+Field,Haiti,2,2,1,2,2
+Field,Honduras,1,1,1,1,1
+Field,Hungary,228,242,21,114,62
+Field,Iceland,4,4,1,4,4
+Field,India,1880,2005,188,247,81
+Field,Indonesia,1,1,1,1,1
+Field,Iran,86,87,18,52,40
+Field,Iraq,9,9,4,7,6
+Field,Ireland,225,234,8,116,69
+Field,Israel,879,955,10,196,89
+Field,Italy,1040,1094,78,203,96
+Field,Jamaica,17,18,1,13,14
+Field,Japan,1000,1041,91,191,80
+Field,Jordan,9,9,2,8,4
+Field,Kazakhstan,3,3,3,3,3
+Field,Kenya,8,8,2,6,8
+Field,"Korea, South",270,287,25,110,61
+Field,Kuwait,1,1,1,1,1
+Field,Latvia,13,13,5,7,10
+Field,Lebanon,40,44,8,24,19
+Field,Liberia,1,1,1,1,1
+Field,Libya,1,1,1,1,1
+Field,Lithuania,17,17,4,13,13
+Field,Malaysia,15,16,3,12,11
+Field,Mauritius,1,1,1,1,1
+Field,Mexico,113,119,24,68,39
+Field,Montenegro,1,1,1,1,1
+Field,Morocco,8,8,3,3,8
+Field,Netherlands,752,787,20,187,99
+Field,New Zealand,245,253,6,120,80
+Field,Nigeria,36,36,9,27,22
+Field,North Macedonia,6,6,1,4,3
+Field,Norway,63,63,9,40,38
+Field,Other,68,72,2,46,33
+Field,Pakistan,56,57,11,32,20
+Field,Panama,1,1,1,1,1
+Field,Papua New Guinea,1,1,1,1,1
+Field,Paraguay,8,8,1,4,6
+Field,Peru,1,1,1,1,1
+Field,Philippines,39,41,8,27,14
+Field,Poland,434,457,42,157,63
+Field,Portugal,53,55,11,36,30
+Field,Romania,110,119,25,66,47
+Field,Russia,1072,1196,149,217,79
+Field,Senegal,2,2,1,1,2
+Field,Serbia,78,85,4,39,32
+Field,Singapore,160,162,3,80,50
+Field,Slovakia,19,19,5,14,14
+Field,Slovenia,19,20,2,15,14
+Field,South Africa,210,216,14,107,71
+Field,Spain,581,612,59,180,87
+Field,Sri Lanka,6,6,2,3,5
+Field,Sudan,5,5,2,4,2
+Field,Suriname,1,1,1,1,1
+Field,Sweden,390,401,16,149,80
+Field,Switzerland,958,1027,19,200,93
+Field,Syria,5,6,2,5,2
+Field,Taiwan,59,61,10,32,27
+Field,Tanzania,1,1,1,1,1
+Field,Thailand,21,21,7,15,14
+Field,Trinidad and Tobago,14,14,1,8,13
+Field,Tunisia,1,1,1,1,1
+Field,Turkey,115,118,18,64,48
+Field,Ukraine,121,122,25,70,36
+Field,United Arab Emirates,2,2,1,1,2
+Field,United Kingdom,5147,5782,115,305,107
+Field,United States,179614,278949,930,361,107
+Field,Unresolved,3223,3388,339,289,106
+Field,Uruguay,2,2,1,1,2
+Field,Uzbekistan,4,4,3,4,3
+Field,Venezuela,20,20,6,16,11
+Field,Vietnam,2,2,1,1,2
+Field,Zimbabwe,6,6,2,4,5

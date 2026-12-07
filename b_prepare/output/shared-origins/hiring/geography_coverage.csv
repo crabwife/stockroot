@@ -1,0 +1,4 @@
+criterion,memberships,total,share
+source region mapped,274148,278949,0.9827889685928252
+destination region mapped,273373,278949,0.9800106829563827
+source and destination region mapped,269422,278949,0.9658468035375642

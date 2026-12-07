@@ -1,0 +1,4 @@
+contrast,fields_with_area,weighted_pairs,match
+Shared area,107,343.25,0.01661523452999525
+"Shared domain, different area",107,455.0,0.012676416565777449
+Different domains,107,4872.75,0.011159836269671786

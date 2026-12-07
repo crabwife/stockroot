@@ -1,0 +1,15 @@
+{
+  "release": "https://zenodo.org/records/22099839",
+  "license": "CC BY 3.0 US",
+  "archive_sha256": "ea6866d8cab967cf0ac97d696654344eb203a9ea9adb0d64d875f073c92803cf",
+  "analysis_code_commit": "899787c27d77b33dcb545303a24c6cf09c991aeb",
+  "field_domains_source": "data/taxonomization/clean-ftas-taxonomy-hierarchy.csv",
+  "origin_country_source": "data/institution-location/aa-2022/results.csv",
+  "files": {
+    "HD2020.zip": "cfbdf04201f4be4ae6f98b3800424b6fffd498ec2932f34d287b3d9f17aa3475",
+    "faculty_taxonomy_source.csv": "f825cdd066452f84891112f9c2c0a10c50e63283a1f6ad1960844061d335f214",
+    "ipeds_reviewed_crosswalk.csv": "b01d8cad0adbaed92ad7ecd7f8b2b0827e64c299bfe73722f52ea3076097b0a5"
+  },
+  "ipeds_source": "https://nces.ed.gov/ipeds/datacenter/data/HD2020.zip",
+  "audit_basis": "IPEDS Institutional Characteristics Directory Information, 2020."
+}

@@ -1,0 +1,23 @@
+{
+  "release": "https://zenodo.org/records/22099839",
+  "origin_country_unresolved_field_memberships": 3388,
+  "field_count": 107,
+  "dual_domain_fields": [
+    "Agricultural Economics",
+    "Agricultural Engineering",
+    "Biomedical Engineering",
+    "Biostatistics",
+    "Chemical Engineering",
+    "Computer Engineering",
+    "Educational Psychology",
+    "Neuroscience"
+  ],
+  "annual_columns": [
+    "TaxonomyLevel",
+    "TaxonomyValue",
+    "Year",
+    "GiniCoefficient",
+    "FractionFemale"
+  ],
+  "cohort_edges": false
+}
