@@ -1,0 +1,82 @@
+\documentclass{article}
+
+\usepackage{arxiv}
+
+% Typography
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+
+% Mathematics
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{nicefrac}
+
+% Figures and tables
+\usepackage{graphicx}
+\usepackage{booktabs}
+
+% Citations and references
+\usepackage{natbib}
+\usepackage{url}
+\usepackage{hyperref}
+\usepackage{doi}
+\usepackage{cleveref}
+
+% Manuscript information
+\title{Network Dynamics of American Faculty Hiring}
+
+\author{
+    Samantha Magid \\
+    Vermont Complex Systems Institute \\
+    University of Vermont \\
+    Burlington, VT 05405 \\
+    \texttt{samantha.magid@uvm.edu}
+}
+
+\date{\today}
+
+% Running headers
+\renewcommand{\headeright}{A Preprint}
+\renewcommand{\undertitle}{A Preprint}
+\renewcommand{\shorttitle}{Network Dynamics of American Faculty Hiring}
+
+% PDF metadata
+\hypersetup{
+    pdftitle={Network Dynamics of American Faculty Hiring},
+    pdfauthor={Samantha Magid},
+    pdfsubject={Complex systems and faculty hiring networks},
+    pdfkeywords={Network science, Faculty hiring, Higher education}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+
+American faculty are drawn disproportionately from a few doctoral institutions, creating shared institutional dependencies across academic fields. I investigate how these dependencies are organized, and to what extent their structure can be explained by the institutional and geographic composition of faculty hiring. Using large faculty membership data, I construct a network in which edge weights represent the probability that faculty drawn from two fields share a doctoral institution. A randomization preserving each employer's field sizes and doctoral-origin composition nearly exactly recovers mean cross-field overlap, but underestimates the difference in overlap between fields belonging to the same and different academic domains. Conditioning additionally on doctoral-source regions leaves much of this difference unaccounted for. Pairwise departures from expected overlap repeatedly persist across disjoint sets of employing institutions, indicating that this structure is not confined to particular employers. Our results demonstrate that aggregate agreement with a model of institutional supply can conceal substantial structure in the distribution of shared dependencies, with consequences for how local disturbances are distributed across the system.
+\end{abstract}
+
+\keywords{Network science \and Faculty hiring \and Complex systems}
+
+\section{Introduction}
+\label{sec:introduction}
+
+\section{Methods and Data}
+\label{sec:methods}
+
+
+
+\section{Results}
+\label{sec:results}
+
+\section{Discussion}
+\label{sec:discussion}
+
+\section*{Acknowledgments}
+
+\bibliographystyle{unsrtnat}
+\bibliography{PoCS.bib}
+
+\end{document}
