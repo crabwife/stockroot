@@ -24,7 +24,7 @@
 \usepackage{cleveref}
 
 % Manuscript information
-\title{The latent disciplinary structure in U.S. faculty hiring}
+\title{Latent disciplinary structures in U.S. faculty hiring}
 
 \author{
     Samantha Magid \\
@@ -43,7 +43,7 @@
 
 % PDF metadata
 \hypersetup{
-    pdftitle={The latent disciplinary structure of American faculty hiring},
+    pdftitle={Latent disciplinary structures in American faculty hiring},
     pdfauthor={Samantha Magid},
     pdfsubject={Complex systems and faculty hiring networks},
     pdfkeywords={Network science, Faculty hiring, Higher education}
@@ -55,25 +55,60 @@
 
 \begin{abstract}
 
-In systems with many sources and many sinks, the concentration of supply does not necessarily characterize the structure of shared dependencies. We investigate this distinction in the American faculty hiring network, using 278,949 faculty field memberships across 107 academic fields, 361 employing institutions, and 930 doctoral institutions. We construct a network of academic fields whose edges quantify the probability of shared doctoral origins. A constrained random network ensemble preserving each employer's disciplinary composition and doctoral-origin distribution reproduces mean cross-field overlap to within 0.14\% of its observed value, yet fails to reproduce its disciplinary organization. After removing field-specific propensities toward excess overlap, pairwise deviations from expectation remain highly reproducible across disjoint sets of employing institutions (median Spearman correlation of 0.886 across 48 partitions). This reproducibility extends across conventional disciplinary boundaries, revealing a persistent relational structure not captured by institutional hiring portfolios alone. Under hypothetical disruptions to individual doctoral sources, this organization generates twice the root-mean-square disparity in exposure between academic domains predicted by a geographically constrained ensemble, despite identical aggregate exposure. Our findings demonstrate how coarse-grained descriptions of supply networks can conceal reproducible relational structure with consequences for the distribution of disturbances throughout a system.\end{abstract}
+In systems with many sources and many sinks, the concentration of supply does not necessarily identify the structure of shared dependencies. I investigate this distinction in the American faculty hiring network. I construct a network of academic fields whose edges quantify the probability of shared doctoral origins. A constrained random network preserving each employer's disciplinary composition and doctoral-origin distribution accurately reproduces observed mean cross-field overlap, yet fails to reproduce its disciplinary organization. After removing field-specific tendencies toward overlap, pairwise deviations from expectation remain highly reproducible across disjoint sets of employers. This reproducibility extends across conventional disciplinary boundaries, revealing a persistent structure not captured by institutional hiring alone. Under hypothetical disruptions to individual doctoral sources, this organization generates twice the root-mean-square disparity in exposure between academic domains predicted by a geographically constrained ensemble, despite identical aggregate exposure. My findings demonstrate how coarse descriptions of supply networks can conceal relational structure with consequences for the distribution of disturbances to a system.\end{abstract}
 
-\keywords{Network science \and Faculty hiring \and Complex systems}
 
 \section{Introduction}
 \label{sec:introduction}
 
 Understanding many-source/many-sink networks requires describing both the distribution of supply and structure of dependencies. In coarse-grained descriptions, identical aggregate concentrations can arise from very different dependency structures; therefore, marginal statistics may be insufficient to deeply characterize such networks. 
 
+\begin{figure}[h]
+  \centering
+  \begin{minipage}[c]{0.70\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{../h_figures/output/schematics/15_fixed_supply_overlap.pdf}
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.26\linewidth}
+    \caption{\textbf{Identical aggregate supply can yield different field overlap.} Two equally sized fields draw from two doctoral sources. Each source supplies half of the pooled total in both panels. The probability that one draw from each field traces to the same source, $O_{AB}$, is zero when the fields draw from disjoint sources and 0.5 when both fields draw equally from both sources.}
+    \label{fig:fixed-supply-overlap}
+  \end{minipage}
+\end{figure}
 
+The same total contribution from each source can be allocated across sinks in different ways, changing which sinks depend on the same sources (Fig.~\ref{fig:fixed-supply-overlap}). In faculty hiring, doctoral institutions supply faculty to academic fields through the universities that hire them.
+
+Faculty hiring networks are of increasing interest to researchers studying science-of-science and social networks. These networks trace where faculty earned their doctorates and where they went on to work. Studies of these networks have documented steep prestige hierarchies and a high concentration of faculty production. Across U.S.-trained faculty in their study, \citet{wapmanQuantifyingHierarchyDynamics2022a} found that 80\% earned their doctorates at just 20\% of universities. Studies of PhD exchange among academic departments have linked departmental prestige to position in the hiring network (\cite{burrisAcademicCasteSystem2004}). Faculty placements also follow steep prestige hierarchies in computer science, business, and history (\cite{clausetSystematicInequalityHierarchy2015}).
+
+Analysis at the fineness of disciplines and domains reveal some of the underlying structure I seek to investigate. \citet{wapmanQuantifyingHierarchyDynamics2022a} found that faculty production was more concentrated at the domain level than in nearly all constituent fields; that is, hiring inequality seems to increase with coarseness of analysis. 
+
+The recurrence of major doctoral suppliers across fields raises a question about how shared doctoral origins are organized. Which pairs of fields draw from the same universities more often than expected given the field composition and doctoral origins of faculty at each employer?
+
+I measure shared doctoral origins as the probability that two faculty members drawn from different fields earned their doctorates at the same university. I then compare the observed overlap with a randomization that preserves each employer's field composition and doctoral-origin totals. The randomization closely reproduces mean overlap across field pairs, but fields in the same domain share doctoral sources more often than expected. Pairwise deviations from expectation also recur across disjoint sets of employers.
 
 \section{Methods and Data}
 \label{sec:methods}
 
+\subsection{Data and population}
+I use the public U.S. Faculty Hiring Networks data released by \citet{wapmanQuantifyingHierarchyDynamics2022a}, version v2026.08. The data summarize faculty appointments pooled over 2011--2020 by academic field, employing university, and doctoral university. Restricting doctoral origins to U.S. institutions yields 278,949 field memberships across 107 fields, 361 employing universities, and 930 doctoral institutions. A faculty member may contribute to more than one field, so the unit of analysis is a faculty field membership.
 
+I additionally use the disciplinary taxonomy of \citet{wapmanQuantifyingHierarchyDynamics2022a}, which groups academic fields into broader domains. All 107 fields enter the overlap matrix. For the primary comparison of within- and between-domain overlap, I restrict the analysis to the 99 fields assigned to a single domain so that each pair has an unambiguous classification. Among these fields, 699 unordered pairs share a domain and 4,152 belong to different domains.
 
+\subsection{Representation of supply}
+I arrange the data into a placement tensor $\mathcal{N} \in \mathbb{Z}_{\geq0}^{F\times U \times J}$, where empirically, $F = 107$, $U = 361$, and $J = 930$. Therefore, $n_{fuj}$ denotes the number of American faculty in field $f$, working at $u$, and having been trained at $j$.  I then aggregate over employers to retrieve field-specific distributions of doctoral origins:
+\begin{equation}
+    p_{fj} = \frac{\sum_u n_{fuj}}{\sum_{u,j'} n_{fuj'}}
+\end{equation}
+To aggregate these data into a bipartite network, I marginalize over $U$ to obtain the total number of faculty memberships supplied by doctoral institution $j$ to field $f$:
+\begin{equation}
+    A_{fj} = \sum_{u=1}^U n_{fuj}
+\end{equation}
+The resulting matrix $A \in \mathbb{Z}^{F \times J}_{\geq 0}$ is the weighted adjacency matrix of a bipartite network $G = (\mathcal{F} \cup \mathcal{J}, E, A)$.
+
+\newpage
 \section{Results}
 \label{sec:results}
 
+\newpage
 \section{Discussion}
 \label{sec:discussion}
 

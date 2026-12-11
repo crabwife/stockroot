@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  11 DEC 2026 12:51
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  11 DEC 2026 14:12
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -487,34 +487,40 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `cmtt' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
- (./paper.bbl
+<../h_figures/output/schematics/15_fixed_supply_overlap.pdf, id=28, 375.804pt x 144.54pt>
+File: ../h_figures/output/schematics/15_fixed_supply_overlap.pdf Graphic file (type pdf)
+<use ../h_figures/output/schematics/15_fixed_supply_overlap.pdf>
+Package pdftex.def Info: ../h_figures/output/schematics/15_fixed_supply_overlap.pdf  used on input line 70.
+(pdftex.def)             Requested size: 328.82706pt x 126.47878pt.
 
-Package natbib Warning: Empty `thebibliography' environment on input line 8.
+Underfull \hbox (badness 1565) in paragraph at lines 73--73
+[]\T1/ptm/m/n/10 (+20) Figure 1: []\T1/ptm/b/n/10 (+20) Identical ag-gre-
+ []
 
-) [1
+[1
 
 
-{/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}] (./paper.aux)
+{/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc} <../h_figures/output/schematics/15_fixed_supply_overlap.pdf>] [2] [3] (./paper.bbl) [4] (./paper.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `paper.out' has not changed.
-(rerunfilecheck)             Checksum: 37F6F4AA7339CD79801EA728B7B0273D;403.
+(rerunfilecheck)             Checksum: 3749C14DFA1BAA65AD6AE45CAEB549A2;744.
  ) 
 Here is how much of TeX's memory you used:
- 14947 strings out of 467525
- 244051 string characters out of 5418982
- 720734 words of memory out of 5000000
- 43590 multiletter control sequences out of 15000+600000
- 664225 words of font info for 112 fonts, out of 8000000 for 9000
+ 15056 strings out of 467525
+ 246360 string characters out of 5418982
+ 722734 words of memory out of 5000000
+ 43636 multiletter control sequences out of 15000+600000
+ 672962 words of font info for 147 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,8n,79p,1684b,455s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb>
-Output written on paper.pdf (1 page, 77829 bytes).
+ 75i,12n,79p,1389b,460s stack positions out of 10000i,1000n,20000p,200000b,200000s
+</usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
+Output written on paper.pdf (4 pages, 177420 bytes).
 PDF statistics:
- 61 PDF objects out of 1000 (max. 8388607)
- 47 compressed objects within 1 object stream
- 8 named destinations out of 1000 (max. 500000)
- 36897 words of extra memory for PDF output out of 42996 (max. 10000000)
+ 174 PDF objects out of 1000 (max. 8388607)
+ 128 compressed objects within 2 object streams
+ 19 named destinations out of 1000 (max. 500000)
+ 43062 words of extra memory for PDF output out of 51595 (max. 10000000)
 
