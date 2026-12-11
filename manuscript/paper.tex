@@ -227,13 +227,37 @@ H=
 \end{equation}
 
 The importance of this statistical transformation is as follows. 
-
 \begin{figure}[h]
+  \centering
+  \begin{minipage}[c]{0.26\linewidth}
+    \caption{\textbf{Equal concentrations may coexist with different
+      dependencies.} Each system has four equal fields and doctoral origins. Each source supplies one quarter of the total, giving $H(\mathbf{w})=1/4$ in both systems. Mean cross-field overlap is $1/6$ in both.}
+    \label{fig:same-aggregate-different-structure}
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.70\linewidth}
     \centering
-    \includegraphics[width=\linewidth]{../h_figures/output/schematics/19_same_aggregate_different_structure.pdf}
-    \caption{a}
-    \label{fig:a}
+    \includegraphics[width=\linewidth]{../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf}
+  \end{minipage}
 \end{figure}
+
+In \ref{fig:same-aggregate-different-structure}, the two systems have the same aggregate source concentration, within-field concentration, and mean cross-field overlap, yet their respective $K$ matrices are distinct:
+\begin{equation}
+    K_A = \frac{1}{2} 
+    \begin{bmatrix}
+        1 & 1 & 0 & 0 \\
+        1 & 1 & 0 & 0 \\
+        0 & 0 & 1 & 1 \\
+        0 & 0 & 1 & 1 
+    \end{bmatrix},
+    \quad \quad
+    K_B = \frac{1}{4}
+    \begin{bmatrix}
+        2 & 1 & 0 & 1 \\
+        1 & 2 & 1 & 0 \\
+        0 & 1 & 2 & 1 \\
+        1 & 0 & 1 & 2
+    \end{bmatrix}    
+\end{equation}
 
 \newpage
 \section{Results}
