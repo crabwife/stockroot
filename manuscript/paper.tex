@@ -24,7 +24,7 @@
 \usepackage{cleveref}
 
 % Manuscript information
-\title{Network Dynamics of American Faculty Hiring}
+\title{The latent disciplinary structure in U.S. faculty hiring}
 
 \author{
     Samantha Magid \\
@@ -43,7 +43,7 @@
 
 % PDF metadata
 \hypersetup{
-    pdftitle={Network Dynamics of American Faculty Hiring},
+    pdftitle={The latent disciplinary structure of American faculty hiring},
     pdfauthor={Samantha Magid},
     pdfsubject={Complex systems and faculty hiring networks},
     pdfkeywords={Network science, Faculty hiring, Higher education}
@@ -55,13 +55,16 @@
 
 \begin{abstract}
 
-American faculty are drawn disproportionately from a few doctoral institutions, creating shared institutional dependencies across academic fields. I investigate how these dependencies are organized, and to what extent their structure can be explained by the institutional and geographic composition of faculty hiring. Using large faculty membership data, I construct a network in which edge weights represent the probability that faculty drawn from two fields share a doctoral institution. A randomization preserving each employer's field sizes and doctoral-origin composition nearly exactly recovers mean cross-field overlap, but underestimates the difference in overlap between fields belonging to the same and different academic domains. Conditioning additionally on doctoral-source regions leaves much of this difference unaccounted for. Pairwise departures from expected overlap repeatedly persist across disjoint sets of employing institutions, indicating that this structure is not confined to particular employers. Our results demonstrate that aggregate agreement with a model of institutional supply can conceal substantial structure in the distribution of shared dependencies, with consequences for how local disturbances are distributed across the system.
-\end{abstract}
+In systems with many sources and many sinks, the concentration of supply does not necessarily characterize the structure of shared dependencies. We investigate this distinction in the American faculty hiring network, using 278,949 faculty field memberships across 107 academic fields, 361 employing institutions, and 930 doctoral institutions. We construct a network of academic fields whose edges quantify the probability of shared doctoral origins. A constrained random network ensemble preserving each employer's disciplinary composition and doctoral-origin distribution reproduces mean cross-field overlap to within 0.14\% of its observed value, yet fails to reproduce its disciplinary organization. After removing field-specific propensities toward excess overlap, pairwise deviations from expectation remain highly reproducible across disjoint sets of employing institutions (median Spearman correlation of 0.886 across 48 partitions). This reproducibility extends across conventional disciplinary boundaries, revealing a persistent relational structure not captured by institutional hiring portfolios alone. Under hypothetical disruptions to individual doctoral sources, this organization generates twice the root-mean-square disparity in exposure between academic domains predicted by a geographically constrained ensemble, despite identical aggregate exposure. Our findings demonstrate how coarse-grained descriptions of supply networks can conceal reproducible relational structure with consequences for the distribution of disturbances throughout a system.\end{abstract}
 
 \keywords{Network science \and Faculty hiring \and Complex systems}
 
 \section{Introduction}
 \label{sec:introduction}
+
+Understanding many-source/many-sink networks requires describing both the distribution of supply and structure of dependencies. In coarse-grained descriptions, identical aggregate concentrations can arise from very different dependency structures; therefore, marginal statistics may be insufficient to deeply characterize such networks. 
+
+
 
 \section{Methods and Data}
 \label{sec:methods}

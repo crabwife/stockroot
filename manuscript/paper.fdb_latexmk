@@ -1,14 +1,14 @@
 # Fdb version 4
-["bibtex paper"] 1796837044.4637 "paper.aux" "paper.bbl" "paper" 1796837449.42219 0
+["bibtex paper"] 1796837044.4637 "paper.aux" "paper.bbl" "paper" 1797011470.51913 0
   "./PoCS.bib" 1796836430.7859 2292 b5350135f4afa3d97f926b3b99f34dc4 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/natbib/unsrtnat.bst" 1233624470 24550 a41a6405f4de768c43e871d9fbce2bc8 ""
-  "paper.aux" 1796837449.14548 1135 e054235c4a0e66d6eb4cb6c2bd0b5e65 "pdflatex"
+  "paper.aux" 1797011470.14192 1135 e054235c4a0e66d6eb4cb6c2bd0b5e65 "pdflatex"
   (generated)
   "paper.bbl"
   "paper.blg"
   (rewritten before read)
-["pdflatex"] 1796837448.54901 "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" "paper.pdf" "paper" 1796837449.4224 0
-  "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" 1796837448.41015 2768 e455c0c4bdc1bdaf6da5b65f657adf00 ""
+["pdflatex"] 1797011469.30561 "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" "paper.pdf" "paper" 1797011470.51929 0
+  "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" 1797011468.82719 3439 75b8b020b0ecf3f4eed6c0406a7bc5dc ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -107,10 +107,10 @@
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1774209607 3636776 dc5fa9b6b1453b9d196cd42edf876004 ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
   "arxiv.sty" 1704180992 7642 824ef14f3548279d54b419cf5e0f3098 ""
-  "paper.aux" 1796837449.14548 1135 e054235c4a0e66d6eb4cb6c2bd0b5e65 "pdflatex"
+  "paper.aux" 1797011470.14192 1135 e054235c4a0e66d6eb4cb6c2bd0b5e65 "pdflatex"
   "paper.bbl" 1796837044.58491 275 de5ffaf5b665b622658d80bed97ba2a5 "bibtex paper"
-  "paper.out" 1796837449.14602 403 37f6f4aa7339cd79801ea728b7b0273d "pdflatex"
-  "paper.tex" 1796837448.41015 2768 e455c0c4bdc1bdaf6da5b65f657adf00 ""
+  "paper.out" 1797011470.14239 403 37f6f4aa7339cd79801ea728b7b0273d "pdflatex"
+  "paper.tex" 1797011468.82719 3439 75b8b020b0ecf3f4eed6c0406a7bc5dc ""
   (generated)
   "paper.aux"
   "paper.log"

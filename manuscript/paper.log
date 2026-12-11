@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  9 DEC 2026 12:30
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  11 DEC 2026 12:51
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -503,15 +503,15 @@ Package rerunfilecheck Info: File `paper.out' has not changed.
 (rerunfilecheck)             Checksum: 37F6F4AA7339CD79801EA728B7B0273D;403.
  ) 
 Here is how much of TeX's memory you used:
- 14944 strings out of 467525
- 244030 string characters out of 5418982
+ 14947 strings out of 467525
+ 244051 string characters out of 5418982
  720734 words of memory out of 5000000
  43590 multiletter control sequences out of 15000+600000
- 664095 words of font info for 110 fonts, out of 8000000 for 9000
+ 664225 words of font info for 112 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,8n,79p,1353b,455s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,8n,79p,1684b,455s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb>
-Output written on paper.pdf (1 page, 75607 bytes).
+Output written on paper.pdf (1 page, 77829 bytes).
 PDF statistics:
  61 PDF objects out of 1000 (max. 8388607)
  47 compressed objects within 1 object stream
