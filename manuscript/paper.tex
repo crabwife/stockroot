@@ -96,13 +96,52 @@ I additionally use the disciplinary taxonomy of \citet{wapmanQuantifyingHierarch
 \subsection{Representation of supply}
 I arrange the data into a placement tensor $\mathcal{N} \in \mathbb{Z}_{\geq0}^{F\times U \times J}$, where empirically, $F = 107$, $U = 361$, and $J = 930$. Therefore, $n_{fuj}$ denotes the number of American faculty in field $f$, working at $u$, and having been trained at $j$.  I then aggregate over employers to retrieve field-specific distributions of doctoral origins:
 \begin{equation}
-    p_{fj} = \frac{\sum_u n_{fuj}}{\sum_{u,j'} n_{fuj'}}
+    p_{fj} = \frac{\sum_u n_{fuj}}{\sum_{u,j'} n_{fuj'}}.
 \end{equation}
 To aggregate these data into a bipartite network, I marginalize over $U$ to obtain the total number of faculty memberships supplied by doctoral institution $j$ to field $f$:
 \begin{equation}
-    A_{fj} = \sum_{u=1}^U n_{fuj}
+    A_{fj} = \sum_{u=1}^U n_{fuj}.
 \end{equation}
 The resulting matrix $A \in \mathbb{Z}^{F \times J}_{\geq 0}$ is the weighted adjacency matrix of a bipartite network $G = (\mathcal{F} \cup \mathcal{J}, E, A)$.
+
+\begin{figure}[h]
+  \centering
+  \begin{minipage}[c]{0.26\linewidth}
+    \caption{\textbf{Aggregating faculty placements over employers.}
+      (a) The placement tensor $N_{fuj}$ counts faculty memberships
+      in field $f$ at employer $u$ with doctoral origin $j$.
+      (b) Summing over employers gives the weighted biadjacency matrix
+      $A_{fj}=\sum_u N_{fuj}$. The two edges from $j_1$ to $f_1$
+      combine into one edge of weight $3+2=5$.}
+    \label{fig:placement-aggregation}
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.70\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{../h_figures/output/schematics/17_placement_aggregation.pdf}
+  \end{minipage}
+\end{figure}
+
+For a field $f$, the weighted degree is $s_f = \sum_j A_{fj}$, while the weighted degree for a doctoral origin $j$ is $s_j = \sum_f A_{fj}$. Then, the full adjacency matrix of the undirected, bipartite representation is:
+\begin{equation}\bigg[
+    \begin{matrix}
+        0_{F \times F} & A \\
+        A^\text{T} & 0_{J \times J}
+    \end{matrix}\bigg]
+\end{equation}
+
+Because of differences in field size, I normalize each row (field) of $A$ by its strength:
+\[
+p_{fj} = \frac{A_{fj}}{s_f}.
+\]
+Or, in matrix notation, $P = D^{-1}_F A, \ \ D_F = \operatorname{diag}(A\mathbf{1}_J)$, where the matrix $P$ is row-stochastic ($P\mathbf{1}_J = \mathbf{1}_F$). Each row, then, is a conditional probability distribution over doctoral origins: \begin{equation}
+    p_{fj} = \operatorname{Pr}(J=j \mid F = f).
+\end{equation}
+
+We then project the bipartite normalized network matrix $P$ onto its field partition using a weighted Gram matrix (\cite{sreeramPropertiesGramMatrix1994}).
+\[
+O = PP^{T} \ \ O_{fg} = \sum_{j=1}^{J} p_{fj}p_{gj}.
+\]
+
 
 \newpage
 \section{Results}

@@ -1,4 +1,4 @@
-\begin{thebibliography}{3}
+\begin{thebibliography}{4}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -25,5 +25,12 @@ Aaron Clauset, Samuel Arbesman, and Daniel~B. Larremore.
 \newblock \emph{Science Advances}, 1\penalty0 (1):\penalty0 e1400005, February 2015.
 \newblock ISSN 2375-2548.
 \newblock \doi{10.1126/sciadv.1400005}.
+
+\bibitem[Sreeram and Agathoklis(1994)]{sreeramPropertiesGramMatrix1994}
+V.~Sreeram and P.~Agathoklis.
+\newblock On the properties of {{Gram}} matrix.
+\newblock \emph{IEEE Transactions on Circuits and Systems I: Fundamental Theory and Applications}, 41\penalty0 (3):\penalty0 234--237, March 1994.
+\newblock ISSN 1558-1268.
+\newblock \doi{10.1109/81.273922}.
 
 \end{thebibliography}
