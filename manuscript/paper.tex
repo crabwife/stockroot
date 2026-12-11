@@ -142,6 +142,35 @@ We then project the bipartite normalized network matrix $P$ onto its field parti
 O = PP^{T} \ \ O_{fg} = \sum_{j=1}^{J} p_{fj}p_{gj}.
 \]
 
+\begin{figure}[h]
+  \centering
+  \begin{minipage}[c]{0.70\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{../h_figures/output/schematics/18_field_overlap_projection.pdf}
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.26\linewidth}
+    \caption{\textbf{Projecting doctoral-origin profiles onto fields.}
+      (a) Each edge in $P$ gives the share of field $f$ trained at
+      doctoral institution $j$.
+      (b) The dot product of two field profiles gives the edge weight
+      $O_{fg}$ in $O=PP^\mathsf{T}$. Here, the profiles $(1,0)$ and
+      $(1/6,5/6)$ yield an overlap of $1/6$, the probability that two
+      independent draws, one per field, share a doctoral origin.}
+    \label{fig:field-overlap-projection}
+  \end{minipage}
+\end{figure}
+
+The diagonal describes single-field properties, while off-diagonal entries describe cross-field relations. The full sequence of transformations is:
+\[
+\underbrace{\mathcal N}_{\text{Placement tensor}}
+\longrightarrow
+\underbrace{A}_{\text{Count network}}
+\longrightarrow
+\underbrace{P}_{\text{Normalized supply network}}
+\longrightarrow
+\underbrace{O}_{\text{Shared-dependence network}}
+\]
+
 
 \newpage
 \section{Results}
