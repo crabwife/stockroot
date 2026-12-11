@@ -70,7 +70,7 @@ Understanding many-source/many-sink networks requires describing both the distri
     \includegraphics[width=\linewidth]{../h_figures/output/schematics/15_fixed_supply_overlap.pdf}
   \end{minipage}\hfill
   \begin{minipage}[c]{0.26\linewidth}
-    \caption{\textbf{Identical aggregate supply can yield different field overlap.} Two equally sized fields draw from two doctoral sources. Each source supplies half of the pooled total in both panels. The probability that one draw from each field traces to the same source, $O_{AB}$, is zero when the fields draw from disjoint sources and 0.5 when both fields draw equally from both sources.}
+    \caption{\textbf{Identical aggregate supply can yield different field overlap.} Two equally sized fields draw from two doctoral sources. Each source supplies half of the pooled total in both panels. The probability that one draw from each field traces to the same source, $K_{AB}$, is zero when the fields draw from disjoint sources and 0.5 when both fields draw equally from both sources.}
     \label{fig:fixed-supply-overlap}
   \end{minipage}
 \end{figure}
@@ -94,24 +94,24 @@ I use the public U.S. Faculty Hiring Networks data released by \citet{wapmanQuan
 I additionally use the disciplinary taxonomy of \citet{wapmanQuantifyingHierarchyDynamics2022a}, which groups academic fields into broader domains. All 107 fields enter the overlap matrix. For the primary comparison of within- and between-domain overlap, I restrict the analysis to the 99 fields assigned to a single domain so that each pair has an unambiguous classification. Among these fields, 699 unordered pairs share a domain and 4,152 belong to different domains.
 
 \subsection{Representation of supply}
-I arrange the data into a placement tensor $\mathcal{N} \in \mathbb{Z}_{\geq0}^{F\times U \times J}$, where empirically, $F = 107$, $U = 361$, and $J = 930$. Therefore, $n_{fuj}$ denotes the number of American faculty in field $f$, working at $u$, and having been trained at $j$.  I then aggregate over employers to retrieve field-specific distributions of doctoral origins:
+I arrange the data into a faculty placement tensor $\mathcal{F} \in \mathbb{Z}_{\geq0}^{F\times H \times J}$, where empirically, $F = 107$, $H = 361$, and $J = 930$. Therefore, $\mathcal{F}_{fuj}$ denotes the number of American faculty in field $f$, working at $u$, and having been trained at $j$.  I then aggregate over employers to retrieve field-specific distributions of doctoral origins:
 \begin{equation}
-    p_{fj} = \frac{\sum_u n_{fuj}}{\sum_{u,j'} n_{fuj'}}.
+    c_{fj} = \frac{\sum_u \mathcal{F}_{fuj}}{\sum_{u,j'} \mathcal{F}_{fuj'}}.
 \end{equation}
-To aggregate these data into a bipartite network, I marginalize over $U$ to obtain the total number of faculty memberships supplied by doctoral institution $j$ to field $f$:
+To aggregate these data into a bipartite network, I marginalize over the employer index $u$ to obtain the total number of faculty memberships supplied by doctoral institution $j$ to field $f$:
 \begin{equation}
-    A_{fj} = \sum_{u=1}^U n_{fuj}.
+    U_{fj} = \sum_{u=1}^H \mathcal{F}_{fuj}.
 \end{equation}
-The resulting matrix $A \in \mathbb{Z}^{F \times J}_{\geq 0}$ is the weighted adjacency matrix of a bipartite network $G = (\mathcal{F} \cup \mathcal{J}, E, A)$.
+The resulting matrix $U \in \mathbb{Z}^{F \times J}_{\geq 0}$ is the unnormalized weighted biadjacency matrix of a bipartite network $G = (\mathcal{D} \cup \mathcal{J}, E, U)$.
 
 \begin{figure}[h]
   \centering
   \begin{minipage}[c]{0.26\linewidth}
     \caption{\textbf{Aggregating faculty placements over employers.}
-      (a) The placement tensor $N_{fuj}$ counts faculty memberships
+      (a) The placement tensor $\mathcal{F}_{fuj}$ counts faculty memberships
       in field $f$ at employer $u$ with doctoral origin $j$.
       (b) Summing over employers gives the weighted biadjacency matrix
-      $A_{fj}=\sum_u N_{fuj}$. The two edges from $j_1$ to $f_1$
+      $U_{fj}=\sum_u \mathcal{F}_{fuj}$. The two edges from $j_1$ to $f_1$
       combine into one edge of weight $3+2=5$.}
     \label{fig:placement-aggregation}
   \end{minipage}\hfill
@@ -121,25 +121,25 @@ The resulting matrix $A \in \mathbb{Z}^{F \times J}_{\geq 0}$ is the weighted ad
   \end{minipage}
 \end{figure}
 
-For a field $f$, the weighted degree is $s_f = \sum_j A_{fj}$, while the weighted degree for a doctoral origin $j$ is $s_j = \sum_f A_{fj}$. Then, the full adjacency matrix of the undirected, bipartite representation is:
+For a field $f$, the weighted degree is $s_f = \sum_j U_{fj}$, while the weighted degree for a doctoral origin $j$ is $s_j = \sum_f U_{fj}$. Then, the full adjacency matrix of the undirected, bipartite representation is:
 \begin{equation}\bigg[
     \begin{matrix}
-        0_{F \times F} & A \\
-        A^\text{T} & 0_{J \times J}
+        0_{F \times F} & U \\
+        U^\text{T} & 0_{J \times J}
     \end{matrix}\bigg]
 \end{equation}
 
-Because of differences in field size, I normalize each row (field) of $A$ by its strength:
+Because of differences in field size, I normalize each row (field) of $U$ by its strength:
 \[
-p_{fj} = \frac{A_{fj}}{s_f}.
+c_{fj} = \frac{U_{fj}}{s_f}.
 \]
-Or, in matrix notation, $P = D^{-1}_F A, \ \ D_F = \operatorname{diag}(A\mathbf{1}_J)$, where the matrix $P$ is row-stochastic ($P\mathbf{1}_J = \mathbf{1}_F$). Each row, then, is a conditional probability distribution over doctoral origins: \begin{equation}
-    p_{fj} = \operatorname{Pr}(J=j \mid F = f).
+Or, in matrix notation, $C = D^{-1}_F U, \ \ D_F = \operatorname{diag}(U\mathbf{1}_J)$, where the matrix $C$ is row-stochastic ($C\mathbf{1}_J = \mathbf{1}_F$). Each row, then, is a conditional probability distribution over doctoral origins: \begin{equation}
+    c_{fj} = \operatorname{Pr}(J=j \mid F = f).
 \end{equation}
 
-We then project the bipartite normalized network matrix $P$ onto its field partition using a weighted Gram matrix (\cite{sreeramPropertiesGramMatrix1994}).
+We then project the bipartite normalized network matrix $C$ onto its field partition using a Gram matrix (linear kernel; \cite{sreeramPropertiesGramMatrix1994}).
 \[
-O = PP^{T} \ \ O_{fg} = \sum_{j=1}^{J} p_{fj}p_{gj}.
+K = CC^{T} \ \ K_{fg} = \sum_{j=1}^{J} c_{fj}c_{gj}.
 \]
 
 \begin{figure}[h]
@@ -150,10 +150,10 @@ O = PP^{T} \ \ O_{fg} = \sum_{j=1}^{J} p_{fj}p_{gj}.
   \end{minipage}\hfill
   \begin{minipage}[c]{0.26\linewidth}
     \caption{\textbf{Projecting doctoral-origin profiles onto fields.}
-      (a) Each edge in $P$ gives the share of field $f$ trained at
+      (a) Each edge in $C$ gives the share of field $f$ trained at
       doctoral institution $j$.
       (b) The dot product of two field profiles gives the edge weight
-      $O_{fg}$ in $O=PP^\mathsf{T}$. Here, the profiles $(1,0)$ and
+      $K_{fg}$ in $K=CC^\mathsf{T}$. Here, the profiles $(1,0)$ and
       $(1/6,5/6)$ yield an overlap of $1/6$, the probability that two
       independent draws, one per field, share a doctoral origin.}
     \label{fig:field-overlap-projection}
@@ -162,13 +162,13 @@ O = PP^{T} \ \ O_{fg} = \sum_{j=1}^{J} p_{fj}p_{gj}.
 
 The diagonal describes single-field properties, while off-diagonal entries describe cross-field relations. The full sequence of transformations is:
 \[
-\underbrace{\mathcal N}_{\text{Placement tensor}}
+\underbrace{\mathcal F}_{\text{Faculty placements}}
 \longrightarrow
-\underbrace{A}_{\text{Count network}}
+\underbrace{U}_{\text{Unnormalized counts}}
 \longrightarrow
-\underbrace{P}_{\text{Normalized supply network}}
+\underbrace{C}_{\text{Conditional shares}}
 \longrightarrow
-\underbrace{O}_{\text{Shared-dependence network}}
+\underbrace{K}_{\text{Overlap kernel}}
 \]
 
 
