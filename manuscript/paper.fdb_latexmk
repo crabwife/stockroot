@@ -1,23 +1,24 @@
 # Fdb version 4
-["bibtex paper"] 1797028106.66647 "paper.aux" "paper.bbl" "paper" 1797028194.41491 0
-  "./PoCS.bib" 1797026763.1213 7008 ce5b2bdf28c7dfa334e1026058942c36 ""
+["bibtex paper"] 1797030638.00433 "paper.aux" "paper.bbl" "paper" 1797030779.16028 0
+  "./PoCS.bib" 1797030101.76052 7288 c0efb0adf369aadf2a166e8e098d99c2 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/natbib/unsrtnat.bst" 1233624470 24550 a41a6405f4de768c43e871d9fbce2bc8 ""
-  "paper.aux" 1797028194.10414 5109 415c0c2d3a0142accf4ffb9ecccf598e "pdflatex"
+  "paper.aux" 1797030778.85044 6769 c36b62b6a133f01021f314376be69f05 "pdflatex"
   (generated)
   "paper.bbl"
   "paper.blg"
   (rewritten before read)
-["pdflatex"] 1797028193.48034 "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" "paper.pdf" "paper" 1797028194.41512 0
-  "../h_figures/output/schematics/15_fixed_supply_overlap.pdf" 1797025787.99294 22145 37c95a118ec816a3694a8d9374ec8c36 ""
-  "../h_figures/output/schematics/17_placement_aggregation.pdf" 1797025788.64627 73047 32b8e48d2ea4e515c8b83d41a48c165f ""
-  "../h_figures/output/schematics/18_field_overlap_projection.pdf" 1797027567.11777 29618 f736ae48b95626193c621e318b321d73 ""
-  "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" 1797028193.35801 10868 44587f9f51566f94addd15ec0d8d58fd ""
+["pdflatex"] 1797030778.21522 "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" "paper.pdf" "paper" 1797030779.16047 0
+  "../h_figures/output/schematics/15_fixed_supply_overlap.pdf" 1797028666.00882 22220 0432107aee5b436c256bb25eca78eeb2 ""
+  "../h_figures/output/schematics/17_placement_aggregation.pdf" 1797028666.64014 75522 8944a3aae8bf637bb05d942194892219 ""
+  "../h_figures/output/schematics/18_field_overlap_projection.pdf" 1797028666.94537 110705 843ceeb60336900292b17f616137555f ""
+  "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" 1797030778.09251 13123 bbf3cf598c489454a6b9fedafd142097 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmb8r.tfm" 1136768653 4524 6bce29db5bc272ba5f332261583fee9c ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmb8t.tfm" 1136768653 6880 f19b8995b61c334d78fc734065f6b4d4 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmbc8t.tfm" 1136768653 16820 c06a5e067b0ad78c9474777b7e2265b7 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmr8c.tfm" 1136768653 1352 fa28a7e6d323c65ce7d13d5342ff6be2 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmr8r.tfm" 1136768653 4408 25b74d011a4c66b7f212c0cc3c90061b ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmr8t.tfm" 1136768653 6672 e3ab9e37e925f3045c9005e6d1473d56 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmrc8t.tfm" 1136768653 16648 7e91c60ebf91b9c60e16ef52b3070f9c ""
@@ -53,6 +54,7 @@
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb" 1136849748 45458 a3faba884469519614ca56ba5f6b1de1 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/vf/adobe/times/ptmb8t.vf" 1136768653 2340 df9c920cc5688ebbf16a93f45ce7bdd3 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/vf/adobe/times/ptmbc8t.vf" 1136768653 3604 29c743896336655d7560376b87cafe22 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/vf/adobe/times/ptmr8c.vf" 1136768653 3556 8a9a6dcbcd146ef985683f677f4758a6 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/vf/adobe/times/ptmr8t.vf" 1136768653 2348 91706c542228501c410c266421fbe30c ""
   "/usr/local/texlive/2026/texmf-dist/fonts/vf/adobe/times/ptmrc8t.vf" 1136768653 3608 78e4c999d9e69f03f448158d01821741 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/vf/adobe/times/ptmri8t.vf" 1136768653 2328 6cd7df782b09b29cfc4d93e55b6b9a59 ""
@@ -116,6 +118,7 @@
   "/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-ptm.cfg" 1772226603 12427 a6802929d6bd2a4ba6d4f5db602da2b4 ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/natbib/natbib.sty" 1291685959 45456 1c8843383c0bd05870c45fa0ebea6cc2 ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/psnfss/t1ptm.fd" 1137110629 774 61d7da1e9f9e74989b196d147e623736 ""
+  "/usr/local/texlive/2026/texmf-dist/tex/latex/psnfss/ts1ptm.fd" 1137110629 619 96f56dc5d1ef1fe1121f1cfeec70ee0c ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/refcount/refcount.sty" 1576624809 9878 9e94e8fa600d95f9c7731bb21dfb67a4 ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty" 1750533675 9684 a33a14b82ce60d6e77cb9be689d79ee6 ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/units/nicefrac.sty" 1137111039 4029 0462ee5ab265cf59dc15a41a3b883101 ""
@@ -125,10 +128,10 @@
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1774209607 3636776 dc5fa9b6b1453b9d196cd42edf876004 ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
   "arxiv.sty" 1704180992 7642 824ef14f3548279d54b419cf5e0f3098 ""
-  "paper.aux" 1797028194.10414 5109 415c0c2d3a0142accf4ffb9ecccf598e "pdflatex"
-  "paper.bbl" 1797028106.79326 1762 07c1dbe04774eb75d97aa7c88da99226 "bibtex paper"
-  "paper.out" 1797028194.10474 744 3749c14dfa1baa65ad6ae45caeb549a2 "pdflatex"
-  "paper.tex" 1797028193.35801 10868 44587f9f51566f94addd15ec0d8d58fd ""
+  "paper.aux" 1797030778.85044 6769 c36b62b6a133f01021f314376be69f05 "pdflatex"
+  "paper.bbl" 1797030638.13322 1762 07c1dbe04774eb75d97aa7c88da99226 "bibtex paper"
+  "paper.out" 1797030778.85113 744 3749c14dfa1baa65ad6ae45caeb549a2 "pdflatex"
+  "paper.tex" 1797030778.09251 13123 bbf3cf598c489454a6b9fedafd142097 ""
   (generated)
   "paper.aux"
   "paper.log"

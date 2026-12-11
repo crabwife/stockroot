@@ -97,10 +97,12 @@ I additionally use the disciplinary taxonomy of \citet{wapmanQuantifyingHierarch
 I arrange the data into a faculty placement tensor $\mathcal{F} \in \mathbb{Z}_{\geq0}^{F\times H \times J}$, where empirically, $F = 107$, $H = 361$, and $J = 930$. Therefore, $\mathcal{F}_{fuj}$ denotes the number of American faculty in field $f$, working at $u$, and having been trained at $j$.  I then aggregate over employers to retrieve field-specific distributions of doctoral origins:
 \begin{equation}
     c_{fj} = \frac{\sum_u \mathcal{F}_{fuj}}{\sum_{u,j'} \mathcal{F}_{fuj'}}.
+    \label{eq:origins}
 \end{equation}
 To aggregate these data into a bipartite network, I marginalize over the employer index $u$ to obtain the total number of faculty memberships supplied by doctoral institution $j$ to field $f$:
 \begin{equation}
     U_{fj} = \sum_{u=1}^H \mathcal{F}_{fuj}.
+    \label{eq:unnorm-supply}
 \end{equation}
 The resulting matrix $U \in \mathbb{Z}^{F \times J}_{\geq 0}$ is the unnormalized weighted biadjacency matrix of a bipartite network $G = (\mathcal{D} \cup \mathcal{J}, E, U)$.
 
@@ -125,22 +127,27 @@ For a field $f$, the weighted degree is $s_f = \sum_j U_{fj}$, while the weighte
 \begin{equation}\bigg[
     \begin{matrix}
         0_{F \times F} & U \\
-        U^\text{T} & 0_{J \times J}
+        U^\top & 0_{J \times J}
     \end{matrix}\bigg]
+    \label{eq:full-adj-mat}
 \end{equation}
 
 Because of differences in field size, I normalize each row (field) of $U$ by its strength:
-\[
-c_{fj} = \frac{U_{fj}}{s_f}.
-\]
+\begin{equation}
+   c_{fj} = \frac{U_{fj}}{s_f}.
+   \label{eq:normalization}
+\end{equation}
 Or, in matrix notation, $C = D^{-1}_F U, \ \ D_F = \operatorname{diag}(U\mathbf{1}_J)$, where the matrix $C$ is row-stochastic ($C\mathbf{1}_J = \mathbf{1}_F$). Each row, then, is a conditional probability distribution over doctoral origins: \begin{equation}
     c_{fj} = \operatorname{Pr}(J=j \mid F = f).
+    \label{eq:conditional-shares}
 \end{equation}
 
 We then project the bipartite normalized network matrix $C$ onto its field partition using a Gram matrix (linear kernel; \cite{sreeramPropertiesGramMatrix1994}).
-\[
-K = CC^{T} \ \ K_{fg} = \sum_{j=1}^{J} c_{fj}c_{gj}.
-\]
+\begin{equation}
+    K = CC^{T}, \ \ K_{fg} = \sum_{j=1}^{J} c_{fj}c_{gj}.
+    \label{eq:gram-overlap}
+\end{equation}
+
 
 \begin{figure}[h]
   \centering
@@ -161,7 +168,7 @@ K = CC^{T} \ \ K_{fg} = \sum_{j=1}^{J} c_{fj}c_{gj}.
 \end{figure}
 
 The diagonal describes single-field properties, while off-diagonal entries describe cross-field relations. The full sequence of transformations is:
-\[
+\begin{equation}
 \underbrace{\mathcal F}_{\text{Faculty placements}}
 \longrightarrow
 \underbrace{U}_{\text{Unnormalized counts}}
@@ -169,9 +176,58 @@ The diagonal describes single-field properties, while off-diagonal entries descr
 \underbrace{C}_{\text{Conditional shares}}
 \longrightarrow
 \underbrace{K}_{\text{Overlap kernel}}
-\]
+\label{eq:full-transformation}
+\end{equation}
+
+Next, let 
+\begin{equation}
+\mathbf{w} = (w_1,\dots,w_F)^\top, \ \ \sum_{f=1}^F w_f = 1, \ \ w_f \geq 0,
+\label{eq:w-distribution}
+\end{equation}
+where $w_f$ is the probability of selecting field $f$. We use two weightings of $w_f$:
+\begin{itemize}
+    \item \textbf{Uniform}: $w_f = 1/F$, giving every field equal representation.
+    \item \textbf{Membership}: $w_f = s_f/\sum_g s_g$, giving every faculty membership equal representation.
+\end{itemize}
+
+Given~\eqref{eq:conditional-shares}, the marginal probability of drawing a faculty membership with doctoral origin $j$ is:
+\begin{equation}
+    q_j = \operatorname{Pr}(J=j) = \sum_{f=1}^F w_f c_{fj},
+    \label{eq:marginal-prob}
+\end{equation}
+or in matrix notation, $\mathbf{q} = C^\top\mathbf{w}$. We measure concentration by origin using the Herfindahl-Hirschman index:
+\begin{equation}
+    H(\mathbf{w}) = \sum_{j=1}^{J} q^2_j.
+    \label{eq:hh-index}
+\end{equation}
+This is the probability that two independent draws from the aggregate population share a doctoral origin ($H(\mathbf{w} = \mathbf{q}^\top\mathbf{q})$ in matrix notation). From this, it follows that
+\begin{equation}
+    \begin{aligned}
+        H(\mathbf{w}) &= \mathbf{q}^\top\mathbf{q} \\
+        &= (C^\top\mathbf{w})^\top(C^\top\mathbf{w}) \\
+        &= \mathbf{w}^\top CC^\top \mathbf{w} \\
+        &= \mathbf{w}^\top K \mathbf{w}
+    \end{aligned}
+    \label{eq:derive-overlap}
+\end{equation}
+$K$ is symmetric; therefore, we can seperate the contributions of its diagonal and off-diagonal elements:
+\begin{equation}
+H(\mathbf w)=
+\underbrace{\sum_f w_f^2K_{ff}}_{\text{Within-field concentration}}
++
+\underbrace{2\sum_{f<g}w_fw_gK_{fg}}_{\text{Cross-field overlap}}
+\end{equation}
+Under uniform weighting ($w_f = 1/F$), this becomes
+\begin{equation}
+H=
+\frac{1}{F^2}
+\left(
+\operatorname{tr}(K)+2\sum_{f<g}K_{fg}
+\right).
+\end{equation}
 
 
+This
 \newpage
 \section{Results}
 \label{sec:results}

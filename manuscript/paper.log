@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  11 DEC 2026 17:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  11 DEC 2026 18:12
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -497,6 +497,11 @@ Underfull \hbox (badness 1565) in paragraph at lines 73--73
 []\T1/ptm/m/n/10 (+20) Figure 1: []\T1/ptm/b/n/10 (+20) Identical ag-gre-
  []
 
+
+Underfull \hbox (badness 2343) in paragraph at lines 73--73
+\T1/ptm/m/n/10 (+20) 0.5 when both fields draw
+ []
+
 [1
 
 
@@ -504,7 +509,7 @@ Underfull \hbox (badness 1565) in paragraph at lines 73--73
 <../h_figures/output/schematics/17_placement_aggregation.pdf, id=77, 650.43pt x 289.08pt>
 File: ../h_figures/output/schematics/17_placement_aggregation.pdf Graphic file (type pdf)
 <use ../h_figures/output/schematics/17_placement_aggregation.pdf>
-Package pdftex.def Info: ../h_figures/output/schematics/17_placement_aggregation.pdf  used on input line 120.
+Package pdftex.def Info: ../h_figures/output/schematics/17_placement_aggregation.pdf  used on input line 122.
 (pdftex.def)             Requested size: 328.82706pt x 146.14964pt.
 
 
@@ -514,13 +519,16 @@ LaTeX Warning: `h' float specifier changed to `ht'.
 <../h_figures/output/schematics/18_field_overlap_projection.pdf, id=99, 650.43pt x 289.08pt>
 File: ../h_figures/output/schematics/18_field_overlap_projection.pdf Graphic file (type pdf)
 <use ../h_figures/output/schematics/18_field_overlap_projection.pdf>
-Package pdftex.def Info: ../h_figures/output/schematics/18_field_overlap_projection.pdf  used on input line 149.
+Package pdftex.def Info: ../h_figures/output/schematics/18_field_overlap_projection.pdf  used on input line 156.
 (pdftex.def)             Requested size: 328.82706pt x 146.14964pt.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `cmss' (encoding: OT1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
- [3 <../h_figures/output/schematics/17_placement_aggregation.pdf> <../h_figures/output/schematics/18_field_overlap_projection.pdf>] [4] (./paper.bbl) [5] (./paper.aux)
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 189.
+ (/usr/local/texlive/2026/texmf-dist/tex/latex/psnfss/ts1ptm.fd
+File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
+) [3 <../h_figures/output/schematics/17_placement_aggregation.pdf> <../h_figures/output/schematics/18_field_overlap_projection.pdf>] [4] [5] (./paper.bbl) [6] (./paper.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -529,18 +537,18 @@ Package rerunfilecheck Info: File `paper.out' has not changed.
 (rerunfilecheck)             Checksum: 3749C14DFA1BAA65AD6AE45CAEB549A2;744.
  ) 
 Here is how much of TeX's memory you used:
- 15145 strings out of 467525
- 248452 string characters out of 5418982
+ 15211 strings out of 467525
+ 249540 string characters out of 5418982
  725734 words of memory out of 5000000
- 43680 multiletter control sequences out of 15000+600000
- 680452 words of font info for 176 fonts, out of 8000000 for 9000
+ 43728 multiletter control sequences out of 15000+600000
+ 680822 words of font info for 179 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,13n,79p,1389b,464s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,13n,79p,1389b,468s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmss8.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on paper.pdf (5 pages, 300517 bytes).
+Output written on paper.pdf (6 pages, 389874 bytes).
 PDF statistics:
- 261 PDF objects out of 1000 (max. 8388607)
- 180 compressed objects within 2 object streams
- 25 named destinations out of 1000 (max. 500000)
- 52288 words of extra memory for PDF output out of 61914 (max. 10000000)
+ 291 PDF objects out of 1000 (max. 8388607)
+ 202 compressed objects within 3 object streams
+ 35 named destinations out of 1000 (max. 500000)
+ 54336 words of extra memory for PDF output out of 61914 (max. 10000000)
 
