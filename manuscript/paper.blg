@@ -3,44 +3,47 @@ Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: paper.aux
 The style file: unsrtnat.bst
 Database file #1: PoCS.bib
-You've used 8 entries,
+Warning--empty year in aboutExploitsMom
+Warning--empty year in PhDInformationTechnology
+You've used 12 entries,
             2481 wiz_defined-function locations,
-            624 strings with 6411 characters,
-and the built_in function-call counts, 3052 in all, are:
-= -- 272
-> -- 132
-< -- 4
-+ -- 54
-- -- 38
-* -- 251
-:= -- 492
-add.period$ -- 32
-call.type$ -- 8
-change.case$ -- 16
-chr.to.int$ -- 8
-cite$ -- 8
-duplicate$ -- 142
-empty$ -- 285
-format.name$ -- 48
-if$ -- 639
+            651 strings with 7081 characters,
+and the built_in function-call counts, 4252 in all, are:
+= -- 370
+> -- 180
+< -- 7
++ -- 76
+- -- 52
+* -- 326
+:= -- 683
+add.period$ -- 45
+call.type$ -- 12
+change.case$ -- 24
+chr.to.int$ -- 12
+cite$ -- 14
+duplicate$ -- 207
+empty$ -- 410
+format.name$ -- 66
+if$ -- 895
 int.to.chr$ -- 1
-int.to.str$ -- 9
-missing$ -- 6
-newline$ -- 56
-num.names$ -- 24
-pop$ -- 58
+int.to.str$ -- 13
+missing$ -- 8
+newline$ -- 77
+num.names$ -- 36
+pop$ -- 98
 preamble$ -- 1
-purify$ -- 8
+purify$ -- 12
 quote$ -- 0
-skip$ -- 82
+skip$ -- 125
 stack$ -- 0
-substring$ -- 149
-swap$ -- 22
+substring$ -- 175
+swap$ -- 32
 text.length$ -- 0
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 56
-warning$ -- 0
-while$ -- 26
+type$ -- 84
+warning$ -- 2
+while$ -- 35
 width$ -- 0
-write$ -- 125
+write$ -- 174
+(There were 2 warnings)

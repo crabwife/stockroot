@@ -1,19 +1,19 @@
 # Fdb version 4
-["bibtex paper"] 1797103178.07137 "paper.aux" "paper.bbl" "paper" 1797103179.158 0
-  "./PoCS.bib" 1797051349.55904 11977 6eb214d360d34800838d455a9eff900e ""
+["bibtex paper"] 1797112499.28517 "paper.aux" "paper.bbl" "paper" 1797112535.00828 0
+  "./PoCS.bib" 1797111724.57487 15481 7237a9a8a7ec1a8e3476803d1410926b ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/natbib/unsrtnat.bst" 1233624470 24550 a41a6405f4de768c43e871d9fbce2bc8 ""
-  "paper.aux" 1797103178.86471 15917 d7fb782ad92a9db08e2e61f65ec39204 "pdflatex"
+  "paper.aux" 1797112534.67591 19729 e6ef7f9fa4f59a2227d40a68d78dab0d "pdflatex"
   (generated)
   "paper.bbl"
   "paper.blg"
   (rewritten before read)
-["pdflatex"] 1797103178.20269 "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" "paper.pdf" "paper" 1797103179.15819 0
+["pdflatex"] 1797112533.92746 "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" "paper.pdf" "paper" 1797112535.00851 0
   "../h_figures/output/schematics/15_fixed_supply_overlap.pdf" 1797048634.264 22220 0432107aee5b436c256bb25eca78eeb2 ""
   "../h_figures/output/schematics/17_placement_aggregation.pdf" 1797048634.93396 75522 8944a3aae8bf637bb05d942194892219 ""
   "../h_figures/output/schematics/18_field_overlap_projection.pdf" 1797048635.31012 110970 983c28206086b654c6af020e38f3c69d ""
   "../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf" 1797048635.77599 25955 5d27284da6465ff3722b4d07fd5bfc29 ""
   "../h_figures/output/schematics/21_source_disturbance_exposure.pdf" 1797048636.15471 74500 35d0050fc81d72294887548181e4653e ""
-  "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" 1797103176.99348 32894 54ca3e6c501056820b5718802da45896 ""
+  "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" 1797112533.80126 39470 35f2b557bbee7089fa1412a6596487cd ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -118,6 +118,8 @@
   "/usr/local/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty" 1579991033 13886 d1306dcf79a944f6988e688c1785f9ce ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/etoolbox/etoolbox.sty" 1759437024 46885 8953c67ffba03252c6090aa19568b8ba ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty" 1739048179 31715 19e60610b63819fe670dfa1cd84a4e94 ""
+  "/usr/local/texlive/2026/texmf-dist/tex/latex/footmisc/footmisc.sty" 1746824472 18109 4de394dbf43fe44e00e619c01475403a ""
+  "/usr/local/texlive/2026/texmf-dist/tex/latex/gensymb/gensymb.sty" 1666126245 4629 bbc3d88bc1fe1146ecbefa95c41cab26 ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/geometry/geometry.sty" 1772916678 41904 7711079366884e0d15963c9d40019853 ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-cfg/graphics.cfg" 1465944070 1224 978390e9c2234eab29404bc21b268d1e ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/graphics-def/pdftex.def" 1759176675 19626 23e2822b9b2b5005f4c549ca98b9334d ""
@@ -125,6 +127,7 @@
   "/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/graphicx.sty" 1748806692 8118 43b99e52946c33a23f5f43b52d5cc5ec ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/keyval.sty" 1748806692 2671 d9941f4bf4750e9b0603c9a2ec54693b ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/graphics/trig.sty" 1748806692 4023 e66acf578d6b564c4670fb57ff336a7a ""
+  "/usr/local/texlive/2026/texmf-dist/tex/latex/grfext/grfext.sty" 1575499774 7133 b94bbacbee6e4fdccdc7f810b2aec370 ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/hycolor/hycolor.sty" 1580250785 17914 4c28a13fc3d975e6e81c9bea1d697276 ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/hyperref/hpdftex.def" 1769721417 48140 0d317d7fb0c7460a10b7b2713db57305 ""
   "/usr/local/texlive/2026/texmf-dist/tex/latex/hyperref/hyperref.sty" 1769721417 223349 c7928c099a8656537a829ba316c95536 ""
@@ -154,10 +157,10 @@
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1774209607 3636776 dc5fa9b6b1453b9d196cd42edf876004 ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
   "arxiv.sty" 1704180992 7642 824ef14f3548279d54b419cf5e0f3098 ""
-  "paper.aux" 1797103178.86471 15917 d7fb782ad92a9db08e2e61f65ec39204 "pdflatex"
-  "paper.bbl" 1797103178.20009 2896 db6e25fef114357d32457dda0bb773f5 "bibtex paper"
-  "paper.out" 1797103178.86597 2805 ec9acc22963680855ee32b2ee36a38fc "pdflatex"
-  "paper.tex" 1797103176.99348 32894 54ca3e6c501056820b5718802da45896 ""
+  "paper.aux" 1797112534.67591 19729 e6ef7f9fa4f59a2227d40a68d78dab0d "pdflatex"
+  "paper.bbl" 1797112499.42277 3769 e20aacf002af077c5df0ca24ee5aa950 "bibtex paper"
+  "paper.out" 1797112534.67714 3444 8583a0717ec6ff504fede0e8e519edcb "pdflatex"
+  "paper.tex" 1797112533.80126 39470 35f2b557bbee7089fa1412a6596487cd ""
   (generated)
   "paper.aux"
   "paper.log"

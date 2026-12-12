@@ -1,4 +1,4 @@
-\begin{thebibliography}{8}
+\begin{thebibliography}{12}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -52,5 +52,26 @@ Zekai He, Ni~Zhen, and Chaojiang Wu.
 \newblock \emph{Journal of Informetrics}, 13\penalty0 (3):\penalty0 771--784, August 2019.
 \newblock ISSN 1751-1577.
 \newblock \doi{10.1016/j.joi.2019.05.001}.
+
+\bibitem[Alemi et~al.(2015)Alemi, Bierbaum, Myers, and Sethna]{alemiYouCanRun2015}
+Alexander~A. Alemi, Matthew Bierbaum, Christopher~R. Myers, and James~P. Sethna.
+\newblock You can run, you can hide: {{The}} epidemiology and statistical mechanics of zombies.
+\newblock \emph{Physical Review E}, 92\penalty0 (5):\penalty0 052801, November 2015.
+\newblock \doi{10.1103/PhysRevE.92.052801}.
+
+\bibitem[Annear(2015)]{annearSmallCrowdZombies2015}
+Steve Annear.
+\newblock Small crowd of zombies marches through {{Boston}}.
+\newblock \emph{The Boston Globe}, October 2015.
+\newblock ISSN 0743-1791.
+
+\bibitem[{Randall Munroe}()]{aboutExploitsMom}
+{Randall Munroe}.
+\newblock Exploits of a {{Mom}}.
+
+\bibitem[{UTSA Admissions}()]{PhDInformationTechnology}
+{UTSA Admissions}.
+\newblock {{UTSA IT PhD}}.
+\newblock https://future.utsa.edu/programs/doctoral/information-technology/.
 
 \end{thebibliography}

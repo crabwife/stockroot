@@ -9,8 +9,8 @@
 \newlabel{sec:introduction}{{1}{1}{Introduction}{section.1}{}}
 \newlabel{sec:introduction@cref}{{[section][1][]1}{[1][1][]1}{}{}{}}
 \@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces \textbf  {Identical aggregate supply can yield different field overlap.} Two equally sized fields draw from two doctoral sources. Each source supplies half of the pooled total in both panels. The probability that one draw from each field traces to the same source, $K_{AB}$, is zero when the fields draw from disjoint sources and 0.5 when both fields draw equally from both sources.}}{1}{figure.1}\protected@file@percent }
-\newlabel{fig:fixed-supply-overlap}{{1}{1}{\textbf {Identical aggregate supply can yield different field overlap.} Two equally sized fields draw from two doctoral sources. Each source supplies half of the pooled total in both panels. The probability that one draw from each field traces to the same source, $K_{AB}$, is zero when the fields draw from disjoint sources and 0.5 when both fields draw equally from both sources}{figure.1}{}}
-\newlabel{fig:fixed-supply-overlap@cref}{{[figure][1][]1}{[1][1][]1}{}{}{}}
+\newlabel{fig:supply-fixed-totals}{{1}{1}{\textbf {Identical aggregate supply can yield different field overlap.} Two equally sized fields draw from two doctoral sources. Each source supplies half of the pooled total in both panels. The probability that one draw from each field traces to the same source, $K_{AB}$, is zero when the fields draw from disjoint sources and 0.5 when both fields draw equally from both sources}{figure.1}{}}
+\newlabel{fig:supply-fixed-totals@cref}{{[figure][1][]1}{[1][1][]1}{}{}{}}
 \citation{wapmanQuantifyingHierarchyDynamics2022a}
 \citation{wapmanDataQuantifyingHierarchy2026}
 \citation{wapmanQuantifyingHierarchyDynamics2022a}
@@ -20,122 +20,155 @@
 \newlabel{sec:methods}{{2}{2}{Methods and Data}{section.2}{}}
 \newlabel{sec:methods@cref}{{[section][2][]2}{[1][2][]2}{}{}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.1}Data and population}{2}{subsection.2.1}\protected@file@percent }
-\newlabel{subsec:data-pop}{{2.1}{2}{Data and population}{subsection.2.1}{}}
-\newlabel{subsec:data-pop@cref}{{[subsection][1][2]2.1}{[1][2][]2}{}{}{}}
+\newlabel{subsec:data}{{2.1}{2}{Data and population}{subsection.2.1}{}}
+\newlabel{subsec:data@cref}{{[subsection][1][2]2.1}{[1][2][]2}{}{}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.2}Representation of supply}{2}{subsection.2.2}\protected@file@percent }
-\newlabel{subsec:supp-rep}{{2.2}{2}{Representation of supply}{subsection.2.2}{}}
-\newlabel{subsec:supp-rep@cref}{{[subsection][2][2]2.2}{[1][2][]2}{}{}{}}
-\newlabel{eq:origins}{{1}{2}{Representation of supply}{equation.1}{}}
-\newlabel{eq:origins@cref}{{[equation][1][]1}{[1][2][]2}{}{}{}}
-\newlabel{eq:unnorm-supply}{{2}{2}{Representation of supply}{equation.2}{}}
-\newlabel{eq:unnorm-supply@cref}{{[equation][2][]2}{[1][2][]2}{}{}{}}
+\newlabel{subsec:supply}{{2.2}{2}{Representation of supply}{subsection.2.2}{}}
+\newlabel{subsec:supply@cref}{{[subsection][2][2]2.2}{[1][2][]2}{}{}{}}
+\newlabel{eq:supply-shares}{{1}{2}{Representation of supply}{equation.1}{}}
+\newlabel{eq:supply-shares@cref}{{[equation][1][]1}{[1][2][]2}{}{}{}}
+\newlabel{eq:supply-counts}{{2}{2}{Representation of supply}{equation.2}{}}
+\newlabel{eq:supply-counts@cref}{{[equation][2][]2}{[1][2][]2}{}{}{}}
 \@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces \textbf  {Aggregating faculty placements over employers.} (a) The placement tensor $\mathcal  {F}_{fuj}$ counts faculty memberships in field $f$ at employer $u$ with doctoral origin $j$. (b) Summing over employers gives the weighted biadjacency matrix $U_{fj}=\DOTSB \sum@ \slimits@ _u \mathcal  {F}_{fuj}$. The two edges from $j_1$ to $f_1$ combine into one edge of weight $3+2=5$.}}{3}{figure.2}\protected@file@percent }
-\newlabel{fig:placement-aggregation}{{2}{3}{\textbf {Aggregating faculty placements over employers.} (a) The placement tensor $\mathcal {F}_{fuj}$ counts faculty memberships in field $f$ at employer $u$ with doctoral origin $j$. (b) Summing over employers gives the weighted biadjacency matrix $U_{fj}=\sum _u \mathcal {F}_{fuj}$. The two edges from $j_1$ to $f_1$ combine into one edge of weight $3+2=5$}{figure.2}{}}
-\newlabel{fig:placement-aggregation@cref}{{[figure][2][]2}{[1][2][]3}{}{}{}}
-\newlabel{eq:gram-overlap}{{3}{3}{Representation of supply}{equation.3}{}}
-\newlabel{eq:gram-overlap@cref}{{[equation][3][]3}{[1][2][]3}{}{}{}}
+\newlabel{fig:supply-counts}{{2}{3}{\textbf {Aggregating faculty placements over employers.} (a) The placement tensor $\mathcal {F}_{fuj}$ counts faculty memberships in field $f$ at employer $u$ with doctoral origin $j$. (b) Summing over employers gives the weighted biadjacency matrix $U_{fj}=\sum _u \mathcal {F}_{fuj}$. The two edges from $j_1$ to $f_1$ combine into one edge of weight $3+2=5$}{figure.2}{}}
+\newlabel{fig:supply-counts@cref}{{[figure][2][]2}{[1][2][]3}{}{}{}}
+\newlabel{eq:overlap-kernel}{{3}{3}{Representation of supply}{equation.3}{}}
+\newlabel{eq:overlap-kernel@cref}{{[equation][3][]3}{[1][2][]3}{}{}{}}
 \@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces \textbf  {Projecting doctoral-origin profiles onto fields.} (a) Each edge in $C$ gives the share of faculty memberships in field $f$ with a doctorate from institution $j$. (b) The dot product of two field profiles gives the edge weight $K_{fg}$ in $K=CC^\top $. Here, the profiles $(1,0)$ and $(1/6,5/6)$ yield an overlap of $1/6$, the probability that two independent draws, one per field, share an origin.}}{3}{figure.3}\protected@file@percent }
-\newlabel{fig:field-overlap-projection}{{3}{3}{\textbf {Projecting doctoral-origin profiles onto fields.} (a) Each edge in $C$ gives the share of faculty memberships in field $f$ with a doctorate from institution $j$. (b) The dot product of two field profiles gives the edge weight $K_{fg}$ in $K=CC^\top $. Here, the profiles $(1,0)$ and $(1/6,5/6)$ yield an overlap of $1/6$, the probability that two independent draws, one per field, share an origin}{figure.3}{}}
-\newlabel{fig:field-overlap-projection@cref}{{[figure][3][]3}{[1][3][]3}{}{}{}}
-\newlabel{eq:full-transformation}{{4}{3}{Representation of supply}{equation.4}{}}
-\newlabel{eq:full-transformation@cref}{{[equation][4][]4}{[1][3][]3}{}{}{}}
+\newlabel{fig:overlap-projection}{{3}{3}{\textbf {Projecting doctoral-origin profiles onto fields.} (a) Each edge in $C$ gives the share of faculty memberships in field $f$ with a doctorate from institution $j$. (b) The dot product of two field profiles gives the edge weight $K_{fg}$ in $K=CC^\top $. Here, the profiles $(1,0)$ and $(1/6,5/6)$ yield an overlap of $1/6$, the probability that two independent draws, one per field, share an origin}{figure.3}{}}
+\newlabel{fig:overlap-projection@cref}{{[figure][3][]3}{[1][3][]3}{}{}{}}
+\newlabel{eq:supply-transformation}{{4}{3}{Representation of supply}{equation.4}{}}
+\newlabel{eq:supply-transformation@cref}{{[equation][4][]4}{[1][3][]3}{}{}{}}
+\newlabel{reference:array-definitions}{{2.2}{3}{Representation of supply}{equation.4}{}}
+\newlabel{reference:array-definitions@cref}{{[subsection][2][2]2.2}{[1][3][]3}{}{}{}}
 \citation{rhoadesHerfindahlHirschmanIndex1993}
-\newlabel{eq:w-distribution}{{5}{4}{Representation of supply}{equation.5}{}}
-\newlabel{eq:w-distribution@cref}{{[equation][5][]5}{[1][4][]4}{}{}{}}
-\newlabel{eq:marginal-prob}{{6}{4}{Representation of supply}{equation.6}{}}
-\newlabel{eq:marginal-prob@cref}{{[equation][6][]6}{[1][4][]4}{}{}{}}
-\newlabel{eq:hh-index}{{7}{4}{Representation of supply}{equation.7}{}}
-\newlabel{eq:hh-index@cref}{{[equation][7][]7}{[1][4][]4}{}{}{}}
-\newlabel{eq:derive-overlap}{{8}{4}{Representation of supply}{equation.8}{}}
-\newlabel{eq:derive-overlap@cref}{{[equation][8][]8}{[1][4][]4}{}{}{}}
-\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces \textbf  {Equal concentrations may coexist with different dependencies.} Each system has four equally sized fields and four doctoral origins. Each source supplies one quarter of the total, giving $H(\mathbf  {w})=1/4$ in both systems. Mean cross-field overlap is $1/6$ in both.}}{4}{figure.4}\protected@file@percent }
-\newlabel{fig:same-aggregate-different-structure}{{4}{4}{\textbf {Equal concentrations may coexist with different dependencies.} Each system has four equally sized fields and four doctoral origins. Each source supplies one quarter of the total, giving $H(\mathbf {w})=1/4$ in both systems. Mean cross-field overlap is $1/6$ in both}{figure.4}{}}
-\newlabel{fig:same-aggregate-different-structure@cref}{{[figure][4][]4}{[1][4][]4}{}{}{}}
-\newlabel{eq:example-k-matrices}{{2.2}{4}{Representation of supply}{figure.4}{}}
-\newlabel{eq:example-k-matrices@cref}{{[subsection][2][2]2.2}{[1][4][]4}{}{}{}}
+\newlabel{eq:concentration-field-weights}{{5}{4}{Representation of supply}{equation.5}{}}
+\newlabel{eq:concentration-field-weights@cref}{{[equation][5][]5}{[1][4][]4}{}{}{}}
+\newlabel{eq:concentration-pooled-shares}{{6}{4}{Representation of supply}{equation.6}{}}
+\newlabel{eq:concentration-pooled-shares@cref}{{[equation][6][]6}{[1][4][]4}{}{}{}}
+\newlabel{eq:concentration-hhi}{{7}{4}{Representation of supply}{equation.7}{}}
+\newlabel{eq:concentration-hhi@cref}{{[equation][7][]7}{[1][4][]4}{}{}{}}
+\newlabel{eq:concentration-kernel}{{8}{4}{Representation of supply}{equation.8}{}}
+\newlabel{eq:concentration-kernel@cref}{{[equation][8][]8}{[1][4][]4}{}{}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces \textbf  {Equal concentrations may coexist with different dependencies.} Each system has four equally sized fields and four origins. Each source supplies one quarter of the total, giving $H(\mathbf  {w})=1/4$ in both systems. Mean cross-field overlap is $1/6$ in both.}}{4}{figure.4}\protected@file@percent }
+\newlabel{fig:concentration-same-different-overlap}{{4}{4}{\textbf {Equal concentrations may coexist with different dependencies.} Each system has four equally sized fields and four origins. Each source supplies one quarter of the total, giving $H(\mathbf {w})=1/4$ in both systems. Mean cross-field overlap is $1/6$ in both}{figure.4}{}}
+\newlabel{fig:concentration-same-different-overlap@cref}{{[figure][4][]4}{[1][4][]4}{}{}{}}
+\newlabel{eq:overlap-example-kernels}{{2.2}{4}{Representation of supply}{figure.4}{}}
+\newlabel{eq:overlap-example-kernels@cref}{{[subsection][2][2]2.2}{[1][4][]4}{}{}{}}
 \citation{heMeasuringExploringGeographic2019}
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.3}Constrained random network ensembles}{5}{subsection.2.3}\protected@file@percent }
-\newlabel{subsec:mc-nets}{{2.3}{5}{Constrained random network ensembles}{subsection.2.3}{}}
-\newlabel{subsec:mc-nets@cref}{{[subsection][3][2]2.3}{[1][5][]5}{}{}{}}
-\newlabel{eq:cons-defs}{{11}{5}{Constrained random network ensembles}{equation.11}{}}
-\newlabel{eq:cons-defs@cref}{{[equation][11][]11}{[1][5][]5}{}{}{}}
-\newlabel{eq:oh-my-god-eq}{{12}{5}{Constrained random network ensembles}{equation.12}{}}
-\newlabel{eq:oh-my-god-eq@cref}{{[equation][12][]12}{[1][5][]5}{}{}{}}
-\newlabel{eq:expected-null}{{13}{5}{Constrained random network ensembles}{equation.13}{}}
-\newlabel{eq:expected-null@cref}{{[equation][13][]13}{[1][5][]5}{}{}{}}
-\newlabel{eq:rand-full-transformation}{{14}{5}{Constrained random network ensembles}{equation.14}{}}
-\newlabel{eq:rand-full-transformation@cref}{{[equation][14][]14}{[1][5][]5}{}{}{}}
-\newlabel{eq:geo-cons-defs}{{15}{5}{Constrained random network ensembles}{equation.15}{}}
-\newlabel{eq:geo-cons-defs@cref}{{[equation][15][]15}{[1][5][]5}{}{}{}}
-\newlabel{eq:geo-constraint}{{16}{5}{Constrained random network ensembles}{equation.16}{}}
-\newlabel{eq:geo-constraint@cref}{{[equation][16][]16}{[1][5][]5}{}{}{}}
-\newlabel{eq:geo-expected-null}{{17}{5}{Constrained random network ensembles}{equation.17}{}}
-\newlabel{eq:geo-expected-null@cref}{{[equation][17][]17}{[1][5][]5}{}{}{}}
-\newlabel{eq:expected-kernel}{{18}{5}{Constrained random network ensembles}{equation.18}{}}
-\newlabel{eq:expected-kernel@cref}{{[equation][18][]18}{[1][5][]5}{}{}{}}
+\newlabel{subsec:null-models}{{2.3}{5}{Constrained random network ensembles}{subsection.2.3}{}}
+\newlabel{subsec:null-models@cref}{{[subsection][3][2]2.3}{[1][5][]5}{}{}{}}
+\newlabel{eq:null-employer-margins}{{11}{5}{Constrained random network ensembles}{equation.11}{}}
+\newlabel{eq:null-employer-margins@cref}{{[equation][11][]11}{[1][5][]5}{}{}{}}
+\newlabel{eq:null-employer-constraints}{{12}{5}{Constrained random network ensembles}{equation.12}{}}
+\newlabel{eq:null-employer-constraints@cref}{{[equation][12][]12}{[1][5][]5}{}{}{}}
+\newlabel{eq:null-employer-expected-counts}{{13}{5}{Constrained random network ensembles}{equation.13}{}}
+\newlabel{eq:null-employer-expected-counts@cref}{{[equation][13][]13}{[1][5][]5}{}{}{}}
+\newlabel{eq:null-transformation}{{14}{5}{Constrained random network ensembles}{equation.14}{}}
+\newlabel{eq:null-transformation@cref}{{[equation][14][]14}{[1][5][]5}{}{}{}}
+\newlabel{eq:null-region-margins}{{15}{5}{Constrained random network ensembles}{equation.15}{}}
+\newlabel{eq:null-region-margins@cref}{{[equation][15][]15}{[1][5][]5}{}{}{}}
+\newlabel{eq:null-region-constraints}{{16}{5}{Constrained random network ensembles}{equation.16}{}}
+\newlabel{eq:null-region-constraints@cref}{{[equation][16][]16}{[1][5][]5}{}{}{}}
+\newlabel{eq:null-region-expected-counts}{{17}{5}{Constrained random network ensembles}{equation.17}{}}
+\newlabel{eq:null-region-expected-counts@cref}{{[equation][17][]17}{[1][5][]5}{}{}{}}
+\newlabel{eq:null-expected-kernel}{{18}{5}{Constrained random network ensembles}{equation.18}{}}
+\newlabel{eq:null-expected-kernel@cref}{{[equation][18][]18}{[1][5][]5}{}{}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.4}Relational statistics}{6}{subsection.2.4}\protected@file@percent }
-\newlabel{subsec:relational-stats}{{2.4}{6}{Relational statistics}{subsection.2.4}{}}
-\newlabel{subsec:relational-stats@cref}{{[subsection][4][2]2.4}{[1][5][]6}{}{}{}}
-\newlabel{eq:mcfo}{{19}{6}{Relational statistics}{equation.19}{}}
-\newlabel{eq:mcfo@cref}{{[equation][19][]19}{[1][5][]6}{}{}{}}
-\newlabel{eq:domainsets}{{20}{6}{Relational statistics}{equation.20}{}}
-\newlabel{eq:domainsets@cref}{{[equation][20][]20}{[1][6][]6}{}{}{}}
-\newlabel{eq:domain-mean-overlaps}{{21}{6}{Relational statistics}{equation.21}{}}
-\newlabel{eq:domain-mean-overlaps@cref}{{[equation][21][]21}{[1][6][]6}{}{}{}}
-\newlabel{eq:delta-k}{{22}{6}{Relational statistics}{equation.22}{}}
-\newlabel{eq:delta-k@cref}{{[equation][22][]22}{[1][6][]6}{}{}{}}
-\newlabel{eq:delta-r}{{23}{6}{Relational statistics}{equation.23}{}}
-\newlabel{eq:delta-r@cref}{{[equation][23][]23}{[1][6][]6}{}{}{}}
+\newlabel{subsec:overlap-statistics}{{2.4}{6}{Relational statistics}{subsection.2.4}{}}
+\newlabel{subsec:overlap-statistics@cref}{{[subsection][4][2]2.4}{[1][5][]6}{}{}{}}
+\newlabel{eq:overlap-mean}{{19}{6}{Relational statistics}{equation.19}{}}
+\newlabel{eq:overlap-mean@cref}{{[equation][19][]19}{[1][5][]6}{}{}{}}
+\newlabel{eq:overlap-domain-pairs}{{20}{6}{Relational statistics}{equation.20}{}}
+\newlabel{eq:overlap-domain-pairs@cref}{{[equation][20][]20}{[1][6][]6}{}{}{}}
+\newlabel{eq:overlap-domain-means}{{21}{6}{Relational statistics}{equation.21}{}}
+\newlabel{eq:overlap-domain-means@cref}{{[equation][21][]21}{[1][6][]6}{}{}{}}
+\newlabel{eq:overlap-domain-gap}{{22}{6}{Relational statistics}{equation.22}{}}
+\newlabel{eq:overlap-domain-gap@cref}{{[equation][22][]22}{[1][6][]6}{}{}{}}
+\newlabel{eq:overlap-residual-domain-gap}{{23}{6}{Relational statistics}{equation.23}{}}
+\newlabel{eq:overlap-residual-domain-gap@cref}{{[equation][23][]23}{[1][6][]6}{}{}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.5}Pair-specific field structure}{6}{subsection.2.5}\protected@file@percent }
-\newlabel{subsec:pair-spec-struc}{{2.5}{6}{Pair-specific field structure}{subsection.2.5}{}}
-\newlabel{subsec:pair-spec-struc@cref}{{[subsection][5][2]2.5}{[1][6][]6}{}{}{}}
-\newlabel{eq:ols-betas}{{24}{6}{Pair-specific field structure}{equation.24}{}}
-\newlabel{eq:ols-betas@cref}{{[equation][24][]24}{[1][6][]6}{}{}{}}
+\newlabel{subsec:pair-residuals}{{2.5}{6}{Pair-specific field structure}{subsection.2.5}{}}
+\newlabel{subsec:pair-residuals@cref}{{[subsection][5][2]2.5}{[1][6][]6}{}{}{}}
+\newlabel{eq:pair-residual-field-effects}{{24}{6}{Pair-specific field structure}{equation.24}{}}
+\newlabel{eq:pair-residual-field-effects@cref}{{[equation][24][]24}{[1][6][]6}{}{}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.6}System partitioning}{6}{subsection.2.6}\protected@file@percent }
-\newlabel{subsec:val-part}{{2.6}{6}{System partitioning}{subsection.2.6}{}}
-\newlabel{subsec:val-part@cref}{{[subsection][6][2]2.6}{[1][6][]6}{}{}{}}
+\newlabel{subsec:employer-splits}{{2.6}{6}{System partitioning}{subsection.2.6}{}}
+\newlabel{subsec:employer-splits@cref}{{[subsection][6][2]2.6}{[1][6][]6}{}{}{}}
 \@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces \textbf  {Field and domain exposure to a disturbed origin.} Only $j_1$ is disturbed. Edge color shows how much each edge contributes to the receiving node's exposure. The four fields have exposures of $75\%$, $25\%$, $50\%$, and $0\%$, respectively. Dashed edge labels give the membership weights used to average field exposures within each domain, yielding $L_{d_1}=37.5\%, \ L_{d_2}=25\%$.}}{7}{figure.5}\protected@file@percent }
-\newlabel{fig:source-disturbance-exposure}{{5}{7}{\textbf {Field and domain exposure to a disturbed origin.} Only $j_1$ is disturbed. Edge color shows how much each edge contributes to the receiving node's exposure. The four fields have exposures of $75\%$, $25\%$, $50\%$, and $0\%$, respectively. Dashed edge labels give the membership weights used to average field exposures within each domain, yielding $L_{d_1}=37.5\%, \ L_{d_2}=25\%$}{figure.5}{}}
-\newlabel{fig:source-disturbance-exposure@cref}{{[figure][5][]5}{[1][7][]7}{}{}{}}
+\newlabel{fig:exposure-single-source}{{5}{7}{\textbf {Field and domain exposure to a disturbed origin.} Only $j_1$ is disturbed. Edge color shows how much each edge contributes to the receiving node's exposure. The four fields have exposures of $75\%$, $25\%$, $50\%$, and $0\%$, respectively. Dashed edge labels give the membership weights used to average field exposures within each domain, yielding $L_{d_1}=37.5\%, \ L_{d_2}=25\%$}{figure.5}{}}
+\newlabel{fig:exposure-single-source@cref}{{[figure][5][]5}{[1][7][]7}{}{}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.7}Source disturbance exposure}{7}{subsection.2.7}\protected@file@percent }
-\newlabel{subsec:disturbed-by-exposure}{{2.7}{7}{Source disturbance exposure}{subsection.2.7}{}}
-\newlabel{subsec:disturbed-by-exposure@cref}{{[subsection][7][2]2.7}{[1][6][]7}{}{}{}}
-\newlabel{eq:field-exp}{{26}{7}{Source disturbance exposure}{equation.26}{}}
-\newlabel{eq:field-exp@cref}{{[equation][26][]26}{[1][7][]7}{}{}{}}
+\newlabel{subsec:field-exposure}{{2.7}{7}{Source disturbance exposure}{subsection.2.7}{}}
+\newlabel{subsec:field-exposure@cref}{{[subsection][7][2]2.7}{[1][6][]7}{}{}{}}
+\newlabel{eq:exposure-field}{{26}{7}{Source disturbance exposure}{equation.26}{}}
+\newlabel{eq:exposure-field@cref}{{[equation][26][]26}{[1][7][]7}{}{}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.8}Exposure-overlap relationship}{7}{subsection.2.8}\protected@file@percent }
-\newlabel{subsec:exp-over}{{2.8}{7}{Exposure-overlap relationship}{subsection.2.8}{}}
-\newlabel{subsec:exp-over@cref}{{[subsection][8][2]2.8}{[1][7][]7}{}{}{}}
-\newlabel{eq:very-important-identity}{{28}{7}{Exposure-overlap relationship}{equation.28}{}}
-\newlabel{eq:very-important-identity@cref}{{[equation][28][]28}{[1][7][]7}{}{}{}}
+\newlabel{subsec:exposure-overlap}{{2.8}{7}{Exposure-overlap relationship}{subsection.2.8}{}}
+\newlabel{subsec:exposure-overlap@cref}{{[subsection][8][2]2.8}{[1][7][]7}{}{}{}}
+\newlabel{eq:exposure-covariance}{{28}{7}{Exposure-overlap relationship}{equation.28}{}}
+\newlabel{eq:exposure-covariance@cref}{{[equation][28][]28}{[1][7][]7}{}{}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.9}Generalization to domains}{8}{subsection.2.9}\protected@file@percent }
-\newlabel{subsec:domain-exp}{{2.9}{8}{Generalization to domains}{subsection.2.9}{}}
-\newlabel{subsec:domain-exp@cref}{{[subsection][9][2]2.9}{[1][7][]8}{}{}{}}
-\newlabel{eq:domain-agg}{{29}{8}{Generalization to domains}{equation.29}{}}
-\newlabel{eq:domain-agg@cref}{{[equation][29][]29}{[1][7][]8}{}{}{}}
-\newlabel{eq:domain-overlap-kernel}{{30}{8}{Generalization to domains}{equation.30}{}}
-\newlabel{eq:domain-overlap-kernel@cref}{{[equation][30][]30}{[1][8][]8}{}{}{}}
-\newlabel{eq:domain-exposure}{{31}{8}{Generalization to domains}{equation.31}{}}
-\newlabel{eq:domain-exposure@cref}{{[equation][31][]31}{[1][8][]8}{}{}{}}
+\newlabel{sec:subdomain-exposure}{{2.9}{8}{Generalization to domains}{subsection.2.9}{}}
+\newlabel{sec:subdomain-exposure@cref}{{[subsection][9][2]2.9}{[1][7][]8}{}{}{}}
+\newlabel{eq:domain-counts}{{29}{8}{Generalization to domains}{equation.29}{}}
+\newlabel{eq:domain-counts@cref}{{[equation][29][]29}{[1][7][]8}{}{}{}}
+\newlabel{eq:domain-kernel}{{30}{8}{Generalization to domains}{equation.30}{}}
+\newlabel{eq:domain-kernel@cref}{{[equation][30][]30}{[1][8][]8}{}{}{}}
+\newlabel{eq:exposure-domain}{{31}{8}{Generalization to domains}{equation.31}{}}
+\newlabel{eq:exposure-domain@cref}{{[equation][31][]31}{[1][8][]8}{}{}{}}
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.10}Disparity in exposure to individual source disturbances}{8}{subsection.2.10}\protected@file@percent }
-\newlabel{subsec:indiv-exp-disp}{{2.10}{8}{Disparity in exposure to individual source disturbances}{subsection.2.10}{}}
-\newlabel{subsec:indiv-exp-disp@cref}{{[subsection][10][2]2.10}{[1][8][]8}{}{}{}}
-\newlabel{eq:rms-full-exposure-gap}{{33}{8}{Disparity in exposure to individual source disturbances}{equation.33}{}}
-\newlabel{eq:rms-full-exposure-gap@cref}{{[equation][33][]33}{[1][8][]8}{}{}{}}
-\newlabel{eq:rms-full-exposure-gap-k}{{34}{8}{Disparity in exposure to individual source disturbances}{equation.34}{}}
-\newlabel{eq:rms-full-exposure-gap-k@cref}{{[equation][34][]34}{[1][8][]8}{}{}{}}
-\newlabel{eq:rms-exposure-null}{{35}{8}{Disparity in exposure to individual source disturbances}{equation.35}{}}
-\newlabel{eq:rms-exposure-null@cref}{{[equation][35][]35}{[1][8][]8}{}{}{}}
+\newlabel{subsec:exposure-disparity}{{2.10}{8}{Disparity in exposure to individual source disturbances}{subsection.2.10}{}}
+\newlabel{subsec:exposure-disparity@cref}{{[subsection][10][2]2.10}{[1][8][]8}{}{}{}}
+\newlabel{eq:disparity-rms}{{33}{8}{Disparity in exposure to individual source disturbances}{equation.33}{}}
+\newlabel{eq:disparity-rms@cref}{{[equation][33][]33}{[1][8][]8}{}{}{}}
+\newlabel{eq:disparity-rms-kernel}{{34}{8}{Disparity in exposure to individual source disturbances}{equation.34}{}}
+\newlabel{eq:disparity-rms-kernel@cref}{{[equation][34][]34}{[1][8][]8}{}{}{}}
+\newlabel{eq:disparity-rms-null}{{35}{8}{Disparity in exposure to individual source disturbances}{equation.35}{}}
+\newlabel{eq:disparity-rms-null@cref}{{[equation][35][]35}{[1][8][]8}{}{}{}}
+\citation{alemiYouCanRun2015}
+\citation{IPEDSDataCenter}
+\citation{annearSmallCrowdZombies2015}
 \@writefile{toc}{\contentsline {subsection}{\numberline {2.11}Simultaneous disturbances}{9}{subsection.2.11}\protected@file@percent }
-\newlabel{subsec:sim-disturbances}{{2.11}{9}{Simultaneous disturbances}{subsection.2.11}{}}
-\newlabel{subsec:sim-disturbances@cref}{{[subsection][11][2]2.11}{[1][8][]9}{}{}{}}
+\newlabel{subsec:simultaneous-disturbances}{{2.11}{9}{Simultaneous disturbances}{subsection.2.11}{}}
+\newlabel{subsec:simultaneous-disturbances@cref}{{[subsection][11][2]2.11}{[1][8][]9}{}{}{}}
 \@writefile{toc}{\contentsline {subsubsection}{\numberline {2.11.1}IID disturbances}{9}{subsubsection.2.11.1}\protected@file@percent }
-\newlabel{subsubsec:iid-disturb}{{2.11.1}{9}{IID disturbances}{subsubsection.2.11.1}{}}
-\newlabel{subsubsec:iid-disturb@cref}{{[subsubsection][1][2,11]2.11.1}{[1][9][]9}{}{}{}}
-\newlabel{eq:iid-disturbs}{{36}{9}{IID disturbances}{equation.36}{}}
-\newlabel{eq:iid-disturbs@cref}{{[equation][36][]36}{[1][9][]9}{}{}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {3}Results}{10}{section.3}\protected@file@percent }
-\newlabel{sec:results}{{3}{10}{Results}{section.3}{}}
-\newlabel{sec:results@cref}{{[section][3][]3}{[1][10][]10}{}{}{}}
+\newlabel{subsubsec:iid-disturbances}{{2.11.1}{9}{IID disturbances}{subsubsection.2.11.1}{}}
+\newlabel{subsubsec:iid-disturbances@cref}{{[subsubsection][1][2,11]2.11.1}{[1][9][]9}{}{}{}}
+\newlabel{eq:exposure-iid-disturbances-distribution}{{36}{9}{IID disturbances}{equation.36}{}}
+\newlabel{eq:exposure-iid-disturbances-distribution@cref}{{[equation][36][]36}{[1][9][]9}{}{}{}}
+\newlabel{eq:exposure-iid-disturbances-L}{{37}{9}{IID disturbances}{equation.37}{}}
+\newlabel{eq:exposure-iid-disturbances-L@cref}{{[equation][37][]37}{[1][9][]9}{}{}{}}
+\newlabel{eq:exposure-iid-disturbances-total}{{38}{9}{IID disturbances}{equation.38}{}}
+\newlabel{eq:exposure-iid-disturbances-total@cref}{{[equation][38][]38}{[1][9][]9}{}{}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.11.2}Fixed-count disturbances}{9}{subsubsection.2.11.2}\protected@file@percent }
+\newlabel{subsubsec:fixed-count-disturbances}{{2.11.2}{9}{Fixed-count disturbances}{subsubsection.2.11.2}{}}
+\newlabel{subsubsec:fixed-count-disturbances@cref}{{[subsubsection][2][2,11]2.11.2}{[1][9][]9}{}{}{}}
+\newlabel{eq:fixed-count-disturbance-selection}{{39}{9}{Fixed-count disturbances}{equation.39}{}}
+\newlabel{eq:fixed-count-disturbance-selection@cref}{{[equation][39][]39}{[1][9][]9}{}{}{}}
+\newlabel{eq:fixed-count-disturbance-covariance}{{40}{9}{Fixed-count disturbances}{equation.40}{}}
+\newlabel{eq:fixed-count-disturbance-covariance@cref}{{[equation][40][]40}{[1][9][]9}{}{}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.11.3}Geographically-linked disturbances}{9}{subsubsection.2.11.3}\protected@file@percent }
+\newlabel{subsubsec:geo-linked-disturbances}{{2.11.3}{9}{Geographically-linked disturbances}{subsubsection.2.11.3}{}}
+\newlabel{subsubsec:geo-linked-disturbances@cref}{{[subsubsection][3][2,11]2.11.3}{[1][9][]9}{}{}{}}
+\citation{aboutExploitsMom,PhDInformationTechnology}
+\newlabel{eq:geo-linked-disturbances-cov}{{41}{10}{Geographically-linked disturbances}{equation.41}{}}
+\newlabel{eq:geo-linked-disturbances-cov@cref}{{[equation][41][]41}{[1][10][]10}{}{}{}}
+\newlabel{eq:geo-linked-disturbances-conditional-shares}{{42}{10}{Geographically-linked disturbances}{equation.42}{}}
+\newlabel{eq:geo-linked-disturbances-conditional-shares@cref}{{[equation][42][]42}{[1][10][]10}{}{}{}}
+\newlabel{eq:geo-linked-disturbances-exposure-cov}{{43}{10}{Geographically-linked disturbances}{equation.43}{}}
+\newlabel{eq:geo-linked-disturbances-exposure-cov@cref}{{[equation][43][]43}{[1][10][]10}{}{}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {2.11.4}Heterogeneous disturbances}{10}{subsubsection.2.11.4}\protected@file@percent }
+\newlabel{subsubsec:hetero-disturbance}{{2.11.4}{10}{Heterogeneous disturbances}{subsubsection.2.11.4}{}}
+\newlabel{subsubsec:hetero-disturbance@cref}{{[subsubsection][4][2,11]2.11.4}{[1][10][]10}{}{}{}}
+\newlabel{eq:hetero-disturbance-strength}{{44}{10}{Heterogeneous disturbances}{equation.44}{}}
+\newlabel{eq:hetero-disturbance-strength@cref}{{[equation][44][]44}{[1][10][]10}{}{}{}}
+\newlabel{eq:hetero-disturbance-identities}{{45}{10}{Heterogeneous disturbances}{equation.45}{}}
+\newlabel{eq:hetero-disturbance-identities@cref}{{[equation][45][]45}{[1][10][]10}{}{}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3}Results}{11}{section.3}\protected@file@percent }
+\newlabel{sec:results}{{3}{11}{Results}{section.3}{}}
+\newlabel{sec:results@cref}{{[section][3][]3}{[1][11][]11}{}{}{}}
 \bibstyle{unsrtnat}
 \bibdata{PoCS.bib}
 \bibcite{wapmanQuantifyingHierarchyDynamics2022a}{{1}{2022}{{Wapman et~al.}}{{Wapman, Zhang, Clauset, and Larremore}}}
@@ -146,7 +179,11 @@
 \bibcite{sreeramPropertiesGramMatrix1994}{{6}{1994}{{Sreeram and Agathoklis}}{{}}}
 \bibcite{rhoadesHerfindahlHirschmanIndex1993}{{7}{1993}{{Rhoades}}{{}}}
 \bibcite{heMeasuringExploringGeographic2019}{{8}{2019}{{He et~al.}}{{He, Zhen, and Wu}}}
-\@writefile{toc}{\contentsline {section}{\numberline {4}Discussion}{11}{section.4}\protected@file@percent }
-\newlabel{sec:discussion}{{4}{11}{Discussion}{section.4}{}}
-\newlabel{sec:discussion@cref}{{[section][4][]4}{[1][11][]11}{}{}{}}
-\gdef \@abspage@last{11}
+\bibcite{alemiYouCanRun2015}{{9}{2015}{{Alemi et~al.}}{{Alemi, Bierbaum, Myers, and Sethna}}}
+\bibcite{annearSmallCrowdZombies2015}{{10}{2015}{{Annear}}{{}}}
+\bibcite{aboutExploitsMom}{{11}{}{{Randall Munroe}}{{}}}
+\bibcite{PhDInformationTechnology}{{12}{}{{UTSA Admissions}}{{}}}
+\@writefile{toc}{\contentsline {section}{\numberline {4}Discussion}{12}{section.4}\protected@file@percent }
+\newlabel{sec:discussion}{{4}{12}{Discussion}{section.4}{}}
+\newlabel{sec:discussion@cref}{{[section][4][]4}{[1][12][]12}{}{}{}}
+\gdef \@abspage@last{12}
