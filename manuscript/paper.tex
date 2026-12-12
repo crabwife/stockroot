@@ -6,6 +6,7 @@
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{microtype}
+\usepackage{bbm}
 
 % Mathematics
 \usepackage{amsmath}
@@ -88,13 +89,13 @@ I measure shared doctoral origins as the probability that two faculty members dr
 \section{Methods and Data}
 \label{sec:methods}
 
-\subsection{Data and population}
+\subsection{Data and population}\label{subsec:data-pop}
 I use the public U.S. Faculty Hiring Networks data released by \citet{wapmanQuantifyingHierarchyDynamics2022a}, version v2026.08. The data summarize faculty appointments pooled over 2011--2020 by academic field, employing university, and doctoral university. Restricting doctoral origins to U.S. institutions yields 278,949 field memberships across 107 fields, 361 employing universities, and 930 doctoral institutions. A faculty member may contribute to more than one field, so the unit of analysis is a faculty field membership.
 
 I additionally use the disciplinary taxonomy of \citet{wapmanQuantifyingHierarchyDynamics2022a}, which groups academic fields into broader domains. All 107 fields enter the overlap matrix. For the primary comparison of within- and between-domain overlap, I restrict the analysis to the 99 fields assigned to a single domain so that each pair has an unambiguous classification. Among these fields, 699 unordered pairs share a domain and 4,152 belong to different domains.
 
-\subsection{Representation of supply}
-I arrange the data into a faculty placement tensor $\mathcal{F} \in \mathbb{Z}_{\geq0}^{F\times H \times J}$, where empirically, $F = 107$, $H = 361$, and $J = 930$. Therefore, $\mathcal{F}_{fuj}$ denotes the number of American faculty in field $f$, working at $u$, and having been trained at $j$.  I then aggregate over employers to retrieve field-specific distributions of doctoral origins:
+\subsection{Representation of supply}\label{subsec:supp-rep}
+I arrange the data into a faculty placement tensor $\mathcal{F} \in \mathbb{Z}_{\geq0}^{F\times N \times J}$, where empirically, $F = 107$, $N = 361$, and $J = 930$. Therefore, $\mathcal{F}_{fnj}$ denotes the number of American faculty in field $f$, working at $u$, and having been trained at $j$.  I then aggregate over employers to retrieve field-specific distributions of doctoral origins:
 \begin{equation}
     c_{fj} = \frac{\sum_u \mathcal{F}_{fuj}}{\sum_{u,j'} \mathcal{F}_{fuj'}}.
     \label{eq:origins}
@@ -137,17 +138,14 @@ Because of differences in field size, I normalize each row (field) of $U$ by its
    c_{fj} = \frac{U_{fj}}{s_f}.
    \label{eq:normalization}
 \end{equation}
-Or, in matrix notation, $C = D^{-1}_F U, \ \ D_F = \operatorname{diag}(U\mathbf{1}_J)$, where the matrix $C$ is row-stochastic ($C\mathbf{1}_J = \mathbf{1}_F$). Each row, then, is a conditional probability distribution over doctoral origins: \begin{equation}
-    c_{fj} = \operatorname{Pr}(J=j \mid F = f).
-    \label{eq:conditional-shares}
-\end{equation}
+Or, in matrix notation, $C = D^{-1}_F U, \ \ D_F = \operatorname{diag}(U\mathbf{1}_J)$, where the matrix $C$ is row-stochastic ($C\mathbf{1}_J = \mathbf{1}_F$). Each row, then, is a conditional probability distribution over doctoral origins: $c_{fj} = \operatorname{Pr}(J=j \mid F = f)$.
 
-I then project the bipartite normalized network matrix $C$ onto its field partition using a Gram matrix (linear kernel; \cite{sreeramPropertiesGramMatrix1994}).
+
+I then project the bipartite normalized network matrix $C$ onto its field partition using a Gram matrix (linear kernel;~\cite{sreeramPropertiesGramMatrix1994}).
 \begin{equation}
     K = CC^{T}, \ \ K_{fg} = \sum_{j=1}^{J} c_{fj}c_{gj}.
     \label{eq:gram-overlap}
 \end{equation}
-
 
 \begin{figure}[h]
   \centering
@@ -178,6 +176,15 @@ The diagonal describes single-field properties, while off-diagonal entries descr
 \label{eq:full-transformation}
 \end{equation}
 
+For clarity and future reference, these arrays are defined as follows. Refer to~\ref{subsec:data-pop} for empirical quantities. 
+\begin{itemize}
+    \item The \textbf{faculty placement tensor} $\mathcal(F) \in \mathbb{Z}^{(F \times N \times J)}$ describes faculty placement. An entry indexed at $(f,n,j)$ is the quantity of faculty employed in field $f$ at employer $n$ who earned their doctorate at institution $j$. 
+    \item The \textbf{count matrix} $U \in \mathbb{Z}^{(F \times J)}$ describes field totals summed over employers. An entry indexed at $(f,j)$ is the quantity of faculty employed in field $f$ and having doctorates from institution $j$ irrespective of employer.
+    \item The \textbf{doctoral-origin matrix} $C \in [0,1]^{F \times J}$ is the row-normalized count matrix $U$; an entry indexed at $(f,j)$ is the \emph{share} of faculty employed in field $f$ and having doctorates from institution $j$ irrespective of employer.
+    \item The \textbf{doctoral-origin overlap kernel} $K \in [0,1]^{F \times F}$ is the Gram matrix of the doctoral-origin matrix, where an entry indexed at $(f,g)$ is the probability that two independent draws, one from field $f$ and the other from field $g$, share a doctoral origin $j$.
+\end{itemize}
+
+
 Next, let 
 \begin{equation}
 \mathbf{w} = (w_1,\dots,w_F)^\top, \ \ \sum_{f=1}^F w_f = 1, \ \ w_f \geq 0,
@@ -189,12 +196,13 @@ where $w_f$ is the probability of selecting field $f$. I use two weightings of $
     \item \textbf{Membership}: $w_f = s_f/\sum_g s_g$, giving every faculty membership equal representation.
 \end{itemize}
 
-Given~\eqref{eq:conditional-shares}, the marginal probability of drawing a faculty membership with doctoral origin $j$ is:
+
+Given that each row of $C$ is a conditional probability distribution, the marginal probability of drawing a faculty membership with doctoral origin $j$ is:
 \begin{equation}
     q_j = \operatorname{Pr}(J=j) = \sum_{f=1}^F w_f c_{fj},
     \label{eq:marginal-prob}
 \end{equation}
-or $\mathbf{q} = C^\top\mathbf{w}$. I measure concentration by origin with the Herfindahl-Hirschman index \cite{rhoadesHerfindahlHirschmanIndex1993}:
+or $\mathbf{q} = C^\top\mathbf{w}$. I measure concentration by origin with the Herfindahl-Hirschman index~\cite{rhoadesHerfindahlHirschmanIndex1993}:
 \begin{equation}
     H(\mathbf{w}) = \sum_{j=1}^{J} q^2_j.
     \label{eq:hh-index}
@@ -256,12 +264,12 @@ In \ref{fig:same-aggregate-different-structure}, the two systems have the same a
         0 & 1 & 2 & 1 \\
         1 & 0 & 1 & 2
     \end{bmatrix}    
+    \label{eq:example-k-matrices}
 \end{equation}
 
 Thus, even under identical source strengths, sink strengths, within-field concentrations, and mean cross-field overlap, the connectivity of the projected network need not be preserved. I therefore investigate the extent to which the relational structure of the empirical kernel can be recovered from constrained descriptions of the original supply network.
 
-\subsection{Constrained random network ensembles}
-
+\subsection{Constrained random network ensembles}\label{subsec:mc-nets}
 Recalling the employer tensor $\mathcal{F}$, I now define the field composition $a$, origin composition $b$, and size $n$ for each employer $u$:
 \begin{equation}
     a_{fu} = \sum_j \mathcal{F}_{fuj}, \ \ b_{uj} = \sum_f \mathcal{F}_{fuj}, \ \ n_{u} = \sum_{f,j} \mathcal{F}_{fuj}.
@@ -273,10 +281,10 @@ These are the two marginal distributions and total mass of each employer-specifi
         \tilde{\mathcal{F}} \in \mathbb{Z}_{\geq 0}^{F \times H \times J}: \ \ 
         \sum_j \tilde{\mathcal{F}}_{fuj} = a_{fu}, \ 
         \sum_f \tilde{\mathcal{F}}_{fuj} = b_{uj}
-    \Bigg\}, \quad \mid \Omega_\text{emp} \mid = M
+    \Bigg\}
     \label{eq:oh-my-god-eq}
 \end{equation}
-These were generated in implementation by randomly permuting origin labels. Under this random-label null, the expected placement count is 
+These were generated in implementation by randomly permuting origin labels, with $M$ realizations. Under this random-label null, the expected placement count is 
 \begin{equation}
     \mathbb{E}_0 [\tilde{\mathcal{F}}_{fuj}] = \frac{a_{fu}b_{uj}}{n_u}
     \label{eq:expected-null}
@@ -292,7 +300,64 @@ With this randomized network, I applied the same transformation as I did to the 
 \underbrace{\tilde{K}^{(m)}}_{\text{Overlap kernel}}
 \label{eq:rand-full-transformation}
 \end{equation}
-Let $K_0$ be the expected kernel under the null; then, the residual kernel $R$ is simply $K - K_0$. Note that this approach conserves the marginal faculty probability $\mathbf{\tilde{q}} = \mathbf{q}$, which implies $\mathbf{w}^\top \tilde{K} \mathbf{w} = \mathbf{w} \top K \mathbf{w}$, and therefore $\mathbf{w}^\top R \mathbf{w} = 0$. The residual kernel is a redistribution of shared dependencies at conserved aggregate concentration.
+Let $K_0$ be the expected kernel under the null ($K_0 = \mathbb{E}_0[\tilde{K}] = \mathbb{E}_0[\tilde{C}\tilde{C}^\top]$); then, the residual kernel $R$ is simply $K - K_0$. Note that this approach, under membership weighting, conserves the marginal faculty probability $\mathbf{\tilde{q}} = \mathbf{q}$, which implies $\mathbf{w}^\top \tilde{K} \mathbf{w} = \mathbf{w} \top K \mathbf{w}$, and therefore $\mathbf{w}^\top R \mathbf{w} = 0$. The residual kernel is a redistribution of shared dependencies at conserved aggregate concentration.
+
+\subsection{Relational statistics}\label{subsec:relational-stats}
+I used several statistics to describe the relational dynamics of the testing networks. 
+
+The \textbf{mean cross-field overlap} (MCFO) across all distinct field pairs is:
+\begin{equation}
+    \bar{K} = \frac{1}{\binom{F}{2}}\sum_{f \prec g} K_{fg} \quad \quad \text{or} 
+    \quad \quad 
+    \bar{K} = \frac{\mathbf{1}^\top K \mathbf{1} - \operatorname{tr}(K)}{F(F-1)}.
+    \label{eq:mcfo}
+\end{equation}
+The residual MCFO $\bar{R}$ is defined as above and quantifies the degree to which the null recovers mean overlap.
+
+I record \textbf{disciplinary overlap}. Let $d(f)$ denote the \emph{domain} of field $f$. For instance, let $f$ be chemistry; then, $d(f)$ is natural science. Then, I define two disjoint sets:
+\begin{equation}
+        \mathcal{P}_{(=)} = \{ (f,g): f \prec g, \ d(f) = d(g) \}, 
+        \quad \quad 
+        \mathcal{P}_{(\neq)} = \{ (f,g): f \prec g, \ d(f) \neq d(g) \}
+    \label{eq:domainsets}
+\end{equation}
+Empirically, I describe in~\ref{subsec:data-pop} that $|P_{(=)}| = 699$, $|P_{(\neq)}| = 4152$. These two sets have associated mean overlaps:
+\begin{equation}
+        \bar{K}_{(=)} = \frac{1}{|\mathcal{P}_{(=)}|} \sum_{(f,g) \in \mathcal{P}_{(=)}} K_{fg}, 
+        \quad \quad 
+         \bar{K}_{(\neq)} = \frac{1}{|\mathcal{P}_{(\neq)}|} \sum_{(f,g) \in \mathcal{P}_{(\neq)}} K_{fg}.
+         \label{eq:domain-mean-overlaps}
+        \end{equation}
+The difference between those means quantifies the disciplinary organization of shared doctoral origins:
+\begin{equation}
+    \Delta (K) = \bar{K}_{(=)} - \bar{K}_{(\neq)}.\footnote{This quantity was described as $\Delta_G$ in my talk on 10 December for clarity.}
+    \label{eq:}delta-k
+\end{equation}
+Then, the portion of this quantity \emph{not} recovered by the null is:
+\begin{equation}
+    \Delta(R) = \Delta(K)-\Delta(K_0) = \bar{R}_{(=)} - \bar{R}_{(\neq)}.
+    \label{eq:delta-r}
+\end{equation}
+Overall, this gives two measures: $\bar{R}$, which evaluates whether the null recovers the aggregate mean overlap, and $\Delta(R)$, which evaluates whether the null recovers its organization across disciplinary boundaries.
+
+
+\subsection{Pair-specific field structure}\label{subsec:pair-spec-struc}
+Certain fields systematically positive or negative residuals across many of its relationships. I distinguish these field-specific properties from properties particular to individual field pairs as follows. For two fields $f$ and $g$, decompose the residual as $R_{fg} = \beta_f + \beta_g + \epsilon_{fg}$, where $\beta$ are the field-specific additive contributions and $\epsilon$ is the remnant pair-specific contribution. These exact quantities are estimated by OLS:
+\begin{equation}
+    \hat{\beta} = \arg\min_\beta \sum_{f \prec g}(R_{fg} - \beta_f - \beta_g)^2.
+    \label{eq:ols-betas}
+\end{equation}
+Reproducibility of $\epsilon_{fg}$ is, scientifically, much more informative than reproducibility of $R_{fg}$; it allows for the testing of emergent specific relationships recurrent beyond the independent tendencies of its constituents. 
+
+\subsection{System partitioning}\label{subsec:val-part}
+To buttress my observations, I repeat my measurements on disjoint partitions as follows. Given the set of 361 employing universities, I partition it into two disjoint sets $A$ and $B$. For each subset, I followed my previously detailed methodology to ultimately retrieve the pair-effect residual discussed in~\ref{subsec:pair-spec-struc}. In doing so, for each valid pair $(f,g)$,\footnote{For a field pair to be included in this experiment, the fields must be distinct, have at least 80 faculty members in each partition, have unambiguous and different domain membership, and the upper bound on how many faculty memberships in two fields could belong to the same individual is below 0.5. The public data does not include individual-specific identifiers, and at present, the identified data is subject to a privileged-use agreement that does not encompass this research, necessitating mathematical estimation.} I identify $\epsilon_{fg}^{(A)}, \ \epsilon_{fg}^{(B)}$. I computed $\rho_{\text{S}}$ (Spearman rank correlation) of these pairs; a higher $\rho_{\text{S}}$ suggests latent pair-specific dynamics persist across employer subsets, rather than being an artifact of whole-set quirks. 
+
+\subsection{Source disturbance exposure}\label{subsec:disturbed-by-exposure}
+The preceding methodological sections describe descriptive methods; I know describe my exploratory approach. Let $Z_j$ be a binary variable indicating if source $j$ is disturbed ($Z_j = 1$) or not ($Z_j = 0$), where disturbance may encompass administrative shifts, program termination, etc. The \textbf{exposure} of field $f$ to this disturbance is:
+\begin{equation}
+    L_f = \sum_j c_{fj} Z_j, \quad \quad \text{or} \quad \quad \mathbf{L} = C \mathbf{Z}.
+    \label{eq:field-exp}
+\end{equation} 
 
 \newpage
 \section{Results}

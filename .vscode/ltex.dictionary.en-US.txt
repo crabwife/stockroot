@@ -1,2 +1,4 @@
 Magid
 Wapman
+Herfindahl-Hirschman
+biadjacency
