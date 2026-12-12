@@ -142,7 +142,7 @@ Or, in matrix notation, $C = D^{-1}_F U, \ \ D_F = \operatorname{diag}(U\mathbf{
     \label{eq:conditional-shares}
 \end{equation}
 
-We then project the bipartite normalized network matrix $C$ onto its field partition using a Gram matrix (linear kernel; \cite{sreeramPropertiesGramMatrix1994}).
+I then project the bipartite normalized network matrix $C$ onto its field partition using a Gram matrix (linear kernel; \cite{sreeramPropertiesGramMatrix1994}).
 \begin{equation}
     K = CC^{T}, \ \ K_{fg} = \sum_{j=1}^{J} c_{fj}c_{gj}.
     \label{eq:gram-overlap}
@@ -157,12 +157,11 @@ We then project the bipartite normalized network matrix $C$ onto its field parti
   \end{minipage}\hfill
   \begin{minipage}[c]{0.26\linewidth}
     \caption{\textbf{Projecting doctoral-origin profiles onto fields.}
-      (a) Each edge in $C$ gives the share of field $f$ trained at
-      doctoral institution $j$.
+      (a) Each edge in $C$ gives the share of field $f$ of origin $j$.
       (b) The dot product of two field profiles gives the edge weight
       $K_{fg}$ in $K=CC^\mathsf{T}$. Here, the profiles $(1,0)$ and
       $(1/6,5/6)$ yield an overlap of $1/6$, the probability that two
-      independent draws, one per field, share a doctoral origin.}
+      independent draws, one per field, share an origin.}
     \label{fig:field-overlap-projection}
   \end{minipage}
 \end{figure}
@@ -184,7 +183,7 @@ Next, let
 \mathbf{w} = (w_1,\dots,w_F)^\top, \ \ \sum_{f=1}^F w_f = 1, \ \ w_f \geq 0,
 \label{eq:w-distribution}
 \end{equation}
-where $w_f$ is the probability of selecting field $f$. We use two weightings of $w_f$:
+where $w_f$ is the probability of selecting field $f$. I use two weightings of $w_f$:
 \begin{itemize}
     \item \textbf{Uniform}: $w_f = 1/F$, giving every field equal representation.
     \item \textbf{Membership}: $w_f = s_f/\sum_g s_g$, giving every faculty membership equal representation.
@@ -195,7 +194,7 @@ Given~\eqref{eq:conditional-shares}, the marginal probability of drawing a facul
     q_j = \operatorname{Pr}(J=j) = \sum_{f=1}^F w_f c_{fj},
     \label{eq:marginal-prob}
 \end{equation}
-or in matrix notation, $\mathbf{q} = C^\top\mathbf{w}$. We measure concentration by origin using the Herfindahl-Hirschman index:
+or $\mathbf{q} = C^\top\mathbf{w}$. I measure concentration by origin with the Herfindahl-Hirschman index \cite{rhoadesHerfindahlHirschmanIndex1993}:
 \begin{equation}
     H(\mathbf{w}) = \sum_{j=1}^{J} q^2_j.
     \label{eq:hh-index}
@@ -210,7 +209,7 @@ This is the probability that two independent draws from the aggregate population
     \end{aligned}
     \label{eq:derive-overlap}
 \end{equation}
-$K$ is symmetric; therefore, we can seperate the contributions of its diagonal and off-diagonal elements:
+$K$ is symmetric; therefore, I can seperate the contributions of its diagonal and off-diagonal elements:
 \begin{equation}
 H(\mathbf w)=
 \underbrace{\sum_f w_f^2K_{ff}}_{\text{Within-field concentration}}
@@ -258,6 +257,42 @@ In \ref{fig:same-aggregate-different-structure}, the two systems have the same a
         1 & 0 & 1 & 2
     \end{bmatrix}    
 \end{equation}
+
+Thus, even under identical source strengths, sink strengths, within-field concentrations, and mean cross-field overlap, the connectivity of the projected network need not be preserved. I therefore investigate the extent to which the relational structure of the empirical kernel can be recovered from constrained descriptions of the original supply network.
+
+\subsection{Constrained random network ensembles}
+
+Recalling the employer tensor $\mathcal{F}$, I now define the field composition $a$, origin composition $b$, and size $n$ for each employer $u$:
+\begin{equation}
+    a_{fu} = \sum_j \mathcal{F}_{fuj}, \ \ b_{uj} = \sum_f \mathcal{F}_{fuj}, \ \ n_{u} = \sum_{f,j} \mathcal{F}_{fuj}.
+    \label{eq:cons-defs}
+\end{equation}
+These are the two marginal distributions and total mass of each employer-specific slice of the placement tensor. I then construct the employer-conditional null. I define the set of feasible placement tensors:
+\begin{equation}
+    \Omega_\text{emp} = \Bigg\{ 
+        \tilde{\mathcal{F}} \in \mathbb{Z}_{\geq 0}^{F \times H \times J}: \ \ 
+        \sum_j \tilde{\mathcal{F}}_{fuj} = a_{fu}, \ 
+        \sum_f \tilde{\mathcal{F}}_{fuj} = b_{uj}
+    \Bigg\}, \quad \mid \Omega_\text{emp} \mid = M
+    \label{eq:oh-my-god-eq}
+\end{equation}
+These were generated in implementation by randomly permuting origin labels. Under this random-label null, the expected placement count is 
+\begin{equation}
+    \mathbb{E}_0 [\tilde{\mathcal{F}}_{fuj}] = \frac{a_{fu}b_{uj}}{n_u}
+    \label{eq:expected-null}
+\end{equation}
+With this randomized network, I applied the same transformation as I did to the empirical data to each random tensor in the ensemble:
+\begin{equation}
+\underbrace{\tilde{\mathcal F}^{(m)}}_{\text{Faculty placements}}
+\longrightarrow
+\underbrace{\tilde{U}^{(m)}}_{\text{Unnormalized counts}}
+\longrightarrow
+\underbrace{\tilde{C}^{(m)}}_{\text{Conditional shares}}
+\longrightarrow
+\underbrace{\tilde{K}^{(m)}}_{\text{Overlap kernel}}
+\label{eq:rand-full-transformation}
+\end{equation}
+Let $K_0$ be the expected kernel under the null; then, the residual kernel $R$ is simply $K - K_0$. Note that this approach conserves the marginal faculty probability $\mathbf{\tilde{q}} = \mathbf{q}$, which implies $\mathbf{w}^\top \tilde{K} \mathbf{w} = \mathbf{w} \top K \mathbf{w}$, and therefore $\mathbf{w}^\top R \mathbf{w} = 0$. The residual kernel is a redistribution of shared dependencies at conserved aggregate concentration.
 
 \newpage
 \section{Results}

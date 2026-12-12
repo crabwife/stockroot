@@ -1,4 +1,4 @@
-\begin{thebibliography}{4}
+\begin{thebibliography}{5}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -32,5 +32,10 @@ V.~Sreeram and P.~Agathoklis.
 \newblock \emph{IEEE Transactions on Circuits and Systems I: Fundamental Theory and Applications}, 41\penalty0 (3):\penalty0 234--237, March 1994.
 \newblock ISSN 1558-1268.
 \newblock \doi{10.1109/81.273922}.
+
+\bibitem[Rhoades(1993)]{rhoadesHerfindahlHirschmanIndex1993}
+Stephen~A. Rhoades.
+\newblock The {{Herfindahl-Hirschman Index}}.
+\newblock \emph{Federal Reserve Bulletin}, 79:\penalty0 188, 1993.
 
 \end{thebibliography}

@@ -1,18 +1,18 @@
 # Fdb version 4
-["bibtex paper"] 1797032478.64502 "paper.aux" "paper.bbl" "paper" 1797032802.62444 0
+["bibtex paper"] 1797034123.90641 "paper.aux" "paper.bbl" "paper" 1797034562.53445 0
   "./PoCS.bib" 1797030101.76052 7288 c0efb0adf369aadf2a166e8e098d99c2 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/natbib/unsrtnat.bst" 1233624470 24550 a41a6405f4de768c43e871d9fbce2bc8 ""
-  "paper.aux" 1797032802.32952 7567 e738d80d56085fcc181bab4b8bf659da "pdflatex"
+  "paper.aux" 1797034562.23972 8429 0a94ce4b13ddf2710cc79c4f05c7156b "pdflatex"
   (generated)
   "paper.bbl"
   "paper.blg"
   (rewritten before read)
-["pdflatex"] 1797032801.67472 "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" "paper.pdf" "paper" 1797032802.62462 0
+["pdflatex"] 1797034561.51832 "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" "paper.pdf" "paper" 1797034562.53468 0
   "../h_figures/output/schematics/15_fixed_supply_overlap.pdf" 1797032342.37867 22220 0432107aee5b436c256bb25eca78eeb2 ""
   "../h_figures/output/schematics/17_placement_aggregation.pdf" 1797032343.02314 75522 8944a3aae8bf637bb05d942194892219 ""
   "../h_figures/output/schematics/18_field_overlap_projection.pdf" 1797032343.33356 110705 843ceeb60336900292b17f616137555f ""
   "../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf" 1797032343.86666 26138 359e23124765987025717d7c736c7300 ""
-  "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" 1797032801.55462 14395 68ac50efdcd3595359d1be036e64a31c ""
+  "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" 1797034561.39729 16840 1779658a2a5701d8c127597219221f6a ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -129,10 +129,10 @@
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1774209607 3636776 dc5fa9b6b1453b9d196cd42edf876004 ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
   "arxiv.sty" 1704180992 7642 824ef14f3548279d54b419cf5e0f3098 ""
-  "paper.aux" 1797032802.32952 7567 e738d80d56085fcc181bab4b8bf659da "pdflatex"
-  "paper.bbl" 1797032478.76451 1762 07c1dbe04774eb75d97aa7c88da99226 "bibtex paper"
-  "paper.out" 1797032802.33044 744 3749c14dfa1baa65ad6ae45caeb549a2 "pdflatex"
-  "paper.tex" 1797032801.55462 14395 68ac50efdcd3595359d1be036e64a31c ""
+  "paper.aux" 1797034562.23972 8429 0a94ce4b13ddf2710cc79c4f05c7156b "pdflatex"
+  "paper.bbl" 1797034124.03723 1957 f582ff9b7d4eda2beebf7384299f75a9 "bibtex paper"
+  "paper.out" 1797034562.2407 990 cd8beb37910a066e68c830620b705e22 "pdflatex"
+  "paper.tex" 1797034561.39729 16840 1779658a2a5701d8c127597219221f6a ""
   (generated)
   "paper.aux"
   "paper.log"
