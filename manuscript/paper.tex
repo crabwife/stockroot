@@ -621,13 +621,79 @@ I normalize the probabilities such that the average probability is 0.05. This ap
 \end{equation} 
 Unlike the homogeneous models, the expected membership-weighted system exposure is not necessarily $r$, because more prominent institutions have greater disturbance probabilities.
 
-\newpage
-\section{Results}
-\label{sec:results}
+\subsubsection{Simultaneous exposure statistics}\label{subsubsec:simultaneous-exposure-stats}
+Given these five simultaneous disturbance scenarios, I identify two statistics for analyzing the results. 
+
+\paragraph{Threshold exceedance}
+For each draw $b$, let
+\begin{equation}
+N_\ell^{(b)}
+=
+\sum_{d=1}^{D}
+\mathbf 1\{L_d^{(b)}\geq\ell\},
+\label{eq:threshold-exceedance}
+\end{equation}
+where $N_\ell^{(b)}$ counts the number of domains whose exposure meets or exceeds threshold $\ell$. In my implementation I consider thresholds $\ell \in \{0.05, 0.10, 0.15\}$. I then estimate the expected number of domains exceeding the threshold, and the probabilities that at least half or all domains exceed it:
+\begin{equation}
+    \begin{aligned}
+        \hat{\mathbb{E}}[N_\ell] &= \frac{1}{B} \sum_{b=1}^B N_{\ell}^{(b)}, \\
+        \hat{\operatorname{Pr}}(N_\ell \geq D/2) &= \frac{1}{B} \sum_{b=1}^B \mathbf{1}\{N_\ell^{(b)} \geq D/2\}, \\
+        \hat{\operatorname{Pr}}(N_\ell = D) &= \frac{1}{B} \sum_{b=1}^B \mathbf{1}\{N_\ell^{(b)} = D\}.
+    \end{aligned}
+    \label{eq:threshold-exceedance-estimation-routine}
+\end{equation}
+These statistics describe whether exposure is localized to particular domains or distributed simultaneously across academia.
+\paragraph{Variance in exposure disparities}
+I also calculate average variance of pairwise differences in domain exposure:
+\begin{equation}
+\frac{1}{P}
+\sum_{d\prec e}
+\operatorname{Var}(L_d-L_e).
+\label{eq:threshold-exceedance-pair-var}
+\end{equation}
+Since $\operatorname{Var}(L_d-L_e)=\operatorname{Var}(L_d)+\operatorname{Var}(L_e) -2\operatorname{Cov}(L_d,L_e)$, under IID disturbances,$\operatorname{Var}(L_d-L_e)=r(1-r)(K_{dd}+K_{ee}-2K_{de})$. Using the RMS identity in \Eqref{eq:disparity-rms-kernel}, it follows that:
+\begin{equation}
+\frac{1}{P}\sum_{d\prec e}
+\operatorname{Var}(L_d-L_e)
+=Jr(1-r)\operatorname{RMS}^2.
+\label{eq:mean-pairwise-exposure-disparity-variance}
+\end{equation}
+This is the mean pairwise exposure-disparity variance.
+
+\subsection{Paired simultaneous-disturbance simulations}\label{subsec:paired}
+
+For each of the five disturbance scenarios, I generate 12,000 disturbance vectors and retrieve $L_d^{(b)} = \sum_j c_{dj}Z_j^{(b)}$ for each, where $C$ remained fixed and representative of the empirical network. These 60,000 exposure matrices establish how the empirical network behaves under various modes of disturbance. 
+
+To compare this against randomized networks, I then generate $M=160$ randomized-origin permutations of the original network; for each, I again generate $B$ draws for 3 of the 5 disturbance scenarios, giving a total of 1,920,000 network-disturbance combinations for scenarios \ref{subsubsec:iid-disturbances}, \ref{subsubsec:fixed-count-disturbances}, and \ref{subsubsec:geo-linked-disturbances}, retrieved as $\tilde{L}_d^{(m,b)}=\sum_j \tilde{c}_dj^{(m)} Z_j^{(b)}$.
+
+These two experiments-- $5B$ exposure matrices on empirical data and $3MB$ exposure matrices on randomly permuted data-- investigate how the empirical network distributes exposure under different circumstances, and how the empirical network's exposure distribution under these circumstances differs from shuffled nulls that lack observed disciplinary organization.
+
+All reference probabilities and statistics are computed across $M$ and $B$ in the second experiment, and then compared against empirical data. For example,
+\begin{equation}
+\widehat{\Pr}_0(N_\ell=D)
+=
+\frac{1}{MB}
+\sum_{m=1}^{M}\sum_{b=1}^{B}
+\mathbf 1
+\{\widetilde N_\ell^{(m,b)}=D\},
+\label{eq:mb-null-exposure-threshold}
+\end{equation}
+is compared against the empirical probability:
+\begin{equation}
+\widehat{\Pr}(N_\ell=D)
+-\widehat{\Pr}_0(N_\ell=D).
+\label{eq:mb-emp-comparison}
+\end{equation}
+
+\subsection{Statistical inference}\label{subsec:statistical-inference}
+
+
 
 \newpage
-\section{Discussion}
-\label{sec:discussion}
+\section{Results}\label{sec:results}
+
+\newpage
+\section{Discussion}\label{sec:discussion}
 
 \section*{Acknowledgments}
 
