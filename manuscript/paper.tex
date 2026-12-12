@@ -72,11 +72,11 @@ Understanding many-source/many-sink networks requires describing both the distri
   \end{minipage}\hfill
   \begin{minipage}[c]{0.26\linewidth}
     \caption{\textbf{Identical aggregate supply can yield different field overlap.} Two equally sized fields draw from two doctoral sources. Each source supplies half of the pooled total in both panels. The probability that one draw from each field traces to the same source, $K_{AB}$, is zero when the fields draw from disjoint sources and 0.5 when both fields draw equally from both sources.}
-    \label{fig:fixed-supply-overlap}
+    \label{fig:supply-fixed-totals}
   \end{minipage}
 \end{figure}
 
-The same total contribution from each source can be allocated across sinks in different ways, changing which sinks depend on the same sources (Fig.~\ref{fig:fixed-supply-overlap}). In faculty hiring, doctoral institutions supply faculty to academic fields through the universities that hire them.
+The same total contribution from each source can be allocated across sinks in different ways, changing which sinks depend on the same sources (Fig.~\ref{fig:supply-fixed-totals}). In faculty hiring, doctoral institutions supply faculty to academic fields through the universities that hire them.
 
 Faculty hiring networks are of increasing interest to researchers studying science-of-science and social networks. These networks trace where faculty earned their doctorates and where they went on to work. Studies of these networks have documented steep prestige hierarchies and a high concentration of faculty production. Across U.S.-trained faculty in their study, \citet{wapmanQuantifyingHierarchyDynamics2022a} found that 80\% earned their doctorates at just 20\% of universities. Studies of PhD exchange among academic departments have linked departmental prestige to position in the hiring network (\cite{burrisAcademicCasteSystem2004}). Faculty placements also follow steep prestige hierarchies in computer science, business, and history (\cite{clausetSystematicInequalityHierarchy2015}).
 
@@ -89,23 +89,23 @@ I measure shared doctoral origins as the probability that two independently draw
 \section{Methods and Data}
 \label{sec:methods}
 
-\subsection{Data and population}\label{subsec:data-pop}
+\subsection{Data and population}\label{sec:data}
 I use the field-level counts in \texttt{edge-lists.csv} from the public U.S. Faculty Hiring Networks release, version 2026.08 \citep{wapmanDataQuantifyingHierarchy2026}. The file reports faculty counts pooled over 2011--2020 by employment field, employing university, and doctoral institution. Restricting doctoral origins to U.S. institutions yields 278,949 faculty field memberships across 107 employment fields, 361 employing universities, and 930 doctoral institutions. A faculty member can contribute to multiple fields, so the unit of analysis is the faculty field membership.
 
 I use the disciplinary taxonomy of \citet{wapmanQuantifyingHierarchyDynamics2022a} to group fields into broader domains. All 107 fields enter the overlap matrix. For the primary comparison of within- and between-domain overlap, I use the 99 fields assigned to exactly one domain. These form 699 unordered pairs within domains and 4,152 pairs between domains.
 
 Lastly, I link institutions in the faculty-hiring data to the 2020 Integrated Postsecondary Education Data System (IPEDS) directory (\cite{IPEDSDataCenter}) to assign geographic regions to doctoral and employing institutions.
 
-\subsection{Representation of supply}\label{subsec:supp-rep}
+\subsection{Representation of supply}\label{sec:supply}
 I arrange the data into a faculty placement tensor $\mathcal{F} \in \mathbb{Z}^{F \times N \times J}$, with $F=107$ employment fields, $N=361$ employers, and $J=930$ doctoral institutions. The entry $\mathcal{F}_{fuj}$ counts faculty memberships in field $f$ at employer $u$ with a doctorate from institution $j$. I aggregate over employers to obtain field-specific distributions of doctoral origins:
 \begin{equation}
     c_{fj} = \frac{\sum_u \mathcal{F}_{fuj}}{\sum_{u,j'} \mathcal{F}_{fuj'}}.
-    \label{eq:origins}
+    \label{eq:supply-shares}
 \end{equation}
 To obtain a bipartite network, I marginalize over the employer index $u$ to obtain the total number of faculty memberships supplied by doctoral institution $j$ to field $f$:
 \begin{equation}
     U_{fj} = \sum_{u=1}^{N} \mathcal{F}_{fuj}.
-    \label{eq:unnorm-supply}
+    \label{eq:supply-counts}
 \end{equation}
 The count matrix $U \in \mathbb{Z}^{F \times J}$ is the weighted biadjacency matrix of the bipartite network $G = (\mathcal{D} \cup \mathcal{J}, E, U)$, where $\mathcal{D}$ is the set of employment fields, $\mathcal{J}$ is the set of doctoral institutions, and $E$ is the set of edges with $U_{fj}>0$.
 
@@ -118,7 +118,7 @@ The count matrix $U \in \mathbb{Z}^{F \times J}$ is the weighted biadjacency mat
       (b) Summing over employers gives the weighted biadjacency matrix
       $U_{fj}=\sum_u \mathcal{F}_{fuj}$. The two edges from $j_1$ to $f_1$
       combine into one edge of weight $3+2=5$.}
-    \label{fig:placement-aggregation}
+    \label{fig:supply-counts}
   \end{minipage}\hfill
   \begin{minipage}[c]{0.70\linewidth}
     \centering
@@ -134,10 +134,10 @@ Or, in matrix notation, $C = D^{-1}_F U, \ \ D_F = \operatorname{diag}(U\mathbf{
 I project the normalized bipartite network onto the employment fields by forming the doctoral-origin overlap kernel $K$, the Gram matrix of the rows of $C$~\cite{sreeramPropertiesGramMatrix1994}.
 \begin{equation}
     K = CC^\top, \ \ K_{fg} = \sum_{j=1}^{J} c_{fj}c_{gj}.
-    \label{eq:gram-overlap}
+    \label{eq:overlap-kernel}
 \end{equation}
 
-Figure~\ref{fig:field-overlap-projection} shows how multiplying the two fields' shares at each doctoral institution and summing those products gives the weight of the edge between the fields.
+Figure~\ref{fig:overlap-projection} shows how multiplying the two fields' shares at each doctoral institution and summing those products gives the weight of the edge between the fields.
 
 \begin{figure}[h]
   \centering
@@ -152,7 +152,7 @@ Figure~\ref{fig:field-overlap-projection} shows how multiplying the two fields' 
       $K_{fg}$ in $K=CC^\top$. Here, the profiles $(1,0)$ and
       $(1/6,5/6)$ yield an overlap of $1/6$, the probability that two
       independent draws, one per field, share an origin.}
-    \label{fig:field-overlap-projection}
+    \label{fig:overlap-projection}
   \end{minipage}
 \end{figure}
 
@@ -165,10 +165,10 @@ The diagonal $K_{ff}$ measures within-field doctoral-origin concentration, and t
 \underbrace{C}_{\text{Doctoral-origin profiles}}
 \longrightarrow
 \underbrace{K}_{\text{Overlap kernel}}
-\label{eq:full-transformation}
+\label{eq:supply-transformation}
 \end{equation}
 
-For clarity, I summarize the arrays below. The empirical sample is described in Section~\ref{subsec:data-pop}.
+For clarity, I summarize the arrays below. The empirical sample is described in Section~\ref{sec:data}.
 \begin{itemize}
     \item The \textbf{faculty placement tensor} $\mathcal{F} \in \mathbb{Z}^{F \times N \times J}$ has entries $\mathcal{F}_{fuj}$ that count faculty memberships in employment field $f$ at employer $u$ with a doctorate from institution $j$.
     \item The \textbf{unnormalized count matrix} $U \in \mathbb{Z}^{F \times J}$ has entries $U_{fj}$ that count faculty memberships in employment field $f$ with a doctorate from institution $j$, summed over employers.
@@ -181,7 +181,7 @@ For clarity, I summarize the arrays below. The empirical sample is described in 
 Next, let 
 \begin{equation}
 \mathbf{w} = (w_1,\dots,w_F)^\top, \ \ \sum_{f=1}^F w_f = 1, \ \ w_f \geq 0,
-\label{eq:w-distribution}
+\label{eq:concentration-field-weights}
 \end{equation}
 where $w_f$ is the probability of selecting field $f$. I use two weightings of $w_f$:
 \begin{itemize}
@@ -193,12 +193,12 @@ where $w_f$ is the probability of selecting field $f$. I use two weightings of $
 Given that each row of $C$ is a conditional probability distribution, the marginal probability of drawing a faculty membership with doctoral origin $j$ is:
 \begin{equation}
     q_j = \operatorname{Pr}(Y=j) = \sum_{f=1}^F w_f c_{fj},
-    \label{eq:marginal-prob}
+    \label{eq:concentration-pooled-shares}
 \end{equation}
 or $\mathbf{q} = C^\top\mathbf{w}$. I measure concentration by origin with the Herfindahl-Hirschman index (\cite{rhoadesHerfindahlHirschmanIndex1993}):
 \begin{equation}
     H(\mathbf{w}) = \sum_{j=1}^{J} q^2_j.
-    \label{eq:hh-index}
+    \label{eq:concentration-hhi}
 \end{equation}
 This is the probability that two independent draws from the aggregate population share a doctoral origin ($H(\mathbf{w}) = \mathbf{q}^\top\mathbf{q}$ in matrix notation). From this, it follows that
 \begin{equation}
@@ -208,7 +208,7 @@ This is the probability that two independent draws from the aggregate population
         &= \mathbf{w}^\top CC^\top \mathbf{w} \\
         &= \mathbf{w}^\top K \mathbf{w}
     \end{aligned}
-    \label{eq:derive-overlap}
+    \label{eq:concentration-kernel}
 \end{equation}
 Because $K$ is symmetric, I separate the contributions of its diagonal and off-diagonal entries. I write $f \prec g$ to count each unordered pair once under a fixed ordering of the fields:
 \begin{equation}
@@ -232,7 +232,7 @@ The importance of this statistical transformation is as follows.
   \begin{minipage}[c]{0.26\linewidth}
     \caption{\textbf{Equal concentrations may coexist with different
       dependencies.} Each system has four equally sized fields and four doctoral origins. Each source supplies one quarter of the total, giving $H(\mathbf{w})=1/4$ in both systems. Mean cross-field overlap is $1/6$ in both.}
-    \label{fig:same-aggregate-different-structure}
+    \label{fig:concentration-same-different-overlap}
   \end{minipage}\hfill
   \begin{minipage}[c]{0.70\linewidth}
     \centering
@@ -240,7 +240,7 @@ The importance of this statistical transformation is as follows.
   \end{minipage}
 \end{figure}
 
-The two systems in Fig.~\ref{fig:same-aggregate-different-structure} have the same aggregate source concentration, within-field concentration, and mean cross-field overlap. Their overlap kernels are shown below in the figure's field order $(A,B,C,D)$:
+The two systems in Fig.~\ref{fig:concentration-same-different-overlap} have the same aggregate source concentration, within-field concentration, and mean cross-field overlap. Their overlap kernels are shown below in the figure's field order $(A,B,C,D)$:
 \begin{equation*}
     K_\text{pair} = \frac{1}{2} 
     \begin{bmatrix}
@@ -257,16 +257,16 @@ The two systems in Fig.~\ref{fig:same-aggregate-different-structure} have the sa
         1 & 0 & 2 & 1 \\
         0 & 1 & 1 & 2
     \end{bmatrix}    
-    \label{eq:example-k-matrices}
+    \label{eq:overlap-example-kernels}
 \end{equation*}
 
 Thus, even under identical source strengths, sink strengths, within-field concentrations, and mean cross-field overlap, the connectivity of the projected network need not be preserved. I therefore investigate the extent to which the relational structure of the empirical kernel can be recovered from constrained descriptions of the original supply network.
 
-\subsection{Constrained random network ensembles}\label{subsec:mc-nets}
+\subsection{Constrained random network ensembles}\label{sec:null-models}
 For each employer $u$, I use the faculty placement tensor $\mathcal{F}$ to define its field counts $a_{fu}$, doctoral-origin counts $b_{uj}$, and total membership count $n_u$:
 \begin{equation}
     a_{fu} = \sum_j \mathcal{F}_{fuj}, \ \ b_{uj} = \sum_f \mathcal{F}_{fuj}, \ \ n_{u} = \sum_{f,j} \mathcal{F}_{fuj}.
-    \label{eq:cons-defs}
+    \label{eq:null-employer-margins}
 \end{equation}
 The employer-conditional null fixes both count margins within each employer. The set of feasible placement tensors is:
 \begin{equation}
@@ -278,12 +278,12 @@ The employer-conditional null fixes both count margins within each employer. The
             \sum_f \widetilde{\mathcal{F}}_{fuj} &= b_{uj} \quad \forall u,j
         \end{aligned}
     \Bigg\}
-    \label{eq:oh-my-god-eq}
+    \label{eq:null-employer-constraints}
 \end{equation}
 I generate $M$ draws by randomly permuting doctoral-origin labels among field slots separately within each employer. Under this null, the expected placement count is
 \begin{equation}
     \mathbb{E}_0[\widetilde{\mathcal{F}}_{fuj}] = \frac{a_{fu}b_{uj}}{n_u}
-    \label{eq:expected-null}
+    \label{eq:null-employer-expected-counts}
 \end{equation}
 I apply the empirical transformations to each randomized tensor, indexed by $m=1,\ldots,M$:
 \begin{equation}
@@ -294,7 +294,7 @@ I apply the empirical transformations to each randomized tensor, indexed by $m=1
 \underbrace{\widetilde{C}^{(m)}}_{\text{Doctoral-origin profiles}}
 \longrightarrow
 \underbrace{\widetilde{K}^{(m)}}_{\text{Overlap kernel}}
-\label{eq:rand-full-transformation}
+\label{eq:null-transformation}
 \end{equation}
 Let $K_0 = \mathbb{E}_0[\widetilde{K}] = \mathbb{E}_0[\widetilde{C}\widetilde{C}^\top]$ be the expected overlap kernel under the null, and let $R=K-K_0$ be the residual kernel. Under membership weighting, every draw preserves the pooled doctoral-origin shares, $\widetilde{\mathbf{q}}=\mathbf{q}$. Hence $\mathbf{w}^\top\widetilde{K}\mathbf{w}=\mathbf{w}^\top K\mathbf{w}$ and $\mathbf{w}^\top R\mathbf{w}=0$.
 
@@ -305,19 +305,19 @@ Let $r(j)$ denote the geographic region of doctoral origin $j$. For each employe
     a_{fur} = \sum_{j:r(j)=r} \mathcal{F}_{fuj},
     \quad
     n_{ur} = \sum_f a_{fur},
-    \label{eq:geo-cons-defs}
+    \label{eq:null-region-margins}
 \end{equation}
-where $a_{fur}$ counts memberships in field $f$ at employer $u$ with doctoral origins in region $r$, and $n_{ur}$ is the total number of such memberships across fields. In addition to the constraints in \Eqref{eq:oh-my-god-eq}, the geographically constrained ensemble satisfies
+where $a_{fur}$ counts memberships in field $f$ at employer $u$ with doctoral origins in region $r$, and $n_{ur}$ is the total number of such memberships across fields. In addition to the constraints in \Eqref{eq:null-employer-constraints}, the geographically constrained ensemble satisfies
 \begin{equation}
     \sum_{j:r(j)=r} \widetilde{\mathcal{F}}_{fuj}
     = a_{fur} \quad \forall f,u,r.
-    \label{eq:geo-constraint}
+    \label{eq:null-region-constraints}
 \end{equation}
 The expected placement count within a nonempty block is then
 \begin{equation}
     \mathbb{E}_0[\widetilde{\mathcal{F}}_{fuj}]
     = \frac{a_{fu,r(j)}b_{uj}}{n_{u,r(j)}}.
-    \label{eq:geo-expected-null}
+    \label{eq:null-region-expected-counts}
 \end{equation}
 Thus, the geographic null preserves the distribution of doctoral-source regions within each field at each employer, while permitting the redistribution of individual doctoral origins within those regions. 
 
@@ -329,11 +329,11 @@ counts. Let $\bar{C}=\mathbb{E}_0[\widetilde{C}]$. Then
         (\widetilde{C}-\bar{C})
         (\widetilde{C}-\bar{C})^\top
     \right].
-    \label{eq:expected-kernel}
+    \label{eq:null-expected-kernel}
 \end{equation}
 I calculate $K_0$ analytically using the first and second moments of the placement-count distribution and use Monte Carlo draws to characterize variability under each null.\footnote{1,999 instances per label-based and unstratified fixed-margin ensemble, and 999 per stratified, for 10,993 instances total.}
 
-\subsection{Relational statistics}\label{subsec:relational-stats}
+\subsection{Relational statistics}\label{sec:overlap-statistics}
 I use several statistics to describe the structure of the overlap kernels.
 
 The \textbf{mean cross-field overlap} (MCFO) across all distinct field pairs is:
@@ -341,7 +341,7 @@ The \textbf{mean cross-field overlap} (MCFO) across all distinct field pairs is:
     \bar{K} = \frac{1}{\binom{F}{2}}\sum_{f \prec g} K_{fg} \quad \quad \text{or} 
     \quad \quad 
     \bar{K} = \frac{\mathbf{1}_F^\top K \mathbf{1}_F - \operatorname{tr}(K)}{F(F-1)}.
-    \label{eq:mcfo}
+    \label{eq:overlap-mean}
 \end{equation}
 The residual mean cross-field overlap $\bar{R}$ is the same average applied to $R$.
 
@@ -351,57 +351,57 @@ For the within- and between-domain comparison, I restrict the following sets to 
         \mathcal{P}_{(=)} &= \{ (f,g): f \prec g, \ d(f) = d(g) \}, \\
         \mathcal{P}_{(\neq)} &= \{ (f,g): f \prec g, \ d(f) \neq d(g) \}       
     \end{aligned}
-    \label{eq:domainsets}
+    \label{eq:overlap-domain-pairs}
 \end{equation}
-The sample contains $|\mathcal{P}_{(=)}|=699$ intradomain pairs and $|\mathcal{P}_{(\neq)}|=4{,}152$ interdomain pairs (Section~\ref{subsec:data-pop}). Their mean overlaps are:
+The sample contains $|\mathcal{P}_{(=)}|=699$ intradomain pairs and $|\mathcal{P}_{(\neq)}|=4{,}152$ interdomain pairs (Section~\ref{sec:data}). Their mean overlaps are:
 \begin{equation}
     \begin{aligned}
         \bar{K}_{(=)} &= \frac{1}{|\mathcal{P}_{(=)}|} \sum_{(f,g) \in \mathcal{P}_{(=)}} K_{fg}, \\
          \bar{K}_{(\neq)} &= \frac{1}{|\mathcal{P}_{(\neq)}|} \sum_{(f,g) \in \mathcal{P}_{(\neq)}} K_{fg}.
     \end{aligned}
-         \label{eq:domain-mean-overlaps}
+         \label{eq:overlap-domain-means}
         \end{equation}
 The difference between those means quantifies the disciplinary organization of shared doctoral origins:
 \begin{equation}
     \Delta(K) = \bar{K}_{(=)} - \bar{K}_{(\neq)}.\footnote{This quantity was described as $\Delta_G$ in my talk on 10 December.}
-    \label{eq:delta-k}
+    \label{eq:overlap-domain-gap}
 \end{equation}
 Then, the portion of this quantity \emph{not} recovered by the null is:
 \begin{equation}
     \Delta(R) = \Delta(K)-\Delta(K_0) = \bar{R}_{(=)} - \bar{R}_{(\neq)}.
-    \label{eq:delta-r}
+    \label{eq:overlap-residual-domain-gap}
 \end{equation}
 Overall, this gives two measures: $\bar{R}$, which evaluates whether the null recovers mean cross-field overlap, and $\Delta(R)$, which evaluates whether the null recovers its organization across disciplinary boundaries.
 
 
-\subsection{Pair-specific field structure}\label{subsec:pair-spec-struc}
+\subsection{Pair-specific field structure}\label{sec:pair-residuals}
 Some fields have systematically positive or negative residuals across many of their relationships. I model each residual as $R_{fg}=\beta_f+\beta_g+\epsilon_{fg}$, where $\beta_f$ and $\beta_g$ are additive field effects and $\epsilon_{fg}$ is the pair-specific residual. I estimate the field effects by ordinary least squares:
 \begin{equation}
     \widehat{\boldsymbol{\beta}} = \arg\min_{\boldsymbol{\beta}} \sum_{f \prec g}(R_{fg} - \beta_f - \beta_g)^2.
-    \label{eq:ols-betas}
+    \label{eq:pair-residual-field-effects}
 \end{equation}
 I compute the pair-specific residual as $\epsilon_{fg}=R_{fg}-\widehat{\beta}_f-\widehat{\beta}_g$. Comparing these residuals across employer subsets tests whether the same pairs stand out after accounting for additive field effects.
 
-\subsection{System partitioning}\label{subsec:val-part}
+\subsection{System partitioning}\label{sec:employer-splits}
 To buttress my observations, I repeat my measurements on disjoint employers partitions as follows. Given the set of 361 employing universities, I partition it into two disjoint sets $S_1$ and $S_2$. 
 
 To do so, I first sort employers by their total faculty membership counts. I pair employers with adjacent size ranks, and randomly allocate one employer from each pair to each subset. I then randomly allocate the last employer. I repeat this procedure 48 times.
 
-For each subset, I repeat the calculation of the pair-specific residual described in Section~\ref{subsec:pair-spec-struc}. In doing so, for each valid pair $(f,g)$,\footnote{For a field pair to be included in this experiment, the fields must be distinct, each have at least 80 faculty memberships in each partition, have unambiguous and different domain membership, and at most half of the memberships in the smaller field can be matched to memberships in the larger field with the same employer and doctoral institution. Specifically, I require that $\gamma_{fg} \leq 0.5$: 
+For each subset, I repeat the calculation of the pair-specific residual described in Section~\ref{sec:pair-residuals}. In doing so, for each valid pair $(f,g)$,\footnote{For a field pair to be included in this experiment, the fields must be distinct, each have at least 80 faculty memberships in each partition, have unambiguous and different domain membership, and at most half of the memberships in the smaller field can be matched to memberships in the larger field with the same employer and doctoral institution. Specifically, I require that $\gamma_{fg} \leq 0.5$: 
 \begin{equation}
 \gamma_{fg}=\frac{\sum_{u,j}\min(\mathcal F_{fuj},\mathcal F_{guj})}{\min(s_f,s_g)}.
 \end{equation}
 The public data does not include individual-specific identifiers, and at present, the identified data is subject to a privileged-use agreement that does not encompass this research, necessitating mathematical estimation.} I identify $\epsilon_{fg}^{(S_1)}, \ \epsilon_{fg}^{(S_2)}$. I compute Spearman's rank correlation $\rho_{\mathrm{S}}$ between the two sets of residuals, matching entries by field pair. A high $\rho_{\mathrm{S}}$ indicates that the rank ordering of pair-specific residuals recurs across the two employer subsets.
 
-\subsection{Source disturbance exposure}\label{subsec:disturbed-by-exposure}
+\subsection{Source disturbance exposure}\label{sec:field-exposure}
 To measure exposure to source disturbances, let $Z_j$ be a binary variable indicating if source $j$ is disturbed ($Z_j = 1$) or not ($Z_j = 0$), where disturbance may encompass administrative shifts, program termination, etc. The \textbf{exposure} of field $f$ to this disturbance is:
 \begin{equation}
     L_f = \sum_j c_{fj} Z_j, \quad \quad \text{or} \quad \quad \mathbf{L} = C \mathbf{Z}.
-    \label{eq:field-exp}
+    \label{eq:exposure-field}
 \end{equation} 
 Importantly, exposure represents the proportion of recorded faculty memberships associated with the disturbed sources, not actual faculty losses.
 
-\subsection{Exposure-overlap relationship}\label{subsec:exp-over}
+\subsection{Exposure-overlap relationship}\label{sec:exposure-overlap}
 For simplicity, suppose IID disturbances $Z_j \sim \operatorname{Bernoulli}(r)$. Because each row of $C$ sums to one,
 \begin{equation}
     \mathbb{E}[L_f] = \sum_j c_{fj}r = r.
@@ -415,7 +415,7 @@ The covariance between two fields' exposures to a source disruption is:
         \\
         \therefore \operatorname{Cov}(\mathbf{L}) &= r(1-r)K.
     \end{aligned}
-    \label{eq:very-important-identity}
+    \label{eq:exposure-covariance}
 \end{equation}
 In the general case, given an arbitrary covariance matrix $\Sigma_Z$, $\operatorname{Cov}(\mathbf{L}) = C\Sigma_ZC^\top$.
 In plain language, if each doctoral institution is disrupted independently with the same probability $r$, the overlap kernel determines which fields tend to be exposed together. A larger $K_{fg}$ means greater covariance in exposure because both fields draw from the same doctoral institutions.
@@ -427,12 +427,12 @@ In plain language, if each doctoral institution is disrupted independently with 
     \includegraphics[width=\linewidth]{../h_figures/output/schematics/21_source_disturbance_exposure.pdf}
   \end{minipage}\hfill
   \begin{minipage}[c]{0.26\linewidth}
-    \caption{\textbf{Field and domain exposure to a  disturbed origin.} Only $j_1$ is disturbed. Edge color shows how much each edge contributes to the receiving node's exposure. The four fields have exposures of $75\%$, $25\%$, $50\%$, and $0\%$, respectively. Dashed edge labels give the membership weights used to average field exposures within each domain, yielding $L_{d_1}=37.5\%, \ L_{d_2}=25\%$.}\label{fig:source-disturbance-exposure}
+    \caption{\textbf{Field and domain exposure to a  disturbed origin.} Only $j_1$ is disturbed. Edge color shows how much each edge contributes to the receiving node's exposure. The four fields have exposures of $75\%$, $25\%$, $50\%$, and $0\%$, respectively. Dashed edge labels give the membership weights used to average field exposures within each domain, yielding $L_{d_1}=37.5\%, \ L_{d_2}=25\%$.}\label{fig:exposure-single-source}
   \end{minipage}
 \end{figure}
 
 \subsection{Generalization to domains}
-\label{subsec:domain-exp}
+\label{sec:domain-exposure}
 
 Let $\mathcal{D}_d$ be the set of fields belonging to domain $d$.\footnote{For simplicity, the equations presented here assume
 exclusive domain membership. In practice, eight of the 107 fields
@@ -447,7 +447,7 @@ domain-level biadjacency matrix and corresponding weighted degrees:
         s_d &= \sum_j U_{dj}
             = \sum_{f\in\mathcal{D}_d} s_f.
     \end{aligned}
-    \label{eq:domain-agg}
+    \label{eq:domain-counts}
 \end{equation}
 Normalizing and projecting this network as before yields the
 conditional doctoral-origin distributions and domain overlap kernel,
@@ -458,7 +458,7 @@ conditional doctoral-origin distributions and domain overlap kernel,
               \sum_{f\in\mathcal{D}_d} s_f c_{fj}, \\
         K_{de} &= \sum_j c_{dj}c_{ej}.
     \end{aligned}
-    \label{eq:domain-overlap-kernel}
+    \label{eq:domain-kernel}
 \end{equation}
 Consequently, domain-level exposure is the membership-weighted
 mean exposure of constituent fields:
@@ -468,7 +468,7 @@ mean exposure of constituent fields:
             &= \frac{1}{s_d}
                \sum_{f\in\mathcal{D}_d} s_f L_f.
     \end{aligned}
-    \label{eq:domain-exposure}
+    \label{eq:exposure-domain}
 \end{equation}
 The covariance identity therefore holds at the domain level as well, with $\operatorname{Cov}(L_d,L_e)=r(1-r)K_{de}$ under independent, equal-rate source disturbances. Note that under membership weighting, system exposure is conserved:
 \begin{equation}
@@ -479,9 +479,9 @@ The covariance identity therefore holds at the domain level as well, with $\oper
     &=\mathbf q^\top\mathbf Z.
     \end{aligned}
 \end{equation}
-Because the pooled doctoral-origin distribution is conserved ($\mathbf{\tilde{q}} = \mathbf{q}$, see \ref{subsec:mc-nets}), it follows that $\mathbf{\tilde{L}}_\text{sys} = \mathbf{L}_\text{sys} \ \ \forall Z$. As a result, for a given disturbance, differences between the empirical and randomized networks reflect differences in the distribution, not total magnitude, of exposure.
+Because the pooled doctoral-origin distribution is conserved ($\mathbf{\tilde{q}} = \mathbf{q}$, see \ref{sec:null-models}), it follows that $\mathbf{\tilde{L}}_\text{sys} = \mathbf{L}_\text{sys} \ \ \forall Z$. As a result, for a given disturbance, differences between the empirical and randomized networks reflect differences in the distribution, not total magnitude, of exposure.
 
-\subsection{Disparity in exposure to individual source disturbances}\label{subsec:indiv-exp-disp}
+\subsection{Disparity in exposure to individual source disturbances}\label{sec:exposure-disparity}
 Consider a disturbance that affects just one source $j$. Then, the exposure of domain $d$ reduces simply to $L_d = c_{dj}$. The different in exposure to this single-source disturbance between domains $d$ and $e$ is just $c_{dj} - c_{ej}$; this is the \emph{exposure disparity}. 
 
 Across all $J$ possible single-source disturbances and all $P = \binom{D}{2}$ unordered pairs of $D$ academic domains, we can compute the RMS of exposure disparity:
@@ -492,9 +492,9 @@ Across all $J$ possible single-source disturbances and all $P = \binom{D}{2}$ un
         \sum_{d \prec e}
         (c_{dj} - c_{ej})^2
     }
-    \label{eq:rms-full-exposure-gap}
+    \label{eq:disparity-rms}
 \end{equation}
-This can also be expressed in terms of the overlap kernel defined at \Eqref{eq:domain-overlap-kernel}:
+This can also be expressed in terms of the overlap kernel defined at \Eqref{eq:domain-kernel}:
 \begin{equation}
     \operatorname{RMS} = \sqrt{
         \frac{1}{JP} \
@@ -505,16 +505,16 @@ This can also be expressed in terms of the overlap kernel defined at \Eqref{eq:d
         \Big)
         \bigg).
     }
-    \label{eq:rms-full-exposure-gap-k}
+    \label{eq:disparity-rms-kernel}
 \end{equation}
 To construct a null for this statistic, I use the expected value to get the root of the null mean squared disparity:
 \begin{equation}
     \operatorname{RMS}_0 = \sqrt{\mathbb{E}_0[\tilde{\operatorname{RMS}}^2]}
-    \label{eq:rms-exposure-null}
+    \label{eq:disparity-rms-null}
 \end{equation}
-Or alternatively, use $K_0$ in place of $K$ in \Eqref{eq:rms-full-exposure-gap-k}. I then compare the two using their ratio: $\operatorname{RMS}/\operatorname{RMS}_0$.
+Or alternatively, use $K_0$ in place of $K$ in \Eqref{eq:disparity-rms-kernel}. I then compare the two using their ratio: $\operatorname{RMS}/\operatorname{RMS}_0$.
 
-\subsection{Simultaneous disturbances}\label{subsec:sim-disturbances}
+\subsection{Simultaneous disturbances}\label{sec:simultaneous-disturbances}
 
 To investigate compartmentalization of exposure, I tested simultaneous disturbances using two experimental stochastic processes:
 \begin{itemize}
@@ -522,13 +522,13 @@ To investigate compartmentalization of exposure, I tested simultaneous disturban
     \item Randomization of the disturbances, $\mathbf{Z}^{(b)}$.
 \end{itemize}
 
-First, let $\mathbf{Z}\in \{0,1\}^J$ be an indicator vector identifying which sources are disturbed. Let $B =$ 12,000 draws. For each draw, I create a corresponding indicator vector $\mathbf{Z}^{(b)}$. For each draw, domain exposure $L_d^{(b)}$ is computed as described in \Eqref{eq:domain-exposure} by substituting in $Z^{(b)}_j$. Method of moments of the disturbance distribution identifies $\mathbb{E}[\mathbf{L}] = C\mathbb{E}[\mathbf{Z}]$ and $\operatorname{Cov}(\mathbf{L}) = C \Sigma_Z C^\top$.\footnote{$C$ here at the domain resolution $[0,1]^{D \times J}$.} I tested five disturbance distributions at this level.
+First, let $\mathbf{Z}\in \{0,1\}^J$ be an indicator vector identifying which sources are disturbed. Let $B =$ 12,000 draws. For each draw, I create a corresponding indicator vector $\mathbf{Z}^{(b)}$. For each draw, domain exposure $L_d^{(b)}$ is computed as described in \Eqref{eq:exposure-domain} by substituting in $Z^{(b)}_j$. Method of moments of the disturbance distribution identifies $\mathbb{E}[\mathbf{L}] = C\mathbb{E}[\mathbf{Z}]$ and $\operatorname{Cov}(\mathbf{L}) = C \Sigma_Z C^\top$.\footnote{$C$ here at the domain resolution $[0,1]^{D \times J}$.} I tested five disturbance distributions at this level.
 
-\subsubsection{IID disturbances}\label{subsubsec:iid-disturb}
-As in~\ref{subsec:exp-over}, I define Bernoulli disturbances:
+\subsubsection{IID disturbances}\label{sec:iid-disturbances}
+As in~\ref{sec:exposure-overlap}, I define Bernoulli disturbances:
 \begin{equation}
     1
-    \label{eq:iid-disturbs}
+    \label{eq:exposure-iid-disturbances}
 \end{equation}
 
 
