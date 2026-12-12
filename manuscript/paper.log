@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  11 DEC 2026 23:31
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  11 DEC 2026 23:43
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -522,25 +522,25 @@ Package pdftex.def Info: ../h_figures/output/schematics/17_placement_aggregation
 LaTeX Warning: `h' float specifier changed to `ht'.
 
 [2]
-<../h_figures/output/schematics/18_field_overlap_projection.pdf, id=128, 650.43pt x 289.08pt>
+<../h_figures/output/schematics/18_field_overlap_projection.pdf, id=127, 650.43pt x 289.08pt>
 File: ../h_figures/output/schematics/18_field_overlap_projection.pdf Graphic file (type pdf)
 <use ../h_figures/output/schematics/18_field_overlap_projection.pdf>
-Package pdftex.def Info: ../h_figures/output/schematics/18_field_overlap_projection.pdf  used on input line 151.
+Package pdftex.def Info: ../h_figures/output/schematics/18_field_overlap_projection.pdf  used on input line 144.
 (pdftex.def)             Requested size: 328.82706pt x 146.14964pt.
-LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 178.
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 171.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/psnfss/ts1ptm.fd
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 ) [3 <../h_figures/output/schematics/17_placement_aggregation.pdf> <../h_figures/output/schematics/18_field_overlap_projection.pdf>]
-<../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf, id=218, 626.58089pt x 231.64337pt>
+<../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf, id=217, 626.58089pt x 231.64337pt>
 File: ../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf Graphic file (type pdf)
 <use ../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf>
-Package pdftex.def Info: ../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf  used on input line 243.
+Package pdftex.def Info: ../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf  used on input line 237.
 (pdftex.def)             Requested size: 328.82706pt x 121.56863pt.
  [4 <../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf>] [5]
-<../h_figures/output/schematics/21_source_disturbance_exposure.pdf, id=283, 534.79799pt x 249.3315pt>
+<../h_figures/output/schematics/21_source_disturbance_exposure.pdf, id=279, 534.79799pt x 249.3315pt>
 File: ../h_figures/output/schematics/21_source_disturbance_exposure.pdf Graphic file (type pdf)
 <use ../h_figures/output/schematics/21_source_disturbance_exposure.pdf>
-Package pdftex.def Info: ../h_figures/output/schematics/21_source_disturbance_exposure.pdf  used on input line 386.
+Package pdftex.def Info: ../h_figures/output/schematics/21_source_disturbance_exposure.pdf  used on input line 382.
 (pdftex.def)             Requested size: 328.82706pt x 153.3056pt.
  [6] [7 <../h_figures/output/schematics/21_source_disturbance_exposure.pdf>] [8] (./paper.bbl) [9] (./paper.aux)
  ***********
@@ -551,18 +551,18 @@ Package rerunfilecheck Info: File `paper.out' has not changed.
 (rerunfilecheck)             Checksum: 016F0A70EED440E7E0AC5062BF38390C;2113.
  ) 
 Here is how much of TeX's memory you used:
- 15451 strings out of 467525
- 254254 string characters out of 5418982
- 730958 words of memory out of 5000000
- 43868 multiletter control sequences out of 15000+600000
- 691966 words of font info for 232 fonts, out of 8000000 for 9000
+ 15444 strings out of 467525
+ 254172 string characters out of 5418982
+ 731958 words of memory out of 5000000
+ 43866 multiletter control sequences out of 15000+600000
+ 691839 words of font info for 230 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,13n,79p,1385b,476s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,13n,79p,1385b,487s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmib10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmmib7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on paper.pdf (9 pages, 566310 bytes).
+Output written on paper.pdf (9 pages, 566020 bytes).
 PDF statistics:
- 463 PDF objects out of 1000 (max. 8388607)
- 326 compressed objects within 4 object streams
- 66 named destinations out of 1000 (max. 500000)
+ 461 PDF objects out of 1000 (max. 8388607)
+ 324 compressed objects within 4 object streams
+ 64 named destinations out of 1000 (max. 500000)
  61058 words of extra memory for PDF output out of 61914 (max. 10000000)
 

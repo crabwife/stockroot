@@ -124,14 +124,7 @@ The count matrix $U \in \mathbb{Z}^{F \times J}$ is the weighted biadjacency mat
   \end{minipage}
 \end{figure}
 
-For a field $f$, the weighted degree is $s_f = \sum_j U_{fj}$, while the weighted degree for a doctoral origin $j$ is $s_j = \sum_f U_{fj}$. Then, the full adjacency matrix of the undirected, bipartite representation is:
-\begin{equation}\bigg[
-    \begin{matrix}
-        0_{F \times F} & U \\
-        U^\top & 0_{J \times J}
-    \end{matrix}\bigg]
-    \label{eq:full-adj-mat}
-\end{equation}
+For a field $f$, the weighted degree is $s_f = \sum_j U_{fj}$, while the weighted degree for a doctoral origin $j$ is $s_j = \sum_f U_{fj}$. 
 
 Because of differences in field size, I normalize each row (field) of $U$ by its weighted degree: $c_{fj} = {U_{fj}}/{s_f}$.
 Or, in matrix notation, $C = D^{-1}_F U, \ \ D_F = \operatorname{diag}(U\mathbf{1}_J)$, where the doctoral-origin profile matrix $C$ is row-stochastic ($C\mathbf{1}_J = \mathbf{1}_F$). For a randomly drawn faculty membership, let $X$ denote its employment field and $Y$ its doctoral institution. Each row of $C$, then, is a conditional probability distribution over doctoral origins: $c_{fj} = \operatorname{Pr}(Y=j \mid X = f)$.
@@ -176,11 +169,12 @@ The diagonal $K_{ff}$ measures within-field doctoral-origin concentration, and t
 For clarity, I summarize the arrays below. The empirical sample is described in Section~\ref{subsec:data-pop}.
 \begin{itemize}
     \item The \textbf{faculty placement tensor} $\mathcal{F} \in \mathbb{Z}^{F \times N \times J}$ has entries $\mathcal{F}_{fuj}$ that count faculty memberships in employment field $f$ at employer $u$ with a doctorate from institution $j$.
-    \item The \textbf{count matrix} $U \in \mathbb{Z}^{F \times J}$ has entries $U_{fj}$ that count faculty memberships in employment field $f$ with a doctorate from institution $j$, summed over employers.
-    \item The \textbf{doctoral-origin profile matrix} $C \in [0,1]^{F \times J}$ is the row-normalized count matrix $U$. Each entry $c_{fj}$ is the share of faculty memberships in employment field $f$ with a doctorate from institution $j$.
+    \item The \textbf{unnormalized count matrix} $U \in \mathbb{Z}^{F \times J}$ has entries $U_{fj}$ that count faculty memberships in employment field $f$ with a doctorate from institution $j$, summed over employers.
+    \item The \textbf{conditional doctoral-origin matrix} $C \in [0,1]^{F \times J}$ is the row-normalized count matrix $U$. Each entry $c_{fj}$ is the share of faculty memberships in employment field $f$ with a doctorate from institution $j$.
     \item The \textbf{doctoral-origin overlap kernel} $K \in [0,1]^{F \times F}$ is the Gram matrix of the rows of $C$. Each entry $K_{fg}$ is the probability that two independent draws, one from field $f$ and one from field $g$, share a doctoral institution.
 \end{itemize}
 
+\break
 
 Next, let 
 \begin{equation}
@@ -199,7 +193,7 @@ Given that each row of $C$ is a conditional probability distribution, the margin
     q_j = \operatorname{Pr}(Y=j) = \sum_{f=1}^F w_f c_{fj},
     \label{eq:marginal-prob}
 \end{equation}
-or $\mathbf{q} = C^\top\mathbf{w}$. I measure concentration by origin with the Herfindahl-Hirschman index~\cite{rhoadesHerfindahlHirschmanIndex1993}:
+or $\mathbf{q} = C^\top\mathbf{w}$. I measure concentration by origin with the Herfindahl-Hirschman index (\cite{rhoadesHerfindahlHirschmanIndex1993}):
 \begin{equation}
     H(\mathbf{w}) = \sum_{j=1}^{J} q^2_j.
     \label{eq:hh-index}
@@ -245,7 +239,7 @@ The importance of this statistical transformation is as follows.
 \end{figure}
 
 The two systems in Fig.~\ref{fig:same-aggregate-different-structure} have the same aggregate source concentration, within-field concentration, and mean cross-field overlap. Their overlap kernels are shown below in the figure's field order $(A,B,C,D)$:
-\begin{equation}
+\begin{equation*}
     K_\text{pair} = \frac{1}{2} 
     \begin{bmatrix}
         1 & 1 & 0 & 0 \\
@@ -262,7 +256,7 @@ The two systems in Fig.~\ref{fig:same-aggregate-different-structure} have the sa
         0 & 1 & 1 & 2
     \end{bmatrix}    
     \label{eq:example-k-matrices}
-\end{equation}
+\end{equation*}
 
 Thus, even under identical source strengths, sink strengths, within-field concentrations, and mean cross-field overlap, the connectivity of the projected network need not be preserved. I therefore investigate the extent to which the relational structure of the empirical kernel can be recovered from constrained descriptions of the original supply network.
 
@@ -316,21 +310,23 @@ The residual mean cross-field overlap $\bar{R}$ is the same average applied to $
 
 For the within- and between-domain comparison, I restrict the following sets to pairs of fields with a single domain label. Let $d(f)$ denote the domain of such a field $f$. The two sets are:
 \begin{equation}
-        \mathcal{P}_{(=)} = \{ (f,g): f \prec g, \ d(f) = d(g) \}, 
-        \quad \quad 
-        \mathcal{P}_{(\neq)} = \{ (f,g): f \prec g, \ d(f) \neq d(g) \}
+    \begin{aligned}
+        \mathcal{P}_{(=)} &= \{ (f,g): f \prec g, \ d(f) = d(g) \}, \\
+        \mathcal{P}_{(\neq)} &= \{ (f,g): f \prec g, \ d(f) \neq d(g) \}       
+    \end{aligned}
     \label{eq:domainsets}
 \end{equation}
-The sample contains $|\mathcal{P}_{(=)}|=699$ within-domain pairs and $|\mathcal{P}_{(\neq)}|=4{,}152$ between-domain pairs (Section~\ref{subsec:data-pop}). Their mean overlaps are:
+The sample contains $|\mathcal{P}_{(=)}|=699$ intradomain pairs and $|\mathcal{P}_{(\neq)}|=4{,}152$ interdomain pairs (Section~\ref{subsec:data-pop}). Their mean overlaps are:
 \begin{equation}
-        \bar{K}_{(=)} = \frac{1}{|\mathcal{P}_{(=)}|} \sum_{(f,g) \in \mathcal{P}_{(=)}} K_{fg}, 
-        \quad \quad 
-         \bar{K}_{(\neq)} = \frac{1}{|\mathcal{P}_{(\neq)}|} \sum_{(f,g) \in \mathcal{P}_{(\neq)}} K_{fg}.
+    \begin{aligned}
+        \bar{K}_{(=)} &= \frac{1}{|\mathcal{P}_{(=)}|} \sum_{(f,g) \in \mathcal{P}_{(=)}} K_{fg}, \\
+         \bar{K}_{(\neq)} &= \frac{1}{|\mathcal{P}_{(\neq)}|} \sum_{(f,g) \in \mathcal{P}_{(\neq)}} K_{fg}.
+    \end{aligned}
          \label{eq:domain-mean-overlaps}
         \end{equation}
 The difference between those means quantifies the disciplinary organization of shared doctoral origins:
 \begin{equation}
-    \Delta(K) = \bar{K}_{(=)} - \bar{K}_{(\neq)}.\footnote{This quantity was described as $\Delta_G$ in my talk on 10 December for clarity.}
+    \Delta(K) = \bar{K}_{(=)} - \bar{K}_{(\neq)}.\footnote{This quantity was described as $\Delta_G$ in my talk on 10 December.}
     \label{eq:delta-k}
 \end{equation}
 Then, the portion of this quantity \emph{not} recovered by the null is:
