@@ -1,4 +1,4 @@
-\begin{thebibliography}{5}
+\begin{thebibliography}{8}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -26,6 +26,14 @@ Aaron Clauset, Samuel Arbesman, and Daniel~B. Larremore.
 \newblock ISSN 2375-2548.
 \newblock \doi{10.1126/sciadv.1400005}.
 
+\bibitem[Wapman et~al.(2026)Wapman, Zhang, Clauset, and Larremore]{wapmanDataQuantifyingHierarchy2026}
+Kenneth~Hunter Wapman, Sam Zhang, Aaron Clauset, and Daniel Larremore.
+\newblock Data for "{{Quantifying}} hierarchy and dynamics in {{U}}.{{S}}. faculty hiring and retention", August 2026.
+
+\bibitem[{National Center for Education Statistics}(2020)]{IPEDSDataCenter}
+{National Center for Education Statistics}.
+\newblock {{IPEDS Directory Information}}, 2020 ({{HD2020}}), 2020.
+
 \bibitem[Sreeram and Agathoklis(1994)]{sreeramPropertiesGramMatrix1994}
 V.~Sreeram and P.~Agathoklis.
 \newblock On the properties of {{Gram}} matrix.
@@ -37,5 +45,12 @@ V.~Sreeram and P.~Agathoklis.
 Stephen~A. Rhoades.
 \newblock The {{Herfindahl-Hirschman Index}}.
 \newblock \emph{Federal Reserve Bulletin}, 79:\penalty0 188, 1993.
+
+\bibitem[He et~al.(2019)He, Zhen, and Wu]{heMeasuringExploringGeographic2019}
+Zekai He, Ni~Zhen, and Chaojiang Wu.
+\newblock Measuring and exploring the geographic mobility of {{American}} professors from graduating institutions: {{Differences}} across disciplines, academic ranks, and genders.
+\newblock \emph{Journal of Informetrics}, 13\penalty0 (3):\penalty0 771--784, August 2019.
+\newblock ISSN 1751-1577.
+\newblock \doi{10.1016/j.joi.2019.05.001}.
 
 \end{thebibliography}

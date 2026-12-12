@@ -90,9 +90,11 @@ I measure shared doctoral origins as the probability that two independently draw
 \label{sec:methods}
 
 \subsection{Data and population}\label{subsec:data-pop}
-I use the public U.S. Faculty Hiring Networks data released by \citet{wapmanQuantifyingHierarchyDynamics2022a}, version v2026.08. The data summarize faculty appointments pooled over 2011--2020 by employment field, employing university, and doctoral university. Restricting doctoral origins to U.S. institutions yields 278,949 field memberships across 107 fields, 361 employing universities, and 930 doctoral institutions. A faculty member may contribute to more than one field, so the unit of analysis is a faculty field membership.
+I use the field-level counts in \texttt{edge-lists.csv} from the public U.S. Faculty Hiring Networks release, version 2026.08 \citep{wapmanDataQuantifyingHierarchy2026}. The file reports faculty counts pooled over 2011--2020 by employment field, employing university, and doctoral institution. Restricting doctoral origins to U.S. institutions yields 278,949 faculty field memberships across 107 employment fields, 361 employing universities, and 930 doctoral institutions. A faculty member can contribute to multiple fields, so the unit of analysis is the faculty field membership.
 
-I additionally use the disciplinary taxonomy of \citet{wapmanQuantifyingHierarchyDynamics2022a}, which groups academic fields into broader domains. All 107 fields enter the overlap matrix. For the primary comparison of within- and between-domain overlap, I restrict the analysis to the 99 fields assigned to a single domain so that each pair has an unambiguous classification. Among these fields, 699 unordered pairs share a domain and 4,152 belong to different domains.
+I use the disciplinary taxonomy of \citet{wapmanQuantifyingHierarchyDynamics2022a} to group fields into broader domains. All 107 fields enter the overlap matrix. For the primary comparison of within- and between-domain overlap, I use the 99 fields assigned to exactly one domain. These form 699 unordered pairs within domains and 4,152 pairs between domains.
+
+Lastly, I link institutions in the faculty-hiring data to the 2020 Integrated Postsecondary Education Data System (IPEDS) directory (\cite{IPEDSDataCenter}) to assign geographic regions to doctoral and employing institutions.
 
 \subsection{Representation of supply}\label{subsec:supp-rep}
 I arrange the data into a faculty placement tensor $\mathcal{F} \in \mathbb{Z}^{F \times N \times J}$, with $F=107$ employment fields, $N=361$ employers, and $J=930$ doctoral institutions. The entry $\mathcal{F}_{fuj}$ counts faculty memberships in field $f$ at employer $u$ with a doctorate from institution $j$. I aggregate over employers to obtain field-specific distributions of doctoral origins:
@@ -100,7 +102,7 @@ I arrange the data into a faculty placement tensor $\mathcal{F} \in \mathbb{Z}^{
     c_{fj} = \frac{\sum_u \mathcal{F}_{fuj}}{\sum_{u,j'} \mathcal{F}_{fuj'}}.
     \label{eq:origins}
 \end{equation}
-To aggregate these data into a bipartite network, I marginalize over the employer index $u$ to obtain the total number of faculty memberships supplied by doctoral institution $j$ to field $f$:
+To obtain a bipartite network, I marginalize over the employer index $u$ to obtain the total number of faculty memberships supplied by doctoral institution $j$ to field $f$:
 \begin{equation}
     U_{fj} = \sum_{u=1}^{N} \mathcal{F}_{fuj}.
     \label{eq:unnorm-supply}
@@ -295,6 +297,41 @@ I apply the empirical transformations to each randomized tensor, indexed by $m=1
 \label{eq:rand-full-transformation}
 \end{equation}
 Let $K_0 = \mathbb{E}_0[\widetilde{K}] = \mathbb{E}_0[\widetilde{C}\widetilde{C}^\top]$ be the expected overlap kernel under the null, and let $R=K-K_0$ be the residual kernel. Under membership weighting, every draw preserves the pooled doctoral-origin shares, $\widetilde{\mathbf{q}}=\mathbf{q}$. Hence $\mathbf{w}^\top\widetilde{K}\mathbf{w}=\mathbf{w}^\top K\mathbf{w}$ and $\mathbf{w}^\top R\mathbf{w}=0$.
+
+Because geographic mobility between doctoral and employing institutions varies across academic fields (\cite{heMeasuringExploringGeographic2019}), I also use a geographically constrained null that permutes doctoral-institution labels within each employer and doctoral-source region.
+
+Let $r(j)$ denote the geographic region of doctoral origin $j$. For each employer $u$ and doctoral-source region $r$, I define
+\begin{equation}
+    a_{fur} = \sum_{j:r(j)=r} \mathcal{F}_{fuj},
+    \quad
+    n_{ur} = \sum_f a_{fur},
+    \label{eq:geo-cons-defs}
+\end{equation}
+where $a_{fur}$ counts memberships in field $f$ at employer $u$ with doctoral origins in region $r$, and $n_{ur}$ is the total number of such memberships across fields. In addition to the constraints in~\eqref{eq:oh-my-god-eq}, the geographically constrained ensemble satisfies
+\begin{equation}
+    \sum_{j:r(j)=r} \widetilde{\mathcal{F}}_{fuj}
+    = a_{fur} \quad \forall f,u,r.
+    \label{eq:geo-constraint}
+\end{equation}
+The expected placement count within a nonempty block is then
+\begin{equation}
+    \mathbb{E}_0[\widetilde{\mathcal{F}}_{fuj}]
+    = \frac{a_{fu,r(j)}b_{uj}}{n_{u,r(j)}}.
+    \label{eq:geo-expected-null}
+\end{equation}
+Thus, the geographic null preserves the distribution of doctoral-source regions within each field at each employer, while permitting the redistribution of individual doctoral origins within those regions. 
+
+For both, randomly permuting doctoral-origin labels yields a multivariate hypergeometric distribution over placement
+counts. Let $\bar{C}=\mathbb{E}_0[\widetilde{C}]$. Then
+\begin{equation}
+    K_0 = \bar{C}\bar{C}^\top
+    + \mathbb{E}_0\left[
+        (\widetilde{C}-\bar{C})
+        (\widetilde{C}-\bar{C})^\top
+    \right].
+    \label{eq:expected-kernel}
+\end{equation}
+I calculate $K_0$ analytically using the first and second moments of the placement-count distribution and use Monte Carlo realizations to characterize variability under each null.\footnote{1,999 instances per label-based and unstratified fixed-margin ensemble, and 999 per stratified, for 10,993 instances total.}
 
 \subsection{Relational statistics}\label{subsec:relational-stats}
 I use several statistics to describe the structure of the overlap kernels.

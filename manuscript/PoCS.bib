@@ -34,6 +34,33 @@
   file = {/Users/slmagid/Zotero/storage/DIIUVX3N/Clauset et al. - 2015 - Systematic inequality and hierarchy in faculty hiring networks.pdf}
 }
 
+@article{heMeasuringExploringGeographic2019,
+  title = {Measuring and Exploring the Geographic Mobility of {{American}} Professors from Graduating Institutions: {{Differences}} across Disciplines, Academic Ranks, and Genders},
+  shorttitle = {Measuring and Exploring the Geographic Mobility of {{American}} Professors from Graduating Institutions},
+  author = {He, Zekai and Zhen, Ni and Wu, Chaojiang},
+  year = 2019,
+  month = aug,
+  journal = {Journal of Informetrics},
+  volume = {13},
+  number = {3},
+  pages = {771--784},
+  issn = {1751-1577},
+  doi = {10.1016/j.joi.2019.05.001},
+  urldate = {2026-12-12},
+  abstract = {This paper proposes two novel measures to study the geographic mobility of faculty members from their graduating institutions in the United States: a continuous measure using geographic distance and a discrete one concerning the concept of Metropolitan Statistical Area (MSA). The joint application of the two novel measures to a hand-collected hiring network dataset including more than 15,000 faculty members in three disparate disciplines (business, computer science, and history) leads to interesting findings regarding geographic mobility of American professors from graduating institutions, defined by relocation distance or cross-MSA from the PhD granting institution and the hiring institution. Overall, American faculty exhibits high geographic mobility from their graduating institutions in terms of relocation distance and cross-MSA moves. History faculty members have the highest mobility while those in business show the lowest mobility. We further find that assistant professors show the highest mobility while full professors show lowest mobility. In addition, while there is little distance difference between male and female faculty members overall, female faculty members are less likely to move between MSAs or regions in the United States.},
+  keywords = {Faculty hiring network,Gender differences,Geographic distance,Geographic mobility behavior,MSA},
+  file = {/Users/slmagid/Zotero/storage/H6JX6KI4/S1751157718302785.html}
+}
+
+@misc{IPEDSDataCenter,
+  title = {{{IPEDS Directory Information}}, 2020 ({{HD2020}})},
+  author = {{National Center for Education Statistics}},
+  year = 2020,
+  publisher = {IPEDS Data Center},
+  urldate = {2026-12-12},
+  file = {/Users/slmagid/Zotero/storage/XBFHMA3Y/InstitutionByName.html}
+}
+
 @article{rhoadesHerfindahlHirschmanIndex1993,
   title = {The {{Herfindahl-Hirschman Index}}},
   author = {Rhoades, Stephen A.},
@@ -58,6 +85,19 @@
   urldate = {2026-12-11},
   abstract = {The Gram matrix of the system is very useful in system identification model-reduction applications. The computation of this matrix involves evaluation of scalar product of repeated integrals and can be computed in the frequency domain. In this paper new properties of the Gram matrix are presented. Based on these properties new techniques for the computation of the Gram matrix and the characteristic equation of the system are presented. The new techniques presented are shown to be elegant and easier to use than the existing techniques.{$<>$}},
   keywords = {Continuous time systems,Frequency domain analysis,Integral equations,Mathematical model,Observability,Power system modeling,Reduced order systems,System identification,Transfer functions,Writing}
+}
+
+@misc{wapmanDataQuantifyingHierarchy2026,
+  title = {Data for "{{Quantifying}} Hierarchy and Dynamics in {{U}}.{{S}}. Faculty Hiring and Retention"},
+  author = {Wapman, Kenneth Hunter and Zhang, Sam and Clauset, Aaron and Larremore, Daniel},
+  year = 2026,
+  month = aug,
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.22099839},
+  urldate = {2026-12-12},
+  abstract = {Data for "Quantifying hierarchy and dynamics in U.S. faculty hiring and retention" (Wapman, Zhang, Clauset \& Larremore, Nature 2022, https://doi.org/10.1038/s41586-022-05222-x; Author Correction 2023, https://doi.org/10.1038/s41586-023-06379-9). Version 2026.08 --- regenerated from the original analysis pipeline (same underlying data, sample, and rankings as the paper) to fix several bugs in the export step and to make attrition units explicit. Snapshot of GitHub tag v2026.08 of https://github.com/LarremoreLab/us-faculty-hiring-networks. Changes relative to the previous version (10.5281/zenodo.7249723, which holds the September 2022 data files; see the README changelog for full detail):- institution-stats.csv now includes every ranked institution (12,669 rows; 2,837 ranked institution-networks were previously dropped, leaving gaps in OrdinalPrestigeRank). Ranks are unchanged for all previously published rows.- Attrition is reported in two explicit units: faculty (NonAttritedFaculty, AttritedFaculty) and faculty-years (NonAttritionEvents, AttritionEvents), following the paper's Methods, in institution-stats.csv and stats.csv. The previous NonAttritionEvents column held the total number of faculty.- stats.csv: the empirical FractionUpHierarchyHires is restored (the null-model value is now in "FractionUpHierarchyHires (null model)"); the (non US/Canada/UK) attrition columns no longer include faculty with no recorded doctoral institution.- edge-lists.csv: 6,134 artifact rows (no doctoral institution, blank Total) removed; all other edges unchanged.- README corrected (file names, PrestigeRank direction: 1 = most prestigious, column definitions and units). We thank Todd Jones (Mississippi State University) and Alex Bell (Georgia State University) for reporting and diagnosing the missing institutions.},
+  keywords = {data science of science academia},
+  file = {/Users/slmagid/Zotero/storage/4QT6W8SW/22099839.html}
 }
 
 @article{wapmanQuantifyingHierarchyDynamics2022a,
