@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  12 DEC 2026 18:25
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  12 DEC 2026 18:49
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -572,27 +572,27 @@ File: ../h_figures/output/schematics/21_source_disturbance_exposure.pdf Graphic 
 <use ../h_figures/output/schematics/21_source_disturbance_exposure.pdf>
 Package pdftex.def Info: ../h_figures/output/schematics/21_source_disturbance_exposure.pdf  used on input line 431.
 (pdftex.def)             Requested size: 328.82706pt x 153.3056pt.
- [7 <../h_figures/output/schematics/21_source_disturbance_exposure.pdf>] [8] [9] [10] [11] [12] (./paper.bbl) [13] (./paper.aux)
+ [7 <../h_figures/output/schematics/21_source_disturbance_exposure.pdf>] [8] [9] [10] [11] [12] [13] (./paper.bbl) [14] (./paper.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 Package rerunfilecheck Info: File `paper.out' has not changed.
-(rerunfilecheck)             Checksum: ECD67426CD679A787C6AB320FD2D6F71;4127.
+(rerunfilecheck)             Checksum: C1C00FE9AD718C4F6615F677539145FA;4127.
  ) 
 Here is how much of TeX's memory you used:
- 15843 strings out of 467525
- 262772 string characters out of 5418982
+ 15892 strings out of 467525
+ 263782 string characters out of 5418982
  732275 words of memory out of 5000000
- 44172 multiletter control sequences out of 15000+600000
- 693361 words of font info for 249 fonts, out of 8000000 for 9000
+ 44191 multiletter control sequences out of 15000+600000
+ 694325 words of font info for 261 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  75i,13n,79p,1385b,531s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmib10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmmib7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on paper.pdf (13 pages, 635841 bytes).
+Output written on paper.pdf (14 pages, 644158 bytes).
 PDF statistics:
- 614 PDF objects out of 1000 (max. 8388607)
- 464 compressed objects within 5 object streams
- 116 named destinations out of 1000 (max. 500000)
+ 638 PDF objects out of 1000 (max. 8388607)
+ 487 compressed objects within 5 object streams
+ 128 named destinations out of 1000 (max. 500000)
  61130 words of extra memory for PDF output out of 61914 (max. 10000000)
 

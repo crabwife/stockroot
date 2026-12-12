@@ -1,4 +1,4 @@
-\begin{thebibliography}{12}
+\begin{thebibliography}{15}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -73,5 +73,23 @@ Steve Annear.
 {UTSA Admissions}.
 \newblock {{UTSA IT PhD}}.
 \newblock https://future.utsa.edu/programs/doctoral/information-technology/.
+
+\bibitem[Phipson and Smyth(2010)]{phipsonPermutationPvaluesShould2010}
+Belinda Phipson and Gordon~K. Smyth.
+\newblock Permutation {{P}}-values should never be zero: Calculating exact {{P}}-values when permutations are randomly drawn.
+\newblock \emph{Statistical Applications in Genetics and Molecular Biology}, 9:\penalty0 Article39, 2010.
+\newblock ISSN 1544-6115.
+\newblock \doi{10.2202/1544-6115.1585}.
+
+\bibitem[Myllym{\"a}ki et~al.(2017)Myllym{\"a}ki, Mrkvi{\v c}ka, Grabarnik, Seijo, and Hahn]{myllymakiGlobalEnvelopeTests2017}
+Mari Myllym{\"a}ki, Tom{\'a}{\v s} Mrkvi{\v c}ka, Pavel Grabarnik, Henri Seijo, and Ute Hahn.
+\newblock Global {{Envelope Tests}} for {{Spatial Processes}}.
+\newblock \emph{Journal of the Royal Statistical Society Series B: Statistical Methodology}, 79\penalty0 (2):\penalty0 381--404, March 2017.
+\newblock ISSN 1369-7412.
+\newblock \doi{10.1111/rssb.12172}.
+
+\bibitem[Res()]{ResamplingBasedMultipleTesting}
+Resampling-{{Based Multiple Testing}}: {{Examples}} and {{Methods}} for p-{{Value Adjustment}} \textbar{} {{Wiley}}.
+\newblock https://www.wiley.com/en-us/resampling-based-multiple-testing-examples-and-methods-for-p-value-adjustment-p-9780471557616.
 
 \end{thebibliography}

@@ -660,7 +660,7 @@ Since $\operatorname{Var}(L_d-L_e)=\operatorname{Var}(L_d)+\operatorname{Var}(L_
 \end{equation}
 This is the mean pairwise exposure-disparity variance.
 
-\subsection{Paired simultaneous-disturbance simulations}\label{subsec:paired}
+\subsection{Paired simultaneous-disturbance experiments}\label{subsec:paired}
 
 For each of the five disturbance scenarios, I generate 12,000 disturbance vectors and retrieve $L_d^{(b)} = \sum_j c_{dj}Z_j^{(b)}$ for each, where $C$ remained fixed and representative of the empirical network. These 60,000 exposure matrices establish how the empirical network behaves under various modes of disturbance. 
 
@@ -686,8 +686,67 @@ is compared against the empirical probability:
 \end{equation}
 
 \subsection{Statistical inference}\label{subsec:statistical-inference}
+With that, I formed my statistical inferences as follows.
+\paragraph{Conditional reference distributions}
+Let $T(K)$ denote some statistic of the overlap kernel, such as MCFO or $\Delta(K)$. I construct its conditional reference distribution by evaluating
+\begin{equation}
+T^{(m)}=T(\widetilde K^{(m)}),
+\qquad m=1,\ldots,M,
+\label{eq:conditional-reference-distribution}
+\end{equation}
+across the $M$ draws of the specific null network. I use the 95\% CI of this distribution to form reference intervals. For scalar statistics, I use the two-sided Monte Carlo randomization probabilities (\cite{phipsonPermutationPvaluesShould2010}):
+\begin{equation}
+    p = \Big(\frac{1}{M+1}\Big) \bigg[
+    1+ \sum_{m=1}^M 
+    \mathbf{1}\Big\{
+    | T^{(m)} - \mathbb{E}_0[T]| 
+    \geq
+    |T(K) - \mathbb{E}_0[T]| 
+    \Big\} \bigg].
+    \label{eq:two-side-mc-rand-prob}
+\end{equation}
 
+\paragraph{Pairwise comparison}
+Because field pairs are not independent, I evaluate individual pairwise residuals against a maximum-statistic reference. I define the reference scale of each field pair as (\cite{myllymakiGlobalEnvelopeTests2017}):
+\begin{equation}
+    \sigma_{fg} = \sqrt{
+        \bigg(\frac{1}{M+1}\bigg)\bigg(
+            R^2_{fg} + \sum_{m=1}^M \Big(
+                \tilde{K}_{fg}^{(m)}-(K_0)_{fg}
+            \Big)^2    
+        \bigg)
+    }.
+    \label{eq:max-stat-ref-scale}
+\end{equation}
+This reference scale allows empirical and randomized kernels to be treated symmetrically when standardizing their departures from expectation. For each randomized kernel, I compute the largest absolute standardized residual:
+\begin{equation}
+    z_{\max}^{(m)}=
+        \max_{f\prec g}
+            \left|
+                \frac{\widetilde K_{fg}^{(m)}-(K_0)_{fg}}
+                {\sigma_{fg}}
+            \right|.
+    \label{eq:max-abs-std-res}
+\end{equation}
+The corresponding maximum-statistic randomization probability for an empirical residual is (\cite{ResamplingBasedMultipleTesting}):
+\begin{equation}
+p_{fg}^{\max}
+=
+\frac{
+1+\displaystyle\sum_{m=1}^{M}
+\mathbf 1\left\{
+z_{\max}^{(m)}
+\geq\frac{|R_{fg}|}{\sigma_{fg}}
+\right\}
+}{M+1}.
+\label{eq:max-stat-rand-prob}
+\end{equation}
+This evaluates the magnitude of an individual pairwise residual relative to the largest standardized departure anywhere in the randomized overlap network, accounting for the joint structure of field-pair residuals under the specified null.
 
+\paragraph{Employer-block bootstrap}
+To assess sensitivity to employer composition, I generate 999 bootstrap resamples, each consisting of $N$ employers drawn uniformly with replacement from the observed set of employers. I retain the entire placement tensor slice $\mathcal{F}_{:u:}$ of each sampled employer, preserving its internal placement structure. For each resample, I recompute $K$, $K_0$, and $R$, and calculate the corresponding relational statistics $\bar{R}$, $\Delta(K)$, $\Delta(K_0)$, and $\Delta(R)$.
+
+I exclude resamples that do not retain full field support and report the 2.5th and 97.5th percentiles of the resulting bootstrap distributions. Whereas the constrained randomizations preserve employer composition while varying the allocation of doctoral origins, the employer-block bootstrap varies employer composition while preserving the allocation of doctoral origins within each sampled employer.
 
 \newpage
 \section{Results}\label{sec:results}
