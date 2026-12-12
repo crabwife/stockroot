@@ -377,38 +377,61 @@ The covariance between two fields' exposures to a source disruption is:
     \label{eq:very-important-identity}
 \end{equation}
 In the general case, given an arbitrary covariance matrix $\Sigma_Z$, $\operatorname{Cov}(\mathbf{L}) = C\Sigma_ZC^\top$.
-In plain language, if each doctoral institution is disrupted independently with the same probability $r$, the overlap kernel determines which fields tend to be exposed together. A larger $K_{fg}$ means greater covariance in exposure because both fields draw from the same doctoral institutions. 
+In plain language, if each doctoral institution is disrupted independently with the same probability $r$, the overlap kernel determines which fields tend to be exposed together. A larger $K_{fg}$ means greater covariance in exposure because both fields draw from the same doctoral institutions.
 
-\subsection{Generalization to domains}\label{subsec:domain-exp}
-Let $\mathcal{D}_d$ be the set of fields $f$ belonging to domain $d$. Existing quantities $U, s, C, K, L$ can be generalized to the domain level:
-\paragraph{Aggregate} The number of memberships in $d$ from $j$ is 
+\begin{figure}[tbp]
+  \centering
+  \begin{minipage}[c]{0.70\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{../h_figures/output/schematics/21_source_disturbance_exposure.pdf}
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.26\linewidth}
+    \caption{\textbf{Field and domain exposure to a  disturbed origin.} Only $j_1$ is disturbed. Edge color shows how much each edge contributes to the receiving node's exposure. The four fields have exposures of $75\%$, $25\%$, $50\%$, and $0\%$, respectively. Dashed edge labels give the membership weights used to average field exposures within each domain, yielding $L_{d_1}=37.5\%, \ L_{d_2}=25\%$.}\label{fig:source-disturbance-exposure}
+  \end{minipage}
+\end{figure}
+
+\subsection{Generalization to domains}
+\label{subsec:domain-exp}
+
+Let $\mathcal{D}_d$ be the set of fields belonging to domain $d$.\footnote{For simplicity, the equations presented here assume
+exclusive domain membership. In practice, eight of the 107 fields
+are assigned to multiple domains. Membership counts for these
+fields are distributed equally among their assigned domains,
+thereby conserving total membership mass and aggregate exposure.}
+Aggregating placement counts over constituent fields gives the
+domain-level biadjacency matrix and corresponding weighted degrees:
 \begin{equation}
-    U_{dj} = \sum_{f \in \mathcal{D}_d} U_{fj}.
+    \begin{aligned}
+        U_{dj} &= \sum_{f\in\mathcal{D}_d} U_{fj}, \\
+        s_d &= \sum_j U_{dj}
+            = \sum_{f\in\mathcal{D}_d} s_f.
+    \end{aligned}
     \label{eq:domain-agg}
 \end{equation}
-The weighted degree of $d$ is:
+Normalizing and projecting this network as before yields the
+conditional doctoral-origin distributions and domain overlap kernel,
 \begin{equation}
-    s_d = \sum_j U_{dj} = \sum_{j \in \mathcal{D}_d} s_f.
-    \label{eq:domain-wdeg}
-\end{equation}
-\paragraph{Normalize} Again, normalize by weighted degree:
-\begin{equation}
-    c_{dj} = \frac{U_{dj}}{s_d} = \frac{\sum_{f\in\mathcal{D}_d} s_f c_{fj}}{\sum_{f\in\mathcal{D}_d} s_f}.
-    \label{eq:domain-nrm}
-\end{equation}
-This gives the probability of doctoral origin $j$ given domain $d$.
-\paragraph{Project} The overlap between domains $d$ and $e$ follows the same definitions as field overlap.
-\begin{equation}
-    K_{de} = \sum_j c_{dj}c_{ej}.
+    \begin{aligned}
+        c_{dj} &= \frac{U_{dj}}{s_d}
+            = \frac{1}{s_d}
+              \sum_{f\in\mathcal{D}_d} s_f c_{fj}, \\
+        K_{de} &= \sum_j c_{dj}c_{ej}.
+    \end{aligned}
     \label{eq:domain-projection}
 \end{equation}
-\paragraph{Calculate exposure}
-Domain exposure is identical to field exposure:
+Consequently, domain-level exposure is the membership-weighted
+mean exposure of constituent fields:
 \begin{equation}
-    L_d=\sum_j c_{dj}Z_j.
+    \begin{aligned}
+        L_d &= \sum_j c_{dj}Z_j \\
+            &= \frac{1}{s_d}
+               \sum_{f\in\mathcal{D}_d} s_f L_f.
+    \end{aligned}
     \label{eq:domain-exposure}
 \end{equation}
-Equivalently, it is the membership-weighted mean exposure of constituent fields.
+The covariance identity therefore holds at the domain level as well,
+with $\operatorname{Cov}(L_d,L_e)=r(1-r)K_{de}$ under independent,
+equal-rate source disturbances.
 
 \newpage
 \section{Results}

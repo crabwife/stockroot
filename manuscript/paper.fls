@@ -263,6 +263,11 @@ INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmmib
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbsy10.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmbsy7.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmbsy5.tfm
+INPUT ../h_figures/output/schematics/21_source_disturbance_exposure.pdf
+INPUT ../h_figures/output/schematics/21_source_disturbance_exposure.pdf
+INPUT ../h_figures/output/schematics/21_source_disturbance_exposure.pdf
+INPUT ../h_figures/output/schematics/21_source_disturbance_exposure.pdf
+INPUT ../h_figures/output/schematics/21_source_disturbance_exposure.pdf
 INPUT ./paper.bbl
 INPUT ./paper.bbl
 INPUT paper.bbl
