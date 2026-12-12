@@ -138,7 +138,7 @@ Because of differences in field size, I normalize each row (field) of $U$ by its
    c_{fj} = \frac{U_{fj}}{s_f}.
    \label{eq:normalization}
 \end{equation}
-Or, in matrix notation, $C = D^{-1}_F U, \ \ D_F = \operatorname{diag}(U\mathbf{1}_J)$, where the doctoral-origin profile matrix $C$ is row-stochastic ($C\mathbf{1}_J = \mathbf{1}_F$). Each row, then, is a conditional probability distribution over doctoral origins: $c_{fj} = \operatorname{Pr}(J=j \mid F = f)$.
+Or, in matrix notation, $C = D^{-1}_F U, \ \ D_F = \operatorname{diag}(U\mathbf{1}_J)$, where the doctoral-origin profile matrix $C$ is row-stochastic ($C\mathbf{1}_J = \mathbf{1}_F$). Each row, then, is a conditional probability distribution over doctoral origins: $c_{fj} = \operatorname{Pr}(Y=j \mid X = f)$.
 
 
 I project the normalized bipartite network onto the employment fields by forming the doctoral-origin overlap kernel $K$, the Gram matrix of the rows of $C$~\cite{sreeramPropertiesGramMatrix1994}.
@@ -199,7 +199,7 @@ where $w_f$ is the probability of selecting field $f$. I use two weightings of $
 
 Given that each row of $C$ is a conditional probability distribution, the marginal probability of drawing a faculty membership with doctoral origin $j$ is:
 \begin{equation}
-    q_j = \operatorname{Pr}(J=j) = \sum_{f=1}^F w_f c_{fj},
+    q_j = \operatorname{Pr}(Y=j) = \sum_{f=1}^F w_f c_{fj},
     \label{eq:marginal-prob}
 \end{equation}
 or $\mathbf{q} = C^\top\mathbf{w}$. I measure concentration by origin with the Herfindahl-Hirschman index~\cite{rhoadesHerfindahlHirschmanIndex1993}:
@@ -249,7 +249,7 @@ The importance of this statistical transformation is as follows.
 
 The two systems in Fig.~\ref{fig:same-aggregate-different-structure} have the same aggregate source concentration, within-field concentration, and mean cross-field overlap. Their overlap kernels are shown below in the figure's field order $(A,B,C,D)$:
 \begin{equation}
-    K_A = \frac{1}{2} 
+    K_\text{pair} = \frac{1}{2} 
     \begin{bmatrix}
         1 & 1 & 0 & 0 \\
         1 & 1 & 0 & 0 \\
@@ -257,7 +257,7 @@ The two systems in Fig.~\ref{fig:same-aggregate-different-structure} have the sa
         0 & 0 & 1 & 1 
     \end{bmatrix},
     \quad \quad
-    K_B = \frac{1}{4}
+    K_\text{cycle} = \frac{1}{4}
     \begin{bmatrix}
         2 & 1 & 1 & 0 \\
         1 & 2 & 0 & 1 \\
@@ -353,7 +353,7 @@ Some fields have systematically positive or negative residuals across many of th
 I compute the pair-specific residual as $\epsilon_{fg}=R_{fg}-\widehat{\beta}_f-\widehat{\beta}_g$. Comparing these residuals across employer subsets tests whether the same pairs stand out after accounting for additive field effects.
 
 \subsection{System partitioning}\label{subsec:val-part}
-To buttress my observations, I repeat my measurements on disjoint partitions as follows. Given the set of 361 employing universities, I partition it into two disjoint sets $A$ and $B$. For each subset, I repeat the calculation of the pair-specific residual described in Section~\ref{subsec:pair-spec-struc}. In doing so, for each valid pair $(f,g)$,\footnote{For a field pair to be included in this experiment, the fields must be distinct, each have at least 80 faculty memberships in each partition, have unambiguous and different domain membership, and at most half of the memberships in the smaller field can be matched to memberships in the larger field with the same employer and doctoral institution. The public data does not include individual-specific identifiers, and at present, the identified data is subject to a privileged-use agreement that does not encompass this research, necessitating mathematical estimation.} I identify $\epsilon_{fg}^{(A)}, \ \epsilon_{fg}^{(B)}$. I compute Spearman's rank correlation $\rho_{\mathrm{S}}$ between the two sets of residuals, matching entries by field pair. A high $\rho_{\mathrm{S}}$ indicates that the rank ordering of pair-specific residuals recurs across the two employer subsets.
+To buttress my observations, I repeat my measurements on disjoint partitions as follows. Given the set of 361 employing universities, I partition it into two disjoint sets $S_1$ and $S_2$. For each subset, I repeat the calculation of the pair-specific residual described in Section~\ref{subsec:pair-spec-struc}. In doing so, for each valid pair $(f,g)$,\footnote{For a field pair to be included in this experiment, the fields must be distinct, each have at least 80 faculty memberships in each partition, have unambiguous and different domain membership, and at most half of the memberships in the smaller field can be matched to memberships in the larger field with the same employer and doctoral institution. The public data does not include individual-specific identifiers, and at present, the identified data is subject to a privileged-use agreement that does not encompass this research, necessitating mathematical estimation.} I identify $\epsilon_{fg}^{(S_1)}, \ \epsilon_{fg}^{(S_2)}$. I compute Spearman's rank correlation $\rho_{\mathrm{S}}$ between the two sets of residuals, matching entries by field pair. A high $\rho_{\mathrm{S}}$ indicates that the rank ordering of pair-specific residuals recurs across the two employer subsets.
 
 \subsection{Source disturbance exposure}\label{subsec:disturbed-by-exposure}
 To measure exposure to source disturbances, let $Z_j$ be a binary variable indicating if source $j$ is disturbed ($Z_j = 1$) or not ($Z_j = 0$), where disturbance may encompass administrative shifts, program termination, etc. The \textbf{exposure} of field $f$ to this disturbance is:
