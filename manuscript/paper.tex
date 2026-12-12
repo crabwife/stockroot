@@ -383,7 +383,15 @@ Some fields have systematically positive or negative residuals across many of th
 I compute the pair-specific residual as $\epsilon_{fg}=R_{fg}-\widehat{\beta}_f-\widehat{\beta}_g$. Comparing these residuals across employer subsets tests whether the same pairs stand out after accounting for additive field effects.
 
 \subsection{System partitioning}\label{subsec:val-part}
-To buttress my observations, I repeat my measurements on disjoint partitions as follows. Given the set of 361 employing universities, I partition it into two disjoint sets $S_1$ and $S_2$. For each subset, I repeat the calculation of the pair-specific residual described in Section~\ref{subsec:pair-spec-struc}. In doing so, for each valid pair $(f,g)$,\footnote{For a field pair to be included in this experiment, the fields must be distinct, each have at least 80 faculty memberships in each partition, have unambiguous and different domain membership, and at most half of the memberships in the smaller field can be matched to memberships in the larger field with the same employer and doctoral institution. The public data does not include individual-specific identifiers, and at present, the identified data is subject to a privileged-use agreement that does not encompass this research, necessitating mathematical estimation.} I identify $\epsilon_{fg}^{(S_1)}, \ \epsilon_{fg}^{(S_2)}$. I compute Spearman's rank correlation $\rho_{\mathrm{S}}$ between the two sets of residuals, matching entries by field pair. A high $\rho_{\mathrm{S}}$ indicates that the rank ordering of pair-specific residuals recurs across the two employer subsets.
+To buttress my observations, I repeat my measurements on disjoint employers partitions as follows. Given the set of 361 employing universities, I partition it into two disjoint sets $S_1$ and $S_2$. 
+
+To do so, I first sort employers by their total faculty membership counts. I pair employers with adjacent size ranks, and randomly allocate one employer from each pair to each subset. I then randomly allocate the last employer. I repeat this procedure 48 times.
+
+For each subset, I repeat the calculation of the pair-specific residual described in Section~\ref{subsec:pair-spec-struc}. In doing so, for each valid pair $(f,g)$,\footnote{For a field pair to be included in this experiment, the fields must be distinct, each have at least 80 faculty memberships in each partition, have unambiguous and different domain membership, and at most half of the memberships in the smaller field can be matched to memberships in the larger field with the same employer and doctoral institution. Specifically, I require that $\gamma_{fg} \geq 0.5$: 
+\begin{equation}
+\gamma_{fg}=\frac{\sum_{u,j}\min(\mathcal F_{fuj},\mathcal F_{guj})}{\min(s_f,s_g)}.
+\end{equation}
+The public data does not include individual-specific identifiers, and at present, the identified data is subject to a privileged-use agreement that does not encompass this research, necessitating mathematical estimation.} I identify $\epsilon_{fg}^{(S_1)}, \ \epsilon_{fg}^{(S_2)}$. I compute Spearman's rank correlation $\rho_{\mathrm{S}}$ between the two sets of residuals, matching entries by field pair. A high $\rho_{\mathrm{S}}$ indicates that the rank ordering of pair-specific residuals recurs across the two employer subsets.
 
 \subsection{Source disturbance exposure}\label{subsec:disturbed-by-exposure}
 To measure exposure to source disturbances, let $Z_j$ be a binary variable indicating if source $j$ is disturbed ($Z_j = 1$) or not ($Z_j = 0$), where disturbance may encompass administrative shifts, program termination, etc. The \textbf{exposure} of field $f$ to this disturbance is:
@@ -450,7 +458,7 @@ conditional doctoral-origin distributions and domain overlap kernel,
               \sum_{f\in\mathcal{D}_d} s_f c_{fj}, \\
         K_{de} &= \sum_j c_{dj}c_{ej}.
     \end{aligned}
-    \label{eq:domain-projection}
+    \label{eq:domain-overlap-kernel}
 \end{equation}
 Consequently, domain-level exposure is the membership-weighted
 mean exposure of constituent fields:
@@ -462,9 +470,56 @@ mean exposure of constituent fields:
     \end{aligned}
     \label{eq:domain-exposure}
 \end{equation}
-The covariance identity therefore holds at the domain level as well,
-with $\operatorname{Cov}(L_d,L_e)=r(1-r)K_{de}$ under independent,
-equal-rate source disturbances.
+The covariance identity therefore holds at the domain level as well, with $\operatorname{Cov}(L_d,L_e)=r(1-r)K_{de}$ under independent, equal-rate source disturbances. Note that under membership weighting, system exposure is conserved:
+\begin{equation}
+\begin{aligned}
+    L_{\mathrm{sys}}
+    &=\frac{\sum_f s_fL_f}{\sum_f s_f}\\
+    &=\frac{\sum_d s_dL_d}{\sum_d s_d}\\
+    &=\mathbf q^\top\mathbf Z.
+    \end{aligned}
+\end{equation}
+Because the pooled doctoral-origin distribution is conserved ($\mathbf{\tilde{q}} = \mathbf{q}$, see \ref{subsec:mc-nets}), it follows that $\mathbf{\tilde{L}}_\text{sys} = \mathbf{L}_\text{sys} \ \ \forall Z$. As a result, for a given disturbance, differences between the empirical and randomized networks reflect differences in the distribution, not total magnitude, of exposure.
+
+\subsection{Disparity in exposure to individual source disturbances}\label{subsec:indiv-exp-disp}
+Consider a disturbance that affects just one source $j$. Then, the exposure of domain $d$ reduces simply to $L_d = c_{dj}$. The different in exposure to this single-source disturbance between domains $d$ and $e$ is just $c_{dj} - c_{ej}$; this is the \emph{exposure disparity}. 
+
+Across all $J$ possible single-source disturbances and all $P = \binom{D}{2}$ unordered pairs of $D$ academic domains, we can compute the RMS of exposure disparity:
+\begin{equation}
+    \operatorname{RMS} = \sqrt{
+        \frac{1}{JP} \
+        \sum_{j=1}^{J} \
+        \sum_{d \prec e}
+        (c_{dj} - c_{ej})^2
+    }
+    \label{eq:rms-full-exposure-gap}
+\end{equation}
+This can also be expressed in terms of the overlap kernel defined at~\eqref{eq:domain-overlap-kernel}:
+\begin{equation}
+    \operatorname{RMS} = \sqrt{
+        \frac{1}{JP} \
+        \bigg(
+        \sum_{d \prec e}
+        \Big(
+            K_{dd} + K_{ee} - 2K_{de}
+        \Big)
+        \bigg).
+    }
+    \label{eq:rms-full-exposure-gap-k}
+\end{equation}
+To construct a null for this statistic, I use the expected value:
+\begin{equation}
+    \operatorname{RMS}_0 = \sqrt{\mathbb{E}_0[\tilde{\operatorname{RMS}}^2]}
+    \label{eq:rms-exposure-null}
+\end{equation}
+Or alternatively, use $K_0$ in place of $K$ in~\eqref{eq:rms-full-exposure-gap-k}. I then compare the two using their ratio: $\operatorname{RMS}/\operatorname{RMS}_0$.
+
+\subsection{Simultaneous disturbances}\label{subsec:sim-disturbances}
+
+
+
+
+
 
 \newpage
 \section{Results}
