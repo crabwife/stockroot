@@ -1,18 +1,18 @@
 # Fdb version 4
-["bibtex paper"] 1797041607.44482 "paper.aux" "paper.bbl" "paper" 1797041763.64654 0
+["bibtex paper"] 1797045688.86873 "paper.aux" "paper.bbl" "paper" 1797045689.96232 0
   "./PoCS.bib" 1797030101.76052 7288 c0efb0adf369aadf2a166e8e098d99c2 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/natbib/unsrtnat.bst" 1233624470 24550 a41a6405f4de768c43e871d9fbce2bc8 ""
-  "paper.aux" 1797041763.43899 11199 7d8257d03f936ef03ece1575c1b21daa "pdflatex"
+  "paper.aux" 1797045689.67423 12873 d842b0e5c4ef56d27b523ea7409ef6c1 "pdflatex"
   (generated)
   "paper.bbl"
   "paper.blg"
   (rewritten before read)
-["pdflatex"] 1797041762.89788 "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" "paper.pdf" "paper" 1797041763.64669 0
-  "../h_figures/output/schematics/15_fixed_supply_overlap.pdf" 1797041631.01191 22220 0432107aee5b436c256bb25eca78eeb2 ""
-  "../h_figures/output/schematics/17_placement_aggregation.pdf" 1797041631.51078 75522 8944a3aae8bf637bb05d942194892219 ""
-  "../h_figures/output/schematics/18_field_overlap_projection.pdf" 1797041631.70811 110705 843ceeb60336900292b17f616137555f ""
-  "../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf" 1797041632.10308 25955 5d27284da6465ff3722b4d07fd5bfc29 ""
-  "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" 1797041762.80031 23144 fef68196bc32ff82280f5947b4af0644 ""
+["pdflatex"] 1797045688.99573 "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" "paper.pdf" "paper" 1797045689.96252 0
+  "../h_figures/output/schematics/15_fixed_supply_overlap.pdf" 1797041922.47339 22220 0432107aee5b436c256bb25eca78eeb2 ""
+  "../h_figures/output/schematics/17_placement_aggregation.pdf" 1797041922.92837 75522 8944a3aae8bf637bb05d942194892219 ""
+  "../h_figures/output/schematics/18_field_overlap_projection.pdf" 1797041923.19077 110970 983c28206086b654c6af020e38f3c69d ""
+  "../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf" 1797041923.49646 25955 5d27284da6465ff3722b4d07fd5bfc29 ""
+  "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" 1797045687.61877 25793 bfbbe9a5f8f65e34b46f1d02769ecb60 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -54,6 +54,7 @@
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb" 1248133631 34811 78b52f49e893bcba91bd7581cdc144c0 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb" 1248133631 30251 6afa5cb1d0204815a708a080681d4674 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb" 1248133631 36299 5f9df58c2139e7edcf37c8fca4bd384d ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb" 1248133631 37912 77d683123f92148345f3fc36a38d9ab1 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb" 1248133631 37166 8ab3487cbe3ab49ebce74c29ea2418db ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb" 1248133631 36281 c355509802a035cadc5f15869451dcee ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmib10.pfb" 1248133631 36912 b448ef9ad9d7228ec3c6e71005136d55 ""
@@ -65,6 +66,7 @@
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb" 1248133631 32915 7bf7720c61a5b3a7ff25b0964421c9b6 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb" 1248133631 32716 08e384dc442464e7285e891af9f45947 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmmib7.pfb" 1248133631 39386 0bb525d495ceab21fe797301a586e0d7 ""
+  "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb" 1248133631 31764 459c573c03a4949a528c2cc7f557e217 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb" 1248133631 34694 ad62b13721ee8eda1dcc8993c8bd7041 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb" 1215737283 169201 9ebf99020dde51a5086e186761a34e8f ""
   "/usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb" 1136849748 44729 811d6c62865936705a31c797a1d5dada ""
@@ -147,10 +149,10 @@
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1774209607 3636776 dc5fa9b6b1453b9d196cd42edf876004 ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
   "arxiv.sty" 1704180992 7642 824ef14f3548279d54b419cf5e0f3098 ""
-  "paper.aux" 1797041763.43899 11199 7d8257d03f936ef03ece1575c1b21daa "pdflatex"
-  "paper.bbl" 1797041607.53329 1957 f582ff9b7d4eda2beebf7384299f75a9 "bibtex paper"
-  "paper.out" 1797041763.44001 1718 d608d9bb2ab54758ed43676582955c01 "pdflatex"
-  "paper.tex" 1797041762.80031 23144 fef68196bc32ff82280f5947b4af0644 ""
+  "paper.aux" 1797045689.67423 12873 d842b0e5c4ef56d27b523ea7409ef6c1 "pdflatex"
+  "paper.bbl" 1797045688.99305 1957 f582ff9b7d4eda2beebf7384299f75a9 "bibtex paper"
+  "paper.out" 1797045689.6756 2113 016f0a70eed440e7e0ac5062bf38390c "pdflatex"
+  "paper.tex" 1797045687.61877 25793 bfbbe9a5f8f65e34b46f1d02769ecb60 ""
   (generated)
   "paper.aux"
   "paper.log"

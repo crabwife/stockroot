@@ -95,7 +95,7 @@ I use the public U.S. Faculty Hiring Networks data released by \citet{wapmanQuan
 I additionally use the disciplinary taxonomy of \citet{wapmanQuantifyingHierarchyDynamics2022a}, which groups academic fields into broader domains. All 107 fields enter the overlap matrix. For the primary comparison of within- and between-domain overlap, I restrict the analysis to the 99 fields assigned to a single domain so that each pair has an unambiguous classification. Among these fields, 699 unordered pairs share a domain and 4,152 belong to different domains.
 
 \subsection{Representation of supply}\label{subsec:supp-rep}
-I arrange the data into a faculty placement tensor $\mathcal{F} \in \mathbb{Z}_{\geq 0}^{F \times N \times J}$, with $F=107$ employment fields, $N=361$ employers, and $J=930$ doctoral institutions. The entry $\mathcal{F}_{fuj}$ counts faculty memberships in field $f$ at employer $u$ with a doctorate from institution $j$. I aggregate over employers to obtain field-specific distributions of doctoral origins:
+I arrange the data into a faculty placement tensor $\mathcal{F} \in \mathbb{Z}^{F \times N \times J}$, with $F=107$ employment fields, $N=361$ employers, and $J=930$ doctoral institutions. The entry $\mathcal{F}_{fuj}$ counts faculty memberships in field $f$ at employer $u$ with a doctorate from institution $j$. I aggregate over employers to obtain field-specific distributions of doctoral origins:
 \begin{equation}
     c_{fj} = \frac{\sum_u \mathcal{F}_{fuj}}{\sum_{u,j'} \mathcal{F}_{fuj'}}.
     \label{eq:origins}
@@ -105,7 +105,7 @@ To aggregate these data into a bipartite network, I marginalize over the employe
     U_{fj} = \sum_{u=1}^{N} \mathcal{F}_{fuj}.
     \label{eq:unnorm-supply}
 \end{equation}
-The count matrix $U \in \mathbb{Z}_{\geq 0}^{F \times J}$ is the weighted biadjacency matrix of the bipartite network $G = (\mathcal{D} \cup \mathcal{J}, E, U)$, where $\mathcal{D}$ is the set of employment fields, $\mathcal{J}$ is the set of doctoral institutions, and $E$ is the set of edges with $U_{fj}>0$.
+The count matrix $U \in \mathbb{Z}^{F \times J}$ is the weighted biadjacency matrix of the bipartite network $G = (\mathcal{D} \cup \mathcal{J}, E, U)$, where $\mathcal{D}$ is the set of employment fields, $\mathcal{J}$ is the set of doctoral institutions, and $E$ is the set of edges with $U_{fj}>0$.
 
 \begin{figure}[h]
   \centering
@@ -133,19 +133,16 @@ For a field $f$, the weighted degree is $s_f = \sum_j U_{fj}$, while the weighte
     \label{eq:full-adj-mat}
 \end{equation}
 
-Because of differences in field size, I normalize each row (field) of $U$ by its strength:
-\begin{equation}
-   c_{fj} = \frac{U_{fj}}{s_f}.
-   \label{eq:normalization}
-\end{equation}
-Or, in matrix notation, $C = D^{-1}_F U, \ \ D_F = \operatorname{diag}(U\mathbf{1}_J)$, where the doctoral-origin profile matrix $C$ is row-stochastic ($C\mathbf{1}_J = \mathbf{1}_F$). Each row, then, is a conditional probability distribution over doctoral origins: $c_{fj} = \operatorname{Pr}(Y=j \mid X = f)$.
-
+Because of differences in field size, I normalize each row (field) of $U$ by its weighted degree: $c_{fj} = {U_{fj}}/{s_f}$.
+Or, in matrix notation, $C = D^{-1}_F U, \ \ D_F = \operatorname{diag}(U\mathbf{1}_J)$, where the doctoral-origin profile matrix $C$ is row-stochastic ($C\mathbf{1}_J = \mathbf{1}_F$). For a randomly drawn faculty membership, let $X$ denote its employment field and $Y$ its doctoral institution. Each row of $C$, then, is a conditional probability distribution over doctoral origins: $c_{fj} = \operatorname{Pr}(Y=j \mid X = f)$.
 
 I project the normalized bipartite network onto the employment fields by forming the doctoral-origin overlap kernel $K$, the Gram matrix of the rows of $C$~\cite{sreeramPropertiesGramMatrix1994}.
 \begin{equation}
     K = CC^\top, \ \ K_{fg} = \sum_{j=1}^{J} c_{fj}c_{gj}.
     \label{eq:gram-overlap}
 \end{equation}
+
+Figure~\ref{fig:field-overlap-projection} shows how multiplying the two fields' shares at each doctoral institution and summing those products gives the weight of the edge between the fields.
 
 \begin{figure}[h]
   \centering
@@ -178,8 +175,8 @@ The diagonal $K_{ff}$ measures within-field doctoral-origin concentration, and t
 
 For clarity, I summarize the arrays below. The empirical sample is described in Section~\ref{subsec:data-pop}.
 \begin{itemize}
-    \item The \textbf{faculty placement tensor} $\mathcal{F} \in \mathbb{Z}_{\geq 0}^{F \times N \times J}$ has entries $\mathcal{F}_{fuj}$ that count faculty memberships in employment field $f$ at employer $u$ with a doctorate from institution $j$.
-    \item The \textbf{count matrix} $U \in \mathbb{Z}_{\geq 0}^{F \times J}$ has entries $U_{fj}$ that count faculty memberships in employment field $f$ with a doctorate from institution $j$, summed over employers.
+    \item The \textbf{faculty placement tensor} $\mathcal{F} \in \mathbb{Z}^{F \times N \times J}$ has entries $\mathcal{F}_{fuj}$ that count faculty memberships in employment field $f$ at employer $u$ with a doctorate from institution $j$.
+    \item The \textbf{count matrix} $U \in \mathbb{Z}^{F \times J}$ has entries $U_{fj}$ that count faculty memberships in employment field $f$ with a doctorate from institution $j$, summed over employers.
     \item The \textbf{doctoral-origin profile matrix} $C \in [0,1]^{F \times J}$ is the row-normalized count matrix $U$. Each entry $c_{fj}$ is the share of faculty memberships in employment field $f$ with a doctorate from institution $j$.
     \item The \textbf{doctoral-origin overlap kernel} $K \in [0,1]^{F \times F}$ is the Gram matrix of the rows of $C$. Each entry $K_{fg}$ is the probability that two independent draws, one from field $f$ and one from field $g$, share a doctoral institution.
 \end{itemize}
@@ -278,7 +275,7 @@ For each employer $u$, I use the faculty placement tensor $\mathcal{F}$ to defin
 The employer-conditional null fixes both count margins within each employer. The set of feasible placement tensors is:
 \begin{equation}
     \Omega_{\mathrm{emp}} = \Bigg\{
-        \widetilde{\mathcal{F}} \in \mathbb{Z}_{\geq 0}^{F \times N \times J}
+        \widetilde{\mathcal{F}} \in \mathbb{Z}^{F \times N \times J}
         \;\Bigg|\;
         \begin{aligned}
             \sum_j \widetilde{\mathcal{F}}_{fuj} &= a_{fu} \quad \forall f,u, \\
@@ -361,6 +358,56 @@ To measure exposure to source disturbances, let $Z_j$ be a binary variable indic
     L_f = \sum_j c_{fj} Z_j, \quad \quad \text{or} \quad \quad \mathbf{L} = C \mathbf{Z}.
     \label{eq:field-exp}
 \end{equation} 
+Importantly, exposure represents the proportion of recorded faculty memberships associated with the disturbed sources, not actual faculty losses.
+
+\subsection{Exposure-overlap relationship}\label{subsec:exp-over}
+For simplicity, suppose IID disturbances $Z_j \sim \operatorname{Bernoulli}(r)$. Because each row of $C$ sums to one,
+\begin{equation}
+    \mathbb{E}[L_f] = \sum_j c_{fj}r = r.
+\end{equation}
+The covariance between two fields' exposures to a source disruption is:
+\begin{equation}
+    \begin{aligned}
+        \operatorname{Cov}(L_f, L_g) &= \sum_{j,k} c_{fj}c_{gk}\operatorname{Cov}(Z_j, Z_k) \\
+        &= r(1-r) \sum_j c_{fj}c_{gj} \\
+        &= r(1-r) K_{fg}, \\
+        \\
+        \therefore \operatorname{Cov}(\mathbf{L}) &= r(1-r)K.
+    \end{aligned}
+    \label{eq:very-important-identity}
+\end{equation}
+In the general case, given an arbitrary covariance matrix $\Sigma_Z$, $\operatorname{Cov}(\mathbf{L}) = C\Sigma_ZC^\top$.
+In plain language, if each doctoral institution is disrupted independently with the same probability $r$, the overlap kernel determines which fields tend to be exposed together. A larger $K_{fg}$ means greater covariance in exposure because both fields draw from the same doctoral institutions. 
+
+\subsection{Generalization to domains}\label{subsec:domain-exp}
+Let $\mathcal{D}_d$ be the set of fields $f$ belonging to domain $d$. Existing quantities $U, s, C, K, L$ can be generalized to the domain level:
+\paragraph{Aggregate} The number of memberships in $d$ from $j$ is 
+\begin{equation}
+    U_{dj} = \sum_{f \in \mathcal{D}_d} U_{fj}.
+    \label{eq:domain-agg}
+\end{equation}
+The weighted degree of $d$ is:
+\begin{equation}
+    s_d = \sum_j U_{dj} = \sum_{j \in \mathcal{D}_d} s_f.
+    \label{eq:domain-wdeg}
+\end{equation}
+\paragraph{Normalize} Again, normalize by weighted degree:
+\begin{equation}
+    c_{dj} = \frac{U_{dj}}{s_d} = \frac{\sum_{f\in\mathcal{D}_d} s_f c_{fj}}{\sum_{f\in\mathcal{D}_d} s_f}.
+    \label{eq:domain-nrm}
+\end{equation}
+This gives the probability of doctoral origin $j$ given domain $d$.
+\paragraph{Project} The overlap between domains $d$ and $e$ follows the same definitions as field overlap.
+\begin{equation}
+    K_{de} = \sum_j c_{dj}c_{ej}.
+    \label{eq:domain-projection}
+\end{equation}
+\paragraph{Calculate exposure}
+Domain exposure is identical to field exposure:
+\begin{equation}
+    L_d=\sum_j c_{dj}Z_j.
+    \label{eq:domain-exposure}
+\end{equation}
 
 \newpage
 \section{Results}
