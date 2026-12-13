@@ -3,3 +3,13 @@ Wapman
 Herfindahl-Hirschman
 biadjacency
 IID
+intradomain
+IPEDS
+disparity-rms-kernel
+Berklee
+NEU
+UMass
+NEIDL
+eq
+interdomain
+MCFO
