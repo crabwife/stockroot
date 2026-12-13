@@ -1,0 +1,12 @@
+[
+    {
+        "key": "cmd+b",
+        "command": "latex-workshop.shortcut.textbf",
+        "when": "editorTextFocus && editorLangId == latex"
+    },
+    {
+        "key": "cmd+i",
+        "command": "latex-workshop.shortcut.textit",
+        "when": "editorTextFocus && editorLangId == latex"
+    }
+]
