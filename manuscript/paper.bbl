@@ -88,8 +88,9 @@ Mari Myllym{\"a}ki, Tom{\'a}{\v s} Mrkvi{\v c}ka, Pavel Grabarnik, Henri Seijo, 
 \newblock ISSN 1369-7412.
 \newblock \doi{10.1111/rssb.12172}.
 
-\bibitem[Res()]{ResamplingBasedMultipleTesting}
-Resampling-{{Based Multiple Testing}}: {{Examples}} and {{Methods}} for p-{{Value Adjustment}} \textbar{} {{Wiley}}.
-\newblock https://www.wiley.com/en-us/resampling-based-multiple-testing-examples-and-methods-for-p-value-adjustment-p-9780471557616.
+\bibitem[Westfall and Young(1993)]{ResamplingBasedMultipleTesting}
+Peter~H. Westfall and S.~Stanley Young.
+\newblock \emph{Resampling-{{Based Multiple Testing}}: {{Examples}} and {{Methods}} for p-{{Value Adjustment}} \textbar{} {{Wiley}}}.
+\newblock Wiley, 1993.
 
 \end{thebibliography}
