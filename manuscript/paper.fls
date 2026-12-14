@@ -279,6 +279,11 @@ INPUT ../h_figures/output/empirical/mcfo_diagonal_gap.pdf
 INPUT ../h_figures/output/empirical/mcfo_diagonal_gap.pdf
 INPUT ../h_figures/output/empirical/mcfo_diagonal_gap.pdf
 INPUT ../h_figures/output/empirical/mcfo_diagonal_gap.pdf
+INPUT ../h_figures/output/empirical/intradomain_overlap_residual.pdf
+INPUT ../h_figures/output/empirical/intradomain_overlap_residual.pdf
+INPUT ../h_figures/output/empirical/intradomain_overlap_residual.pdf
+INPUT ../h_figures/output/empirical/intradomain_overlap_residual.pdf
+INPUT ../h_figures/output/empirical/intradomain_overlap_residual.pdf
 INPUT ./paper.bbl
 INPUT ./paper.bbl
 INPUT paper.bbl

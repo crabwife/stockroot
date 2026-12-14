@@ -671,7 +671,7 @@ is compared against the empirical probability:
 
 \subsection{Statistical inference}\label{subsec:statistical-inference}
 With that, I formed my statistical inferences as follows.
-\paragraph{Conditional reference distributions}
+\paragraph{Conditional reference distributions}\label{idea:cond-ref-distribs}
 Let $T(K)$ denote some statistic of the overlap kernel, such as MCFO or $\Delta(K)$. I construct its conditional reference distribution by evaluating
 \begin{equation}
 T^{(m)}=T(\widetilde K^{(m)}),
@@ -690,7 +690,7 @@ across the $M$ draws of the specific null network. I use the 95\% reference inte
     \label{eq:two-side-mc-rand-prob}
 \end{equation}
 
-\paragraph{Pairwise comparison}
+\paragraph{Pairwise comparison}\label{idea:pairwise-comparison}
 Because field pairs are not independent, I evaluate individual pairwise residuals against a maximum-statistic reference. I define the reference scale of each field pair as (\cite{myllymakiGlobalEnvelopeTests2017}):
 \begin{equation}
     \sigma_{fg} = \sqrt{
@@ -748,14 +748,12 @@ For the paired disturbance experiments, the same disturbance draws are applied t
 \end{equation}
 The estimated difference in event probabilities and its Monte Carlo standard error are then
 \begin{equation}
-    \begin{aligned}
-        \bar{\delta} &= \frac{1}{B}\sum_{b=1}^{B}\delta^{(b)}, \\
-        \operatorname{SE}(\bar{\delta}) &=
+        \bar{\delta} = \frac{1}{B}\sum_{b=1}^{B}\delta^{(b)}, \qquad
+        \operatorname{SE}(\bar{\delta}) =
         \sqrt{
             \frac{\sum_{b=1}^{B}(\delta^{(b)}-\bar{\delta})^2}
             {B(B-1)}
         }.
-    \end{aligned}
     \label{eq:paired-disturbance-se}
 \end{equation}
 This standard error accounts for the reuse of disturbance draws across networks and quantifies disturbance-sampling uncertainty conditional on the $M$ sampled reference networks.
@@ -875,10 +873,22 @@ Further, geographic conditioning only partially recovers the disparity. Using th
 
 The $\Delta(R)$ of the regional null is 0.2450~pp, an improvement of 20.3\% over that of the employer null. Of note, geographic conditioning improves recovery of disciplinary organization while worsening recovery of overall MCFO. The absolute MCFO error increases by a factor of 6.13, although it remains small in absolute terms.
 
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{../h_figures/output/empirical/intradomain_overlap_residual.pdf}
+  \caption{\textbf{Within-domain overlap and residuals by domain.}
+    Left, mean doctoral-origin overlap across distinct field pairs within
+    each domain, shown for the empirical network, the employer null, and
+    the regional null. Right, empirical overlap minus each null expectation,
+    in percentage points. Positive residuals indicate that the null
+    underestimates within-domain overlap.}
+  \label{fig:intradomain-overlap-residual}
+\end{figure}
+
+Just as the MCFO $\bar{K}$ concealed finer-grain structural differences between $\bar{K}_{(=)}$ and $\bar{K}_{(\neq)}$, $\Delta{K}$ and $\Delta{R}$ conceal structural differences at the fineness of discipline-by-discipline comparison. Figure~\ref{fig:intradomain-overlap-residual} shows the differences in excess expected overlap. Humanities displays the strongest by far. Of the eight academic domains, seven exhibit statistically significant departures in mean intradomain overlap from their employer-conditioned expectations when evaluated against their maximum-statistic reference distribution (\ref{idea:pairwise-comparison}). Six domains exhibit excess intradomain overlap, while Medicine and Health exhibits significantly \emph{less} overlap than expected. Natural Sciences, however, remains consistent with the employer null. 
 
 
-
-\subsection{Reproducibility of pair-specific structure}
+\subsection{Reproducibility of pair-specific structure}\label{subsec:pair-spec-repro}
 
 \subsection{Exposure disparity under individual disturbances}
 
@@ -889,6 +899,8 @@ The $\Delta(R)$ of the regional null is 0.2450~pp, an improvement of 20.3\% over
 
 \newpage
 \section{Discussion}\label{sec:discussion}
+
+why nat sci overlap consistent
 
 \section*{Acknowledgments}
 
