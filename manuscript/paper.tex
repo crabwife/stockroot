@@ -789,15 +789,31 @@ I establish in \Eqref{eq:concentration-kernel} that fixed-margin randomizations 
 
 Of note, while employer/doctoral-source conditioning allowed empirical MCFO recovery overall, this obscures the difference between its on- and off-diagonal performance:
 
-\begin{center}
-\begin{tabular}{  l  c  c  }
-        \toprule
-        Statistic & Empirical & Employer-conditioned \\
-        Mean off-diagonal overlap & 1.1612\% & 1.1596\% \\
-        Mean diagonal concentration & 2.1302\% & 1.3258\% \\    
-        \bottomrule \\
-\end{tabular}
-\end{center}
+\begin{figure}[tbp]
+  \centering
+  \begin{minipage}[c]{0.60\linewidth}
+    \centering
+    \small
+    \setlength{\tabcolsep}{4pt}
+    \begin{tabular}{@{}lrr@{}}
+      \toprule
+      Statistic & Empirical & \shortstack{Employer-\\conditioned} \\
+      \midrule
+      Mean off-diagonal overlap & 1.1612\% & 1.1596\% \\
+      Mean diagonal concentration & 2.1302\% & 1.3258\% \\
+      \bottomrule
+    \end{tabular}
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.38\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{../h_figures/output/empirical/mcfo_diagonal_gap.pdf}
+  \end{minipage}
+  \caption{\textbf{Employer conditioning recovers mean cross-field overlap.}
+    The employer-conditioned expectation is within 0.002 percentage points
+    of the empirical off-diagonal mean and 0.804 percentage points below
+    the empirical diagonal mean.}
+  \label{fig:mcfo-diagonal-gap}
+\end{figure}
 
 \subsection{Disciplinary organization of shared sources}
 
