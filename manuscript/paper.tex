@@ -571,8 +571,8 @@ This emergent property seems at least somewhat related to the similarity of the 
         Rank & \multicolumn{2}{c}{Highest adjusted residual}
             & \multicolumn{2}{c}{Lowest adjusted residual} \\
         \cmidrule(lr){2-3}\cmidrule(lr){4-5}
-            & Field Pair & $\epsilon_{fg}$ (pp)
-            & Field Pair & $\epsilon_{fg}$ (pp) \\
+            & Field Pair & $\epsilon_{fg}^\empnull$ (pp)
+            & Field Pair & $\epsilon_{fg}^\empnull$ (pp) \\
         \midrule
 
         1 
@@ -613,7 +613,7 @@ This emergent property seems at least somewhat related to the similarity of the 
         \bottomrule
     \end{tabular} 
     \vspace{4pt}
-    \caption{The top 5 field pairs by greatest and lowest adjusted residual. The fields with the highest adjusted residual appear closely related, while those with the lowest appear highly unrelated. NME stands for Near/Middle Eastern.}
+    \caption{The top 5 field pairs by greatest and lowest adjusted residual. The fields with the highest adjusted residual appear closely related, while those with the lowest appear highly unrelated. NME stands for Near/Middle Eastern. These results come from the employer null; under the regional null, the highest 5 remain the same with some reordering, and the majority of the lowest 5 remain the same; the two new lowest pairs are similarly dissimilar.}
     \label{tab:related-fields}
 \end{table}
 
@@ -622,23 +622,23 @@ This emergent property seems at least somewhat related to the similarity of the 
   \caption{Illustrative field pairs whose adjusted overlap differs from
     what their names might suggest. Values are full-sample residuals
     after subtracting the employer-null expectation and removing
-    additive field effects.}
+    additive field effects. The field pairs were chosen under the employer null; all retain their signs under the regional null but generally become less extreme numerical examples.}
   \label{tab:field-relatedness-examples}
   \small
-  \begin{tabular}{@{}llr@{}}
+  \begin{tabular}{@{}llrr@{}}
     \toprule
-    Illustrative pattern & Field pair & $\epsilon_{fg}$ (pp) \\
+    Illustrative pattern & Field pair & $\epsilon_{fg}^\empnull$ (pp) & $\epsilon_{fg}^\regnull$ \\
     \midrule
     Dissimilar, positive
-      & Linguistics $\times$ Materials Engineering & $+0.5274$ \\
-      & Asian Studies $\times$ Astronomy & $+0.7617$ \\
+      & Linguistics $\times$ Materials Engineering & $+0.5274$ & $+0.3889$ \\
+      & Asian Studies $\times$ Astronomy & $+0.7617$ & $+0.4448$ \\
     \addlinespace
     Similar, negative
-      & Linguistics $\times$ Speech and Hearing Sciences & $-0.2846$ \\
-      & Agricultural Economics $\times$ Economics & $-0.1495$ \\
+      & Linguistics $\times$ Speech and Hearing Sciences & $-0.2846$ & $-0.0748$ \\
+      & Agricultural Economics $\times$ Economics & $-0.1495$ & $-0.0952$ \\
     \addlinespace
     Similar, near zero
-      & Biochemistry $\times$ Pharmaceutical Sciences & $+0.0003$ \\
+      & Biochemistry $\times$ Pharmaceutical Sciences & $+0.0003$ & $+0.0315$ \\
     \bottomrule
   \end{tabular}
 \end{table}
@@ -807,7 +807,7 @@ I find that residual disciplinary organization is generally not sensitive to the
 
 The first method of sensitivity analysis involved removing each sink one by one to assess if any specific sink heavily defined the network; the most extreme change in any direction was less than 1.6\%; not one single-sink removal under either null preserved less than 99\% of the original disparity.
 
-This result is strengthened by employer-block bootstrapping, in which I reassemble the full network tensor $\mathcal{F}$ by treating each sink slice $\mathcal{F}_{:u:}$ as an indivisible block and draw 361 such blocks with replacement; by the 63.2\% rule, each bootstrapped network has an expected 228 distinct sinks, representing a much greater omission proportion (133/361) than single-sink checks. I repeat this approach 999 times and obtain the central 95\% interval. The original $\Delta(R)$ remains well within the interval under both nulls.
+This result is strengthened by employer-block bootstrapping, in which I reassemble the full network tensor $\mathcal{F}$ by treating each sink slice $\mathcal{F}_{:u:}$ as an indivisible block and draw 361 such blocks with replacement, after which I repeat the transformation described in \Eqref{eq:supply-transformation}. By the 63.2\% rule, each bootstrapped network has an expected 228 distinct sinks, representing a much greater omission proportion (133/361) than single-sink checks. I repeat this approach 999 times and obtain the central 95\% interval. The original $\Delta(R)$ remains well within the interval under both nulls.
 
 
 \begin{table}[htbp]
@@ -850,7 +850,7 @@ This result is strengthened by employer-block bootstrapping, in which I reassemb
 
 Self-hiring occurs more frequently than expected under degree-preserving network randomization and varies substantially across academic domains~\citep{wapmanQuantifyingHierarchyDynamics2022a}. Self-hiring could contribute to residual disciplinary overlap if universities disproportionately retain their own graduates within particular groups of fields. To assess whether differential self-hiring contributes to the observed disciplinary disparity, I repeat both null analyses after excluding all self-hires. I find that removing self-hires only slightly increases the disparity under both nulls, indicating that these self-loops are unnecessary for the residual disciplinary organization to occur.
 
-Another plausible explanation for observed disciplinary disparity is that a handful of major doctoral institutions disproportionately supply particular academic domains. If this is the case, removing them should heavily diminish $\Delta(R)$ under both nulls. To assess this, I rank all 930 sources by weighted degree $s$ and exclude the largest 1, 5, 10, and 20 sources (Fig.~\ref{fig:source-exclusion-disparity}).
+Another plausible explanation for observed disciplinary disparity is that a handful of major doctoral institutions disproportionately supply particular academic domains. If this is the case, removing them should heavily diminish $\Delta(R)$ under both nulls. To assess this, I rank all 930 sources by weighted degree $s$ and exclude the largest 1, 5, 10, and 20 sources (Fig.~\ref{fig:source-exclusion-disparity}). Counter to the plausible expectation, $\Delta(R)$ actually \emph{increases} under this protocol until the removal of 20 sources, where it decreases from 10 removed, but still remains higher than when none are removed. This result occurs in spite of the fact that by removing those 20 sources, 38.5\% of the entire network's membership mass is excluded. This could suggest that the largest sources supply faculty across academia, and removing them causes more specialized sources to increasingly influence the entire network's character. 
 
 \begin{figure}[htbp]
   \centering
