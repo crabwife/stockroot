@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  15 DEC 2026 12:55
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  15 DEC 2026 13:04
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -361,26 +361,7 @@ Package footmisc Info: Declaring symbol style lamport*-robust on input line 618.
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count318
-) (./paper.aux
-
-LaTeX Warning: Label `eq:overlap-domain-gap' multiply defined.
-
-
-LaTeX Warning: Label `eq:overlap-domain-gap@cref' multiply defined.
-
-
-LaTeX Warning: Label `eq:overlap-residual-domain-gap' multiply defined.
-
-
-LaTeX Warning: Label `eq:overlap-residual-domain-gap@cref' multiply defined.
-
-
-LaTeX Warning: Label `eq:overlap-domain-means' multiply defined.
-
-
-LaTeX Warning: Label `eq:overlap-domain-means@cref' multiply defined.
-
-)
+) (./paper.aux)
 \openout1 = `paper.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 58.
@@ -548,7 +529,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `cmtt' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-<../h_figures/output/schematics/15_fixed_supply_overlap.pdf, id=144, 375.804pt x 144.54pt>
+<../h_figures/output/schematics/15_fixed_supply_overlap.pdf, id=160, 375.804pt x 144.54pt>
 File: ../h_figures/output/schematics/15_fixed_supply_overlap.pdf Graphic file (type pdf)
 <use ../h_figures/output/schematics/15_fixed_supply_overlap.pdf>
 Package pdftex.def Info: ../h_figures/output/schematics/15_fixed_supply_overlap.pdf  used on input line 74.
@@ -562,92 +543,87 @@ Underfull \hbox (badness 1565) in paragraph at lines 77--77
 
 
 {/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc} <../h_figures/output/schematics/15_fixed_supply_overlap.pdf>]
-<../h_figures/output/schematics/17_placement_aggregation.pdf, id=195, 650.43pt x 289.08pt>
+<../h_figures/output/schematics/17_placement_aggregation.pdf, id=212, 650.43pt x 289.08pt>
 File: ../h_figures/output/schematics/17_placement_aggregation.pdf Graphic file (type pdf)
 <use ../h_figures/output/schematics/17_placement_aggregation.pdf>
-Package pdftex.def Info: ../h_figures/output/schematics/17_placement_aggregation.pdf  used on input line 126.
+Package pdftex.def Info: ../h_figures/output/schematics/17_placement_aggregation.pdf  used on input line 128.
 (pdftex.def)             Requested size: 328.82706pt x 146.14964pt.
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
 [2]
-<../h_figures/output/schematics/18_field_overlap_projection.pdf, id=220, 650.43pt x 289.08pt>
+<../h_figures/output/schematics/18_field_overlap_projection.pdf, id=237, 650.43pt x 289.08pt>
 File: ../h_figures/output/schematics/18_field_overlap_projection.pdf Graphic file (type pdf)
 <use ../h_figures/output/schematics/18_field_overlap_projection.pdf>
-Package pdftex.def Info: ../h_figures/output/schematics/18_field_overlap_projection.pdf  used on input line 147.
+Package pdftex.def Info: ../h_figures/output/schematics/18_field_overlap_projection.pdf  used on input line 149.
 (pdftex.def)             Requested size: 328.82706pt x 146.14964pt.
-LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 174.
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 176.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/psnfss/ts1ptm.fd
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 )
-<../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf, id=222, 626.58089pt x 231.64337pt>
+<../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf, id=239, 626.58089pt x 231.64337pt>
 File: ../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf Graphic file (type pdf)
 <use ../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf>
-Package pdftex.def Info: ../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf  used on input line 190.
+Package pdftex.def Info: ../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf  used on input line 192.
 (pdftex.def)             Requested size: 328.82706pt x 121.56863pt.
 
 
 LaTeX Warning: `h' float specifier changed to `ht'.
 
-[3 <../h_figures/output/schematics/17_placement_aggregation.pdf> <../h_figures/output/schematics/18_field_overlap_projection.pdf>] [4 <../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf>] [5]
+[3 <../h_figures/output/schematics/17_placement_aggregation.pdf> <../h_figures/output/schematics/18_field_overlap_projection.pdf>] [4 <../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf>]
 <../h_figures/output/schematics/21_source_disturbance_exposure.pdf, id=379, 534.79799pt x 249.3315pt>
 File: ../h_figures/output/schematics/21_source_disturbance_exposure.pdf Graphic file (type pdf)
 <use ../h_figures/output/schematics/21_source_disturbance_exposure.pdf>
-Package pdftex.def Info: ../h_figures/output/schematics/21_source_disturbance_exposure.pdf  used on input line 342.
+Package pdftex.def Info: ../h_figures/output/schematics/21_source_disturbance_exposure.pdf  used on input line 263.
 (pdftex.def)             Requested size: 328.82706pt x 153.3056pt.
 
-Underfull \hbox (badness 4120) in paragraph at lines 345--345
+Underfull \hbox (badness 4120) in paragraph at lines 266--266
 []\T1/ptm/m/n/10 (+20) Figure 5: []\T1/ptm/b/n/10 (+20) Field and do-
  []
 
-[6] [7 <../h_figures/output/schematics/21_source_disturbance_exposure.pdf>] [8] [9]
-<../h_figures/output/empirical/mcfo_diagonal_gap.pdf, id=491, 214.81157pt x 130.39235pt>
+[5] [6 <../h_figures/output/schematics/21_source_disturbance_exposure.pdf>] [7] [8]
+<../h_figures/output/empirical/mcfo_diagonal_gap.pdf, id=497, 214.81157pt x 130.39235pt>
 File: ../h_figures/output/empirical/mcfo_diagonal_gap.pdf Graphic file (type pdf)
 <use ../h_figures/output/empirical/mcfo_diagonal_gap.pdf>
-Package pdftex.def Info: ../h_figures/output/empirical/mcfo_diagonal_gap.pdf  used on input line 509.
+Package pdftex.def Info: ../h_figures/output/empirical/mcfo_diagonal_gap.pdf  used on input line 410.
 (pdftex.def)             Requested size: 178.50919pt x 108.36288pt.
- [10 <../h_figures/output/empirical/mcfo_diagonal_gap.pdf>]
-<../h_figures/output/empirical/intradomain_overlap_residual.pdf, id=529, 521.54805pt x 165.6185pt>
+
+Underfull \vbox (badness 3646) has occurred while \output is active []
+
+ [9 <../h_figures/output/empirical/mcfo_diagonal_gap.pdf>]
+<../h_figures/output/empirical/intradomain_overlap_residual.pdf, id=535, 521.54805pt x 165.6185pt>
 File: ../h_figures/output/empirical/intradomain_overlap_residual.pdf Graphic file (type pdf)
 <use ../h_figures/output/empirical/intradomain_overlap_residual.pdf>
-Package pdftex.def Info: ../h_figures/output/empirical/intradomain_overlap_residual.pdf  used on input line 595.
+Package pdftex.def Info: ../h_figures/output/empirical/intradomain_overlap_residual.pdf  used on input line 496.
 (pdftex.def)             Requested size: 469.75499pt x 149.17404pt.
- [11]
-<../h_figures/output/empirical/employer_split_ranges.pdf, id=546, 214.45947pt x 122.61761pt>
+ [10]
+<../h_figures/output/empirical/employer_split_ranges.pdf, id=550, 214.45947pt x 122.61761pt>
 File: ../h_figures/output/empirical/employer_split_ranges.pdf Graphic file (type pdf)
 <use ../h_figures/output/empirical/employer_split_ranges.pdf>
-Package pdftex.def Info: ../h_figures/output/empirical/employer_split_ranges.pdf  used on input line 656.
+Package pdftex.def Info: ../h_figures/output/empirical/employer_split_ranges.pdf  used on input line 557.
 (pdftex.def)             Requested size: 201.9912pt x 115.49068pt.
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-[12 <../h_figures/output/empirical/intradomain_overlap_residual.pdf>] [13 <../h_figures/output/empirical/employer_split_ranges.pdf>] (./paper.bbl) [14] [15] [16] [17] [18] (./paper.aux)
+ [11 <../h_figures/output/empirical/intradomain_overlap_residual.pdf> <../h_figures/output/empirical/employer_split_ranges.pdf>] [12] (./paper.bbl) [13] [14] [15] [16] [17] [18] [19] (./paper.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
-
-
-LaTeX Warning: There were multiply-defined labels.
-
 Package rerunfilecheck Info: File `paper.out' has not changed.
-(rerunfilecheck)             Checksum: 66E5573D3000E8F0E449DBAAA2D9BD33;6985.
+(rerunfilecheck)             Checksum: 3BEF03ECCC10A1BD0845A221BB9C4C10;7939.
  ) 
 Here is how much of TeX's memory you used:
- 16102 strings out of 467525
- 268569 string characters out of 5418982
+ 16140 strings out of 467525
+ 269303 string characters out of 5418982
  732888 words of memory out of 5000000
- 44344 multiletter control sequences out of 15000+600000
- 695067 words of font info for 271 fonts, out of 8000000 for 9000
+ 44364 multiletter control sequences out of 15000+600000
+ 695321 words of font info for 275 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  75i,14n,79p,1385b,480s stack positions out of 10000i,1000n,20000p,200000b,200000s
-</usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmib10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmmib7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on paper.pdf (18 pages, 717410 bytes).
+</usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmib10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmmib7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
+Output written on paper.pdf (19 pages, 710978 bytes).
 PDF statistics:
- 812 PDF objects out of 1000 (max. 8388607)
- 626 compressed objects within 7 object streams
- 166 named destinations out of 1000 (max. 500000)
- 61249 words of extra memory for PDF output out of 61914 (max. 10000000)
+ 848 PDF objects out of 1000 (max. 8388607)
+ 663 compressed objects within 7 object streams
+ 178 named destinations out of 1000 (max. 500000)
+ 61281 words of extra memory for PDF output out of 61914 (max. 10000000)
 
