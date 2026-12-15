@@ -249,23 +249,12 @@ To measure exposure to source disturbances, let $Z_j$ be a binary variable indic
 Importantly, exposure represents the proportion of recorded faculty memberships associated with the disturbed sources, not actual faculty losses.
 
 \subsection{Exposure-overlap relationship}\label{subsec:exposure-overlap}
-For simplicity, suppose IID disturbances $Z_j \sim \operatorname{Bernoulli}(r)$. Because each row of $C$ sums to one,
+If each doctoral source is disturbed independently with the same probability $r$, every field has expected exposure $r$, and
 \begin{equation}
-    \mathbb{E}[L_f] = \sum_j c_{fj}r = r.
-\end{equation}
-The covariance between two fields' exposures to a source disruption is:
-\begin{equation}
-    \begin{aligned}
-        \operatorname{Cov}(L_f, L_g) &= \sum_{j,k} c_{fj}c_{gk}\operatorname{Cov}(Z_j, Z_k) \\
-        &= r(1-r) \sum_j c_{fj}c_{gj} \\
-        &= r(1-r) K_{fg}, \\
-        \\
-        \therefore \operatorname{Cov}(\mathbf{L}) &= r(1-r)K.
-    \end{aligned}
+    \operatorname{Cov}(\mathbf{L}) = r(1-r)K.
     \label{eq:exposure-covariance}
 \end{equation}
-In the general case, given an arbitrary covariance matrix $\Sigma_Z$, $\operatorname{Cov}(\mathbf{L}) = C\Sigma_Z C^\top$.
-In plain language, if each doctoral institution is disrupted independently with the same probability $r$, the overlap kernel determines which fields tend to be exposed together. A larger $K_{fg}$ means greater covariance in exposure because both fields draw from the same doctoral institutions.
+Fields that share more doctoral sources tend to be exposed together because a disturbance to a shared source contributes to both fields' exposure. Appendix~\ref{app:exposure-covariance} derives this identity and gives the covariance for dependent disturbances.
 
 \begin{figure}[tbp]
   \centering
@@ -364,29 +353,9 @@ Given these five simultaneous disturbance scenarios, I identify two statistics f
 For each disturbance draw, I count how many domains have at least 5\%, 10\%, or 15\% of their faculty memberships associated with affected doctoral sources. At each threshold, I report the mean number of domains that reach it and the probabilities that at least half or all domains reach it in the same draw. Comparing the observed and randomized networks under the same disturbances shows how widely a given system-wide exposure is shared across domains. I also calculate average variance of pairwise differences in domain exposure. See Appendix~\ref{app:simultaneous-exposure-statistics} for the estimators.
 
 \subsection{Paired simultaneous-disturbance experiments}\label{subsec:paired}
+For each of the five scenarios, I evaluate 12,000 disturbance draws on the observed network. For the independent, fixed-count, and geographically linked scenarios, I also apply the same draws to each of 160 randomized networks, giving 1,920,000 network--disturbance combinations per scenario. For a given draw, total system-wide exposure is identical across the observed and randomized networks because they share the same pooled doctoral-source distribution (Appendix~\ref{app:domain-exposure}).
 
-For each of the five disturbance scenarios, I generate 12,000 disturbance vectors and retrieve $L_d^{(b)} = \sum_j c_{dj}Z_j^{(b)}$ for each, where $C$ remained fixed and representative of the empirical network. These 60,000 exposure matrices establish how the empirical network behaves under various modes of disturbance. 
-
-To compare this against randomized networks, I then generate $M=160$ randomized-source permutations of the sourceal network; for each randomized network, I evaluate the same $B$ disturbance draws previously applied to the empirical network, yielding \(MB=1,920,000\) network–disturbance combinations across scenarios \ref{subsubsec:iid-disturbances}, \ref{subsubsec:fixed-count-disturbances}, and \ref{subsubsec:geo-linked-disturbances}, retrieved as $\tilde{L}_d^{(m,b)}=\sum_j \tilde{c}_{dj}^{(m)} Z_j^{(b)}$. Importantly, $\widetilde L_{\mathrm{sys}}^{(m,b)}=L_{\mathrm{sys}}^{(b)} \qquad\forall m,b$.
-
-These two experiments-- $5B$ exposure matrices on empirical data and $3MB$ exposure matrices on randomly permuted data-- investigate how the empirical network distributes exposure under different circumstances, and how the empirical network's exposure distribution under these circumstances differs from shuffled nulls that lack observed disciplinary organization.
-
-All reference probabilities and statistics are computed across $M$ and $B$ in the second experiment, and then compared against empirical data. For example,
-\begin{equation}
-\widehat{\Pr}_0(N_\ell=D)
-=
-\frac{1}{MB}
-\sum_{m=1}^{M}\sum_{b=1}^{B}
-\mathbf 1
-\{\widetilde N_\ell^{(m,b)}=D\},
-\label{eq:mb-null-exposure-threshold}
-\end{equation}
-is compared against the empirical probability:
-\begin{equation}
-\widehat{\Pr}(N_\ell=D)
--\widehat{\Pr}_0(N_\ell=D).
-\label{eq:mb-emp-comparison}
-\end{equation}
+I compare observed-network event probabilities with the corresponding averages across randomized networks. These comparisons show how often the same disturbances lead to widespread exposure across domains. Appendix~\ref{app:paired-disturbance-estimators} gives the estimators.
 
 \subsection{Statistical inference}\label{subsec:statistical-inference}
 Appendix~\ref{app:stat-inf-test} gives the formulas for the randomization tests and paired Monte Carlo standard errors.
@@ -853,6 +822,23 @@ Applying the disparity in \Eqref{eq:overlap-domain-gap} to the residual matrix g
     \label{eq:overlap-residual-domain-gap}
 \end{equation}
 
+\subsection{Derivation of exposure covariance}
+\label{app:exposure-covariance}
+Field exposure is $L_f=\sum_j c_{fj}Z_j$ (\Eqref{eq:exposure-field}). Each row of $C$ sums to one, so when every source has disturbance probability $r$,
+\begin{equation}
+    \mathbb{E}[L_f] = \sum_j c_{fj}r = r.
+\end{equation}
+If the source disturbances are also independent, only the terms for the same source contribute to the covariance:
+\begin{equation}
+    \begin{aligned}
+        \operatorname{Cov}(L_f,L_g)
+        &= \sum_{j,k} c_{fj}c_{gk}\operatorname{Cov}(Z_j,Z_k) \\
+        &= r(1-r)\sum_j c_{fj}c_{gj} \\
+        &= r(1-r)K_{fg}.
+    \end{aligned}
+\end{equation}
+This gives the matrix identity in \Eqref{eq:exposure-covariance}. More generally, if $\Sigma_Z=\operatorname{Cov}(\mathbf Z)$, then $\operatorname{Cov}(\mathbf L)=C\Sigma_Z C^\top$.
+
 \subsection{Domain profiles and system-wide exposure}
 \label{app:domain-exposure}
 Let $\mathcal{D}_d$ be the set of fields belonging to domain $d$.\footnote{For simplicity, the equations presented here assume exclusive domain membership. In practice, eight of the 107 fields are assigned to multiple domains. Membership counts for these fields are distributed equally among their assigned domains, thereby conserving total membership mass and aggregate exposure.} Aggregating placement counts over constituent fields gives the domain-level biadjacency matrix and corresponding weighted degrees:
@@ -1006,6 +992,26 @@ Since $\operatorname{Var}(L_d-L_e)=\operatorname{Var}(L_d)+\operatorname{Var}(L_
 \label{eq:mean-pairwise-exposure-disparity-variance}
 \end{equation}
 This is the mean pairwise exposure-disparity variance.
+
+\paragraph{Paired disturbance experiments}
+\label{app:paired-disturbance-estimators}
+For each randomized network $m$ and shared disturbance draw $b$, domain exposure is $\widetilde{L}_d^{(m,b)}=\sum_j\widetilde{c}_{dj}^{(m)}Z_j^{(b)}$. Let $\widetilde N_\ell^{(m,b)}$ count the domains reaching exposure threshold $\ell$ in that combination. The null probability that all domains reach the threshold is
+\begin{equation}
+\widehat{\Pr}_0(N_\ell=D)
+=
+\frac{1}{MB}
+\sum_{m=1}^{M}\sum_{b=1}^{B}
+\mathbf 1
+\{\widetilde N_\ell^{(m,b)}=D\},
+\label{eq:mb-null-exposure-threshold}
+\end{equation}
+The reported contrast is the empirical probability minus this reference probability:
+\begin{equation}
+\widehat{\Pr}(N_\ell=D)
+-\widehat{\Pr}_0(N_\ell=D).
+\label{eq:mb-emp-comparison}
+\end{equation}
+The paired Monte Carlo standard error is given in \Eqref{eq:paired-disturbance-se}.
 
 \subsection{Statistical inference and testing methods}
 \label{app:stat-inf-test}
