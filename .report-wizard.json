@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "task": "j_report",
+  "makefile": "Makefile",
+  "manuscript": "manuscript/paper.tex",
+  "insert_input": true,
+  "macros": [
+    {
+      "name": "BerkeleyMedicineRms",
+      "source": "f_perturbations/output/empirical/single_source_focal_spread.csv",
+      "where": {
+        "domain": "Medicine and Health",
+        "model": "Observed"
+      },
+      "column": "rms_pair_gap",
+      "decimals": 2,
+      "percent": true
+    }
+  ]
+}

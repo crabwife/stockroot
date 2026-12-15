@@ -1,0 +1,2 @@
+macro,source,column,filters,raw,formatted,decimals,percent
+BerkeleyMedicineRms,f_perturbations/output/empirical/single_source_focal_spread.csv,rms_pair_gap,"{""domain"": ""Medicine and Health"", ""model"": ""Observed""}",0.02440431901690603,2.44,2,True

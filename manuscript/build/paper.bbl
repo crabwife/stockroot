@@ -1,0 +1,118 @@
+\begin{thebibliography}{15}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Wapman et~al.(2022)Wapman, Zhang, Clauset, and
+  Larremore]{wapmanQuantifyingHierarchyDynamics2022a}
+K.~Hunter Wapman, Sam Zhang, Aaron Clauset, and Daniel~B. Larremore.
+\newblock Quantifying hierarchy and dynamics in {{US}} faculty hiring and
+  retention.
+\newblock \emph{Nature}, 610\penalty0 (7930):\penalty0 120--127, October 2022.
+\newblock ISSN 1476-4687.
+\newblock \doi{10.1038/s41586-022-05222-x}.
+
+\bibitem[Burris(2004)]{burrisAcademicCasteSystem2004}
+Val Burris.
+\newblock The {{Academic Caste System}}: {{Prestige Hierarchies}} in {{PhD
+  Exchange Networks}}.
+\newblock \emph{American Sociological Review}, 69\penalty0 (2):\penalty0
+  239--264, April 2004.
+\newblock ISSN 0003-1224.
+\newblock \doi{10.1177/000312240406900205}.
+
+\bibitem[Clauset et~al.(2015)Clauset, Arbesman, and
+  Larremore]{clausetSystematicInequalityHierarchy2015}
+Aaron Clauset, Samuel Arbesman, and Daniel~B. Larremore.
+\newblock Systematic inequality and hierarchy in faculty hiring networks.
+\newblock \emph{Science Advances}, 1\penalty0 (1):\penalty0 e1400005, February
+  2015.
+\newblock ISSN 2375-2548.
+\newblock \doi{10.1126/sciadv.1400005}.
+
+\bibitem[Wapman et~al.(2026)Wapman, Zhang, Clauset, and
+  Larremore]{wapmanDataQuantifyingHierarchy2026}
+Kenneth~Hunter Wapman, Sam Zhang, Aaron Clauset, and Daniel Larremore.
+\newblock Data for "{{Quantifying}} hierarchy and dynamics in {{U}}.{{S}}.
+  faculty hiring and retention", August 2026.
+
+\bibitem[{National Center for Education Statistics}(2020)]{IPEDSDataCenter}
+{National Center for Education Statistics}.
+\newblock {{IPEDS Directory Information}}, 2020 ({{HD2020}}), 2020.
+
+\bibitem[Sreeram and Agathoklis(1994)]{sreeramPropertiesGramMatrix1994}
+V.~Sreeram and P.~Agathoklis.
+\newblock On the properties of {{Gram}} matrix.
+\newblock \emph{IEEE Transactions on Circuits and Systems I: Fundamental Theory
+  and Applications}, 41\penalty0 (3):\penalty0 234--237, March 1994.
+\newblock ISSN 1558-1268.
+\newblock \doi{10.1109/81.273922}.
+
+\bibitem[He et~al.(2019)He, Zhen, and Wu]{heMeasuringExploringGeographic2019}
+Zekai He, Ni~Zhen, and Chaojiang Wu.
+\newblock Measuring and exploring the geographic mobility of {{American}}
+  professors from graduating institutions: {{Differences}} across disciplines,
+  academic ranks, and genders.
+\newblock \emph{Journal of Informetrics}, 13\penalty0 (3):\penalty0 771--784,
+  August 2019.
+\newblock ISSN 1751-1577.
+\newblock \doi{10.1016/j.joi.2019.05.001}.
+
+\bibitem[Alemi et~al.(2015)Alemi, Bierbaum, Myers, and
+  Sethna]{alemiYouCanRun2015}
+Alexander~A. Alemi, Matthew Bierbaum, Christopher~R. Myers, and James~P.
+  Sethna.
+\newblock You can run, you can hide: {{The}} epidemiology and statistical
+  mechanics of zombies.
+\newblock \emph{Physical Review E}, 92\penalty0 (5):\penalty0 052801, November
+  2015.
+\newblock \doi{10.1103/PhysRevE.92.052801}.
+
+\bibitem[Annear(2015)]{annearSmallCrowdZombies2015}
+Steve Annear.
+\newblock Small crowd of zombies marches through {{Boston}}.
+\newblock \emph{The Boston Globe}, October 2015.
+\newblock ISSN 0743-1791.
+
+\bibitem[{Randall Munroe}()]{aboutExploitsMom}
+{Randall Munroe}.
+\newblock Exploits of a {{Mom}}.
+
+\bibitem[{UTSA Admissions}()]{PhDInformationTechnology}
+{UTSA Admissions}.
+\newblock {{UTSA IT PhD}}.
+\newblock https://future.utsa.edu/programs/doctoral/information-technology/.
+
+\bibitem[Phipson and Smyth(2010)]{phipsonPermutationPvaluesShould2010}
+Belinda Phipson and Gordon~K. Smyth.
+\newblock Permutation {{P}}-values should never be zero: Calculating exact
+  {{P}}-values when permutations are randomly drawn.
+\newblock \emph{Statistical Applications in Genetics and Molecular Biology},
+  9:\penalty0 Article39, 2010.
+\newblock ISSN 1544-6115.
+\newblock \doi{10.2202/1544-6115.1585}.
+
+\bibitem[Myllym{\"a}ki et~al.(2017)Myllym{\"a}ki, Mrkvi{\v c}ka, Grabarnik,
+  Seijo, and Hahn]{myllymakiGlobalEnvelopeTests2017}
+Mari Myllym{\"a}ki, Tom{\'a}{\v s} Mrkvi{\v c}ka, Pavel Grabarnik, Henri Seijo,
+  and Ute Hahn.
+\newblock Global {{Envelope Tests}} for {{Spatial Processes}}.
+\newblock \emph{Journal of the Royal Statistical Society Series B: Statistical
+  Methodology}, 79\penalty0 (2):\penalty0 381--404, March 2017.
+\newblock ISSN 1369-7412.
+\newblock \doi{10.1111/rssb.12172}.
+
+\bibitem[Westfall and Young(1993)]{ResamplingBasedMultipleTesting}
+Peter~H. Westfall and S.~Stanley Young.
+\newblock \emph{Resampling-{{Based Multiple Testing}}: {{Examples}} and
+  {{Methods}} for p-{{Value Adjustment}} \textbar{} {{Wiley}}}.
+\newblock Wiley, 1993.
+
+\bibitem[Rhoades(1993)]{rhoadesHerfindahlHirschmanIndex1993}
+Stephen~A. Rhoades.
+\newblock The {{Herfindahl-Hirschman Index}}.
+\newblock \emph{Federal Reserve Bulletin}, 79:\penalty0 188, 1993.
+
+\end{thebibliography}
