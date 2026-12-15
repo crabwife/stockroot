@@ -377,16 +377,16 @@ Some fields have systematically positive or negative residuals across many of th
     \widehat{\boldsymbol{\beta}} = \arg\min_{\boldsymbol{\beta}} \sum_{f \prec g}(R_{fg} - \beta_f - \beta_g)^2.
     \label{eq:pair-residual-field-effects}
 \end{equation}
-I compute the pair-specific residual as $\epsilon_{fg}=R_{fg}-\widehat{\beta}_f-\widehat{\beta}_g$. Comparing these residuals across employer subsets tests whether the same pairs stand out after accounting for additive field effects.
+I compute the pair-specific residual as $\epsilon_{fg}=R_{fg}-\widehat{\beta}_f-\widehat{\beta}_g$. Comparing these residuals across employer subsets tests whether the same pairs stand out after accounting for additive field effects. In plain language, for some pair of fields $(f,g)$, it may be the case that its residual $R_{fg}$ is primarily a reflection of the excess contribution of one of the fields, rather than behavior descriptive of that pair. So, I separate the residual into each field's contribution $\beta_f$ and $\beta_g$ and add the term $\epsilon_{fg}$, which accounts for any residual that neither field by itself can account for--- implicitly the portion of the residual unique to the pair, not its components. 
 
 \subsection{System partitioning}\label{subsec:employer-splits}
 To buttress my observations, I repeat my measurements on disjoint employers partitions as follows. Given the set of 361 employing universities, I partition it into two disjoint sets $S_1$ and $S_2$. 
 
 To do so, I first sort employers by their total faculty membership counts. I pair employers with adjacent size ranks, and randomly allocate one employer from each pair to each subset. I then randomly allocate the last employer. I repeat this procedure 48 times. Within each partition, I estimate additive field effects across all pairs of fields satisfying the minimum membership requirement, before restricting the pairwise correlation analysis to eligible interdomain pairs.
 
-For each subset, I repeat the calculation of the pair-specific residual described in Section~\ref{subsec:pair-residuals}. In doing so, for each valid pair $(f,g)$,\footnote{For a field pair to be included in this experiment, the fields must be distinct, each have at least 80 faculty memberships in each partition, have unambiguous and different domain membership, and at most half of the memberships in the smaller field can be matched to memberships in the larger field with the same employer and doctoral institution. Specifically, I require that $\gamma_{fg} \leq 0.5$: 
+For each subset, I repeat the calculation of the pair-specific residual described in Section~\ref{subsec:pair-residuals}. In doing so, for each valid pair $(f,g)$,\footnote{\label{fn:coincidence-threshold}For a field pair to be included in this experiment, the fields must be distinct, each have at least 80 faculty memberships in each partition, have unambiguous and different domain membership, and at most half of the memberships in the smaller field can be matched to memberships in the larger field with the same employer and doctoral institution. Specifically, I require that $\tau{fg} \leq 0.5$: 
 \begin{equation}
-\gamma_{fg}=\frac{\sum_{u,j}\min(\mathcal F_{fuj},\mathcal F_{guj})}{\min(s_f,s_g)}.
+\tau{fg}=\frac{\sum_{u,j}\min(\mathcal F_{fuj},\mathcal F_{guj})}{\min(s_f,s_g)}.
 \end{equation}
 The public data does not include individual-specific identifiers, and at present, the identified data is subject to a privileged-use agreement that does not encompass this research, necessitating mathematical estimation.} I identify $\epsilon_{fg}^{(S_1)}, \ \epsilon_{fg}^{(S_2)}$. I compute Spearman's rank correlation $\rho_{\mathrm{S}}$ between the two sets of residuals, matching entries by field pair. A high $\rho_{\mathrm{S}}$ indicates that the rank ordering of pair-specific residuals recurs across the two employer subsets.
 
@@ -831,7 +831,7 @@ The agreement in MCFO under the employer-conditioned null discussed in Section~\
     \end{tabular}  
 \end{table}
 
-The results in Table~\ref{tab:domain-overlap} show that, as suspected, the low $\bar{R}$ is not the result of accurate reproduction but rather of two major errors in opposing directions. It heavily underestimates intradomain gap while overestimated interdomain gap, giving rise to a large error in $\Delta(K)$ of $-0.3074$~pp. Equivalently, employer-conditioned null fails to account for 89.4\% of the empirical disparity.
+The results in Table~\ref{tab:domain-overlap} show that, as suspected, the low $\bar{R}$ is not the result of accurate reproduction but rather of two major errors in opposing directions. It heavily underestimates intradomain overlap while overestimated interdomain overlap, giving rise to a large error in $\Delta(K)$ of $-0.3074$~pp. Equivalently, employer-conditioned null fails to account for 89.4\% of the empirical disparity.
 
 Further, geographic conditioning only partially recovers the disparity. Using the regional shuffling methodology (\ref{idea:regional-shuffles}), I repeat the employer-conditioning procedure and find partial improvement. 
 
@@ -889,6 +889,101 @@ Just as the MCFO $\bar{K}$ concealed finer-grain structural differences between 
 
 
 \subsection{Reproducibility of pair-specific structure}\label{subsec:pair-spec-repro}
+It appears, then, that the residual matrix is structured according to disciplinary categories. In keeping with the theme of increasing fineness of investigation, I next examine field pairs to identify any that repeatedly exhibit excess or deficient overlap across different groups of employers. To do so, I employ the partitioning methodology described in Section~\ref{subsec:employer-splits}. The first size-balanced split gives the following subset structure:
+
+\begin{table}[h]
+    \centering
+    \caption{Intra/inter-domain statistics.}
+    \label{tab:subset-stats}
+    \begin{tabular}{@{}lrr@{}}
+        \toprule
+        Statistic & \ \ \ \ \ $S_1$ & \ \ \ \ \ $S_2$ \\ 
+        \midrule
+
+        Employers
+        & 181
+        & 180 \\
+
+        Faculty memberships
+        & 141,326
+        & 137,623 \\
+
+        Proportion of memberships \ \ \ 
+        & 50.66\%
+        & 49.34\% \\
+
+        Supported fields
+        & 107
+        & 107 \\
+
+        Distinct field pairs
+        & 5,671
+        & 5,671 \\
+
+        \bottomrule
+    \end{tabular}  
+\end{table}
+
+All 107 fields satisfy the minimum membership requirement in both subsets, across all 48 partitions. I reconstruct the overlap and expectation matrices:
+\begin{equation*}
+R^{(S_1)}=K^{(S_1)}-K_0^{(S_1)},
+\end{equation*}
+
+\begin{equation*}
+R^{(S_2)}=K^{(S_2)}-K_0^{(S_2)}.
+\end{equation*}
+Neither subset uses the other's employer-level doctoral-source distributions to determine its own expected overlap. For the first comparison, I compute Spearman rank correlation between the two subsets' residual overlaps:
+\begin{equation}
+    \rho_S \Big( \{R_{fg}^{(S_1)}\}_{f\prec g}, \{R_{fg}^{(S_2)}\}_{f\prec g} \Big) = 0.8980.
+    \label{eq:subset-spearman}
+\end{equation}
+This high correlation suggests that high-residual field pairs are not an artifact of only a few select employers; when considering only interdomain pairs, the correlation is 0.8971; the reproducibility of residual overlap patterns, then, is not limited to or highly influenced by fields within the same domain. 
+
+This employer-split replication is suggestive of intriguing field-pair dynamics. The next step in investigating such dynamics is to ascertain what portion of a field pair's residual is contributed by additive single-field effects. A certain field could share more doctoral sources than expected with nearly every other field, which would yield a similar pattern in residual overlap. The additive field effects model (Section~\ref{subsec:pair-residuals}) addresses this potential confounding structure. After estimating and removing field effects, I find that the overall reproducibility persists:
+\begin{equation}
+  \rho_{\mathrm S}\Bigl(
+    \{\epsilon_{fg}^{(S_1)}\}_{f\prec g},
+    \{\epsilon_{fg}^{(S_2)}\}_{f\prec g}
+  \Bigr) = 0.8879
+  \label{eq:field-effects-accounted}
+\end{equation}
+In fact, the persistence of the high correlation is strikingly consistent. I repeated the comparison over 48 distinct employer splits.
+\begin{table}[h]
+    \centering
+    \caption{Field-pair residual correlations between disjoint subsets under various comparative configurations. $\tau_{fg}$ is the coincidence threshold; see Footnote~\ref{fn:coincidence-threshold}. Median $\rho_S$ is out of 48 independent splits.}
+    \label{tab:correlation-pairwise-modes}
+    \begin{tabular}{@{}lrr@{}}
+        \toprule
+        Mode & \ \ $n$ pairs & \ \ \ \ \ Med. $\rho_S$ \\ 
+        \midrule
+
+        All fields 
+        & 5,671
+        & 0.8873 \\
+
+        Intradomain
+        & 699	
+        & 0.9632 \\
+
+        Interdomain
+        & 4,152
+        & 0.8833 \\
+
+        Interdomain, $\tau_{fg} \leq 0.5$
+        & 4,141
+        & 0.8825 \\
+
+        All fields, $\epsilon_{fg}$
+        & 5,671
+        & 0.8922 \\
+
+        All fields, $\epsilon_{fg}$, $\tau_{fg} \leq 0.5$
+        & 4,141
+        & 0.8855 \\
+
+        \bottomrule
+    \end{tabular}  
+\end{table}
 
 \subsection{Exposure disparity under individual disturbances}
 
