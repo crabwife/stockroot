@@ -322,7 +322,7 @@ Then, the exposure covariance is:
     \label{eq:geo-linked-disturbances-exposure-cov}
 \end{equation}
 
-Sources can also be subject to exposure via institutional, rather than geographical, proximity. Many U.S. universities are members of larger systems, typically of state schools. Suppose Robert'); DROP TABLE Students; enrolls in the Information Technology PhD program at UT San Antonio (\cite{aboutExploitsMom,PhDInformationTechnology}). In this hypothetical, the University of Texas system, vulnerable to SQL injection, loses every record of every doctoral student across the institutional system, exposing 12 sources to a disturbance that other Texan schools are not exposed to.
+Sources can also be subject to exposure via institutional, rather than geographical, proximity. Many U.S. universities are members of larger systems, typically of state schools. Suppose Robert'); DROP TABLE Students; enrolls in the Information Technology PhD program at UT San Antonio (\cite{aboutExploitsMom,PhDInformationTechnology}). In this hypothetical, the University of Texas system, vulnerable to SQL injection, loses every record of every doctoral student across the institutional system, exposing 12 sources to a disturbance that non-UT Texan schools are not exposed to.
 
 The same mathematical and experimental constructions for geographic proximity apply, with $a$ indexing university systems rather than regions. Institutions without an identified university-system affiliation constitute singleton groups.
 
@@ -644,7 +644,34 @@ This emergent property seems at least somewhat related to the similarity of the 
 Field similarity, as I employ it here, is entirely qualitative. However, these results suggest that the reproducibility of residual overlap cannot be attributed solely to shared domain membership, potential membership duplication, or additive field effects. Rather, substantial pair-specific structure persists across disjoint employer subsets. 
 
 \subsection{Exposure disparity under individual disturbances}\label{subsec:exposure-disparity-indiv}
+The organization of the network of doctoral-source dependencies affects how disturbances to sources propagate across academia, even when total exposure $L_{\text{sys}}$ is held constant. When only one source is disturbed, the domain exposure is simply the share of that domain supplied by that source. Both the employer and regional nulls preserve each doctoral institution's total membership contribution; so, $\tilde{L}_{\text{sys}} = L_{\text{sys}}$. This property allows direct comparison of differing exposure diffusion structures between null and observed data. Using the interdomain RMS disparity (Section~\ref{subsec:exposure-disparity}), I find that both nulls underestimate the empirical statistic:
 
+\begin{table}[htbp]
+  \centering
+  \caption{Both the employer and regional null ensembles underpredict the empirical interdomain RMS disparity.}
+  \label{tab:null-understimate-interdomain-rms}
+  \small
+  \begin{tabular}{@{}lrr@{}}
+    \toprule
+    Network & RMS disparity~(pp) & Empirical/Reference \\
+    \midrule
+    Empirical
+    & 0.2546
+    & -- (1) \\
+
+    Employer null
+    & 0.0694
+    & 3.6691 \\
+
+    Regional null
+    & 0.1253
+    & 2.0314 \\
+
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Regional conditioning, then, improves the underestimation relative to the employer null but does not reproduce the empirical value. The empirical network exhibits approximately twice the RMS exposure disparity predicted even after accounting for the geographic composition of doctoral recruitment. Of course, this result has structural differences when analyzing it domain-by-domain.
 
 
 \subsection{Compartmentalization under simultaneous disturbances}
@@ -662,6 +689,9 @@ why nat sci overlap consistent
 
 \bibliographystyle{unsrtnat}
 \bibliography{PoCS.bib}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 \newpage
 
