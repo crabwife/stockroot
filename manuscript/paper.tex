@@ -152,7 +152,7 @@ Figure~\ref{fig:overlap-projection} shows how multiplying the two fields' shares
       (b) The dot product of two field profiles gives the edge weight
       $K_{fg}$ in $K=CC^\top$. Here, the profiles $(1,0)$ and
       $(1/6,5/6)$ yield an overlap of $1/6$, the probability that two
-      independent draws, one per field, share an source.}\label{fig:overlap-projection}
+      independent draws, one per field, share a source.}\label{fig:overlap-projection}
   \end{minipage}
 \end{figure}
 
@@ -168,62 +168,14 @@ The diagonal $K_{ff}$ measures within-field doctoral-source concentration, and t
 \label{eq:supply-transformation}
 \end{equation}
 
+
 For clarity, I summarize the arrays below. The empirical sample is described in Section~\ref{subsec:data}.
 \begin{itemize}\label{reference:array-definitions}
     \item The \textbf{faculty placement tensor} $\mathcal{F} \in \mathbb{Z}^{F \times N \times J}$ has entries $\mathcal{F}_{fuj}$ that count faculty memberships in employment field $f$ at employer $u$ with a doctorate from institution $j$.
     \item The \textbf{unnormalized count matrix} $U \in \mathbb{Z}^{F \times J}$ has entries $U_{fj}$ that count faculty memberships in employment field $f$ with a doctorate from institution $j$, summed over employers.
     \item The \textbf{conditional doctoral-source matrix} $C \in [0,1]^{F \times J}$ is the row-normalized count matrix $U$. Each entry $c_{fj}$ is the share of faculty memberships in employment field $f$ with a doctorate from institution $j$.
-    \item The \textbf{doctoral-source overlap kernel} $K \in [0,1]^{F \times F}$ is the Gram matrix of the rows of $C$. Each entry $K_{fg}$ is the probability that two independent draws, one from field $f$ and one from field $g$, share a doctoral institution.
+    \item The \textbf{doctoral-source overlap kernel} $K \in [0,1]^{F \times F}$ is the Gram matrix of the rows of $C$. Each entry $K_{fg}$ is the probability that two independent draws, one from field $f$ and one from field $g$, share a doctoral source.
 \end{itemize}
-
-\break
-
-Next, let 
-\begin{equation}
-\mathbf{w} = (w_1,\dots,w_F)^\top, \ \ \sum_{f=1}^F w_f = 1, \ \ w_f \geq 0,
-\label{eq:concentration-field-weights}
-\end{equation}
-where $w_f$ is the probability of selecting field $f$. I use two weightings of $w_f$:
-\begin{itemize}\label{reference:weight-types}
-    \item \textbf{Uniform}: $w_f = 1/F$, giving every field equal representation.
-    \item \textbf{Membership}: $w_f = s_f/\sum_g s_g$, giving every faculty membership equal representation.
-\end{itemize}
-
-Given that each row of $C$ is a conditional probability distribution, the marginal probability of drawing a faculty membership with doctoral source $j$ is:
-\begin{equation}
-    q_j = \operatorname{Pr}(Y=j) = \sum_{f=1}^F w_f c_{fj},
-    \label{eq:concentration-pooled-shares}
-\end{equation}
-or $\mathbf{q} = C^\top\mathbf{w}$. I measure concentration by source with the Herfindahl-Hirschman index (\cite{rhoadesHerfindahlHirschmanIndex1993}):
-\begin{equation}
-    H(\mathbf{w}) = \sum_{j=1}^{J} q^2_j.
-    \label{eq:concentration-hhi}
-\end{equation}
-This is the probability that two independent draws from the aggregate population share a doctoral source ($H(\mathbf{w}) = \mathbf{q}^\top\mathbf{q}$ in matrix notation). From this, it follows that
-\begin{equation}
-    \begin{aligned}
-        H(\mathbf{w}) &= \mathbf{q}^\top\mathbf{q} \\
-        &= (C^\top\mathbf{w})^\top(C^\top\mathbf{w}) \\
-        &= \mathbf{w}^\top CC^\top \mathbf{w} \\
-        &= \mathbf{w}^\top K \mathbf{w}
-    \end{aligned}
-    \label{eq:concentration-kernel}
-\end{equation}
-Because $K$ is symmetric, I separate the contributions of its diagonal and off-diagonal entries. I write $f \prec g$ to count each unordered pair once under a fixed ordering of the fields:
-\begin{equation}
-H(\mathbf w)=
-\underbrace{\sum_f w_f^2K_{ff}}_{\text{Within-field concentration}}
-+
-\underbrace{2\sum_{f \prec g}w_fw_gK_{fg}}_{\text{Cross-field overlap}}
-\end{equation}
-Under uniform weighting ($w_f = 1/F$), this becomes
-\begin{equation}
-H(\mathbf{w})=
-\frac{1}{F^2}
-\left(
-\operatorname{tr}(K)+2\sum_{f \prec g}K_{fg}
-\right).
-\end{equation}
 
 The importance of this statistical transformation is as follows. 
 \begin{figure}[h]
@@ -239,27 +191,7 @@ The importance of this statistical transformation is as follows.
   \end{minipage}
 \end{figure}
 
-The two systems in Fig.~\ref{fig:concentration-same-different-overlap} have the same aggregate source concentration, within-field concentration, and mean cross-field overlap. Their overlap kernels are shown below in the figure's field order $(A,B,C,D)$:
-\begin{equation*}
-    K_\text{pair} = \frac{1}{2} 
-    \begin{bmatrix}
-        1 & 1 & 0 & 0 \\
-        1 & 1 & 0 & 0 \\
-        0 & 0 & 1 & 1 \\
-        0 & 0 & 1 & 1 
-    \end{bmatrix},
-    \quad \quad
-    K_\text{cycle} = \frac{1}{4}
-    \begin{bmatrix}
-        2 & 1 & 1 & 0 \\
-        1 & 2 & 0 & 1 \\
-        1 & 0 & 2 & 1 \\
-        0 & 1 & 1 & 2
-    \end{bmatrix}    
-    \label{eq:overlap-example-kernels}
-\end{equation*}
-
-Thus, even under identical source strengths, sink strengths, within-field concentrations, and mean cross-field overlap, the connectivity of the projected network need not be preserved. I therefore investigate the extent to which the relational structure of the empirical kernel can be recovered from constrained descriptions of the source supply network.
+The two systems in Fig.~\ref{fig:concentration-same-different-overlap} have the same aggregate source concentration, within-field concentration, and mean cross-field overlap, but their overlap kernels differ. Thus, even under identical source strengths, sink strengths, within-field concentrations, and mean cross-field overlap, the connectivity of the projected network need not be preserved. I therefore investigate the extent to which the relational structure of the empirical kernel can be recovered from constrained descriptions of the source supply network.
 
 \subsection{Constrained random network ensembles}\label{subsec:null-models}
 \paragraph{Employer-conditioned ensemble}\label{idea:employer-conditioned-null} To construct an ensemble preserving doctoral source shares for empirical comparison, I use the following methodology. For each employer $u$, I use the faculty placement tensor $\mathcal{F}$ to define its field counts $a_{fu}$, doctoral-source counts $b_{uj}$, and total membership count $n_u$:
@@ -344,22 +276,7 @@ I use several statistics to describe the structure of the overlap kernels.
 \end{equation}
 The residual mean cross-field overlap $\bar{R}$ is the same average applied to $R$.
 
-\paragraph{Intra/inter-domain subsets}\label{idea:intra-inter-domain} For the within- and between-domain comparison, I restrict the following sets to pairs of fields with a single domain label. Let $d(f)$ denote the domain of such a field $f$. The two sets are:
-\begin{equation}
-    \begin{aligned}
-        \mathcal{P}_{(=)} &= \{ (f,g): f \prec g, \ d(f) = d(g) \}, \\
-        \mathcal{P}_{(\neq)} &= \{ (f,g): f \prec g, \ d(f) \neq d(g) \}       
-    \end{aligned}
-    \label{eq:overlap-domain-pairs}
-\end{equation}
-The sample contains $|\mathcal{P}_{(=)}|=699$ intradomain pairs and $|\mathcal{P}_{(\neq)}|=4{,}152$ interdomain pairs (Section~\ref{subsec:data}). Their mean overlaps are:
-\begin{equation}
-    \begin{aligned}
-        \bar{K}_{(=)} &= \frac{1}{|\mathcal{P}_{(=)}|} \sum_{(f,g) \in \mathcal{P}_{(=)}} K_{fg}, \\
-         \bar{K}_{(\neq)} &= \frac{1}{|\mathcal{P}_{(\neq)}|} \sum_{(f,g) \in \mathcal{P}_{(\neq)}} K_{fg}.
-    \end{aligned}
-         \label{eq:overlap-domain-means}
-        \end{equation}
+\paragraph{Intra/inter-domain subsets}\label{idea:intra-inter-domain} I split the field pairs into two disjoint subsets $\mathcal{P}_{=}$ and $\mathcal{P}_{\neq}$; the former consists of pairs of same-domain fields, and latter the complement. The sample contains $|\mathcal{P}_{(=)}|=699$ intradomain pairs and $|\mathcal{P}_{(\neq)}|=4{,}152$ interdomain pairs (Section~\ref{subsec:data}). I compute their mean overlaps as $\bar{K}_{(=)}$ and $\bar{K}_{(\neq)}$.
 The difference between those means quantifies the disciplinary organization of shared doctoral sources:
 \begin{equation}
     \Delta(K) = \bar{K}_{(=)} - \bar{K}_{(\neq)}.\footnote{This quantity was described as $\Delta_G$ in my talk on 10 December.}
@@ -385,9 +302,9 @@ To buttress my observations, I repeat my measurements on disjoint employers part
 
 To do so, I first sort employers by their total faculty membership counts. I pair employers with adjacent size ranks, and randomly allocate one employer from each pair to each subset. I then randomly allocate the last employer. I repeat this procedure 48 times. Within each partition, I estimate additive field effects across all pairs of fields satisfying the minimum membership requirement, before restricting the pairwise correlation analysis to eligible interdomain pairs.
 
-For each subset, I repeat the calculation of the pair-specific residual described in Section~\ref{subsec:pair-residuals}. In doing so, for each valid pair $(f,g)$,\footnote{\label{fn:coincidence-threshold}For a field pair to be included in this experiment, the fields must be distinct, each have at least 80 faculty memberships in each partition, have unambiguous and different domain membership, and at most half of the memberships in the smaller field can be matched to memberships in the larger field with the same employer and doctoral institution. Specifically, I require that $\tau{fg} \leq 0.5$: 
+For each subset, I repeat the calculation of the pair-specific residual described in Section~\ref{subsec:pair-residuals}. In doing so, for each valid pair $(f,g)$,\footnote{\label{fn:coincidence-threshold}For a field pair to be included in this experiment, the fields must be distinct, each have at least 80 faculty memberships in each partition, have unambiguous and different domain membership, and at most half of the memberships in the smaller field can be matched to memberships in the larger field with the same employer and doctoral institution. Specifically, I require that $\tau_{fg} \leq 0.5$: 
 \begin{equation}
-\tau{fg}=\frac{\sum_{u,j}\min(\mathcal F_{fuj},\mathcal F_{guj})}{\min(s_f,s_g)}.
+\tau_{fg}=\frac{\sum_{u,j}\min(\mathcal F_{fuj},\mathcal F_{guj})}{\min(s_f,s_g)}.
 \end{equation}
 The public data does not include individual-specific identifiers, and at present, the identified data is subject to a privileged-use agreement that does not encompass this research, necessitating mathematical estimation.} I identify $\epsilon_{fg}^{(S_1)}, \ \epsilon_{fg}^{(S_2)}$. I compute Spearman's rank correlation $\rho_{\mathrm{S}}$ between the two sets of residuals, matching entries by field pair. A high $\rho_{\mathrm{S}}$ indicates that the rank ordering of pair-specific residuals recurs across the two employer subsets.
 
@@ -431,77 +348,14 @@ In plain language, if each doctoral institution is disrupted independently with 
 
 \subsection{Generalization to domains}\label{sec:subdomain-exposure}
 
-Let $\mathcal{D}_d$ be the set of fields belonging to domain $d$.\footnote{For simplicity, the equations presented here assume exclusive domain membership. In practice, eight of the 107 fields are assigned to multiple domains. Membership counts for these fields are distributed equally among their assigned domains, thereby conserving total membership mass and aggregate exposure.} Aggregating placement counts over constituent fields gives the domain-level biadjacency matrix and corresponding weighted degrees:
-\begin{equation}
-    \begin{aligned}
-        U_{dj} &= \sum_{f\in\mathcal{D}_d} U_{fj}, \\
-        s_d &= \sum_j U_{dj}
-            = \sum_{f\in\mathcal{D}_d} s_f.
-    \end{aligned}
-    \label{eq:domain-counts}
-\end{equation}
-Normalizing and projecting this network as before yields the conditional doctoral-source distributions and domain overlap kernel,
-\begin{equation}
-    \begin{aligned}
-        c_{dj} &= \frac{U_{dj}}{s_d}
-            = \frac{1}{s_d}
-              \sum_{f\in\mathcal{D}_d} s_f c_{fj}, \\
-        K_{de} &= \sum_j c_{dj}c_{ej}.
-    \end{aligned}
-    \label{eq:domain-kernel}
-\end{equation}
-Consequently, domain-level exposure is the membership-weighted mean exposure of constituent fields:
-\begin{equation}
-    \begin{aligned}
-        L_d &= \sum_j c_{dj}Z_j \\
-            &= \frac{1}{s_d}
-               \sum_{f\in\mathcal{D}_d} s_f L_f.
-    \end{aligned}
-    \label{eq:exposure-domain}
-\end{equation}
-The covariance identity therefore holds at the domain level as well, with $\operatorname{Cov}(L_d,L_e)=r(1-r)K_{de}$ under independent, equal-rate source disturbances. Note that under membership weighting, system exposure is conserved:
-\begin{equation}
-\begin{aligned}
-    L_{\mathrm{sys}}
-    &=\frac{\sum_f s_f L_f}{\sum_f s_f}\\
-    &=\frac{\sum_d s_d L_d}{\sum_d s_d}\\
-    &=\mathbf q^\top\mathbf Z.
-    \end{aligned}
-\end{equation}
+Let $\mathcal{D}_d$ be the set of fields belonging to domain $d$. Aggregating placement counts over constituent fields gives the domain-level biadjacency matrix and corresponding weighted degrees. Normalizing and projecting this network as before yields the conditional doctoral-source distributions and domain overlap kernel. Consequently, domain-level exposure is the membership-weighted mean exposure of constituent fields. The covariance identity therefore holds at the domain level as well, with $\operatorname{Cov}(L_d,L_e)=r(1-r)K_{de}$ under independent, equal-rate source disturbances. Note that under membership weighting, system exposure is conserved.
+
 Because the pooled doctoral-source distribution is conserved ($\mathbf{\tilde{q}} = \mathbf{q}$, see Section~\ref{subsec:null-models}), it follows that $\mathbf{\tilde{L}}_\text{sys} = \mathbf{L}_\text{sys} \ \ \forall Z$. As a result, for a given disturbance, differences between the empirical and randomized networks reflect differences in the distribution, not total magnitude, of exposure.
 
 \subsection{Disparity in exposure to individual source disturbances}\label{subsec:exposure-disparity}
 Consider a disturbance that affects just one source $j$. Then, the exposure of domain $d$ reduces simply to $L_d = c_{dj}$. The different in exposure to this single-source disturbance between domains $d$ and $e$ is just $c_{dj} - c_{ej}$; this is the \emph{exposure disparity}. 
 
-Across all $J$ possible single-source disturbances and all $P = \binom{D}{2}$ unordered pairs of $D$ academic domains, I compute the RMS of exposure disparity:
-\begin{equation}
-    \operatorname{RMS} = \sqrt{
-        \frac{1}{JP} \
-        \sum_{j=1}^{J} \
-        \sum_{d \prec e}
-        {(c_{dj} - c_{ej})}^2
-    }
-    \label{eq:disparity-rms}
-\end{equation}
-This can also be expressed in terms of the overlap kernel defined at \Eqref{eq:domain-kernel}:
-\begin{equation}
-    \operatorname{RMS} = \sqrt{
-        \frac{1}{JP} \
-        \bigg(
-        \sum_{d \prec e}
-        \Big(
-            K_{dd} + K_{ee} - 2K_{de}
-        \Big)
-        \bigg).
-    }
-    \label{eq:disparity-rms-kernel}
-\end{equation}
-To construct a null for this statistic, I use the expected value to get the root of the null mean squared disparity:
-\begin{equation}
-    \operatorname{RMS}_0 = \sqrt{\mathbb{E}_0[\tilde{\operatorname{RMS}}^2]}
-    \label{eq:disparity-rms-null}
-\end{equation}
-Or alternatively, use $K_0$ in place of $K$ in \Eqref{eq:disparity-rms-kernel}. I then compare the two using their ratio: $\operatorname{RMS}/\operatorname{RMS}_0$.
+Across all $J$ possible single-source disturbances and all $P = \binom{D}{2}$ unordered pairs of $D$ academic domains, I compute the RMS of exposure disparity. To construct a null for this statistic, I use the expected value to get the root of the null mean squared disparity: I then compare the two using their ratio: $\operatorname{RMS}/\operatorname{RMS}_0$.
 
 \subsection{Simultaneous disturbances}\label{subsec:simultaneous-disturbances}
 
@@ -514,46 +368,11 @@ To investigate compartmentalization of exposure, I tested simultaneous disturban
 First, let $\mathbf{Z}\in \{0,1\}^J$ be an indicator vector identifying which sources are disturbed. Let $B =$ 12,000 draws. For each draw, I create a corresponding indicator vector $\mathbf{Z}^{(b)}$. For each draw, domain exposure $L_d^{(b)}$ is computed as described in \Eqref{eq:exposure-domain} by substituting in $Z^{(b)}_j$. Method of moments of the disturbance distribution identifies $\mathbb{E}[\mathbf{L}] = C\mathbb{E}[\mathbf{Z}]$ and $\operatorname{Cov}(\mathbf{L}) = C \Sigma_Z C^\top$.\footnote{$C$ here at the domain resolution ${[0,1]}^{D \times J}$.} I tested five disturbance distributions at this level.
 
 \subsubsection{IID disturbances}\label{subsubsec:iid-disturbances}
-In my simplest scenario, I define Bernoulli disturbances as in Section~\ref{subsec:exposure-overlap}:
-\begin{equation}
-    \begin{aligned}
-        Z_j \ \overset{\text{iid}}{\sim} & \ \operatorname{Bernoulli}(r), \quad r = 0.05 \\
-        \mathbb{E}[Z_j] \ &= \ r, \\
-        \operatorname{Cov}(Z_j, Z_k) \ &= \ r(1-r)\mathbf{1}\{j=k\}
-    \end{aligned}
-    \label{eq:exposure-iid-disturbances-distribution}
-\end{equation}
-It follows that:
-\begin{equation}
-    \mathbb{E}[L_d] = r, \quad \operatorname{Cov}(\mathbf{L}) = r(1-r)K.
-    \label{eq:exposure-iid-disturbances-L}
-\end{equation}
-The total number of disturbed sources follows:
-\begin{equation}
-    \sum_j Z_j \sim \operatorname{Binomial}(J,r).
-    \label{eq:exposure-iid-disturbances-total}
-\end{equation}
-Empirically, given $J = 930$ and $r = 0.05$, the expected value and standard deviation of perturbations is 46.5 and approximately 6.65.
+In my simplest scenario, I define Bernoulli disturbances as in Section~\ref{subsec:exposure-overlap}, where each source is disturbed by IID draws from a Bernoulli distribution of probability $r$.
 
 \subsubsection{Fixed-count disturbances}\label{subsubsec:fixed-count-disturbances}
 
-IID disturbances allow the number of disturbed sources to vary; here, I hold that number fixed, only varying which sources are including in the varying set. I impose a fixed disturbance `budget' of $ \sum_j Z_j = k$.
-
-I then select uniformly from all subsets of $k$ institutions:
-\begin{equation}
-    \operatorname{Pr}(\mathbf{Z} = \mathbf{z}) =
-    \begin{cases}
-        \binom{J}{k}^{-1}, &\sum_j z_j = k,\\
-        0, &\text{else}
-    \end{cases}
-    \label{eq:fixed-count-disturbance-selection}
-\end{equation}
-I chose $k = 46 \approx rJ$. Let $r_k = k/J$. The moments of $Z_j$ are $\mathbb{E}[Z_j] = r_k$ and $\operatorname{Var}(Z_j) = r_k(1-r_k)$. The covariance of distinct sources $j \neq \ell$ is:
-\begin{equation}
-    \operatorname{Cov}(Z_j, Z_\ell) = \frac{k(k-1)}{J(J-1)} - \bigg(\frac{k}{J}\bigg)^2 = -\frac{r_k(1-r_k)}{J-1}
-    \label{eq:fixed-count-disturbance-covariance}
-\end{equation}
-This is a negative correlation. Disturbing one source $j$ reduces the probability of disturbing another $\ell$.
+IID disturbances allow the number of disturbed sources to vary; here, I hold that number fixed, only varying which sources are including in the varying set. I impose a fixed disturbance `budget' of $ \sum_j Z_j = k$. I then select uniformly from all subsets of $k$ institutions.
 
 \subsubsection{Geographically-linked disturbances}\label{subsubsec:geo-linked-disturbances}
 
@@ -582,7 +401,7 @@ Then, the exposure covariance is:
     \label{eq:geo-linked-disturbances-exposure-cov}
 \end{equation}
 
-sources can also be subject to exposure via institutional, rather than geographical, proximity. Many U.S. universities are members of larger systems, typically of state schools. Suppose Robert'); DROP TABLE Students; enrolls in the Information Technology PhD program at UT San Antonio (\cite{aboutExploitsMom,PhDInformationTechnology}). In this hypothetical, the University of Texas system, vulnerable to SQL injection, loses every record of every doctoral student across the institutional system, exposing 12 sources to a disturbance that other Texan schools are not exposed to.
+Sources can also be subject to exposure via institutional, rather than geographical, proximity. Many U.S. universities are members of larger systems, typically of state schools. Suppose Robert'); DROP TABLE Students; enrolls in the Information Technology PhD program at UT San Antonio (\cite{aboutExploitsMom,PhDInformationTechnology}). In this hypothetical, the University of Texas system, vulnerable to SQL injection, loses every record of every doctoral student across the institutional system, exposing 12 sources to a disturbance that other Texan schools are not exposed to.
 
 The same mathematical and experimental constructions for geographic proximity apply, with $a$ indexing university systems rather than regions. Institutions without an identified university-system affiliation constitute singleton groups.
 
@@ -609,41 +428,8 @@ Unlike the homogeneous models, the expected membership-weighted system exposure 
 \subsubsection{Simultaneous exposure statistics}\label{subsubsec:simultaneous-exposure-stats}
 Given these five simultaneous disturbance scenarios, I identify two statistics for analyzing the results. 
 
-\paragraph{Threshold exceedance}
-For each draw $b$, let
-\begin{equation}
-N_\ell^{(b)}
-=
-\sum_{d=1}^{D}
-\mathbf 1\{L_d^{(b)}\geq\ell\},
-\label{eq:threshold-exceedance}
-\end{equation}
-where $N_\ell^{(b)}$ counts the number of domains whose exposure meets or exceeds threshold $\ell$. In my implementation I consider thresholds $\ell \in \{0.05, 0.10, 0.15\}$. I then estimate the expected number of domains exceeding the threshold, and the probabilities that at least half or all domains exceed it:
-\begin{equation}
-    \begin{aligned}
-        \hat{\mathbb{E}}[N_\ell] &= \frac{1}{B} \sum_{b=1}^B N_{\ell}^{(b)}, \\
-        \hat{\operatorname{Pr}}(N_\ell \geq D/2) &= \frac{1}{B} \sum_{b=1}^B \mathbf{1}\{N_\ell^{(b)} \geq D/2\}, \\
-        \hat{\operatorname{Pr}}(N_\ell = D) &= \frac{1}{B} \sum_{b=1}^B \mathbf{1}\{N_\ell^{(b)} = D\}.
-    \end{aligned}
-    \label{eq:threshold-exceedance-estimation-routine}
-\end{equation}
-These statistics describe whether exposure is localized to particular domains or distributed simultaneously across academia.
-\paragraph{Variance in exposure disparities}
-I also calculate average variance of pairwise differences in domain exposure:
-\begin{equation}
-\frac{1}{P}
-\sum_{d\prec e}
-\operatorname{Var}(L_d-L_e).
-\label{eq:threshold-exceedance-pair-var}
-\end{equation}
-Since $\operatorname{Var}(L_d-L_e)=\operatorname{Var}(L_d)+\operatorname{Var}(L_e) -2\operatorname{Cov}(L_d,L_e)$, under IID disturbances,$\operatorname{Var}(L_d-L_e)=r(1-r)(K_{dd}+K_{ee}-2K_{de})$. Using the RMS identity in \Eqref{eq:disparity-rms-kernel}, it follows that:
-\begin{equation}
-\frac{1}{P}\sum_{d\prec e}
-\operatorname{Var}(L_d-L_e)
-=Jr(1-r)\operatorname{RMS}^2.
-\label{eq:mean-pairwise-exposure-disparity-variance}
-\end{equation}
-This is the mean pairwise exposure-disparity variance.
+\paragraph{Threshold exceedance}\label{idea:threshold-exceedance}
+For each disturbance draw, I count how many domains have at least 5\%, 10\%, or 15\% of their faculty memberships associated with affected doctoral sources. At each threshold, I report the mean number of domains that reach it and the probabilities that at least half or all domains reach it in the same draw. Comparing the observed and randomized networks under the same disturbances shows how widely a given system-wide exposure is shared across domains. I also calculate average variance of pairwise differences in domain exposure.
 
 \subsection{Paired simultaneous-disturbance experiments}\label{subsec:paired}
 
@@ -673,60 +459,11 @@ is compared against the empirical probability:
 \subsection{Statistical inference}\label{subsec:statistical-inference}
 With that, I formed my statistical inferences as follows.
 \paragraph{Conditional reference distributions}\label{idea:cond-ref-distribs}
-Let $T(K)$ denote some statistic of the overlap kernel, such as MCFO or $\Delta(K)$. I construct its conditional reference distribution by evaluating
-\begin{equation}
-T^{(m)}=T(\widetilde K^{(m)}),
-\qquad m=1,\ldots,M,
-\label{eq:conditional-reference-distribution}
-\end{equation}
-across the $M$ draws of the specific null network. I use the 95\% reference interval of this distribution to form reference intervals. For scalar statistics, I use the two-sided Monte Carlo randomization probabilities (\cite{phipsonPermutationPvaluesShould2010}):
-\begin{equation}
-    p = \Big(\frac{1}{M+1}\Big) \bigg[
-    1+ \sum_{m=1}^M 
-    \mathbf{1}\Big\{
-    | T^{(m)} - \mathbb{E}_0[T]| 
-    \geq
-    |T(K) - \mathbb{E}_0[T]| 
-    \Big\} \bigg].
-    \label{eq:two-side-mc-rand-prob}
-\end{equation}
+For any statistic of the overlap kernel $K$, I construct a conditional reference distribution across the $M$ draws of the specific null network I reference; then, I use a central 95\% reference interval of that distribution to form reference intervals. For scalar statistics, I use two-sided Monte Carlo randomization probabilities (\cite{phipsonPermutationPvaluesShould2010}).
 
 \paragraph{Pairwise comparison}\label{idea:pairwise-comparison}
-Because field pairs are not independent, I evaluate individual pairwise residuals against a maximum-statistic reference. I define the reference scale of each field pair as (\cite{myllymakiGlobalEnvelopeTests2017}):
-\begin{equation}
-    \sigma_{fg} = \sqrt{
-        \bigg(\frac{1}{M+1}\bigg)\bigg(
-            R^2_{fg} + \sum_{m=1}^M \Big(
-                \tilde{K}_{fg}^{(m)}-(K_0)_{fg}
-            \Big)^2    
-        \bigg)
-    }.
-    \label{eq:max-stat-ref-scale}
-\end{equation}
-This reference scale allows empirical and randomized kernels to be treated symmetrically when standardizing their departures from expectation. For each randomized kernel, I compute the largest absolute standardized residual:
-\begin{equation}
-    z_{\max}^{(m)}=
-        \max_{f\prec g}
-            \left|
-                \frac{\widetilde K_{fg}^{(m)}-(K_0)_{fg}}
-                {\sigma_{fg}}
-            \right|.
-    \label{eq:max-abs-std-res}
-\end{equation}
-Following \cite{ResamplingBasedMultipleTesting}, the corresponding maximum-statistic randomization probability for an empirical residual is:
-\begin{equation}
-p_{fg}^{\max}
-=
-\frac{
-1+\displaystyle\sum_{m=1}^{M}
-\mathbf 1\left\{
-z_{\max}^{(m)}
-\geq\frac{|R_{fg}|}{\sigma_{fg}}
-\right\}
-}{M+1}.
-\label{eq:max-stat-rand-prob}
-\end{equation}
-This evaluates the magnitude of an individual pairwise residual relative to the largest standardized departure anywhere in the randomized overlap network, accounting for the joint structure of field-pair residuals under the specified null.
+Because field pairs are not independent, I evaluate individual pairwise residuals against a maximum-statistic reference. I define a reference scale of each field pair (\cite{myllymakiGlobalEnvelopeTests2017}).
+The reference scale allows empirical and randomized kernels to be treated symmetrically when standardizing their departures from expectation. For each randomized kernel, I compute the largest absolute standardized residual. Following \cite{ResamplingBasedMultipleTesting}, I compute the corresponding maximum-statistic randomization probability for empirical residuals. This evaluates the magnitude of an individual pairwise residual relative to the largest standardized departure anywhere in the randomized overlap network, accounting for the joint structure of field-pair residuals under the specified null.
 
 \paragraph{Employer-block bootstrap}
 To assess sensitivity to employer composition, I generate 999 bootstrap resamples, each consisting of $N$ employers drawn uniformly with replacement from the observed set of employers. I retain the entire placement tensor slice $\mathcal{F}_{:u:}$ of each sampled employer, preserving its internal placement structure. For each resample, I recompute $K$, $K_0$, and $R$, and calculate the corresponding relational statistics $\bar{R}$, $\Delta(K)$, $\Delta(K_0)$, and $\Delta(R)$.
@@ -734,30 +471,9 @@ To assess sensitivity to employer composition, I generate 999 bootstrap resample
 I exclude resamples that do not retain full field support and report the 2.5th and 97.5th percentiles of the resulting bootstrap distributions. Whereas the constrained randomizations preserve employer composition while varying the allocation of doctoral sources, the employer-block bootstrap varies employer composition while preserving the allocation of doctoral sources within each sampled employer.
 
 \paragraph{Disturbance simulations}
-For event probabilities estimated from $B$ independent disturbance draws, I calculate Monte Carlo standard errors as
-\begin{equation}
-    \operatorname{SE}(\hat{p}) =
-    \sqrt{\frac{\hat{p}(1-\hat{p})}{B}}.
-    \label{eq:disturbance-mc-se}
-\end{equation}
-For the paired disturbance experiments, the same disturbance draws are applied to each randomized network, so the $MB$ network-disturbance combinations are not independent. Let $I^{(b)}$ and $\widetilde{I}^{(m,b)}$ indicate the occurrence of a given exposure event in the empirical and randomized networks, respectively. For each disturbance draw, I compute the difference between the empirical outcome and its mean across the randomized networks:
-\begin{equation}
-    \delta^{(b)} =
-    I^{(b)} - \frac{1}{M}\sum_{m=1}^{M}
-    \widetilde{I}^{(m,b)}.
-    \label{eq:paired-disturbance-difference}
-\end{equation}
-The estimated difference in event probabilities and its Monte Carlo standard error are then
-\begin{equation}
-        \bar{\delta} = \frac{1}{B}\sum_{b=1}^{B}\delta^{(b)}, \qquad
-        \operatorname{SE}(\bar{\delta}) =
-        \sqrt{
-            \frac{\sum_{b=1}^{B}(\delta^{(b)}-\bar{\delta})^2}
-            {B(B-1)}
-        }.
-    \label{eq:paired-disturbance-se}
-\end{equation}
-This standard error accounts for the reuse of disturbance draws across networks and quantifies disturbance-sampling uncertainty conditional on the $M$ sampled reference networks.
+For event probabilities estimated from $B$ independent disturbance draws, I calculate Monte Carlo standard errors.
+For the paired disturbance experiments, the same disturbance draws are applied to each randomized network, so the $MB$ network-disturbance combinations are not independent. 
+Then, I compute estimated difference in event probabilities and its Monte Carlo standard error. This standard error accounts for the reuse of disturbance draws across networks and quantifies disturbance-sampling uncertainty conditional on the $M$ sampled reference networks.
 
 \subsection{Sensitivity analyses}\label{subsec:sensitivity}
 
@@ -892,7 +608,7 @@ Just as the MCFO $\bar{K}$ concealed finer-grain structural differences between 
 \subsection{Reproducibility of pair-specific structure}\label{subsec:pair-spec-repro}
 It appears, then, that the residual matrix is structured according to disciplinary categories. In keeping with the theme of increasing fineness of investigation, I next examine field pairs to identify any that repeatedly exhibit excess or deficient overlap across different groups of employers. To do so, I employ the partitioning methodology described in Section~\ref{subsec:employer-splits}. 
 
-All 107 fields satisfy the minimum membership requirement in both subsets, across all 48 partitions. Neither subset uses the other's employer-level doctoral-source distributions to determine its own expected overlap. For each partition, I compute Spearman rank correlation between the two subsets' residual overlaps:
+All 107 fields satisfy the minimum membership requirement in both subsets, across all 48 partitions. Neither subset uses the other's employer-level doctoral-source distributions to determine its own expected overlap. For each partition, I compute Spearman rank correlation between the two subsets' pair-specific residual structure:
 \begin{equation}
     \rho_S \Big( \{R_{fg}^{(S_1)}\}_{f\prec g}, \{R_{fg}^{(S_2)}\}_{f\prec g} \Big).
     \label{eq:subset-spearman}
@@ -941,7 +657,7 @@ I find that even under this restriction, the correlation remains high; in fact, 
   \end{minipage}
 \end{table}
 
-Even under the least correlated of the 48 partitions out of any of the restriction modes, the adjusted correlation remains above 0.85. This evidence more strongly suggests that not only is the residual gap reproducible, is reproducibility cannot solely be attributed to shared domain membership, doubly-identified faculty, or the effects of a single field; more broadly, the residual gap is at least partially an emergent property of the field pairs themselves.  
+Even under the least correlated of the 48 partitions out of any of the restriction modes, the adjusted correlation remains above 0.85. Under the most restrictive comparison (interdomain, cutoff applied, adjusted residual) the median, minimum, and maximum correlations are 0.8855, 0.8585, and 0.9049, respectively. This evidence more strongly suggests that not only is the pair-specific residual structure reproducible, its reproducibility cannot solely be attributed to shared domain membership, doubly-identified faculty, or the effects of a single field; more broadly, the structure is at least partially an emergent property of the field pairs themselves.  
 
 This emergent property seems at least somewhat related to the similarity of the two fields, as seen in Table~\ref{tab:related-fields}. While this is a reasonable extrapolation, further analysis complicates this. Table~\ref{tab:field-relatedness-examples} shows that while superficial similarity is common among the field pairs with the highest adjusted residuals, it is not a requirement, nor is dissimilarity for lower adjusted residuals.
 
@@ -1024,8 +740,10 @@ This emergent property seems at least somewhat related to the similarity of the 
   \end{tabular}
 \end{table}
 
+Field similarity, as I employ it here, is entirely qualitative. However, these results suggest that the reproducibility of residual overlap cannot be attributed solely to shared domain membership, potential membership duplication, or additive field effects. Rather, substantial pair-specific structure persists across disjoint employer subsets. 
 
-\subsection{Exposure disparity under individual disturbances}
+\subsection{Exposure disparity under individual disturbances}\label{subsec:exposure-disparity-indiv}
+
 
 \subsection{Compartmentalization under simultaneous disturbances}
 
@@ -1045,6 +763,320 @@ why nat sci overlap consistent
 
 \newpage
 
-a
+\appendix
+
+\section{Extended Methods}
+\label{app:methods}
+
+\subsection{Weighting and concentration}
+\label{app:null-models}
+Next, let 
+\begin{equation}
+\mathbf{w} = (w_1,\dots,w_F)^\top, \ \ \sum_{f=1}^F w_f = 1, \ \ w_f \geq 0,
+\label{eq:concentration-field-weights}
+\end{equation}
+where $w_f$ is the probability of selecting field $f$. I use two weightings of $w_f$:
+\begin{itemize}\label{reference:weight-types}
+    \item \textbf{Uniform}: $w_f = 1/F$, giving every field equal representation.
+    \item \textbf{Membership}: $w_f = s_f/\sum_g s_g$, giving every faculty membership equal representation.
+\end{itemize}
+
+Given that each row of $C$ is a conditional probability distribution, the marginal probability of drawing a faculty membership with doctoral source $j$ is:
+\begin{equation}
+    q_j = \operatorname{Pr}(Y=j) = \sum_{f=1}^F w_f c_{fj},
+    \label{eq:concentration-pooled-shares}
+\end{equation}
+or $\mathbf{q} = C^\top\mathbf{w}$. I measure concentration by source with the Herfindahl-Hirschman index (\cite{rhoadesHerfindahlHirschmanIndex1993}):
+\begin{equation}
+    H(\mathbf{w}) = \sum_{j=1}^{J} q^2_j.
+    \label{eq:concentration-hhi}
+\end{equation}
+This is the probability that two independent draws from the aggregate population share a doctoral source ($H(\mathbf{w}) = \mathbf{q}^\top\mathbf{q}$ in matrix notation). From this, it follows that
+\begin{equation}
+    \begin{aligned}
+        H(\mathbf{w}) &= \mathbf{q}^\top\mathbf{q} \\
+        &= (C^\top\mathbf{w})^\top(C^\top\mathbf{w}) \\
+        &= \mathbf{w}^\top CC^\top \mathbf{w} \\
+        &= \mathbf{w}^\top K \mathbf{w}
+    \end{aligned}
+    \label{eq:concentration-kernel}
+\end{equation}
+Because $K$ is symmetric, I separate the contributions of its diagonal and off-diagonal entries. I write $f \prec g$ to count each unordered pair once under a fixed ordering of the fields:
+\begin{equation}
+H(\mathbf w)=
+\underbrace{\sum_f w_f^2K_{ff}}_{\text{Within-field concentration}}
++
+\underbrace{2\sum_{f \prec g}w_fw_gK_{fg}}_{\text{Cross-field overlap}}
+\end{equation}
+Under uniform weighting ($w_f = 1/F$), this becomes
+\begin{equation}
+H(\mathbf{w})=
+\frac{1}{F^2}
+\left(
+\operatorname{tr}(K)+2\sum_{f \prec g}K_{fg}
+\right).
+\end{equation}
+
+\subsection{Statistical inference and testing methods}
+\label{app:stat-inf-test}
+Reference intervals are computed as follows. Let $T(K)$ denote some statistic of the overlap kernel, such as MCFO or $\Delta(K)$. I construct its conditional reference distribution by evaluating
+\begin{equation}
+T^{(m)}=T(\widetilde K^{(m)}),
+\qquad m=1,\ldots,M,
+\label{eq:conditional-reference-distribution}
+\end{equation}
+Two-sided Monte Carlo randomization probabilities are calculated as:
+\begin{equation}
+    p = \Big(\frac{1}{M+1}\Big) \bigg[
+    1+ \sum_{m=1}^M 
+    \mathbf{1}\Big\{
+    | T^{(m)} - \mathbb{E}_0[T]| 
+    \geq
+    |T(K) - \mathbb{E}_0[T]| 
+    \Big\} \bigg].
+    \label{eq:two-side-mc-rand-prob}
+\end{equation}
+
+The reference scale for each field pair is computed as follows:
+\begin{equation}
+    \sigma_{fg} = \sqrt{
+        \bigg(\frac{1}{M+1}\bigg)\bigg(
+            R^2_{fg} + \sum_{m=1}^M \Big(
+                \tilde{K}_{fg}^{(m)}-(K_0)_{fg}
+            \Big)^2    
+        \bigg)
+    }.
+    \label{eq:max-stat-ref-scale}
+\end{equation}
+
+The largest absolute standardized residual is computed as:
+\begin{equation}
+    z_{\max}^{(m)}=
+        \max_{f\prec g}
+            \left|
+                \frac{\widetilde K_{fg}^{(m)}-(K_0)_{fg}}
+                {\sigma_{fg}}
+            \right|.
+    \label{eq:max-abs-std-res}
+\end{equation}
+The maximum-statistic randomization probability is computed as:
+\begin{equation}
+p_{fg}^{\max}
+=
+\frac{
+1+\displaystyle\sum_{m=1}^{M}
+\mathbf 1\left\{
+z_{\max}^{(m)}
+\geq\frac{|R_{fg}|}{\sigma_{fg}}
+\right\}
+}{M+1}.
+\label{eq:max-stat-rand-prob}
+\end{equation}
+
+Let $I^{(b)}$ and $\widetilde{I}^{(m,b)}$ indicate the occurrence of a given exposure event in the empirical and randomized networks, respectively. For each disturbance draw, I compute the difference between the empirical outcome and its mean across the randomized networks:
+\begin{equation}
+    \delta^{(b)} =
+    I^{(b)} - \frac{1}{M}\sum_{m=1}^{M}
+    \widetilde{I}^{(m,b)}.
+    \label{eq:paired-disturbance-difference}
+\end{equation}
+
+The estimated difference in event probabilities and its Monte Carlo standard error are then
+\begin{equation}
+        \bar{\delta} = \frac{1}{B}\sum_{b=1}^{B}\delta^{(b)}, \qquad
+        \operatorname{SE}(\bar{\delta}) =
+        \sqrt{
+            \frac{\sum_{b=1}^{B}(\delta^{(b)}-\bar{\delta})^2}
+            {B(B-1)}
+        }.
+    \label{eq:paired-disturbance-se}
+\end{equation}
+
+\paragraph{Threshold exceedance}
+For each draw $b$, let
+\begin{equation}
+N_\ell^{(b)}
+=
+\sum_{d=1}^{D}
+\mathbf 1\{L_d^{(b)}\geq\ell\},
+\label{eq:threshold-exceedance}
+\end{equation}
+where $N_\ell^{(b)}$ counts the number of domains whose exposure meets or exceeds threshold $\ell$. In my implementation I consider thresholds $\ell \in \{0.05, 0.10, 0.15\}$. I then estimate the expected number of domains exceeding the threshold, and the probabilities that at least half or all domains exceed it:
+\begin{equation}
+    \begin{aligned}
+        \hat{\mathbb{E}}[N_\ell] &= \frac{1}{B} \sum_{b=1}^B N_{\ell}^{(b)}, \\
+        \hat{\operatorname{Pr}}(N_\ell \geq D/2) &= \frac{1}{B} \sum_{b=1}^B \mathbf{1}\{N_\ell^{(b)} \geq D/2\}, \\
+        \hat{\operatorname{Pr}}(N_\ell = D) &= \frac{1}{B} \sum_{b=1}^B \mathbf{1}\{N_\ell^{(b)} = D\}.
+    \end{aligned}
+    \label{eq:threshold-exceedance-estimation-routine}
+\end{equation}
+
+\paragraph{Variance in exposure disparities}
+I also calculate average variance of pairwise differences in domain exposure:
+\begin{equation}
+\frac{1}{P}
+\sum_{d\prec e}
+\operatorname{Var}(L_d-L_e).
+\label{eq:threshold-exceedance-pair-var}
+\end{equation}
+Since $\operatorname{Var}(L_d-L_e)=\operatorname{Var}(L_d)+\operatorname{Var}(L_e) -2\operatorname{Cov}(L_d,L_e)$, under IID disturbances,$\operatorname{Var}(L_d-L_e)=r(1-r)(K_{dd}+K_{ee}-2K_{de})$. Using the RMS identity in \Eqref{eq:disparity-rms-kernel}, it follows that:
+\begin{equation}
+\frac{1}{P}\sum_{d\prec e}
+\operatorname{Var}(L_d-L_e)
+=Jr(1-r)\operatorname{RMS}^2.
+\label{eq:mean-pairwise-exposure-disparity-variance}
+\end{equation}
+This is the mean pairwise exposure-disparity variance.
+
+
+
+Relation statistics | intra/inter domain subsets
+Let $d(f)$ denote the domain of such a field $f$. The two sets are:
+\begin{equation}
+    \begin{aligned}
+        \mathcal{P}_{(=)} &= \{ (f,g): f \prec g, \ d(f) = d(g) \}, \\
+        \mathcal{P}_{(\neq)} &= \{ (f,g): f \prec g, \ d(f) \neq d(g) \}       
+    \end{aligned}
+    \label{eq:overlap-domain-pairs}
+\end{equation}
+The sample contains $|\mathcal{P}_{(=)}|=699$ intradomain pairs and $|\mathcal{P}_{(\neq)}|=4{,}152$ interdomain pairs (Section~\ref{subsec:data}). Their mean overlaps are:
+\begin{equation}
+    \begin{aligned}
+        \bar{K}_{(=)} &= \frac{1}{|\mathcal{P}_{(=)}|} \sum_{(f,g) \in \mathcal{P}_{(=)}} K_{fg}, \\
+         \bar{K}_{(\neq)} &= \frac{1}{|\mathcal{P}_{(\neq)}|} \sum_{(f,g) \in \mathcal{P}_{(\neq)}} K_{fg}.
+    \end{aligned}
+         \label{eq:overlap-domain-means}
+        \end{equation}
+The difference between those means quantifies the disciplinary organization of shared doctoral sources:
+\begin{equation}
+    \Delta(K) = \bar{K}_{(=)} - \bar{K}_{(\neq)}.\footnote{This quantity was described as $\Delta_G$ in my talk on 10 December.}
+    \label{eq:overlap-domain-gap}
+\end{equation}
+Then, the portion of this quantity \emph{not} recovered by the null is:
+\begin{equation}
+    \Delta(R) = \Delta(K)-\Delta(K_0) = \bar{R}_{(=)} - \bar{R}_{(\neq)}.
+    \label{eq:overlap-residual-domain-gap}
+\end{equation}
+
+
+Mean overlaps of inter/intradomain
+\begin{equation}
+    \begin{aligned}
+        \bar{K}_{(=)} &= \frac{1}{|\mathcal{P}_{(=)}|} \sum_{(f,g) \in \mathcal{P}_{(=)}} K_{fg}, \\
+         \bar{K}_{(\neq)} &= \frac{1}{|\mathcal{P}_{(\neq)}|} \sum_{(f,g) \in \mathcal{P}_{(\neq)}} K_{fg}.
+    \end{aligned}
+         \label{eq:overlap-domain-means}
+        \end{equation}
+
+\subsection{Modes of disturbance}
+\label{app:disturbances}
+
+For IID disturbances, I use the following methodology:
+\begin{equation}
+    \begin{aligned}
+        Z_j \ \overset{\text{iid}}{\sim} & \ \operatorname{Bernoulli}(r), \quad r = 0.05 \\
+        \mathbb{E}[Z_j] \ &= \ r, \\
+        \operatorname{Cov}(Z_j, Z_k) \ &= \ r(1-r)\mathbf{1}\{j=k\}
+    \end{aligned}
+    \label{eq:exposure-iid-disturbances-distribution}
+\end{equation}
+It follows that:
+\begin{equation}
+    \mathbb{E}[L_d] = r, \quad \operatorname{Cov}(\mathbf{L}) = r(1-r)K.
+    \label{eq:exposure-iid-disturbances-L}
+\end{equation}
+The total number of disturbed sources follows:
+\begin{equation}
+    \sum_j Z_j \sim \operatorname{Binomial}(J,r).
+    \label{eq:exposure-iid-disturbances-total}
+\end{equation}
+Empirically, given $J = 930$ and $r = 0.05$, the expected value and standard deviation of perturbations is 46.5 and approximately 6.65.
+
+For fixed count disturbances, I use the following methodology:
+\begin{equation}
+    \operatorname{Pr}(\mathbf{Z} = \mathbf{z}) =
+    \begin{cases}
+        \binom{J}{k}^{-1}, &\sum_j z_j = k,\\
+        0, &\text{else}
+    \end{cases}
+    \label{eq:fixed-count-disturbance-selection}
+\end{equation}
+I chose $k = 46 \approx rJ$. Let $r_k = k/J$. The moments of $Z_j$ are $\mathbb{E}[Z_j] = r_k$ and $\operatorname{Var}(Z_j) = r_k(1-r_k)$. The covariance of distinct sources $j \neq \ell$ is:
+\begin{equation}
+    \operatorname{Cov}(Z_j, Z_\ell) = \frac{k(k-1)}{J(J-1)} - \bigg(\frac{k}{J}\bigg)^2 = -\frac{r_k(1-r_k)}{J-1}
+    \label{eq:fixed-count-disturbance-covariance}
+\end{equation}
+This is a negative correlation. Disturbing one source $j$ reduces the probability of disturbing another $\ell$.
+
+\subsection{Generalization to domains}
+Let $\mathcal{D}_d$ be the set of fields belonging to domain $d$.\footnote{For simplicity, the equations presented here assume exclusive domain membership. In practice, eight of the 107 fields are assigned to multiple domains. Membership counts for these fields are distributed equally among their assigned domains, thereby conserving total membership mass and aggregate exposure.} Aggregating placement counts over constituent fields gives the domain-level biadjacency matrix and corresponding weighted degrees:
+\begin{equation}
+    \begin{aligned}
+        U_{dj} &= \sum_{f\in\mathcal{D}_d} U_{fj}, \\
+        s_d &= \sum_j U_{dj}
+            = \sum_{f\in\mathcal{D}_d} s_f.
+    \end{aligned}
+    \label{eq:domain-counts}
+\end{equation}
+Normalizing and projecting this network as before yields the conditional doctoral-source distributions and domain overlap kernel,
+\begin{equation}
+    \begin{aligned}
+        c_{dj} &= \frac{U_{dj}}{s_d}
+            = \frac{1}{s_d}
+              \sum_{f\in\mathcal{D}_d} s_f c_{fj}, \\
+        K_{de} &= \sum_j c_{dj}c_{ej}.
+    \end{aligned}
+    \label{eq:domain-kernel}
+\end{equation}
+Consequently, domain-level exposure is the membership-weighted mean exposure of constituent fields:
+\begin{equation}
+    \begin{aligned}
+        L_d &= \sum_j c_{dj}Z_j \\
+            &= \frac{1}{s_d}
+               \sum_{f\in\mathcal{D}_d} s_f L_f.
+    \end{aligned}
+    \label{eq:exposure-domain}
+\end{equation}
+The covariance identity therefore holds at the domain level as well, with $\operatorname{Cov}(L_d,L_e)=r(1-r)K_{de}$ under independent, equal-rate source disturbances. Note that under membership weighting, system exposure is conserved:
+\begin{equation}
+\begin{aligned}
+    L_{\mathrm{sys}}
+    &=\frac{\sum_f s_f L_f}{\sum_f s_f}\\
+    &=\frac{\sum_d s_d L_d}{\sum_d s_d}\\
+    &=\mathbf q^\top\mathbf Z.
+    \end{aligned}
+\end{equation}
+Because the pooled doctoral-source distribution is conserved ($\mathbf{\tilde{q}} = \mathbf{q}$, see Section~\ref{subsec:null-models}), it follows that $\mathbf{\tilde{L}}_\text{sys} = \mathbf{L}_\text{sys} \ \ \forall Z$. As a result, for a given disturbance, differences between the empirical and randomized networks reflect differences in the distribution, not total magnitude, of exposure.
+
+\subsection{Exposure disparity}
+\begin{equation}
+    \operatorname{RMS} = \sqrt{
+        \frac{1}{JP} \
+        \sum_{j=1}^{J} \
+        \sum_{d \prec e}
+        {(c_{dj} - c_{ej})}^2
+    }
+    \label{eq:disparity-rms}
+\end{equation}
+This can also be expressed in terms of the overlap kernel defined at \Eqref{eq:domain-kernel}:
+\begin{equation}
+    \operatorname{RMS} = \sqrt{
+        \frac{1}{JP} \
+        \bigg(
+        \sum_{d \prec e}
+        \Big(
+            K_{dd} + K_{ee} - 2K_{de}
+        \Big)
+        \bigg).
+    }
+    \label{eq:disparity-rms-kernel}
+\end{equation}
+
+Null disparity
+\begin{equation}
+    \operatorname{RMS}_0 = \sqrt{\mathbb{E}_0[\tilde{\operatorname{RMS}}^2]}
+    \label{eq:disparity-rms-null}
+\end{equation}
+Or alternatively, use $K_0$ in place of $K$ in \Eqref{eq:disparity-rms-kernel}.
 
 \end{document}

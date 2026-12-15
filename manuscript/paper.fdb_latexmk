@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex paper"] 1797354748.52381 "paper.aux" "paper.bbl" "paper" 1797354749.67198 0
+["bibtex paper"] 1797357339.69534 "paper.aux" "paper.bbl" "paper" 1797357341.03258 0
   "./PoCS.bib" 1797272646.42227 21463 efef49e381883377ddb646f65744d4ae ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/natbib/unsrtnat.bst" 1233624470 24550 a41a6405f4de768c43e871d9fbce2bc8 ""
-  "paper.aux" 1797354749.37497 32816 468a8850e67167c905fe35fac6cebc8b "pdflatex"
+  "paper.aux" 1797357340.73193 34957 da704e92251627a9b4283fd535507706 "pdflatex"
   (generated)
   "paper.bbl"
   "paper.blg"
   (rewritten before read)
-["pdflatex"] 1797354748.64725 "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" "paper.pdf" "paper" 1797354749.67222 0
+["pdflatex"] 1797357339.98019 "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" "paper.pdf" "paper" 1797357341.03282 0
   "../h_figures/output/empirical/employer_split_ranges.pdf" 1797350543.52422 14586 7fa8e56ba30fb036931f02aad9461f5b ""
   "../h_figures/output/empirical/intradomain_overlap_residual.pdf" 1797276086.81261 16057 a1b497c98a96e3f7104fb00860624fb4 ""
   "../h_figures/output/empirical/mcfo_diagonal_gap.pdf" 1797267726.81762 21661 3085ac24bb37a92826044499446f4c01 ""
@@ -16,7 +16,7 @@
   "../h_figures/output/schematics/18_field_overlap_projection.pdf" 1797350943.64492 110970 983c28206086b654c6af020e38f3c69d ""
   "../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf" 1797350944.10718 25955 5d27284da6465ff3722b4d07fd5bfc29 ""
   "../h_figures/output/schematics/21_source_disturbance_exposure.pdf" 1797350944.49012 74500 35d0050fc81d72294887548181e4653e ""
-  "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" 1797354747.30948 66699 bb24129cec3b7e339d2e5799bd7158e1 ""
+  "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" 1797357338.41261 70490 3dec090c0cf633b72e55258dbd1686e3 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -161,10 +161,10 @@
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1774209607 3636776 dc5fa9b6b1453b9d196cd42edf876004 ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
   "arxiv.sty" 1704180992 7642 824ef14f3548279d54b419cf5e0f3098 ""
-  "paper.aux" 1797354749.37497 32816 468a8850e67167c905fe35fac6cebc8b "pdflatex"
-  "paper.bbl" 1797354748.64452 4929 701bbfba48f3f6d08d596dfc861d4510 "bibtex paper"
-  "paper.out" 1797354749.3769 5874 d32306502aac4449907c45771433124c "pdflatex"
-  "paper.tex" 1797354747.30948 66699 bb24129cec3b7e339d2e5799bd7158e1 ""
+  "paper.aux" 1797357340.73193 34957 da704e92251627a9b4283fd535507706 "pdflatex"
+  "paper.bbl" 1797357339.97733 4929 a6ed7f047f62289113c2e65c8040115c "bibtex paper"
+  "paper.out" 1797357340.73439 6985 66e5573d3000e8f0e449dbaaa2d9bd33 "pdflatex"
+  "paper.tex" 1797357338.41261 70490 3dec090c0cf633b72e55258dbd1686e3 ""
   (generated)
   "paper.aux"
   "paper.log"

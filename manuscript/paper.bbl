@@ -41,11 +41,6 @@ V.~Sreeram and P.~Agathoklis.
 \newblock ISSN 1558-1268.
 \newblock \doi{10.1109/81.273922}.
 
-\bibitem[Rhoades(1993)]{rhoadesHerfindahlHirschmanIndex1993}
-Stephen~A. Rhoades.
-\newblock The {{Herfindahl-Hirschman Index}}.
-\newblock \emph{Federal Reserve Bulletin}, 79:\penalty0 188, 1993.
-
 \bibitem[He et~al.(2019)He, Zhen, and Wu]{heMeasuringExploringGeographic2019}
 Zekai He, Ni~Zhen, and Chaojiang Wu.
 \newblock Measuring and exploring the geographic mobility of {{American}} professors from graduating institutions: {{Differences}} across disciplines, academic ranks, and genders.
@@ -92,5 +87,10 @@ Mari Myllym{\"a}ki, Tom{\'a}{\v s} Mrkvi{\v c}ka, Pavel Grabarnik, Henri Seijo, 
 Peter~H. Westfall and S.~Stanley Young.
 \newblock \emph{Resampling-{{Based Multiple Testing}}: {{Examples}} and {{Methods}} for p-{{Value Adjustment}} \textbar{} {{Wiley}}}.
 \newblock Wiley, 1993.
+
+\bibitem[Rhoades(1993)]{rhoadesHerfindahlHirschmanIndex1993}
+Stephen~A. Rhoades.
+\newblock The {{Herfindahl-Hirschman Index}}.
+\newblock \emph{Federal Reserve Bulletin}, 79:\penalty0 188, 1993.
 
 \end{thebibliography}
