@@ -17,6 +17,7 @@
 % Figures and tables
 \usepackage{graphicx}
 \usepackage{booktabs}
+\usepackage{multirow}
 
 % Citations and references
 \usepackage{natbib}
@@ -889,65 +890,24 @@ Just as the MCFO $\bar{K}$ concealed finer-grain structural differences between 
 
 
 \subsection{Reproducibility of pair-specific structure}\label{subsec:pair-spec-repro}
-It appears, then, that the residual matrix is structured according to disciplinary categories. In keeping with the theme of increasing fineness of investigation, I next examine field pairs to identify any that repeatedly exhibit excess or deficient overlap across different groups of employers. To do so, I employ the partitioning methodology described in Section~\ref{subsec:employer-splits}. The first size-balanced split gives the following subset structure:
+It appears, then, that the residual matrix is structured according to disciplinary categories. In keeping with the theme of increasing fineness of investigation, I next examine field pairs to identify any that repeatedly exhibit excess or deficient overlap across different groups of employers. To do so, I employ the partitioning methodology described in Section~\ref{subsec:employer-splits}. 
 
-\begin{table}[h]
-    \centering
-    \caption{Intra/inter-domain statistics.}
-    \label{tab:subset-stats}
-    \begin{tabular}{@{}lrr@{}}
-        \toprule
-        Statistic & \ \ \ \ \ $S_1$ & \ \ \ \ \ $S_2$ \\ 
-        \midrule
-
-        Employers
-        & 181
-        & 180 \\
-
-        Faculty memberships
-        & 141,326
-        & 137,623 \\
-
-        Proportion of memberships \ \ \ 
-        & 50.66\%
-        & 49.34\% \\
-
-        Supported fields
-        & 107
-        & 107 \\
-
-        Distinct field pairs
-        & 5,671
-        & 5,671 \\
-
-        \bottomrule
-    \end{tabular}  
-\end{table}
-
-All 107 fields satisfy the minimum membership requirement in both subsets, across all 48 partitions. I reconstruct the overlap and expectation matrices:
-\begin{equation*}
-R^{(S_1)}=K^{(S_1)}-K_0^{(S_1)},
-\end{equation*}
-
-\begin{equation*}
-R^{(S_2)}=K^{(S_2)}-K_0^{(S_2)}.
-\end{equation*}
-Neither subset uses the other's employer-level doctoral-source distributions to determine its own expected overlap. For the first comparison, I compute Spearman rank correlation between the two subsets' residual overlaps:
+All 107 fields satisfy the minimum membership requirement in both subsets, across all 48 partitions. Neither subset uses the other's employer-level doctoral-source distributions to determine its own expected overlap. For each partition, I compute Spearman rank correlation between the two subsets' residual overlaps:
 \begin{equation}
-    \rho_S \Big( \{R_{fg}^{(S_1)}\}_{f\prec g}, \{R_{fg}^{(S_2)}\}_{f\prec g} \Big) = 0.8980.
+    \rho_S \Big( \{R_{fg}^{(S_1)}\}_{f\prec g}, \{R_{fg}^{(S_2)}\}_{f\prec g} \Big).
     \label{eq:subset-spearman}
 \end{equation}
-This high correlation suggests that high-residual field pairs are not an artifact of only a few select employers; when considering only interdomain pairs, the correlation is 0.8971; the reproducibility of residual overlap patterns, then, is not limited to or highly influenced by fields within the same domain. 
+I find that this correlation is high, which suggests that high-residual field pairs are not an artifact of only a few select employers; and, when considering only interdomain pairs, the correlation is extremely similar. The reproducibility of residual overlap patterns, then, is not limited to or highly influenced by fields within the same domain. 
 
-This employer-split replication is suggestive of intriguing field-pair dynamics. The next step in investigating such dynamics is to ascertain what portion of a field pair's residual is contributed by additive single-field effects. A certain field could share more doctoral sources than expected with nearly every other field, which would yield a similar pattern in residual overlap. The additive field effects model (Section~\ref{subsec:pair-residuals}) addresses this potential confounding structure. After estimating and removing field effects, I find that the overall reproducibility persists:
+This high employer-split correlation is suggestive of intriguing field-pair dynamics. The next step in investigating such dynamics is to ascertain what portion of a field pair's residual is contributed by additive single-field effects. A certain field could share more doctoral sources than expected with nearly every other field, which would yield a similar pattern in residual overlap. The additive field effects model (Section~\ref{subsec:pair-residuals}) addresses this potential confounding structure. After estimating and removing field effects, I recompute the correlation:
 \begin{equation}
   \rho_{\mathrm S}\Bigl(
     \{\epsilon_{fg}^{(S_1)}\}_{f\prec g},
     \{\epsilon_{fg}^{(S_2)}\}_{f\prec g}
-  \Bigr) = 0.8879
+  \Bigr) 
   \label{eq:field-effects-accounted}
 \end{equation}
-In fact, the persistence of the high correlation is strikingly consistent. I repeated the comparison over 48 distinct employer splits.
+I find that even under this restriction, the correlation remains high; in fact, the persistence of the high correlation is strikingly consistent. I repeated the comparison and correlation calculation over 48 distinct employer splits:
 \begin{table}[htbp]
   \raggedleft
   \caption{Field-pair residual rank correlations across 48 employer splits.
@@ -981,7 +941,89 @@ In fact, the persistence of the high correlation is strikingly consistent. I rep
   \end{minipage}
 \end{table}
 
-Even under the least correlated of the 48 partitions out of any of the restriction modes, the adjusted correlation remains above 0.85. This evidence more strongly suggests that not only is the residual gap reproducible, is reproducibility cannot solely be attributed to shared domain membership, doubly-identified faculty, or the effects of a single field; more broadly, the residual gap is at least partially an emergent property of the field pairs themselves.
+Even under the least correlated of the 48 partitions out of any of the restriction modes, the adjusted correlation remains above 0.85. This evidence more strongly suggests that not only is the residual gap reproducible, is reproducibility cannot solely be attributed to shared domain membership, doubly-identified faculty, or the effects of a single field; more broadly, the residual gap is at least partially an emergent property of the field pairs themselves.  
+
+This emergent property seems at least somewhat related to the similarity of the two fields, as seen in Table~\ref{tab:related-fields}. While this is a reasonable extrapolation, further analysis complicates this. Table~\ref{tab:field-relatedness-examples} shows that while superficial similarity is common among the field pairs with the highest adjusted residuals, it is not a requirement, nor is dissimilarity for lower adjusted residuals.
+
+\begin{table}[h]
+    \centering
+    \begin{tabular}{@{}llrlr@{}}
+        \toprule
+        Rank & \multicolumn{2}{c}{Highest adjusted residual}
+            & \multicolumn{2}{c}{Lowest adjusted residual} \\
+        \cmidrule(lr){2-3}\cmidrule(lr){4-5}
+            & Field Pair & $\epsilon_{fg}$ (pp)
+            & Field Pair & $\epsilon_{fg}$ (pp) \\
+        \midrule
+
+        1 
+        & Asian Lang.\ $\times$ Asian Studies
+        & +2.6296
+        %%
+        & Animal Sci.\ $\times$ Asian Studies
+        & -1.0269\\
+        %%%%%%%%%%
+        2
+        & Asian Studies $\times$ NME Lang.\ \& Cult.
+        & +2.1400
+        %%
+        & Horticulture $\times$ NME Lang.\ \& Cult.
+        & -1.0156 \\
+        %%%%%%%%%%
+        3
+        & Asian Studies $\times$ Slavic Lang.\ \& Lit.
+        & +2.1159
+        %%
+        & Agronomy $\times$ NME Lang.\ \& Cult.
+        & -0.9926 \\
+        %%%%%%%%%%
+        4
+        & Asian Lang.\ $\times$ Slavic Lang. \& Lit.
+        & +2.0363
+        %%
+        & Animal Sci.\ $\times$ NME Lang.\ \& Cult.
+        & -0.9867 \\
+        %%%%%%%%%%
+        5
+        & Asian Lang.\ $\times$ NME Lang.\ \& Cult.
+        & +1.9952
+        %%
+        & Art Hist.\ \& Crit.\ $\times$ Horticulture
+        & -0.9628 \\
+
+        \bottomrule
+    \end{tabular} 
+    \vspace{4pt}
+    \caption{The top 5 field pairs by greatest and lowest adjusted residual. The fields with the highest adjusted residual appear closely related, while those with the lowest appear highly unrelated. NME stands for Near/Middle Eastern.}
+    \label{tab:related-fields}
+\end{table}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Illustrative field pairs whose adjusted overlap differs from
+    what their names might suggest. Values are full-sample residuals
+    after subtracting the employer-null expectation and removing
+    additive field effects.}
+  \label{tab:field-relatedness-examples}
+  \small
+  \begin{tabular}{@{}llr@{}}
+    \toprule
+    Illustrative pattern & Field pair & $\epsilon_{fg}$ (pp) \\
+    \midrule
+    Dissimilar, positive
+      & Linguistics $\times$ Materials Engineering & $+0.5274$ \\
+      & Asian Studies $\times$ Astronomy & $+0.7617$ \\
+    \addlinespace
+    Similar, negative
+      & Linguistics $\times$ Speech and Hearing Sciences & $-0.2846$ \\
+      & Agricultural Economics $\times$ Economics & $-0.1495$ \\
+    \addlinespace
+    Similar, near zero
+      & Biochemistry $\times$ Pharmaceutical Sciences & $+0.0003$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
 
 \subsection{Exposure disparity under individual disturbances}
 
@@ -989,15 +1031,20 @@ Even under the least correlated of the 48 partitions out of any of the restricti
 
 \subsection{Sensitivity of relational structure}
 
-
 \newpage
 \section{Discussion}\label{sec:discussion}
 
 why nat sci overlap consistent
 
+
+
 \section*{Acknowledgments}
 
 \bibliographystyle{unsrtnat}
 \bibliography{PoCS.bib}
+
+\newpage
+
+a
 
 \end{document}
