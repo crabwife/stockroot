@@ -433,7 +433,34 @@ I establish in Appendix~\ref{app:null-models}, using \Eqref{eq:concentration-ker
 However, while employer/doctoral-source conditioning allowed empirical MCFO recovery overall, this obscures the difference between its on- and off-diagonal performance, as shown in Figure~\ref{fig:mcfo-diagonal-gap}.
 
 \subsection{Disciplinary organization of shared sources}\label{subsec:disc-org-shared-src}
-The agreement in MCFO under the employer-conditioned null discussed in Section~\ref{subsec:mcfo-recovery} hides structured patterns of residuals. Although the mean off-diagonal overlap residual $\bar{R}$ is approximately 0, this mean does not suggest all entries in the off-diagonal are low. To investigate this, I utilize the intra/interdomain overlap kernels and their overlap disparity defined in Section~\ref{subsec:overlap-statistics} and Appendix~\ref{app:relational-statistics}.
+
+The agreement in MCFO under the employer-conditioned null discussed in Section~\ref{subsec:mcfo-recovery} conceals substantial discrepancies at the resolution of individual field pairs. Although the mean off-diagonal overlap residual $\bar{R}$ is approximately zero, the mean absolute and root-mean-square residuals are considerably larger.
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \caption{Magnitude of residual overlap across all 5,671
+      distinct unordered field pairs. Residual statistics are
+      expressed in percentage points. Relative improvement
+      denotes the reduction in absolute error under $\regnull$
+      relative to $\empnull$.}
+    \label{tab:field-pair-residual-magnitude}
+    \begin{tabular}{@{}lrrr@{}}
+        \toprule
+        Statistic & $\empnull$ & $\regnull$ & Improvement (\%) \\
+        \midrule
+        Mean signed residual
+            & $+0.0016$ & $+0.0096$ & $-513.5$ \\
+        Mean absolute residual
+            & 0.2583 & 0.1917 & 25.8 \\
+        RMS residual
+            & 0.3784 & 0.2943 & 22.2 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Geographic conditioning worsens recovery of MCFO while reducing the mean absolute and RMS residuals by 25.8\% and 22.2\%, respectively. Thus, recovery of mean overlap is not necessarily indicative of recovery of individual field-pair overlap. To investigate whether these discrepancies are organized along disciplinary boundaries, I utilize the intra/interdomain overlap statistics and disciplinary disparity defined in Section~\ref{subsec:overlap-statistics} and Appendix~\ref{app:relational-statistics}.
+
 
 \begin{table}[h]
     \centering
@@ -491,7 +518,7 @@ Further, geographic conditioning only partially recovers the disparity. Using th
     \end{tabular}  
 \end{table}
 
-The $\Delta(R)$ of the regional null is 0.2450~pp, an improvement of 20.3\% over that of the employer null. Of note, geographic conditioning improves recovery of disciplinary organization while worsening recovery of overall MCFO. The absolute MCFO error increases by a factor of 6.13, although it remains small in absolute terms.
+The $\Delta(R)$ of the regional null is 0.2450~pp, an improvement of 20.3\% over that of the employer null. The improvement in recovery of individual field-pair overlaps therefore extends to their disciplinary organization. The absolute MCFO error increases by a factor of 6.13, although it remains small in absolute terms.
 
 \begin{figure}[htbp]
   \centering
@@ -506,6 +533,38 @@ The $\Delta(R)$ of the regional null is 0.2450~pp, an improvement of 20.3\% over
 \end{figure}
 
 Just as the MCFO $\bar{K}$ concealed finer-grain structural differences between $\bar{K}_{(=)}$ and $\bar{K}_{(\neq)}$, $\Delta{K}$ and $\Delta{R}$ conceal structural differences at the fineness of discipline-by-discipline comparison. Figure~\ref{fig:intradomain-overlap-residual} shows the differences in excess expected overlap. Humanities displays the strongest by far. Of the eight academic domains, seven exhibit statistically significant departures in mean intradomain overlap from their employer-conditioned expectations when evaluated against their maximum-statistic reference distribution (\ref{idea:pairwise-comparison}). Six domains exhibit excess intradomain overlap, while Medicine and Health exhibits significantly \emph{less} overlap than expected. Natural Sciences, however, remains consistent with the employer null. 
+
+Even agreement at the level of individual domains can obscure substantial heterogeneity among constituent field pairs. Consider Natural Sciences, for which the mean intradomain residual under the employer-conditioned null is only 0.0019~pp, yet the central 90\% of field-pair residuals span \([-0.4370,0.5223]\)~pp.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]
+    {../h_figures/output/empirical/domain_residual_matrix.pdf}
+    \caption{
+        \textbf{Distributions of field-pair overlap residuals
+        within and between academic domains.}
+        Each cell contains the distribution of
+        $100(K_{fg}-K_{0,fg})$ over distinct unordered
+        field pairs assigned to the corresponding domains,
+        expressed in percentage points.
+        Blue solid and orange dashed curves denote the
+        employer-conditioned ($\empnull$) and regionally
+        conditioned ($\regnull$) nulls, respectively.
+        Circles and squares mark arithmetic means.
+        Vertical lines indicate zero residual, and numbers
+        give the number of constituent field pairs.
+        Shaded diagonal cells correspond to intradomain pairs.
+        Gaussian kernel density estimates use a common
+        bandwidth of 0.08 percentage points and integrate
+        to unity. Vertical scales are shared between nulls
+        within each cell and vary across cells.
+        Triangles indicate observations beyond the displayed
+        horizontal range.
+        Distributions are descriptive, as field pairs sharing
+        a constituent field are dependent.
+    }
+    \label{fig:domain-residual-distributions}
+\end{figure}
 
 
 \subsection{Reproducibility of pair-specific structure}\label{subsec:pair-spec-repro}
@@ -776,29 +835,46 @@ The following results were obtained at $\ell = 10\%$.
 
 At the 10\% threshold, the empirical network has a greater expected number of exposed domains than either null predicts, while all three networks roughly agree on the probability of at least four domains meeting the threshold. Interestingly, however, both null networks \emph{overpredict} the probability of an academia-wide disturbance. High exposure, then, is not necessarily less common in the empirical network. Instead, it is less likely to be experienced simultaneously across academia.
 
-The error improvement is also notable. For $\Pr(N_{10\%} = 8)$, the null errors are:
+The error improvement is also notable. For $\Pr(N_{10\%} = 8)$, the null errors, improvement, and Monte Carlo Standard Error are described in Table~\ref{tab:all-domain-error-reduction}. Geographic conditioning eliminates roughly half of the error under IID and fixed-count disturbances. It eliminates approximately 90\% of the error under geographically correlated disturbances. Because the regional null `knows' which source regions supply which sinks, it more easily reproduces scenarios in which entire regions tend to be disturbed at once. But when institutions are disturbed independently, knowing which region supplies a domain is less informative than knowing the exact institutions supplying it. Under geographically correlated disturbances, increasing the exposure threshold to 15\% yields a 98.8\% reduction in absolute error. The remaining regional-null discrepancy is smaller than one paired Monte Carlo standard error, indicating close agreement at the resolution of the simulation.
 
 \begin{table}[htbp]
-  \centering
-  \small
-  \setlength{\tabcolsep}{4pt}
-  \begin{tabular}{@{}lrrr@{}}
-    \toprule
-    Disturbance & \shortstack{Employer signed\\error (pp)}
-      & \shortstack{Regional signed\\error (pp)} & Error reduction \\
-    \midrule
-    IID         & $+1.1872$ & $+0.6738$ & 43.3\% \\
-    Fixed count & $+0.8541$ & $+0.4414$ & 48.3\% \\
-    Geographic  & $+1.5333$ & $+0.1517$ & 90.1\% \\
-    \bottomrule
-  \end{tabular}\par
-  \vspace{4pt}
-  \caption{Reduction in absolute error under the regional null for
-    the probability that all eight domains reach the 10\% exposure
-    threshold. Signed errors are null minus empirical.}
-  \label{tab:all-domain-error-reduction}
+    \centering
+    \small
+    \setlength{\tabcolsep}{4pt}
+    \begin{tabular}{@{}lrrrrr@{}}
+        \toprule
+        & & \multicolumn{2}{c}{Signed error (pp)}
+          & \multicolumn{2}{c}{Paired MC SE (pp)} \\
+        \cmidrule(lr){3-4}
+        \cmidrule(lr){5-6}
+        Disturbance
+            & Reduction (\%)
+            & $\empnull$ & $\regnull$
+            & $\empnull$ & $\regnull$ \\
+        \midrule
+        \multicolumn{6}{@{}l}{\textit{Threshold $\ell=10\%$}} \\
+        IID
+            & 43.3 & $+1.1873$ & $+0.6738$ & 0.0942 & 0.0730 \\
+        Fixed count
+            & 48.3 & $+0.8541$ & $+0.4414$ & 0.0793 & 0.0590 \\
+        Geographic
+            & 90.1 & $+1.5333$ & $+0.1517$ & 0.1084 & 0.0532 \\
+        \addlinespace
+        \multicolumn{6}{@{}l}{\textit{Threshold $\ell=15\%$}} \\
+        Geographic
+            & 98.8 & $+3.0526$ & $+0.0358$ & 0.1552 & 0.0437 \\
+        \bottomrule
+    \end{tabular}
+    \vspace{4pt}
+    \caption{Reduction in absolute error under $\regnull$ relative
+      to $\empnull$ for the probability of simultaneous exposure
+      threshold exceedance across all eight domains.
+      Signed errors are null minus empirical. Paired Monte Carlo
+      standard errors quantify uncertainty arising from the finite
+      set of disturbance draws, conditional on the sampled
+      null networks.}
+    \label{tab:all-domain-error-reduction}
 \end{table}
-Geographic conditioning eliminates roughly half of the error under IID and fixed-count disturbances. It eliminates approximately 90\% of the error under geographically correlated disturbances. Because the regional null `knows' which source regions supply which sinks, it more easily reproduces scenarios in which entire regions tend to be disturbed at once. But when institutions are disturbed independently, knowing which region supplies a domain is less informative than knowing the exact institutions supplying it.
 
 \subsection{Sensitivity of relational structure}\label{subsec:struc-sens}
 The last results I discuss involve sensitivity of the observed and tested relational structures, with the aim of establishing which aspects of the principal result are robust and which depend on the composition of the network. These relation structures are represented by the residual disciplinary disparity $\Delta(R)$. 
@@ -1584,7 +1660,7 @@ The estimated difference in event probabilities and its Monte Carlo standard err
     \label{tab:extended-bootstrap}
     \begin{tabular}{@{}lrrrr@{}}
         \toprule
-        network & Statistic & Full sample & 2.5th & 97.5th \\
+        Network & Statistic & Full sample & 2.5th & 97.5th \\
         \midrule
         Employer
             & $\Delta(K)$   & 0.3437 & 0.3170 & 0.3872 \\
