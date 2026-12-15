@@ -948,41 +948,37 @@ This employer-split replication is suggestive of intriguing field-pair dynamics.
   \label{eq:field-effects-accounted}
 \end{equation}
 In fact, the persistence of the high correlation is strikingly consistent. I repeated the comparison over 48 distinct employer splits.
-\begin{table}[h]
+\begin{table}[htbp]
+  \centering
+  \caption{Field-pair residual rank correlations across 48 employer splits.
+    In the right panel, diamonds mark medians, thick bars span the
+    interquartile range, and thin bars span the full observed range.
+    ``Cutoff'' denotes $\tau_{fg}\leq 0.5$
+    (Footnote~\ref{fn:coincidence-threshold}).}
+  \label{tab:correlation-pairwise-modes}
+  \raisebox{20pt}{%
+  \begin{minipage}[c]{0.55\linewidth}
     \centering
-    \caption{Field-pair residual correlations between disjoint subsets under various comparative configurations. $\tau_{fg}$ is the coincidence threshold; see Footnote~\ref{fn:coincidence-threshold}. Median $\rho_S$ is out of 48 independent splits.}
-    \label{tab:correlation-pairwise-modes}
+    \small
+    \renewcommand{\arraystretch}{1.25}
+    \setlength{\tabcolsep}{4pt}
     \begin{tabular}{@{}lrr@{}}
-        \toprule
-        Mode & \ \ $n$ pairs & \ \ \ \ \ Med. $\rho_S$ \\ 
-        \midrule
-
-        All fields 
-        & 5,671
-        & 0.8873 \\
-
-        Intradomain
-        & 699	
-        & 0.9632 \\
-
-        Interdomain
-        & 4,152
-        & 0.8833 \\
-
-        Interdomain, $\tau_{fg} \leq 0.5$
-        & 4,141
-        & 0.8825 \\
-
-        All fields, $\epsilon_{fg}$
-        & 5,671
-        & 0.8922 \\
-
-        All fields, $\epsilon_{fg}$, $\tau_{fg} \leq 0.5$
-        & 4,141
-        & 0.8855 \\
-
-        \bottomrule
-    \end{tabular}  
+      \toprule
+      Restriction & $n$ pairs & Med.\ $\rho_S$ \\
+      \midrule
+      All fields                               & 5,671 & 0.8873 \\
+      Intradomain                              &   699 & 0.9362 \\
+      Interdomain                              & 4,152 & 0.8833 \\
+      Interdomain, cutoff                      & 4,141 & 0.8825 \\
+      All fields, $\epsilon_{fg}$              & 5,671 & 0.8922 \\
+      Interdomain, $\epsilon_{fg}$, cutoff     & 4,141 & 0.8855 \\
+      \bottomrule
+    \end{tabular}
+  \end{minipage}}\hfill
+  \begin{minipage}[c]{0.43\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{../h_figures/output/empirical/employer_split_ranges.pdf}
+  \end{minipage}
 \end{table}
 
 \subsection{Exposure disparity under individual disturbances}
