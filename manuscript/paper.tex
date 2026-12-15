@@ -299,12 +299,9 @@ IID disturbances allow the number of disturbed sources to vary; here, I hold tha
 
 \subsubsection{Geographically-linked disturbances}\label{subsubsec:geo-linked-disturbances}
 
-In real-world situations, sources of greater geographical proximity may be affected by the same disturbances. Suppose a zombie outbreak begins at Boston University's National Emerging Infectious Disease Laboratory (NEIDL) at $42 \degree \ 20' \ 10.075'' \text{ N},\ 71 \degree \ 4' \ 5.708'' \text{ W}$. The CDC sets up a 10~km containment radius around NEIDL, everything within which is overrun by zombies within 7 days (\cite{alemiYouCanRun2015}). This cordon would simultaneously expose 15 doctoral institutions in the data to the same disturbance.\footnote{Specifically, NEC, NEU, Berklee, Simmons, MCPHS, Suffolk, MIT, BU, UMass Boston, MGH IHP, Cambridge College, Harvard, Lesley, BC, and Tufts, computed with coordinates provided by~\cite{IPEDSDataCenter}.}\textsuperscript{,}\footnote{This incident has historical precedence in Boston; see~\cite{annearSmallCrowdZombies2015}.}\textsuperscript{,}\footnote{The only claim that can be made here is exposure; it is unclear how, if at all, armies of the undead shambling through Boston would affect doctoral activities, or if it would be noticed at all.} To understand real-world dynamics like this, I apply geographical partitioning. For each region and draw:
-\begin{itemize}
-    \item All institutions in the region share a $\operatorname{Bernoulli}(r)$ outcome with probability $\gamma$.
-    \item Institutions experience independent $\operatorname{Bernoulli}(r)$ outcomes with probability $1-\gamma$.
-\end{itemize}
-While the marginal disturbance probability remains unchanged at $\Pr(Z_j = 1)=r$. For distinct sources $j$ and $k$:
+In real-world situations, sources of greater geographical proximity may be affected by the same disturbances. Suppose a zombie outbreak begins at Boston University's National Emerging Infectious Disease Laboratory (NEIDL) at $42 \degree \ 20' \ 10.075'' \text{ N},\ 71 \degree \ 4' \ 5.708'' \text{ W}$. The CDC sets up a 10~km containment radius around NEIDL, everything within which is overrun by zombies within 7 days (\cite{alemiYouCanRun2015}). This cordon would simultaneously expose 15 doctoral institutions in the data to the same disturbance.\footnote{Specifically, NEC, NEU, Berklee, Simmons, MCPHS, Suffolk, MIT, BU, UMass Boston, MGH IHP, Cambridge College, Harvard, Lesley, BC, and Tufts, computed with coordinates provided by~\cite{IPEDSDataCenter}.}\textsuperscript{,}\footnote{This incident has historical precedence in Boston; see~\cite{annearSmallCrowdZombies2015}.}\textsuperscript{,}\footnote{The only claim that can be made here is exposure; it is unclear how, if at all, armies of the undead shambling through Boston would affect doctoral activities, or if it would be noticed at all.} 
+
+To understand real-world dynamics like this, I apply geographical partitioning. For each region and draw, all institutions in the region share a $\operatorname{Bernoulli}(r)$ outcome with probability $\gamma$, and institutions experience independent $\operatorname{Bernoulli}(r)$ outcomes with probability $1-\gamma$, while the marginal disturbance probability remains unchanged at $\Pr(Z_j = 1)=r$. For distinct sources $j$ and $k$:
 \begin{equation}
     \operatorname{Cov}(Z_j, Z_k) = 
     \begin{cases}
@@ -340,10 +337,8 @@ My last experimental disturbance configuration involves heterogeneous disturbanc
 \end{equation}
 I normalize the probabilities such that the average probability is 0.05. This approach gives the following identities:
 \begin{equation}
-    \begin{aligned}
-        \mathbb{E}[L_d] &= \sum_j c_{dj} r_j \\
-        \operatorname{Cov}(L_d, L_e) &= \sum_j c_{dj} c_{ej} r_j (1-r_j)
-    \end{aligned}
+        \mathbb{E}[L_d] = \sum_j c_{dj} r_j \qquad
+        \operatorname{Cov}(L_d, L_e) = \sum_j c_{dj} c_{ej} r_j (1-r_j)
     \label{eq:hetero-disturbance-identities}
 \end{equation} 
 Unlike the homogeneous models, the expected membership-weighted system exposure is not necessarily $r$, because more prominent institutions have greater disturbance probabilities.
@@ -355,7 +350,7 @@ Given these five simultaneous disturbance scenarios, I identify two statistics f
 For each disturbance draw, I count how many domains have at least 5\%, 10\%, or 15\% of their faculty memberships associated with affected doctoral sources. At each threshold, I report the mean number of domains that reach it and the probabilities that at least half or all domains reach it in the same draw. Comparing the observed and randomized networks under the same disturbances shows how widely a given system-wide exposure is shared across domains. I also calculate average variance of pairwise differences in domain exposure. See Appendix~\ref{app:simultaneous-exposure-statistics} for the estimators.
 
 \subsection{Paired simultaneous-disturbance experiments}\label{subsec:paired}
-For each of the five scenarios, I evaluate 12,000 disturbance draws on the observed network. For the independent, fixed-count, and geographically linked scenarios, I also apply the same draws to each of 160 randomized networks, giving 1,920,000 network--disturbance combinations per scenario. For a given draw, total system-wide exposure is identical across the observed and randomized networks because they share the same pooled doctoral-source distribution (Appendix~\ref{app:domain-exposure}).
+In each of the five scenarios, I evaluate 12,000 disturbance draws on the observed network. For the independent, fixed-count, and geographically linked scenarios, I also apply the same draws to each of 160 randomized networks, giving 1,920,000 network--disturbance combinations per scenario. For a given draw, total system-wide exposure is identical across the observed and randomized networks because they share the same pooled doctoral-source distribution (Appendix~\ref{app:domain-exposure}).
 
 I compare observed-network event probabilities with the corresponding averages across randomized networks. These comparisons show how often the same disturbances lead to widespread exposure across domains. Appendix~\ref{app:paired-disturbance-estimators} gives the estimators.
 
@@ -696,7 +691,7 @@ Section~\ref{subsec:exposure-disparity-indiv} reports results for a single distu
 \begin{itemize}\label{reference:summary-of-disturbance-types}
     \item \textbf{IID}, in which every source may be disturbed with the same probability using IID draws from a Bernoulli distribution. $\mathbb{E}[L_{\text{sys}}] = 5.000\%, \sigma_{L_{\text{sys}}} = 2.325~\text{pp}$
     \item \textbf{Fixed-count}, in which a certain number of sources must be disturbed, but the set of disturbed sources is randomized. $\mathbb{E}[L_{\text{sys}}] = 4.946\%, \sigma_{L_{\text{sys}}} = 2.202~\text{pp}$
-    \item \textbf{Geographically correlated}, in which sources in the same region are disturbed together. $\mathbb{E}[L_{\text{sys}}] = 5.000\%, \sigma_{L_{\text{sys}}} = 5.287~\text{pp}$
+    \item \textbf{Geographically correlated}, in which sources in the same region have positively correlated disturbance outcomes. $\mathbb{E}[L_{\text{sys}}] = 5.000\%, \sigma_{L_{\text{sys}}} = 5.287~\text{pp}$
     \item \textbf{Systemically correlated}, in which sources in the same university system are disturbed together. $\mathbb{E}[L_{\text{sys}}] = 5.000\%, \sigma_{L_{\text{sys}}} = 2.584~\text{pp}$
     \item \textbf{Heterogeneous independence}, in which sources may be disturbed with independent, but not identical, probability. $\mathbb{E}[L_{\text{sys}}] = 10.200\%, \sigma_{L_{\text{sys}}} = 3.376~\text{pp}$
 \end{itemize}
@@ -723,7 +718,7 @@ Recall the mean pairwise exposure-disparity variance defined in \Eqref{eq:mean-p
   \label{tab:pairwise-exposure-variance}
 \end{table}
 
-The regional null still underestimates interdomain exposure-disparity variance under every disturbance scenario. But, its performance greatly improves when the disturbances themselves are geographically correlated.
+The regional null still underestimates interdomain exposure-disparity variance under all three paired disturbance scenarios. But, its performance greatly improves when the disturbances themselves are geographically correlated. Under IID and fixed-count disturbances, empirical interdomain exposure-disparity variance is approximately 4.12 times the regional reference, whereas under geographically correlated disturbances this ratio decreases to 1.53. The resolution at which a supply network must be characterized therefore depends on the dependence structure of the disturbances affecting it.
 
 Additionally, recall that $N_\ell^{(b)}$ (defined in \Eqref{eq:threshold-exceedance}) counts how many domains reach some specified exposure threshold $\ell$ in disturbance draw $b$. Three statistics of $N_\ell$ are of particular importance: 
 \begin{itemize}
