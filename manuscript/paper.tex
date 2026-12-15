@@ -1091,4 +1091,113 @@ The estimated difference in event probabilities and its Monte Carlo standard err
     \label{eq:paired-disturbance-se}
 \end{equation}
 
+\clearpage
+\subsection{Notation dictionary}\label{app:notation}
+
+Entries are grouped by where the notation is used. Within each group, indices and inputs precede derived quantities. The roles of subscripts distinguish symbols reused at different resolutions.
+
+\subsubsection*{Indexing and network representation}
+See Sections~\ref{subsec:data} and~\ref{subsec:supply}.
+\begin{description}
+    \item[{$f,g$; $F$}] Employment-field indices and the number of fields ($F=107$). A field pair is denoted $(f,g)$.
+    \item[{$u$; $N$}] Employing-university index and the number of employers ($N=361$).
+    \item[{$j,j',k,\ell$; $J$}] Doctoral-source indices and the number of sources ($J=930$). The alternatives $j'$, $k$, and $\ell$ are local indices in sums or comparisons of sources. The disturbance sections also use $k$ for a count and $\ell$ for a threshold.
+    \item[{$d,e$; $D$}] Academic-domain indices and the number of domains ($D=8$).
+    \item[{$f\prec g$; $d\prec e$}] Fixed orderings used to count each unordered pair of distinct fields or domains once.
+    \item[{$\mathcal D,\mathcal J$}] Sets of employment fields and doctoral institutions, respectively.
+    \item[{$\mathcal F$, $\mathcal F_{fuj}$}] Placement tensor and its count of faculty memberships in field $f$ at employer $u$ with doctoral source $j$. The slice $\mathcal F_{:u:}$ retains all fields and sources for employer $u$.
+    \item[{$U$, $U_{fj}$}] Field-by-source count matrix and its entries, obtained by summing $\mathcal F_{fuj}$ over employers.
+    \item[{$E$, $G$}] Edges with positive counts, and the weighted bipartite network $G=(\mathcal D\cup\mathcal J,E,U)$.
+    \item[{$s_f,s_j$}] Weighted degrees: the total memberships in field $f$ and the total supplied by source $j$, respectively.
+    \item[{$\mathbf 1_F,\mathbf 1_J$; $D_F$}] All-ones vectors of lengths $F$ and $J$, and the diagonal matrix of field totals, $D_F=\operatorname{diag}(U\mathbf 1_J)$.
+    \item[{$X,Y$}] Employment field and doctoral source of a randomly selected faculty membership.
+    \item[{$C$, $c_{fj}$}] Row-normalized profile matrix and the proportion of field $f$ supplied by source $j$, $c_{fj}=\Pr(Y=j\mid X=f)$.
+    \item[{$K$, $K_{fg}$}] Overlap kernel $CC^\top$ and the probability that independent draws from fields $f$ and $g$ share a doctoral source. The diagonal $K_{ff}$ measures within-field concentration. Letters in schematic subscripts, such as $A,B$ in $K_{AB}$, denote illustrative fields.
+\end{description}
+
+\subsubsection*{Weighting and aggregate concentration}
+See Appendix~\ref{app:concentration}.
+\begin{description}
+    \item[{$\mathbf w$, $w_f$}] Field weights. Uniform weights give every field equal weight, and membership weights give every faculty membership equal weight.
+    \item[{$\mathbf q$, $q_j$}] Pooled doctoral-source profile $C^\top\mathbf w$ and its share for source $j$.
+    \item[{$H(\mathbf w)$}] Herfindahl--Hirschman index of the pooled profile, or the probability of a shared source in two independent draws from the weighted population.
+\end{description}
+
+\subsubsection*{Constrained random network ensembles}
+See Section~\ref{subsec:null-models} and Appendix~\ref{app:null-models}.
+\begin{description}
+    \item[{$a_{fu},b_{uj},n_u$}] Membership counts at employer $u$ in field $f$, from source $j$, and across all fields and sources, respectively.
+    \item[{$r(j),r$}] Region of source $j$ and a region index in the shuffle. Elsewhere, bare $r$ denotes a disturbance probability.
+    \item[{$a_{fur},n_{ur}$}] Membership counts at employer $u$ from region $r$, within field $f$ and across all fields, respectively.
+    \item[{$\Omega_{\mathrm{emp}}$}] Set of feasible placement tensors satisfying the employer margins.
+    \item[{$m,M$}] Index and number of randomized network draws. $M$ depends on the experiment.
+    \item[{$\widetilde{\mathcal F},\widetilde U,\widetilde C,\widetilde K,\widetilde{\mathbf q}$}] Randomized counterparts of the observed tensor, counts, profiles, kernel, and pooled profile. A superscript $(m)$ identifies one network draw.
+    \item[{$\mathbb E_0$, $\widehat{\Pr}_0$}] Expectation and estimated probability under the specified null. Without subscript zero, the distribution is supplied by the surrounding analysis.
+    \item[{$\bar C$, $K_0$}] Mean randomized profile and mean randomized overlap kernel, respectively. $K_0=\mathbb E_0[\widetilde K]$ averages the kernels of the randomized networks.
+    \item[{$R$, $R_{fg}$}] Residual kernel $K-K_0$ and its entry for pair $(f,g)$. Positive values indicate overlap above the null expectation.
+\end{description}
+
+\subsubsection*{Relational statistics and field effects}
+See Sections~\ref{subsec:overlap-statistics} and~\ref{subsec:pair-residuals}, and Appendix~\ref{app:relational-statistics}.
+\begin{description}
+    \item[{$\bar K,\bar R$}] Mean cross-field overlap (MCFO) and mean residual overlap, each averaged across distinct, unordered field pairs.
+    \item[{$d(f)$; $\mathcal P_{(=)},\mathcal P_{(\neq)}$}] Domain of a singly classified field and the sets of within-domain and between-domain pairs among such fields. Vertical bars around a set give its cardinality.
+    \item[{$\bar K_{(=)},\bar K_{(\neq)}$}] Mean overlap in the two pair sets. $\bar R_{(=)}$ and $\bar R_{(\neq)}$ are the corresponding residual means.
+    \item[{$\Delta(K),\Delta(K_0),\Delta(R)$}] Within-domain mean minus between-domain mean, applied to the observed, expected, and residual kernels, respectively. $\Delta_G$ was the earlier name for $\Delta(K)$.
+    \item[{$\beta_f$, $\widehat{\boldsymbol\beta}$}] Additive effect for field $f$ and the vector of effects estimated jointly by ordinary least squares.
+    \item[{$\epsilon_{fg}$}] Pair-specific residual after subtracting the fitted field effects, $R_{fg}-\widehat\beta_f-\widehat\beta_g$.
+\end{description}
+
+\subsubsection*{Employer partitioning}
+See Section~\ref{subsec:employer-splits}.
+\begin{description}
+    \item[{$S_1,S_2$}] The two disjoint, size-balanced employer subsets in a partition. A superscript $(S_1)$ or $(S_2)$ identifies the subset used to estimate a statistic.
+    \item[{$\tau_{fg}$}] Upper bound on membership coincidence, expressed as the share of the smaller field's memberships that could match the larger field on employer and doctoral source. The cutoff is $\tau_{fg}\leq0.5$ where specified.
+    \item[{$\rho_{\mathrm S}$}] Spearman rank correlation of matched field-pair residuals across the two subsets, computed either on $R_{fg}$ or on $\epsilon_{fg}$.
+\end{description}
+
+\subsubsection*{Source disturbances, exposure, and disparity}
+See Sections~\ref{subsec:field-exposure}--\ref{subsec:exposure-disparity} and Appendices~\ref{app:exposure-covariance}--\ref{app:exposure-disparity}.
+\begin{description}
+    \item[{$Z_j$, $\mathbf Z$, $\mathbf z$}] Indicator of disturbance to source $j$, vector of these indicators, and a specified realization of the vector.
+    \item[{$r$, $\Sigma_Z$}] Common marginal disturbance probability in a homogeneous scenario and the covariance matrix of $\mathbf Z$.
+    \item[{$L_f$, $\mathbf L$}] Field exposure $\sum_j c_{fj}Z_j$ and the vector of exposures. The same vector notation is used for domains when $C$ is defined at domain resolution.
+    \item[{$\mathcal D_d$}] Set of fields assigned to domain $d$.
+    \item[{$U_{dj},s_d,c_{dj}$}] Domain-by-source count, total domain membership, and source share within a domain. Membership counts for multiply classified fields are divided equally among their assigned domains.
+    \item[{$K_{de}$, $L_d$}] Domain overlap and domain exposure, computed from the domain profiles. $K_{dd}$ and $K_{ee}$ are the respective diagonal entries.
+    \item[{$L_{\mathrm{sys}}$}] System-wide exposure, the membership-weighted mean exposure, equal to $\mathbf q^\top\mathbf Z$.
+    \item[{$P$; $c_{dj}-c_{ej}$}] Number of unordered pairs of domains ($P=\binom D2$), and the signed exposure difference between $d$ and $e$ when source $j$ alone is disturbed.
+    \item[{$\operatorname{RMS}$, $\operatorname{RMS}_0$}] Root-mean-square exposure difference across all domain pairs and single-source disturbances, and its null reference. The null reference takes the square root of the expected squared RMS.
+\end{description}
+
+\subsubsection*{Simultaneous disturbances and exceedance statistics}
+See Sections~\ref{subsec:simultaneous-disturbances} and~\ref{subsec:paired}, and Appendices~\ref{app:disturbances} and~\ref{app:simultaneous-exposure-statistics}.
+\begin{description}
+    \item[{$k$, $r_k$}] Number of disturbed sources in the fixed-count scenario ($k=46$), and the marginal disturbance probability $k/J$ under uniform sampling of that many sources.
+    \item[{$a$, $\operatorname{rgn}(j)$}] Region index and region of source $j$ in the geographic disturbance scenario. In the analogous university-system scenario, $a$ indexes systems.
+    \item[{$\gamma$}] Probability that institutions in a region or system share a single disturbance outcome rather than receiving independent outcomes.
+    \item[{$c_{da}$}] Share of domain $d$ supplied by the sources in region or system $a$.
+    \item[{$Q_{0.9}(s)$, $r_j$}] Ninetieth percentile of doctoral-source weighted degrees, and source $j$'s disturbance probability in the heterogeneous scenario.
+    \item[{$b,B$}] Disturbance-draw index and the number of draws per scenario ($B=12{,}000$).
+    \item[{$\mathbf Z^{(b)}$, $L_d^{(b)}$, $\widetilde L_d^{(m,b)}$}] Disturbance vector for draw $b$, observed-network exposure in domain $d$, and exposure under the same draw in randomized network $m$. The analogous $L_{\mathrm{sys}}$ superscripts index system-wide exposure.
+    \item[{$\ell$; $N_\ell^{(b)}$, $\widetilde N_\ell^{(m,b)}$}] Exposure threshold (5\%, 10\%, or 15\%) and the numbers of domains whose exposure reaches it in the observed and randomized networks.
+    \item[{$\mathbf 1\{\cdot\}$}] Event indicator, equal to one when the condition in braces holds and zero otherwise.
+    \item[{$\widehat{\mathbb E}[N_\ell]$}] Estimated mean number of domains reaching the threshold.
+    \item[{$\widehat{\Pr}(N_\ell\geq D/2)$, $\widehat{\Pr}(N_\ell=D)$}] Estimated probabilities that at least half or all domains, respectively, reach it in the same draw.
+    \item[{$\widehat{\Pr}_0(N_\ell=D)$}] Estimated probability that all domains reach the threshold, averaged over randomized networks and the shared disturbance draws.
+    \item[{$\operatorname{Var}(L_d-L_e)$}] Variance, across disturbance draws, of the exposure difference for domains $d$ and $e$. Its mean across domain pairs is the exposure-disparity variance statistic.
+\end{description}
+
+\subsubsection*{Inference and simulation uncertainty}
+See Section~\ref{subsec:statistical-inference} and Appendix~\ref{app:stat-inf-test}.
+\begin{description}
+    \item[{$T(K)$, $T^{(m)}$, $\mathbb E_0[T]$}] Statistic of the observed kernel, its value under randomized kernel $m$, and its null expectation.
+    \item[{$p$}] Two-sided Monte Carlo randomization probability for a scalar statistic.
+    \item[{$\sigma_{fg}$}] Reference scale for pair $(f,g)$, calculated from the squared observed and randomized departures from the null expectation.
+    \item[{$z_{\max}^{(m)}$, $p_{fg}^{\max}$}] Largest absolute standardized pair residual in draw $m$, and the maximum-statistic randomization probability for the observed residual of pair $(f,g)$.
+    \item[{$I^{(b)},\widetilde I^{(m,b)}$}] Indicators of a specified exposure event in the observed and randomized networks under the same disturbance draw.
+    \item[{$\delta^{(b)}$, $\bar\delta$}] Observed event indicator minus its average across randomized networks for draw $b$, and the mean of those differences over disturbance draws.
+    \item[{$\operatorname{SE}(\bar\delta)$}] Monte Carlo standard error of the paired difference, computed across disturbance draws conditional on the sampled randomized networks.
+\end{description}
+
 \end{document}
