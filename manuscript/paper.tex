@@ -29,6 +29,10 @@
 
 
 \newcommand{\Eqref}[1]{Eq.~\eqref{#1}}
+
+\newcommand{\empnull}{\mathrm{E}}
+\newcommand{\regnull}{\mathrm{ER}}
+
 % Manuscript information
 \title{Latent disciplinary structures in U.S. faculty hiring}
 
@@ -63,7 +67,7 @@
 
 \begin{abstract}
 
-In systems with many sources and many sinks, the concentration of supply does not necessarily identify the structure of shared dependencies. I investigate this distinction in the U.S. faculty hiring network. I construct a network of academic fields whose edges quantify the probability of shared doctoral sources. A constrained random network preserving each employer's disciplinary composition and doctoral-source distribution accurately reproduces observed mean cross-field overlap, yet fails to reproduce its disciplinary organization. After removing field-specific tendencies toward overlap, pairwise deviations from expectation remain highly reproducible across disjoint sets of employers. This reproducibility extends across conventional disciplinary boundaries, revealing a persistent structure not captured by institutional hiring alone. Under hypothetical disruptions to individual doctoral sources, this organization generates twice the root-mean-square disparity in exposure between academic domains predicted by a geographically constrained ensemble, despite identical aggregate exposure. My findings demonstrate how coarse descriptions of supply networks can conceal relational structure with consequences for the distribution of disturbances to a system.\end{abstract}
+In systems with many sources and many sinks, the concentration of supply does not necessarily identify the structure of shared dependencies. I investigate this distinction in the U.S. faculty hiring network. I construct a network of academic fields whose edges quantify the probability of shared doctoral sources. A constrained random network preserving each employer's disciplinary composition and doctoral-source distribution accurately reproduces observed mean cross-field overlap, yet fails to reproduce its disciplinary organization. After removing field-specific tendencies toward overlap, pairwise deviations from expectation remain highly reproducible across disjoint sets of employers. This reproducibility extends across conventional disciplinary boundaries, revealing a persistent structure not captured by institutional hiring alone. Under hypothetical disruptions to individual doctoral sources, this organization generates twice the root-mean-square disparity in exposure between academic domains predicted by a geographically constrained network, despite identical aggregate exposure. My findings demonstrate how coarse descriptions of supply networks can conceal relational structure with consequences for the distribution of disturbances to a system.\end{abstract}
 
 \section{Introduction}\label{sec:introduction}
 
@@ -197,8 +201,8 @@ The importance of this statistical transformation is as follows.
 
 The two systems in Fig.~\ref{fig:concentration-same-different-overlap} have the same aggregate source concentration, within-field concentration, and mean cross-field overlap, but their overlap kernels differ. Thus, even under identical source strengths, sink strengths, within-field concentrations, and mean cross-field overlap, the connectivity of the projected network need not be preserved. I therefore investigate the extent to which the relational structure of the empirical kernel can be recovered from constrained descriptions of the source supply network.
 
-\subsection{Constrained random network ensembles}\label{subsec:null-models}
-\paragraph{Employer-conditioned ensemble}\label{idea:employer-conditioned-null}
+\subsection{Constrained random network networks}\label{subsec:null-models}
+\paragraph{Employer-conditioned network}\label{idea:employer-conditioned-null}
 I randomly permute doctoral-source labels among field slots separately within each employer. This preserves each employer's field counts and doctoral-source counts while allowing the assignment of doctoral sources to fields to vary. For each randomized placement network, I compute doctoral-source profiles and an overlap kernel in the same way as for the observed network.
 
 \paragraph{Regional shuffling}\label{idea:regional-shuffles}
@@ -377,7 +381,7 @@ Then, I compute estimated difference in event probabilities and its Monte Carlo 
 
 I assess the sensitivity of the observed relational structure to the composition and resolution of the faculty hiring network. To identify the influence of particular employers, domains, and doctoral sources, I repeat the overlap calculations after individually excluding employers and domains, and after excluding sets of the largest contributors to shared doctoral sources.
 
-To assess the influence of institutional self-hiring, I repeat the analysis after excluding memberships for which the employing and doctoral institutions coincide. I additionally construct a constrained ensemble preserving the self-hire composition within each employer.
+To assess the influence of institutional self-hiring, I repeat the analysis after excluding memberships for which the employing and doctoral institutions coincide. I additionally construct a constrained network preserving the self-hire composition within each employer.
 
 I examine sensitivity to field size by restricting the analysis to fields containing at least 500 and 1,000 memberships, respectively, and to disciplinary classification by allowing multiply-classified fields to enter the intradomain comparison when they share at least one domain label.
 
@@ -417,7 +421,7 @@ Across the $F = 107$ fields, there are $\binom{107}{2} =$ 5,671 distinct unorder
 
 Independently permuting source identities within fields preserves each field's concentration but obscures the systematic alignment of their doctoral-source profiles. Under this method of permutation, in which $\mathbb E_0[K_{fg}]=1/J,\ f\neq g$, the estimated null overlap is $\mathbb{E}_0[\bar{K}] \approx 0.1075\%$, an empirical discrepancy of over -90\%; needless to say, the empirical value falls outside the conditional reference interval.
 
-However, preserving national field sizes and doctoral-source totals in permutation yields an expected MCFO of 1.1378\%. Under this ensemble, all fields have identical expected doctoral-origin profiles, given by the membership-weighted national source distribution. Although the expectation is approximately 98\% of the observed MCFO, the empirical value $\bar{K}$ falls outside the central 95\% conditional reference interval (1.1327--1.1428\%; $p=0.0005$).
+However, preserving national field sizes and doctoral-source totals in permutation yields an expected MCFO of 1.1378\%. Under this network, all fields have identical expected doctoral-origin profiles, given by the membership-weighted national source distribution. Although the expectation is approximately 98\% of the observed MCFO, the empirical value $\bar{K}$ falls outside the central 95\% conditional reference interval (1.1327--1.1428\%; $p=0.0005$).
 
 Conditioning additionally on employer-specific field and doctoral-source counts permits heterogeneity in expected source profiles across fields. In this permutation, the expected profile of each field is now a mixture of its employers' doctoral-source distributions, weighted by the representation of that field at each employer. This increases expected MCFO to 1.1596\%, reducing the absolute discrepancy from the national-margin expectation by 93.3\%. The empirical MCFO falls \emph{within} the central 95\% employer-conditioned reference interval (1.1551--1.1646\%; $p=0.5035$).
 
@@ -536,16 +540,16 @@ I find that even under this restriction, the correlation remains high; in fact, 
     \small
     \renewcommand{\arraystretch}{1.25}
     \setlength{\tabcolsep}{4pt}
-    \begin{tabular}{@{}lrr@{}}
+    \begin{tabular}{@{}lrrr@{}}
       \toprule
-      Restriction & $n$ pairs & Med.\ $\rho_S$ \\
+      Restriction & $n$ pairs & Med.\ $\rho_S (\empnull)$ & $\rho_S (\regnull) $ \\
       \midrule
-      All fields                               & 5,671 & 0.8873 \\
-      Intradomain                              &   699 & 0.9362 \\
-      Interdomain                              & 4,152 & 0.8833 \\
-      Interdomain, cutoff                      & 4,141 & 0.8825 \\
-      All fields, $\epsilon_{fg}$              & 5,671 & 0.8922 \\
-      Interdomain, $\epsilon_{fg}$, cutoff     & 4,141 & 0.8855 \\
+      All fields                               & 5,671 & 0.8873 & 0.8522\\
+      Intradomain                              &   699 & 0.9362 & 0.9118\\
+      Interdomain                              & 4,152 & 0.8833 & 0.8433\\
+      Interdomain, cutoff                      & 4,141 & 0.8825 & 0.8423\\
+      All fields, $\epsilon_{fg}$              & 5,671 & 0.8922 & 0.8692\\
+      Interdomain, $\epsilon_{fg}$, cutoff     & 4,141 & 0.8855 & 0.8530\\
       \bottomrule
     \end{tabular}
   \end{minipage}}\hfill
@@ -555,7 +559,7 @@ I find that even under this restriction, the correlation remains high; in fact, 
   \end{minipage}
 \end{table}
 
-Even under the least correlated of the 48 partitions out of any of the restriction modes, the adjusted correlation remains above 0.85. Under the most restrictive comparison (interdomain, cutoff applied, adjusted residual) the median, minimum, and maximum correlations are 0.8855, 0.8585, and 0.9049, respectively. This evidence more strongly suggests that not only is the pair-specific residual structure reproducible, its reproducibility cannot solely be attributed to shared domain membership, doubly-identified faculty, or the effects of a single field; more broadly, the structure is at least partially an emergent property of the field pairs themselves.  
+Even under the least correlated of the 48 partitions out of any of the restriction modes, the adjusted correlation remains above 0.85. In the most restrictive comparison (interdomain, cutoff applied, adjusted residual) the median, minimum, and maximum correlations are 0.8855, 0.8585, and 0.9049 under the employer null and 0.8530, 0.8314, 0.8765 under the regional null, respectively. This evidence more strongly suggests that not only is the pair-specific residual structure reproducible, its reproducibility cannot solely be attributed to shared domain membership, doubly-identified faculty, or the effects of a single field; more broadly, the structure is at least partially an emergent property of the field pairs themselves.  
 
 This emergent property seems at least somewhat related to the similarity of the two fields, as seen in Table~\ref{tab:related-fields}. While this is a reasonable extrapolation, further analysis complicates this. Table~\ref{tab:field-relatedness-examples} shows that while superficial similarity is common among the field pairs with the highest adjusted residuals, it is not a requirement, nor is dissimilarity for lower adjusted residuals.
 
@@ -645,7 +649,7 @@ The organization of the network of doctoral-source dependencies affects how dist
 
 \begin{table}[htbp]
   \centering
-  \caption{Both the employer and regional null ensembles underpredict the empirical interdomain RMS disparity.}
+  \caption{Both the employer and regional null networks underpredict the empirical interdomain RMS disparity.}
   \label{tab:null-understimate-interdomain-rms}
   \small
   \begin{tabular}{@{}lrr@{}}
@@ -796,7 +800,101 @@ The error improvement is also notable. For $\Pr(N_{10\%} = 8)$, the null errors 
 Geographic conditioning eliminates roughly half of the error under IID and fixed-count disturbances. It eliminates approximately 90\% of the error under geographically correlated disturbances. Because the regional null `knows' which source regions supply which sinks, it more easily reproduces scenarios in which entire regions tend to be disturbed at once. But when institutions are disturbed independently, knowing which region supplies a domain is less informative than knowing the exact institutions supplying it.
 
 \subsection{Sensitivity of relational structure}\label{subsec:struc-sens}
-The last results I discuss involve sensitivity of the observed and tested relational structures, with the aim of establishing which aspects of the principal result are robust and which depend on the composition of the network.
+The last results I discuss involve sensitivity of the observed and tested relational structures, with the aim of establishing which aspects of the principal result are robust and which depend on the composition of the network. These relation structures are represented by $\Delta(R) = K - K_0$. 
+
+I find that residual disciplinary organization is generally not sensitive to the inclusion or exclusion of particular institutions, but sensitive to disciplinary composition as well as field size. This holds under both null networks. 
+
+The first method of sensitivity analysis involved removing each employer one by one to assess if any specific sink heavily defined the network; the most extreme change in any direction was less than 1.6\%; not one single-sink removal under either null preserved less than 99\% of the original disparity. 
+
+This result is strengthened by employer-block bootstrapping, in which I reassemble the full network tensor $\mathcal{F}$ by treating each employer slice $\mathcal{F}_{:u:}$ as an indivisible block and draw 361 such blocks with replacement; by the 63.2\% rule, each bootstrapped network has an expected 228 distinct employers, representing a much greater omission proportion (133/361) than single-employer checks. I repeat this approach 999 times and obtain the central 95\% interval. The original $\Delta(R)$ remains well within the interval under both nulls.
+
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \caption{Sensitivity of residual disciplinary disparity to
+      employer composition. All disparity values are in percentage
+      points. Individual omissions are evaluated across all 361
+      employers; bootstrap intervals contain the central 95\%
+      of 999 employer-block resamples.}
+    \label{tab:employer-composition-sensitivity}
+    \begin{tabular}{@{}lrr@{}}
+        \toprule
+        Statistic & Employer null & Regional null \\
+        \midrule
+        Full-network $\Delta(R)$
+            & 0.3073 & 0.2450 \\
+        \addlinespace
+        \multicolumn{3}{@{}l}{\textit{Individual employer omissions}} \\
+        Minimum $\Delta(R)$
+            & 0.3044 & 0.2431 \\
+        Maximum $\Delta(R)$
+            & 0.3122 & 0.2484 \\
+        Maximum relative decrease
+            & $-0.96\%$ & $-0.80\%$ \\
+        Maximum relative increase
+            & $+1.59\%$ & $+1.38\%$ \\
+        \addlinespace
+        \multicolumn{3}{@{}l}{\textit{Employer-block bootstrap}} \\
+        2.5th percentile
+            & 0.2879 & 0.2300 \\
+        97.5th percentile
+            & 0.3388 & 0.2683 \\
+        \addlinespace
+        Exclude five largest employers
+            & 0.3085 & 0.2446 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Self-hiring occurs more frequently than expected under degree-preserving network randomization and varies substantially across academic domains~\citep{wapmanQuantifyingHierarchyDynamics2022a}. Self-hiring could contribute to residual disciplinary overlap if universities disproportionately retain their own graduates within particular groups of fields. To assess whether differential self-hiring contributes to the observed disciplinary disparity, I repeat both null analyses after excluding all self-hires. I find that removing self-hires only slightly increases the disparity under both nulls, indicating that these self-loops are unnecessary for the residual disciplinary organization to occur.
+
+Another plausible explanation for observed disciplinary disparity is that a handful of major doctoral institutions disproportionately supply particular academic domains. If this is the case, removing them should heavily diminish $\Delta(R)$ under both nulls. To assess this, I rank all 930 sources by weighted degree $s$ and exclude the largest 1, 5, 10, and 20 sources, 
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \setlength{\tabcolsep}{4pt}
+    \caption{Sensitivity of residual disciplinary disparity to
+      population composition and field classification.
+      Relative change is measured against the corresponding
+      full-network $\Delta(R)$ for each null network.}
+    \label{tab:principal-structural-sensitivity}
+    \begin{tabular}{@{}lrrrr@{}}
+        \toprule
+        & \multicolumn{2}{c}{$\Delta(R)$ (pp)}
+        & \multicolumn{2}{c}{Relative change (\%)} \\
+        \cmidrule(lr){2-3}
+        \cmidrule(lr){4-5}
+        Modification
+            & Employer & Regional & Employer & Regional \\
+        \midrule
+        Primary analysis
+            & 0.3073 & 0.2450 & -- & -- \\
+        \addlinespace
+        \multicolumn{5}{@{}l}{\textit{Institutional composition}} \\
+        Exclude self-hires
+            & 0.3147 & 0.2530 & +2.4 & +3.3 \\
+        Exclude 20 largest sources
+            & 0.3507 & 0.3055 & +14.1 & +24.7 \\
+        \addlinespace
+        \multicolumn{5}{@{}l}{\textit{Disciplinary composition}} \\
+        Exclude Humanities
+            & 0.1289 & 0.1071 & -58.1 & -56.3 \\
+        Minimum 500 memberships
+            & 0.2471 & 0.1990 & -19.6 & -18.8 \\
+        Minimum 1,000 memberships
+            & 0.1553 & 0.1242 & -49.5 & -49.3 \\
+        \addlinespace
+        \multicolumn{5}{@{}l}{\textit{Field-pair definitions}} \\
+        Any shared domain label
+            & 0.2702 & 0.2173 & -12.1 & -11.3 \\
+        Coincidence cutoff
+            & 0.2642 & 0.2102 & -14.0 & -14.2 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
 
 \newpage
 \section{Discussion}\label{sec:discussion}
@@ -869,9 +967,9 @@ H(\mathbf{w})=
 \right).
 \end{equation}
 
-\subsection{Constrained random network ensembles}
+\subsection{Constrained random network networks}
 \label{app:null-models}
-\paragraph{Employer-conditioned ensemble} For each employer $u$, I use the faculty placement tensor $\mathcal{F}$ to define its field counts $a_{fu}$, doctoral-source counts $b_{uj}$, and total membership count $n_u$:
+\paragraph{Employer-conditioned network} For each employer $u$, I use the faculty placement tensor $\mathcal{F}$ to define its field counts $a_{fu}$, doctoral-source counts $b_{uj}$, and total membership count $n_u$:
 \begin{equation}
     a_{fu} = \sum_j \mathcal{F}_{fuj}, \ \ b_{uj} = \sum_f \mathcal{F}_{fuj}, \ \ n_{u} = \sum_{f,j} \mathcal{F}_{fuj}.
     \label{eq:null-employer-margins}
@@ -913,7 +1011,7 @@ Let $K_0 = \mathbb{E}_0[\widetilde{K}] = \mathbb{E}_0[\widetilde{C}\widetilde{C}
     n_{ur} = \sum_f a_{fur},
     \label{eq:null-region-margins}
 \end{equation}
-where $a_{fur}$ counts memberships in field $f$ at employer $u$ with doctoral sources in region $r$, and $n_{ur}$ is the total number of such memberships across fields. In addition to the constraints in \Eqref{eq:null-employer-constraints}, the geographically constrained ensemble satisfies
+where $a_{fur}$ counts memberships in field $f$ at employer $u$ with doctoral sources in region $r$, and $n_{ur}$ is the total number of such memberships across fields. In addition to the constraints in \Eqref{eq:null-employer-constraints}, the geographically constrained network satisfies
 \begin{equation}
     \sum_{j:r(j)=r} \widetilde{\mathcal{F}}_{fuj}
     = a_{fur} \quad \forall f,u,r.
@@ -937,7 +1035,7 @@ counts. Let $\bar{C}=\mathbb{E}_0[\widetilde{C}]$. Then
     \right].
     \label{eq:null-expected-kernel}
 \end{equation}
-I calculate $K_0$ analytically using the first and second moments of the placement-count distribution and use Monte Carlo draws to characterize variability under each null. I use 1,999 draws per label-based and unstratified fixed-margin ensemble and 999 per stratified ensemble, for 10,993 draws total.
+I calculate $K_0$ analytically using the first and second moments of the placement-count distribution and use Monte Carlo draws to characterize variability under each null. I use 1,999 draws per label-based and unstratified fixed-margin network and 999 per stratified network, for 10,993 draws total.
 
 \subsection{Relational statistics}
 \label{app:relational-statistics}
@@ -1328,6 +1426,233 @@ The estimated difference in event probabilities and its Monte Carlo standard err
   \label{tab:mean-domains-exceedance}
 \end{table}
 
+\begin{table}[htbp]
+    \centering
+    \scriptsize
+    \setlength{\tabcolsep}{3pt}
+    \caption{Sensitivity of disciplinary disparity to alternative
+      population definitions. All disparity statistics are in
+      percentage points. Expected and residual disparities are
+      recalculated for each modified population.}
+    \label{tab:extended-population-sensitivity}
+    \begin{tabular}{@{}lrrrrr@{}}
+        \toprule
+        & & \multicolumn{2}{c}{Employer null}
+          & \multicolumn{2}{c}{Regional null} \\
+        \cmidrule(lr){3-4}
+        \cmidrule(lr){5-6}
+        Population
+            & $\Delta(K)$
+            & $\Delta(K_0)$ & $\Delta(R)$
+            & $\Delta(K_0)$ & $\Delta(R)$ \\
+        \midrule
+        Domestic named sources
+            & 0.3437 & 0.0363 & 0.3073 & 0.0986 & 0.2450 \\
+        Include named international sources
+            & 0.2665 & 0.0250 & 0.2415 & 0.0622 & 0.2042 \\
+        All reported source IDs
+            & 0.2613 & 0.0241 & 0.2372 & 0.0602 & 0.2011 \\
+        Sources within employer universe
+            & 0.3539 & 0.0382 & 0.3157 & 0.1036 & 0.2504 \\
+        Exclude self-hires
+            & 0.3496 & 0.0349 & 0.3147 & 0.0966 & 0.2530 \\
+        Geographic common support
+            & 0.3549 & 0.0386 & 0.3163 & 0.1042 & 0.2507 \\
+        Minimum 500 memberships
+            & 0.2727 & 0.0256 & 0.2471 & 0.0736 & 0.1990 \\
+        Minimum 1,000 memberships
+            & 0.1699 & 0.0146 & 0.1553 & 0.0457 & 0.1242 \\
+        Exclude five largest employers
+            & 0.3505 & 0.0420 & 0.3085 & 0.1059 & 0.2446 \\
+        \addlinespace
+        \multicolumn{6}{@{}l}{\textit{Alternative source resolution}} \\
+        Merge IPEDS university systems
+            & 0.4160 & 0.0534 & 0.3626 & -- & -- \\
+        Merge reviewed campus aliases
+            & 0.3437 & 0.0363 & 0.3073 & -- & -- \\
+        Merge University of California campuses
+            & 0.3999 & 0.0507 & 0.3491 & -- & -- \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \caption{Sensitivity to excluding influential doctoral sources.
+      Sources are ranked either by weighted degree $s_j$ or by
+      their contribution to shared doctoral sources under uniform
+      field weighting. After exclusion, field profiles are
+      renormalized and null expectations are recalculated.}
+    \label{tab:source-exclusion-sensitivity}
+    \begin{tabular}{@{}rrrrrr@{}}
+        \toprule
+        & & & & \multicolumn{2}{c}{$\Delta(R)$ (pp)} \\
+        \cmidrule(lr){5-6}
+        Excluded & Sources & Memberships
+            & $\Delta(K)$ (pp) & Employer & Regional \\
+        \midrule
+        0 & 930 & 278,949 & 0.3437 & 0.3073 & 0.2450 \\
+        \addlinespace
+        \multicolumn{6}{@{}l}{\textit{Ranked by membership count}} \\
+        1  & 929 & 269,846 & 0.3526 & 0.3179 & 0.2571 \\
+        5  & 925 & 241,867 & 0.3966 & 0.3682 & 0.3121 \\
+        10 & 920 & 214,245 & 0.4532 & 0.4188 & 0.3354 \\
+        20 & 910 & 171,431 & 0.3725 & 0.3507 & 0.3055 \\
+        \addlinespace
+        \multicolumn{6}{@{}l}{\textit{Ranked by shared-source contribution}} \\
+        1  & 929 & 269,846 & 0.3526 & 0.3179 & 0.2571 \\
+        5  & 925 & 241,867 & 0.3966 & 0.3682 & 0.3121 \\
+        10 & 920 & 214,697 & 0.3746 & 0.3501 & 0.2989 \\
+        20 & 910 & 171,431 & 0.3725 & 0.3507 & 0.3055 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \setlength{\tabcolsep}{3pt}
+    \caption{Sensitivity of disciplinary disparity to the omission
+      of individual academic domains. All fields assigned to the
+      omitted domain are excluded, including multiply classified
+      fields. Disparity statistics are in percentage points.}
+    \label{tab:domain-omission-sensitivity}
+    \begin{tabular}{@{}lrrrrr@{}}
+        \toprule
+        & & \multicolumn{2}{c}{Employer null}
+          & \multicolumn{2}{c}{Regional null} \\
+        \cmidrule(lr){3-4}
+        \cmidrule(lr){5-6}
+        Domain omitted
+            & $\Delta(K)$
+            & $\Delta(K_0)$ & $\Delta(R)$
+            & $\Delta(K_0)$ & $\Delta(R)$ \\
+        \midrule
+        None
+            & 0.3437 & 0.0363 & 0.3073 & 0.0986 & 0.2450 \\
+        Applied Sciences
+            & 0.3481 & 0.0361 & 0.3121 & 0.0956 & 0.2526 \\
+        Education
+            & 0.3234 & 0.0234 & 0.3000 & 0.0817 & 0.2417 \\
+        Engineering
+            & 0.3332 & 0.0423 & 0.2910 & 0.1109 & 0.2224 \\
+        Humanities
+            & 0.1463 & 0.0175 & 0.1289 & 0.0392 & 0.1071 \\
+        Mathematics and Computing
+            & 0.3523 & 0.0374 & 0.3149 & 0.1038 & 0.2485 \\
+        Medicine and Health
+            & 0.4127 & 0.0580 & 0.3547 & 0.1304 & 0.2823 \\
+        Natural Sciences
+            & 0.4713 & 0.0550 & 0.4163 & 0.1351 & 0.3362 \\
+        Social Sciences
+            & 0.3741 & 0.0376 & 0.3365 & 0.1093 & 0.2647 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \caption{Employer-block bootstrap statistics under the employer
+      and regional null networks. Intervals span the 2.5th and
+      97.5th percentiles of 999 resamples. The same employer
+      resamples are used under both networks. All values are
+      in percentage points.}
+    \label{tab:extended-bootstrap}
+    \begin{tabular}{@{}lrrrr@{}}
+        \toprule
+        network & Statistic & Full sample & 2.5th & 97.5th \\
+        \midrule
+        Employer
+            & $\Delta(K)$   & 0.3437 & 0.3170 & 0.3872 \\
+            & $\Delta(K_0)$ & 0.0363 & 0.0249 & 0.0557 \\
+            & $\Delta(R)$   & 0.3073 & 0.2879 & 0.3388 \\
+            & $\bar{R}$     & 0.0016 & -0.0139 & 0.0148 \\
+        \addlinespace
+        Regional
+            & $\Delta(K)$   & 0.3437 & 0.3170 & 0.3872 \\
+            & $\Delta(K_0)$ & 0.0986 & 0.0827 & 0.1272 \\
+            & $\Delta(R)$   & 0.2450 & 0.2300 & 0.2683 \\
+            & $\bar{R}$     & 0.0096 & -0.0018 & 0.0185 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \setlength{\tabcolsep}{4pt}
+    \caption{Sensitivity of disciplinary disparity to alternative
+      field-pair inclusion rules. The any-shared-label rule includes
+      multiply classified fields, treating pairs as intradomain
+      when they share at least one domain label. The coincidence
+      restriction retains only pairs satisfying $\tau_{fg}\leq0.5$.}
+    \label{tab:taxonomy-coincidence-sensitivity}
+    \begin{tabular}{@{}lrrrrr@{}}
+        \toprule
+        & \multicolumn{2}{c}{Number of pairs}
+          & \multicolumn{3}{c}{Disparity (pp)} \\
+        \cmidrule(lr){2-3}
+        \cmidrule(lr){4-6}
+        Inclusion rule
+            & Within & Between
+            & $\Delta(K)$
+            & \multicolumn{2}{c}{$\Delta(R)$} \\
+        \cmidrule(lr){5-6}
+            & & & & Employer & Regional \\
+        \midrule
+        Primary
+            & 699 & 4,152 & 0.3437 & 0.3073 & 0.2450 \\
+        Any shared label
+            & 905 & 4,766 & 0.3078 & 0.2702 & 0.2173 \\
+        Coincidence cutoff
+            & 662 & 4,141 & 0.2929 & 0.2642 & 0.2102 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \setlength{\tabcolsep}{3pt}
+    \caption{Minimum, median, and maximum Spearman rank correlations
+      across 48 size-balanced employer partitions under the
+      employer-conditioned and geographically conditioned networks.
+      Both networks use identical partitions and pair restrictions.}
+    \label{tab:extended-partition-correlations}
+    \begin{tabular}{@{}lrrrrrr@{}}
+        \toprule
+        & \multicolumn{3}{c}{Employer null}
+          & \multicolumn{3}{c}{Regional null} \\
+        \cmidrule(lr){2-4}
+        \cmidrule(lr){5-7}
+        Restriction
+            & Min. & Med. & Max.
+            & Min. & Med. & Max. \\
+        \midrule
+        All fields
+            & 0.8675 & 0.8873 & 0.9155
+            & 0.8287 & 0.8522 & 0.8768 \\
+        Intradomain
+            & 0.9153 & 0.9362 & 0.9587
+            & 0.8724 & 0.9118 & 0.9404 \\
+        Interdomain
+            & 0.8641 & 0.8833 & 0.9116
+            & 0.8145 & 0.8433 & 0.8742 \\
+        Interdomain, cutoff
+            & 0.8632 & 0.8825 & 0.9110
+            & 0.8133 & 0.8423 & 0.8735 \\
+        All fields, $\epsilon_{fg}$
+            & 0.8712 & 0.8922 & 0.9116
+            & 0.8519 & 0.8692 & 0.8900 \\
+        Interdomain, $\epsilon_{fg}$, cutoff
+            & 0.8585 & 0.8855 & 0.9049
+            & 0.8314 & 0.8530 & 0.8765 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
 \clearpage
 \section{Notation dictionary}\label{app:notation}
 
@@ -1360,7 +1685,7 @@ See Appendix~\ref{app:concentration}.
     \item[{$H(\mathbf w)$}] Herfindahl--Hirschman index of the pooled profile, or the probability of a shared source in two independent draws from the weighted population.
 \end{description}
 
-\subsubsection*{Constrained random network ensembles}
+\subsubsection*{Constrained random network networks}
 See Section~\ref{subsec:null-models} and Appendix~\ref{app:null-models}.
 \begin{description}
     \item[{$a_{fu},b_{uj},n_u$}] Membership counts at employer $u$ in field $f$, from source $j$, and across all fields and sources, respectively.
