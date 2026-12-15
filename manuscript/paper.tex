@@ -646,7 +646,7 @@ This emergent property seems at least somewhat related to the similarity of the 
 Field similarity, as I employ it here, is entirely qualitative. However, these results suggest that the reproducibility of residual overlap cannot be attributed solely to shared domain membership, potential membership duplication, or additive field effects. Rather, substantial pair-specific structure persists across disjoint employer subsets. 
 
 \subsection{Exposure disparity under individual disturbances}\label{subsec:exposure-disparity-indiv}
-The organization of the network of doctoral-source dependencies affects how disturbances to sources propagate across academia, even when total exposure $L_{\text{sys}}$ is held constant. When only one source is disturbed, the domain exposure is simply the share of that domain supplied by that source. Both the employer and regional nulls preserve each doctoral institution's total membership contribution; so, $\tilde{L}_{\text{sys}} = L_{\text{sys}}$. This property allows direct comparison of differing exposure diffusion structures between null and observed data. Using the interdomain RMS disparity (Section~\ref{subsec:exposure-disparity}), I find that both nulls underestimate the empirical statistic:
+The organization of the network of doctoral-source dependencies affects how disturbances to sources are distributed across academia, even when total exposure $L_{\text{sys}}$ is held constant. When only one source is disturbed, the domain exposure is simply the share of that domain supplied by that source. Both the employer and regional nulls preserve each doctoral institution's total membership contribution; so, $\tilde{L}_{\text{sys}} = L_{\text{sys}}$. This property allows direct comparison of differing distributions of exposure between null and observed data. Using the interdomain RMS disparity\footnote{The statistic is calculated across all 930 possible individual-source disturbances and 28 unordered domain pairs, for 26,040 exposure differences summarized in Table~\ref{tab:null-understimate-interdomain-rms}.} (Section~\ref{subsec:exposure-disparity}), I find that both nulls underestimate the empirical statistic:
 
 \begin{table}[htbp]
   \centering
@@ -673,7 +673,7 @@ The organization of the network of doctoral-source dependencies affects how dist
   \end{tabular}
 \end{table}
 
-Regional conditioning, then, improves the underestimation relative to the employer null but does not reproduce the empirical value. The empirical network exhibits approximately twice the RMS exposure disparity predicted even after accounting for the geographic composition of doctoral recruitment. Of course, this result has structural differences when analyzing it domain-by-domain.
+Regional conditioning, then, improves the underestimation relative to the employer null but does not reproduce the empirical value. The empirical network exhibits approximately twice the RMS exposure disparity predicted even after accounting for the geographic composition of doctoral recruitment. Of course, this result has structural differences when analyzing it domain-by-domain. To examine how this disparity varies across domains for a particular disturbance, I consider UC Berkeley, the largest network doctoral source by membership count. A disturbance to Berkeley yields an aggregate system exposure of 3.2633\% in all three networks.
 
 \begin{figure}[htbp]
   \centering
@@ -689,9 +689,42 @@ Regional conditioning, then, improves the underestimation relative to the employ
 
 The broader pattern of both nulls underestimating RMS exposure disparity
 following a disturbance to UC Berkeley persists through every domain, with the regional null consistently closer to the empirical value. The size of the underprediction varies across domains. In Natural Sciences, the empirical RMS gap is 1.45~pp, just 0.09~pp above the upper limit of the regional null's
-95\% RI. In Medicine and Health, the empirical gap is 2.44~pp, exceeding the employer and regional null estimates by 1.92~pp and 1.13~pp, respectively. Education and Medicine and Health have larger empirical RMS gaps to the other domains than Social Sciences does (2.36 and 2.44~pp versus 1.50~pp). Their own exposure to Berkeley is lower, at 1.37\% and 1.28\%, respectively, compared with 3.76\% in Social Sciences.
+95\% RI. In Medicine and Health, the empirical gap is 2.44~pp, exceeding the employer and regional null estimates by 1.92~pp and 1.13~pp, respectively. Education and Medicine and Health have larger empirical RMS gaps to the other domains than Social Sciences does (2.36 and 2.44~pp versus 1.50~pp). Their own exposure to Berkeley is lower, at 1.37\% and 1.28\%, respectively, compared with 3.76\% in Social Sciences. A domain can have high exposure disparity \emph{because} it has relatively low exposure.
 
-\subsection{Compartmentalization under simultaneous disturbances}
+\subsection{Compartmentalization under simultaneous disturbances}\label{subsec:compartment-simul-disturb}
+Section~\ref{subsec:exposure-disparity-indiv} reports results for a single disturbance, motivating an investigation into multiple simultaneous disturbances. I model five disturbance scenarios:
+\begin{itemize}\label{reference:summary-of-disturbance-types}
+    \item \textbf{IID}, in which every source may be disturbed with the same probability using IID draws from a Bernoulli distribution. $\mathbb{E}[L_{\text{sys}}] = 5.000\%, \sigma_{L_{\text{sys}}} = 2.325~\text{pp}$
+    \item \textbf{Fixed-count}, in which a certain number of sources must be disturbed, but the set of disturbed sources is randomized. $\mathbb{E}[L_{\text{sys}}] = 4.946\%, \sigma_{L_{\text{sys}}} = 2.202~\text{pp}$
+    \item \textbf{Geographically correlated}, in which sources in the same region are disturbed together. $\mathbb{E}[L_{\text{sys}}] = 5.000\%, \sigma_{L_{\text{sys}}} = 5.287~\text{pp}$
+    \item \textbf{Systemically correlated}, in which sources in the same university system are disturbed together. $\mathbb{E}[L_{\text{sys}}] = 5.000\%, \sigma_{L_{\text{sys}}} = 2.584~\text{pp}$
+    \item \textbf{Heterogeneous independence}, in which sources may be disturbed with independent, but not identical, probability. $\mathbb{E}[L_{\text{sys}}] = 10.200\%, \sigma_{L_{\text{sys}}} = 3.376~\text{pp}$
+\end{itemize}
+
+Notably, geographic correlation substantially increases variability in aggregate exposure despite leaving its expected value unchanged. The standard deviation of aggregate exposure is approximately 2.27 times that under IID disturbances. Additionally, heterogeneous disturbances produce much higher expected aggregate exposure. Although the average probability of disturbing an institution remains 5\% under my implementation, the institutions assigned higher disturbance probabilities supply disproportionately large shares of faculty memberships. Even before observing the model results, these summary statistics establish why the disturbance mechanism matters independently of the network's organization.
+
+Recall the mean pairwise exposure-disparity variance defined in \Eqref{eq:mean-pairwise-exposure-disparity-variance}. The greater observed RMS disparity established in Section~\ref{subsec:exposure-disparity-indiv} translates into greater variance in interdomain exposure differences under IID simultaneous disturbances.
+
+Additionally, recall that $N_\ell^{(b)}$ (defined in \Eqref{eq:threshold-exceedance}) counts how many domains reach some specified exposure threshold $\ell$ in disturbance draw $b$. Three statistics of $N_\ell$ are of particular importance: 
+\begin{itemize}
+    \item $\mathbb{E}[N_\ell]$, the expected number of domains reaching the disturbance threshold,
+    \item $\Pr(N_\ell \geq 4)$, the probability of at least half of academia's domains reaching the threshold,
+    \item $\Pr(N_\ell = 8)$, the probability of all domains reaching the threshold.
+\end{itemize}
+% The following results were obtained at $\ell = 10\%$.
+% \begin{table}[htbp]
+%   \centering
+%   \caption{Exposure-threshold exceedance probabilities under $\ell = 10\%$, under three models. The IID disturbance probability is $r=0.05$. Exactly 46 institutions out of 930 are disturbed under fixed-count. The regional disturbance probability is $r=0.05$.}
+%   \label{tab:null-understimate-interdomain-rms}
+%   \begin{tabular}{@{}lrr@{}}
+%     \toprule
+
+%     \bottomrule
+%   \end{tabular}
+% \end{table}
+
+
+
 
 \subsection{Sensitivity of relational structure}
 
