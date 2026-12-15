@@ -202,10 +202,10 @@ The importance of this statistical transformation is as follows.
 The two systems in Fig.~\ref{fig:concentration-same-different-overlap} have the same aggregate source concentration, within-field concentration, and mean cross-field overlap, but their overlap kernels differ. Thus, even under identical source strengths, sink strengths, within-field concentrations, and mean cross-field overlap, the connectivity of the projected network need not be preserved. I therefore investigate the extent to which the relational structure of the empirical kernel can be recovered from constrained descriptions of the source supply network.
 
 \subsection{Constrained random network networks}\label{subsec:null-models}
-\paragraph{Employer-conditioned network}\label{idea:employer-conditioned-null}
+\paragraph{Employer-conditioned network ($\empnull$)}\label{idea:employer-conditioned-null}
 I randomly permute doctoral-source labels among field slots separately within each employer. This preserves each employer's field counts and doctoral-source counts while allowing the assignment of doctoral sources to fields to vary. For each randomized placement network, I compute doctoral-source profiles and an overlap kernel in the same way as for the observed network.
 
-\paragraph{Regional shuffling}\label{idea:regional-shuffles}
+\paragraph{Regional shuffling ($\regnull$)}\label{idea:regional-shuffles}
 Because geographic mobility between doctoral and employing institutions varies across academic fields (\cite{heMeasuringExploringGeographic2019}), I also permute doctoral-source labels within each employer and doctoral-source region. In addition to the employer margins, this preserves the distribution of doctoral-source regions within each field at each employer. I assign sources without a geographic match to a common unmatched category.
 
 For each null, I define the expected overlap kernel $K_0$ and the residual matrix $R$ as
@@ -236,9 +236,9 @@ Some fields have systematically positive or negative residuals across many of th
 I compute the pair-specific residual as $\epsilon_{fg}=R_{fg}-\widehat{\beta}_f-\widehat{\beta}_g$. Comparing these residuals across employer subsets tests whether the same pairs stand out after accounting for additive field effects. In plain language, for some pair of fields $(f,g)$, it may be the case that its residual $R_{fg}$ is primarily a reflection of the excess contribution of one of the fields, rather than behavior descriptive of that pair. So, I separate the residual into each field's contribution $\beta_f$ and $\beta_g$ and add the term $\epsilon_{fg}$, which accounts for any residual that neither field by itself can account for--- implicitly the portion of the residual unique to the pair, not its components. 
 
 \subsection{System partitioning}\label{subsec:employer-splits}
-To buttress my observations, I repeat my measurements on disjoint employers partitions as follows. Given the set of 361 employing universities, I partition it into two disjoint sets $S_1$ and $S_2$. 
+To buttress my observations, I repeat my measurements on disjoint sink partitions as follows. Given the set of 361 employing universities, I partition it into two disjoint sets $S_1$ and $S_2$.
 
-To do so, I first sort employers by their total faculty membership counts. I pair employers with adjacent size ranks, and randomly allocate one employer from each pair to each subset. I then randomly allocate the last employer. I repeat this procedure 48 times. Within each partition, I estimate additive field effects across all pairs of fields satisfying the minimum membership requirement, before restricting the pairwise correlation analysis to eligible interdomain pairs.
+To do so, I first sort sinks by their total faculty membership counts. I pair sinks with adjacent size ranks, and randomly allocate one sink from each pair to each subset. I then randomly allocate the last sink. I repeat this procedure 48 times. Within each partition, I estimate additive field effects across all pairs of fields satisfying the minimum membership requirement, before restricting the pairwise correlation analysis to eligible interdomain pairs.
 
 For each subset, I repeat the calculation of the pair-specific residual described in Section~\ref{subsec:pair-residuals}. In doing so, for each valid pair $(f,g)$,\footnote{\label{fn:coincidence-threshold}For a field pair to be included in this experiment, the fields must be distinct, each have at least 80 faculty memberships in each partition, have unambiguous and different domain membership, and at most half of the memberships in the smaller field can be matched to memberships in the larger field with the same employer and doctoral institution. Specifically, I require that $\tau_{fg} \leq 0.5$: 
 \begin{equation}
@@ -368,9 +368,9 @@ Because field pairs are not independent, I evaluate individual pairwise residual
 The reference scale allows empirical and randomized kernels to be treated symmetrically when standardizing their departures from expectation. For each randomized kernel, I compute the largest absolute standardized residual. Following \cite{ResamplingBasedMultipleTesting}, I compute the corresponding maximum-statistic randomization probability for empirical residuals. This evaluates the magnitude of an individual pairwise residual relative to the largest standardized departure anywhere in the randomized overlap network, accounting for the joint structure of field-pair residuals under the specified null.
 
 \paragraph{Employer-block bootstrap}
-To assess sensitivity to employer composition, I generate 999 bootstrap resamples, each consisting of $N$ employers drawn uniformly with replacement from the observed set of employers. I retain the entire placement tensor slice $\mathcal{F}_{:u:}$ of each sampled employer, preserving its internal placement structure. For each resample, I recompute $K$, $K_0$, and $R$, and calculate the corresponding relational statistics $\bar{R}$, $\Delta(K)$, $\Delta(K_0)$, and $\Delta(R)$.
+To assess sensitivity to sink composition, I generate 999 bootstrap resamples, each consisting of $N$ sinks drawn uniformly with replacement from the observed set of sinks. I retain the entire placement tensor slice $\mathcal{F}_{:u:}$ of each sampled sink, preserving its internal placement structure. For each resample, I recompute $K$, $K_0$, and $R$, and calculate the corresponding relational statistics $\bar{R}$, $\Delta(K)$, $\Delta(K_0)$, and $\Delta(R)$.
 
-I exclude resamples that do not retain full field support and report the 2.5th and 97.5th percentiles of the resulting bootstrap distributions. Whereas the constrained randomizations preserve employer composition while varying the allocation of doctoral sources, the employer-block bootstrap varies employer composition while preserving the allocation of doctoral sources within each sampled employer.
+I exclude resamples that do not retain full field support and report the 2.5th and 97.5th percentiles of the resulting bootstrap distributions. Whereas the constrained randomizations preserve sink composition while varying the allocation of doctoral sources, the employer-block bootstrap varies sink composition while preserving the allocation of doctoral sources within each sampled sink.
 
 \paragraph{Disturbance simulations}
 For event probabilities estimated from $B$ independent disturbance draws, I calculate Monte Carlo standard errors.
@@ -379,7 +379,7 @@ Then, I compute estimated difference in event probabilities and its Monte Carlo 
 
 \subsection{Sensitivity analyses}\label{subsec:sensitivity}
 
-I assess the sensitivity of the observed relational structure to the composition and resolution of the faculty hiring network. To identify the influence of particular employers, domains, and doctoral sources, I repeat the overlap calculations after individually excluding employers and domains, and after excluding sets of the largest contributors to shared doctoral sources.
+I assess the sensitivity of the observed relational structure to the composition and resolution of the faculty hiring network. To identify the influence of particular sinks, domains, and doctoral sources, I repeat the overlap calculations after individually excluding sinks and domains, and after excluding sets of the largest contributors to shared doctoral sources.
 
 To assess the influence of institutional self-hiring, I repeat the analysis after excluding memberships for which the employing and doctoral institutions coincide. I additionally construct a constrained network preserving the self-hire composition within each employer.
 
@@ -393,27 +393,28 @@ For each modified population, I reconstruct the doctoral-source profiles and ove
 
 \begin{figure}[t]
   \centering
-  \begin{minipage}[c]{0.60\linewidth}
+  \begin{minipage}[c]{0.49\linewidth}
     \centering
     \small
     \setlength{\tabcolsep}{4pt}
     \begin{tabular}{@{}lrr@{}}
       \toprule
-      Statistic & Empirical & \shortstack{Employer-\\conditioned} \\
+      Network & Off-diagonal & Diagonal \\
       \midrule
-      Mean off-diagonal overlap & 1.1612\% & 1.1596\% \\
-      Mean diagonal concentration & 2.1302\% & 1.3258\% \\
+      Empirical & 1.1612\% & 2.1302\% \\
+      $\empnull$ & 1.1596\% & 1.3258\% \\
+      $\regnull$ & 1.1516\% & 1.4520\% \\
       \bottomrule
     \end{tabular}
   \end{minipage}\hfill
-  \begin{minipage}[c]{0.38\linewidth}
+  \begin{minipage}[c]{0.49\linewidth}
     \centering
     \includegraphics[width=\linewidth]{../h_figures/output/empirical/mcfo_diagonal_gap.pdf}
   \end{minipage}
   \caption{\textbf{Employer conditioning recovers mean cross-field overlap.}
     The employer-conditioned expectation is within 0.002 percentage points
     of the empirical off-diagonal mean and 0.804 percentage points below
-    the empirical diagonal mean. Rows and columns index employment fields. Shading represents the mean diagonal or off-diagonal entry of each kernel.}\label{fig:mcfo-diagonal-gap}
+    the empirical diagonal mean. Under $\regnull$, the corresponding shortfalls are 0.0096 and 0.6782 percentage points. Rows and columns index employment fields. Shading represents the mean diagonal or off-diagonal entry of each kernel.}\label{fig:mcfo-diagonal-gap}
 \end{figure} 
 
 \subsection{Recovery of MCFO}\label{subsec:mcfo-recovery}
@@ -508,16 +509,16 @@ Just as the MCFO $\bar{K}$ concealed finer-grain structural differences between 
 
 
 \subsection{Reproducibility of pair-specific structure}\label{subsec:pair-spec-repro}
-It appears, then, that the residual matrix is structured according to disciplinary categories. In keeping with the theme of increasing fineness of investigation, I next examine field pairs to identify any that repeatedly exhibit excess or deficient overlap across different groups of employers. To do so, I employ the partitioning methodology described in Section~\ref{subsec:employer-splits}. 
+It appears, then, that the residual matrix is structured according to disciplinary categories. In keeping with the theme of increasing fineness of investigation, I next examine field pairs to identify any that repeatedly exhibit excess or deficient overlap across different groups of sinks. To do so, I employ the partitioning methodology described in Section~\ref{subsec:employer-splits}.
 
 All 107 fields satisfy the minimum membership requirement in both subsets, across all 48 partitions. Neither subset uses the other's employer-level doctoral-source distributions to determine its own expected overlap. For each partition, I compute Spearman rank correlation between the two subsets' pair-specific residual structure:
 \begin{equation}
     \rho_S \Big( \{R_{fg}^{(S_1)}\}_{f\prec g}, \{R_{fg}^{(S_2)}\}_{f\prec g} \Big).
     \label{eq:subset-spearman}
 \end{equation}
-I find that this correlation is high, which suggests that high-residual field pairs are not an artifact of only a few select employers; and, when considering only interdomain pairs, the correlation is extremely similar. The reproducibility of residual overlap patterns, then, is not limited to or highly influenced by fields within the same domain. 
+I find that this correlation is high, which suggests that high-residual field pairs are not an artifact of only a few select sinks; and, when considering only interdomain pairs, the correlation is extremely similar. The reproducibility of residual overlap patterns, then, is not limited to or highly influenced by fields within the same domain.
 
-This high employer-split correlation is suggestive of intriguing field-pair dynamics. The next step in investigating such dynamics is to ascertain what portion of a field pair's residual is contributed by additive single-field effects. A certain field could share more doctoral sources than expected with nearly every other field, which would yield a similar pattern in residual overlap. The additive field effects model (Section~\ref{subsec:pair-residuals}) addresses this potential confounding structure. After estimating and removing field effects, I recompute the correlation:
+This high sink-split correlation is suggestive of intriguing field-pair dynamics. The next step in investigating such dynamics is to ascertain what portion of a field pair's residual is contributed by additive single-field effects. A certain field could share more doctoral sources than expected with nearly every other field, which would yield a similar pattern in residual overlap. The additive field effects model (Section~\ref{subsec:pair-residuals}) addresses this potential confounding structure. After estimating and removing field effects, I recompute the correlation:
 \begin{equation}
   \rho_{\mathrm S}\Bigl(
     \{\epsilon_{fg}^{(S_1)}\}_{f\prec g},
@@ -525,24 +526,24 @@ This high employer-split correlation is suggestive of intriguing field-pair dyna
   \Bigr) 
   \label{eq:field-effects-accounted}
 \end{equation}
-I find that even under this restriction, the correlation remains high; in fact, the persistence of the high correlation is strikingly consistent. I repeated the comparison and correlation calculation over 48 distinct employer splits:
+I find that even under this restriction, the correlation remains high; in fact, the persistence of the high correlation is strikingly consistent. I repeated the comparison and correlation calculation over 48 distinct sink splits:
 \begin{table}[htbp]
   \raggedleft
-  \caption{Field-pair residual rank correlations across 48 employer splits.
+  \caption{Field-pair residual rank correlations across 48 sink splits.
     In the right panel, diamonds mark medians, thick bars span the
     interquartile range, and thin bars span the full observed range.
     ``Cutoff'' denotes $\tau_{fg}\leq 0.5$
     (Footnote~\ref{fn:coincidence-threshold}).}
   \label{tab:correlation-pairwise-modes}
-  \raisebox{10pt}{%
+  \raisebox{12.5pt}{%
   \begin{minipage}[c]{0.55\linewidth}
     \centering
     \small
-    \renewcommand{\arraystretch}{1.25}
+    \renewcommand{\arraystretch}{1.34}
     \setlength{\tabcolsep}{4pt}
     \begin{tabular}{@{}lrrr@{}}
       \toprule
-      Restriction & $n$ pairs & Med.\ $\rho_S (\empnull)$ & $\rho_S (\regnull) $ \\
+      Restriction & $n$ pairs & Med.\ $\rho_S^{\empnull}$ & Med.\ $\rho_S^{\regnull}$ \\
       \midrule
       All fields                               & 5,671 & 0.8873 & 0.8522\\
       Intradomain                              &   699 & 0.9362 & 0.9118\\
@@ -559,7 +560,7 @@ I find that even under this restriction, the correlation remains high; in fact, 
   \end{minipage}
 \end{table}
 
-Even under the least correlated of the 48 partitions out of any of the restriction modes, the adjusted correlation remains above 0.85. In the most restrictive comparison (interdomain, cutoff applied, adjusted residual) the median, minimum, and maximum correlations are 0.8855, 0.8585, and 0.9049 under the employer null and 0.8530, 0.8314, 0.8765 under the regional null, respectively. This evidence more strongly suggests that not only is the pair-specific residual structure reproducible, its reproducibility cannot solely be attributed to shared domain membership, doubly-identified faculty, or the effects of a single field; more broadly, the structure is at least partially an emergent property of the field pairs themselves.  
+Across the 48 partitions, the minimum all-field adjusted correlation is 0.8712 under $\empnull$ and 0.8519 under $\regnull$. In the full sample, the two nulls yield similar rankings of the 5,671 adjusted field-pair residuals ($\rho_S=0.9388$). In the most restrictive comparison (interdomain, cutoff applied, adjusted residual) the median, minimum, and maximum correlations are 0.8855, 0.8585, and 0.9049 under the employer null and 0.8530, 0.8314, 0.8765 under the regional null, respectively. This evidence more strongly suggests that not only is the pair-specific residual structure reproducible, its reproducibility cannot solely be attributed to shared domain membership, doubly-identified faculty, or the effects of a single field; more broadly, the structure is at least partially an emergent property of the field pairs themselves.
 
 This emergent property seems at least somewhat related to the similarity of the two fields, as seen in Table~\ref{tab:related-fields}. While this is a reasonable extrapolation, further analysis complicates this. Table~\ref{tab:field-relatedness-examples} shows that while superficial similarity is common among the field pairs with the highest adjusted residuals, it is not a requirement, nor is dissimilarity for lower adjusted residuals.
 
@@ -709,7 +710,7 @@ Recall the mean pairwise exposure-disparity variance defined in \Eqref{eq:mean-p
   \small
   \begin{tabular}{@{}lrrr@{}}
     \toprule
-    Disturbance scenario & Empirical variance & Employer null & Regional null \\
+    Disturbance scenario & Empirical variance & $\empnull$ & $\regnull$ \\
     \midrule
     IID         & $2.864\times10^{-4}$ & $2.125\times10^{-5}$ & $6.947\times10^{-5}$ \\
     Fixed count & $2.838\times10^{-4}$ & $2.106\times10^{-5}$ & $6.883\times10^{-5}$ \\
@@ -804,28 +805,28 @@ The last results I discuss involve sensitivity of the observed and tested relati
 
 I find that residual disciplinary organization is generally not sensitive to the inclusion or exclusion of particular institutions, but sensitive to disciplinary composition as well as field size. This holds under both null networks. 
 
-The first method of sensitivity analysis involved removing each employer one by one to assess if any specific sink heavily defined the network; the most extreme change in any direction was less than 1.6\%; not one single-sink removal under either null preserved less than 99\% of the original disparity. 
+The first method of sensitivity analysis involved removing each sink one by one to assess if any specific sink heavily defined the network; the most extreme change in any direction was less than 1.6\%; not one single-sink removal under either null preserved less than 99\% of the original disparity.
 
-This result is strengthened by employer-block bootstrapping, in which I reassemble the full network tensor $\mathcal{F}$ by treating each employer slice $\mathcal{F}_{:u:}$ as an indivisible block and draw 361 such blocks with replacement; by the 63.2\% rule, each bootstrapped network has an expected 228 distinct employers, representing a much greater omission proportion (133/361) than single-employer checks. I repeat this approach 999 times and obtain the central 95\% interval. The original $\Delta(R)$ remains well within the interval under both nulls.
+This result is strengthened by employer-block bootstrapping, in which I reassemble the full network tensor $\mathcal{F}$ by treating each sink slice $\mathcal{F}_{:u:}$ as an indivisible block and draw 361 such blocks with replacement; by the 63.2\% rule, each bootstrapped network has an expected 228 distinct sinks, representing a much greater omission proportion (133/361) than single-sink checks. I repeat this approach 999 times and obtain the central 95\% interval. The original $\Delta(R)$ remains well within the interval under both nulls.
 
 
 \begin{table}[htbp]
     \centering
     \small
     \caption{Sensitivity of residual disciplinary disparity to
-      employer composition. All disparity values are in percentage
+      sink composition. All disparity values are in percentage
       points. Individual omissions are evaluated across all 361
-      employers; bootstrap intervals contain the central 95\%
+      sinks; bootstrap intervals contain the central 95\%
       of 999 employer-block resamples.}
     \label{tab:employer-composition-sensitivity}
     \begin{tabular}{@{}lrr@{}}
         \toprule
-        Statistic & Employer null & Regional null \\
+        Statistic & $\empnull$ & $\regnull$ \\
         \midrule
         Full-network $\Delta(R)$
             & 0.3073 & 0.2450 \\
         \addlinespace
-        \multicolumn{3}{@{}l}{\textit{Individual employer omissions}} \\
+        \multicolumn{3}{@{}l}{\textit{Individual sink omissions}} \\
         Minimum $\Delta(R)$
             & 0.3044 & 0.2431 \\
         Maximum $\Delta(R)$
@@ -841,7 +842,7 @@ This result is strengthened by employer-block bootstrapping, in which I reassemb
         97.5th percentile
             & 0.3388 & 0.2683 \\
         \addlinespace
-        Exclude five largest employers
+        Exclude five largest sinks
             & 0.3085 & 0.2446 \\
         \bottomrule
     \end{tabular}
@@ -849,7 +850,22 @@ This result is strengthened by employer-block bootstrapping, in which I reassemb
 
 Self-hiring occurs more frequently than expected under degree-preserving network randomization and varies substantially across academic domains~\citep{wapmanQuantifyingHierarchyDynamics2022a}. Self-hiring could contribute to residual disciplinary overlap if universities disproportionately retain their own graduates within particular groups of fields. To assess whether differential self-hiring contributes to the observed disciplinary disparity, I repeat both null analyses after excluding all self-hires. I find that removing self-hires only slightly increases the disparity under both nulls, indicating that these self-loops are unnecessary for the residual disciplinary organization to occur.
 
-Another plausible explanation for observed disciplinary disparity is that a handful of major doctoral institutions disproportionately supply particular academic domains. If this is the case, removing them should heavily diminish $\Delta(R)$ under both nulls. To assess this, I rank all 930 sources by weighted degree $s$ and exclude the largest 1, 5, 10, nd 20 sources, 
+Another plausible explanation for observed disciplinary disparity is that a handful of major doctoral institutions disproportionately supply particular academic domains. If this is the case, removing them should heavily diminish $\Delta(R)$ under both nulls. To assess this, I rank all 930 sources by weighted degree $s$ and exclude the largest 1, 5, 10, and 20 sources (Fig.~\ref{fig:source-exclusion-disparity}).
+
+\begin{figure}[htbp]
+  \centering
+  \begin{minipage}[c]{0.26\linewidth}
+    \caption{\textbf{Excluding major doctoral sources increases residual disparity.}
+      Under both $\empnull$ and $\regnull$, $\Delta(R)$ peaks after the ten
+      largest sources are removed and remains above baseline after twenty.
+      Sources are ranked by membership count.}
+    \label{fig:source-exclusion-disparity}
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.70\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{../h_figures/output/empirical/source_exclusion_disparity.pdf}
+  \end{minipage}
+\end{figure}
 
 \begin{table}[htbp]
     \centering
@@ -867,7 +883,7 @@ Another plausible explanation for observed disciplinary disparity is that a hand
         \cmidrule(lr){2-3}
         \cmidrule(lr){4-5}
         Modification
-            & Employer & Regional & Employer & Regional \\
+            & $\empnull$ & $\regnull$ & $\empnull$ & $\regnull$ \\
         \midrule
         Primary analysis
             & 0.3073 & 0.2450 & -- & -- \\
@@ -1405,7 +1421,7 @@ The estimated difference in event probabilities and its Monte Carlo standard err
   \small
   \begin{tabular}{@{}llrrr@{}}
     \toprule
-    Threshold & Scenario & Empirical & Employer null & Regional null \\
+    Threshold & Scenario & Empirical & $\empnull$ & $\regnull$ \\
     \midrule
     $5\%$  & IID         & 3.5235 & 3.5651 & 3.5466 \\
            & Fixed count & 3.4939 & 3.5396 & 3.5256 \\
@@ -1437,8 +1453,8 @@ The estimated difference in event probabilities and its Monte Carlo standard err
     \label{tab:extended-population-sensitivity}
     \begin{tabular}{@{}lrrrrr@{}}
         \toprule
-        & & \multicolumn{2}{c}{Employer null}
-          & \multicolumn{2}{c}{Regional null} \\
+        & & \multicolumn{2}{c}{$\empnull$}
+          & \multicolumn{2}{c}{$\regnull$} \\
         \cmidrule(lr){3-4}
         \cmidrule(lr){5-6}
         Population
@@ -1462,7 +1478,7 @@ The estimated difference in event probabilities and its Monte Carlo standard err
             & 0.2727 & 0.0256 & 0.2471 & 0.0736 & 0.1990 \\
         Minimum 1,000 memberships
             & 0.1699 & 0.0146 & 0.1553 & 0.0457 & 0.1242 \\
-        Exclude five largest employers
+        Exclude five largest sinks
             & 0.3505 & 0.0420 & 0.3085 & 0.1059 & 0.2446 \\
         \addlinespace
         \multicolumn{6}{@{}l}{\textit{Alternative source resolution}} \\
@@ -1490,7 +1506,7 @@ The estimated difference in event probabilities and its Monte Carlo standard err
         & & & & \multicolumn{2}{c}{$\Delta(R)$ (pp)} \\
         \cmidrule(lr){5-6}
         Excluded & Sources & Memberships
-            & $\Delta(K)$ (pp) & Employer & Regional \\
+            & $\Delta(K)$ (pp) & $\empnull$ & $\regnull$ \\
         \midrule
         0 & 930 & 278,949 & 0.3437 & 0.3073 & 0.2450 \\
         \addlinespace
@@ -1520,8 +1536,8 @@ The estimated difference in event probabilities and its Monte Carlo standard err
     \label{tab:domain-omission-sensitivity}
     \begin{tabular}{@{}lrrrrr@{}}
         \toprule
-        & & \multicolumn{2}{c}{Employer null}
-          & \multicolumn{2}{c}{Regional null} \\
+        & & \multicolumn{2}{c}{$\empnull$}
+          & \multicolumn{2}{c}{$\regnull$} \\
         \cmidrule(lr){3-4}
         \cmidrule(lr){5-6}
         Domain omitted
@@ -1600,7 +1616,7 @@ The estimated difference in event probabilities and its Monte Carlo standard err
             & $\Delta(K)$
             & \multicolumn{2}{c}{$\Delta(R)$} \\
         \cmidrule(lr){5-6}
-            & & & & Employer & Regional \\
+            & & & & $\empnull$ & $\regnull$ \\
         \midrule
         Primary
             & 699 & 4,152 & 0.3437 & 0.3073 & 0.2450 \\
@@ -1617,14 +1633,14 @@ The estimated difference in event probabilities and its Monte Carlo standard err
     \small
     \setlength{\tabcolsep}{3pt}
     \caption{Minimum, median, and maximum Spearman rank correlations
-      across 48 size-balanced employer partitions under the
+      across 48 size-balanced sink partitions under the
       employer-conditioned and geographically conditioned networks.
       Both networks use identical partitions and pair restrictions.}
     \label{tab:extended-partition-correlations}
     \begin{tabular}{@{}lrrrrrr@{}}
         \toprule
-        & \multicolumn{3}{c}{Employer null}
-          & \multicolumn{3}{c}{Regional null} \\
+        & \multicolumn{3}{c}{$\empnull$}
+          & \multicolumn{3}{c}{$\regnull$} \\
         \cmidrule(lr){2-4}
         \cmidrule(lr){5-7}
         Restriction
@@ -1710,10 +1726,10 @@ See Sections~\ref{subsec:overlap-statistics} and~\ref{subsec:pair-residuals}, an
     \item[{$\epsilon_{fg}$}] Pair-specific residual after subtracting the fitted field effects, $R_{fg}-\widehat\beta_f-\widehat\beta_g$.
 \end{description}
 
-\subsubsection*{Employer partitioning}
+\subsubsection*{Sink partitioning}
 See Section~\ref{subsec:employer-splits}.
 \begin{description}
-    \item[{$S_1,S_2$}] The two disjoint, size-balanced employer subsets in a partition. A superscript $(S_1)$ or $(S_2)$ identifies the subset used to estimate a statistic.
+    \item[{$S_1,S_2$}] The two disjoint, size-balanced sink subsets in a partition. A superscript $(S_1)$ or $(S_2)$ identifies the subset used to estimate a statistic.
     \item[{$\tau_{fg}$}] Upper bound on membership coincidence, expressed as the share of the smaller field's memberships that could match the larger field on employer and doctoral source. The cutoff is $\tau_{fg}\leq0.5$ where specified.
     \item[{$\rho_{\mathrm S}$}] Spearman rank correlation of matched field-pair residuals across the two subsets, computed either on $R_{fg}$ or on $\epsilon_{fg}$.
 \end{description}
