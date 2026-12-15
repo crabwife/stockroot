@@ -675,12 +675,19 @@ Regional conditioning, then, improves the underestimation relative to the employ
 
 \begin{figure}[htbp]
   \centering
-    \includegraphics[width=\linewidth]{../h_figures/output/empirical/single_source_focal_rms_disparity.pdf}  \caption{\textbf{Within-domain overlap and residuals by domain.}
-    Domain-by-domain RMS disparity following a disturbance to UC Berkeley under the empirical, employer-null, and regional-null networks. The same general pattern persists throughout; both null networks underestimate RMS disparity, but the regional null does so less severely than the employer null.}
+    \includegraphics[width=\linewidth]{../h_figures/output/empirical/single_source_focal_rms_disparity.pdf} 
+    \caption{\textbf{Exposure disparity by domain under a UC Berkeley disturbance.}
+    For each domain, bar heights show the root-mean-square difference
+    between its exposure and the exposures of the other seven domains.
+    Both nulls underestimate this disparity in every domain, with the
+    regional null closer to the empirical value throughout. Error bars
+    show central 95\% reference intervals under each null.}
   \label{fig:ucberkeley-rms-disparity}
 \end{figure}
 
-While the broader pattern in which the empirical RMS disparity is larger than either of the null RMS disparities, and the regional null improves on the employer null, there are structural differences. For instance, under Natural Sciences, the 95\% RI of the regional null comes close to the empirical value, whereas in Medicine and Health, the empirical value far exceeds both null values. Even considering the empirical data alone, it is apparent that UC Berkeley, if disturbed, exposes the system to far greater shocks in Education and Medicine and Health than it does in Social Sciences. 
+The broader pattern of both nulls underestimating RMS exposure disparity
+following a disturbance to UC Berkeley persists through every domain, with the regional null consistently closer to the empirical value. The size of the underprediction varies across domains. In Natural Sciences, the empirical RMS gap is 1.45~pp, just 0.09~pp above the upper limit of the regional null's
+95\% RI. In Medicine and Health, the empirical gap is 2.44~pp, exceeding the employer and regional null estimates by 1.92~pp and 1.13~pp, respectively. Education and Medicine and Health have larger empirical RMS gaps to the other domains than Social Sciences does (2.36 and 2.44~pp versus 1.50~pp). Their own exposure to Berkeley is lower, at 1.37\% and 1.28\%, respectively, compared with 3.76\% in Social Sciences.
 
 \subsection{Compartmentalization under simultaneous disturbances}
 
