@@ -1,0 +1,55 @@
+% Standalone figure blocks for the Discussion. Paths relative to manuscript/.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{../h_figures/output/empirical/matched_exposure_regional.pdf}
+    \caption{\textbf{Equal system exposure can accompany different interdomain disparities.}
+    Each panel pairs membership-weighted system exposure with the RMS of the
+    28 pairwise differences in domain exposure for the same disturbance.
+    The 12,000 shared draws have source disturbance probability \(0.05\) and
+    within-region correlation \(0.35\). System exposure is identical across
+    networks on each draw. The employer-conditioned (E) and regionally
+    conditioned (ER) panels pool all draws across 160 equally weighted
+    networks apiece. Filled contours show unit-mass joint densities estimated
+    on a grid with Gaussian smoothing (horizontal and vertical bandwidths
+    \(0.25\) and \(0.10\) percentage points, respectively).
+    Densities below \(0.0005~\mathrm{pp}^{-2}\) are white.
+    Orange lines connect medians in 24 equal-count bins of system exposure.}
+    \label{fig:matched-exposure-regional}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{../h_figures/output/empirical/radial_allocation.pdf}
+    \caption{\textbf{The same number of domains can reach a threshold in different ways.}
+    A single disturbance of 46 sources exposes \(9.44\%\) of memberships in every
+    network. Among the top \(5\%\) of 12,000 fixed-count draws by system exposure,
+    the selected draw is closest to the median empirical RMS disparity in that
+    stratum. Bar length gives domain exposure. Dots mark empirical values or
+    means over 160 employer-conditioned (E) or regionally conditioned (ER)
+    networks. Whiskers span the 2.5th to 97.5th percentiles across networks.
+    RMS differences over 28 domain pairs and counts at or above \(10\%\)
+    describe the displayed profiles. Both the empirical and ER mean profiles
+    reach \(10\%\) in three domains, with Engineering in the empirical set
+    replaced by Social Sciences in the ER set.}
+    \label{fig:radial-allocation}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{../h_figures/output/empirical/disturbance_resolution.pdf}
+    \caption{\textbf{Recovery of exposure disparity and joint exceedance depends on disturbance correlation.}
+    Each source has disturbance probability \(0.05\). Within each region, all
+    sources share one outcome with probability \(\gamma\) and otherwise receive
+    independent outcomes. Unmatched sources form singleton disturbance groups
+    but share a placement category.
+    \textbf{A} Analytical underestimation \(100(1-V_0/V_{\mathrm{emp}})\),
+    where \(V\) averages \(\operatorname{Var}(L_d-L_e)\) over 28 domain pairs
+    and \(V_0\) averages this quantity across randomized networks.
+    \textbf{B, C} Employer-conditioned (E) and regionally conditioned (ER)
+    errors in the probability that all eight domains reach threshold \(\ell\).
+    Positive values indicate overprediction. Both maps use the same
+    zero-centered inverse hyperbolic sine scale (scale parameter \(0.25\) pp).
+    Each correlation uses 48,000 paired draws and the same 160 networks per null.
+    Circles mark \(\gamma=0.35\) and thresholds of \(5\%\), \(10\%\), and \(15\%\).}
+    \label{fig:disturbance-resolution}
+\end{figure}
