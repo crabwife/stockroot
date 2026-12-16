@@ -988,50 +988,26 @@ Notably, the employer and regional ensembles exhibit similar relative sensitivit
 
 \newpage
 \section{Discussion}\label{sec:discussion}
+These results are a story of analysis of the same network at increasingly fine resolution, motivated by the simple fact that averages conceal structures in what they are averaging, just like any summary statistic. I explore how increasing the `magnification' of the statistical and analytical lens with which a network is considered reveals more complex relational structures and provides insights into emergent properties observed at coarser levels.
 
-The aggregate distribution of supply is insufficient to characterize the organization of shared dependencies in the U.S. faculty hiring network. Even when a constrained random network closely reproduces mean cross-field overlap, it can fail to reproduce which fields share doctoral sources. Further, additional constraints can improve the recovery of individual relationships while worsening agreement in aggregate statistics. These results illustrate the dependence of network-model fidelity on the resolution at which consistency is assessed.
-
-% In document
 \begin{figure}[htbp]
     \centering
-    \begin{tikzpicture}[
-        level/.style={
-            draw=black!65,
-            rounded corners=2pt,
-            minimum width=0.2\linewidth,
-            minimum height=1.45cm,
-            align=center,
-            inner sep=6pt
-        },
-        transition/.style={
-            -{Stealth[length=2.5mm]},
-            semithick,
-            draw=black!65
-        },
-        node distance=0.65cm,
-        font=\small
-    ]
+    \begin{tikzpicture}[level/.style={draw=black!65,rounded corners=2pt,minimum width=0.2\linewidth,minimum height=1.45cm,align=center,inner sep=6pt},transition/.style={-{Stealth[length=2.5mm]},semithick,draw=black!65},node distance=0.65cm,font=\small]
 
     \node[level, fill=black!3] (supply) {
-        \textbf{Aggregate supply} \quad $H(\mathbf{w})$\\[3pt]
-        Membership-weighted source concentration
-    };
+        \textbf{Aggregate supply} \quad $H(\mathbf{w})$\\[3pt]Membership-weighted source concentration};
 
     \node[level, fill=black!6, below=of supply] (mean) {
         \textbf{Mean relational structure} \quad $\bar{K}$\\[3pt]
-        Average cross-field overlap
-    };
+        Average cross-field overlap};
 
     \node[level, fill=black!9, below=of mean] (domain) {
         \textbf{Disciplinary organization} \quad $\Delta(K)$\\[3pt]
-        Within- and between-domain differences
-    };
+        Within- and between-domain differences};
 
     \node[level, fill=black!12, below=of domain] (pair) {
         \textbf{Individual relationships} \quad $K_{fg},\;\epsilon_{fg}$\\[3pt]
-        Field-pair overlap and adjusted residuals
-    };
-
+        Field-pair overlap and adjusted residuals};
     \draw[transition] (supply) -- (mean);
     \draw[transition] (mean) -- (domain);
     \draw[transition] (domain) -- (pair);
@@ -1041,7 +1017,6 @@ The aggregate distribution of supply is insufficient to characterize the organiz
         -- node[midway, above, sloped, font=\footnotesize]
         {Increasing relational resolution}
         ([xshift=0.55cm]pair.south east);
-
     \end{tikzpicture}
     \caption{Hierarchy of relational resolution in the doctoral
     origins network. Recovery at one resolution does not guarantee
@@ -1049,7 +1024,11 @@ The aggregate distribution of supply is insufficient to characterize the organiz
     \label{fig:relational-resolution}
 \end{figure}
 
+The U.S. faculty hiring network can be reproduced in average overlap while differing greatly in which sinks share which sources; preserving the disciplinary composition and doctoral-source totals of each employer recovers mean cross-field overlap to within just 0.002 percentage points. Further conditioning on source region moves that mean slightly farther from the observed value while reducing mean absolute error across field pairs by 25.8\%. These comparisons distinguish several levels of agreement, from the concentration of doctoral production to the overlap of particular fields (Fig.~`\ref{fig:relational-resolution}`). The choice of statistic, then, impacts what we conclude a network model has recovered.
 
+Fields in the same domain share doctoral sources more often than either reference predicts; disciplinary boundaries account for part of this organization. Even among fields in different domains, the ranking of pair-specific deviations is similar across disjoint sets of employers after removing each field's general tendency to share sources. The median rank correlation for this comparison is 0.89 under the employer-conditioned reference and 0.85 under the regional reference. Thus, which fields share unusually many or few doctoral sources is a reproducible feature of the observed hiring network, including across conventional disciplinary boundaries.
+
+Under independent source disturbances, some pairs of fields reach high exposure together more often than their individual exposure probabilities would suggest (Fig.~`\ref{fig:domain-exposure}`). The employer-conditioned reference yields a denser set of displayed connections. For example, several associations involving Medicine and Health cross the display threshold under employer conditioning, whereas its associations fall below that threshold in both the observed and regionally conditioned networks. The domain-level exceedance results show a related pattern. At the 10\% exposure threshold, more domains reach high exposure on average in the observed network than either reference predicts, yet all eight domains reach it together less often. High exposure can therefore be more common across individual domains while being less synchronized across academia as a whole.
 
 \begin{figure}[htbp]
     \includegraphics[width=\linewidth]{../h_figures/output/empirical/domain_coexposure.pdf}
@@ -1058,7 +1037,15 @@ The aggregate distribution of supply is insufficient to characterize the organiz
     \label{fig:domain-exposure}
 \end{figure}
 
+The same set of disturbed doctoral sources yields exactly the same system-wide exposure in all three networks because their pooled source shares are identical. What differs is the spread of exposure across domains (Fig.~`\ref{fig:matched-exposure-regional}`). In the bin centered at 17.2\% system-wide exposure under geographically correlated disturbances, median interdomain disparity is 4.73 percentage points in the observed network, 1.62 under employer conditioning, and 4.68 under regional conditioning. In this part of the distribution, preserving the regional composition of recruitment recovers much of the observed disparity. System-wide exposure alone leaves that disparity undetermined.
 
+\begin{figure}[htbp]
+    \includegraphics[width = \linewidth]{../h_figures/output/empirical/matched_exposure_regional.pdf}
+    \caption{\textbf{Interdomain exposure disparity under identical system-wide exposure.} Each panel shows the joint density of system-wide exposure and the realized RMS difference in exposure across the 28 distinct domain pairs under geographically correlated disturbances ($r=0.05$, $\gamma=0.35$). I apply the same 12,000 disturbance realizations to the empirical network and to each of 160 randomized networks under $\empnull$ and $\regnull$, yielding identical marginal distributions of system-wide exposure across panels. Null densities pool all 1,920,000 network--disturbance combinations per ensemble. Orange lines connect median disparities within 24 equal-frequency bins of system-wide exposure. All panels share a common density scale and Gaussian smoothing bandwidths of 0.25~pp horizontally and 0.10~pp vertically.}
+    \label{fig:matched-exposure-regional}     
+\end{figure}
+
+The value of preserving source regions increases as institutions within a region are more likely to be disturbed together (Fig.~`\ref{fig:disturbance-resolution}`). When disturbances are independent, the regional reference underestimates interdomain disparity variance by about 76\%. That error falls to 35\% at the intermediate correlation used above and to less than 1\% when sources within each region are disturbed together. In the latter case, a domain’s total dependence on a region determines its exposure to disturbances shared by that region. The heatmaps show that the exposure threshold matters as well. At the intermediate correlation, the regional reference closely reproduces the probability that all eight domains reach 15\% exposure even while it substantially underestimates disparity variance. Agreement about an academia-wide event can coexist with substantial error in how exposure varies across domains.
 
 \begin{figure}[htbp]
     \includegraphics[width = \linewidth]{../h_figures/output/empirical/disturbance_resolution.pdf}
@@ -1066,12 +1053,12 @@ The aggregate distribution of supply is insufficient to characterize the organiz
     \label{fig:disturbance-resolution}  
 \end{figure}
 
+In the faculty hiring network, pooled doctoral-source shares determine the total exposure to a specified disturbance, and the allocation of those sources across fields determines who shares that exposure. The detail needed to characterize this allocation depends on which sources tend to be disturbed together and which feature of exposure is of interest. Here, exposure is the share of observed faculty memberships tied to disturbed sources. How those disturbances would affect future hiring remains a separate question about how doctoral institutions, employers, and fields respond over time.
 
-\begin{figure}[htbp]
-    \includegraphics[width = \linewidth]{../h_figures/output/empirical/matched_exposure_regional.pdf}
-    \caption{\textbf{Interdomain exposure disparity under identical system-wide exposure.} Each panel shows the joint density of system-wide exposure and the realized RMS difference in exposure across the 28 distinct domain pairs under geographically correlated disturbances ($r=0.05$, $\gamma=0.35$). I apply the same 12,000 disturbance realizations to the empirical network and to each of 160 randomized networks under $\empnull$ and $\regnull$, yielding identical marginal distributions of system-wide exposure across panels. Null densities pool all 1,920,000 network--disturbance combinations per ensemble. Orange lines connect median disparities within 24 equal-frequency bins of system-wide exposure. All panels share a common density scale and Gaussian smoothing bandwidths of 0.25~pp horizontally and 0.10~pp vertically.}
-    \label{fig:matched-exposure-regional}     
-    \end{figure}
+\paragraph{Limitations.} A primary limitation of this research is the data upon which it relies. The data, sourced from AARC, only covers 2011--2023, a limited slice of academic history that limits our empirical conclusions to that interval. Further, I rely on AARC's classification of fields and domains, which are not universal or inherent but rather convenient consensuses. I do not account for doctoral programs or entire institutions closing or opening within the temporal extent of the data. These limitations led me to analyze the faculty hiring network as a cumulative or record-keeping network rather than a live flow model. I also do not account for what field any faculty member comes from. While AARC lists `terminal degree' as an optional reference field in its data, the prepared data, which I retrieved from \cite{wapmanQuantifyingHierarchyDynamics2022a}, does not include this information. Lastly, I do not account for which doctoral programs any institution actually offers; a source $j$ in our data may have limited contribution to field $f$ or even domain $d$ because it does not a doctoral program that leads to that field or domain. My analysis treats all sources as structurally equal producers. 
+
+\paragraph{Future work.} In keeping with the spirit of this research, future work would involve greater fineness of investigation and more detailed data. With data use agreements from AARC, access to identified data including terminal degrees and exact membership identifiers would allow investigators to control for overlap exactly as well as field-to-field network dynamics. CV or course catalog scraping could identify what doctoral degrees institutions can actually produce. SpringRank data could allow for the consideration of institutional prestige as a confounding variable. Further, with insight on temporal hiring dynamics, the data could be split into appropriate temporal slices to model network changes over time. This last approach would be especially useful as major external and internal funding cutbacks take effect across American academia, leading to depressed graduate enrollment, closing programs, and smaller institutions closing down entirely, all sources of disturbance; my preliminary atemporal exposure-disparity models motivate work in this direction.
+ 
 
 \section*{Acknowledgments}
 The author expresses her gratitude for the input of Dr.\ Sam Zhang, William H. W. Thompson, Jeremy Elliot, and Jack D'Iorio, who variously provided editing, methodological insight, and sanity checks essential to this paper.
