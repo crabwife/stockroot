@@ -1,0 +1,737 @@
+model,scenario,threshold,field_a,field_b,A,B,Q,q_networks,network_se_B,tree,mutual,above,cutoff,neighbors,shown
+Empirical,iid,0.1,Accounting,Marketing,0.02266666666666667,0.021158701388888892,0.5668845911111055,1,,True,True,False,0.04,3,False
+Empirical,iid,0.1,Aerospace Engineering,Agricultural Engineering,0.04766666666666667,0.041630541666666666,0.5818983316880387,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Aerospace Engineering,Architecture,0.050166666666666665,0.04097990277777778,0.4728926493676901,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Aerospace Engineering,Chemical Engineering,0.05275,0.04543490277777778,0.5811515581175429,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Aerospace Engineering,Civil Engineering,0.04925,0.04199729166666667,0.5392920887606242,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Aerospace Engineering,Computer Engineering,0.048,0.042346006944444445,0.6102436030054826,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Aerospace Engineering,Computer Science,0.04675,0.040830854166666666,0.5759478390457993,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Aerospace Engineering,Electrical Engineering,0.0575,0.05106614583333333,0.6929475931818453,1,,False,True,True,0.04,3,True
+Empirical,iid,0.1,Aerospace Engineering,Environmental Engineering,0.051666666666666666,0.04414100694444444,0.557327483992859,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Aerospace Engineering,Industrial Engineering,0.05366666666666667,0.04538454166666667,0.5486492447707054,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Aerospace Engineering,Materials Engineering,0.055,0.047107805555555556,0.5820514049180752,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Aerospace Engineering,Mechanical Engineering,0.07291666666666667,0.06514925,0.8108163733313735,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Aerospace Engineering,Operations Research,0.05358333333333333,0.046377416666666664,0.5973063671922354,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Aerospace Engineering,Systems Engineering,0.05383333333333333,0.04669760416666666,0.6041353569140322,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Agricultural Economics,Agronomy,0.07791666666666666,0.06348958333333332,0.6008136680794208,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Agricultural Economics,Animal Sciences,0.06166666666666667,0.050038437500000005,0.5202802609554947,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Agricultural Economics,Entomology,0.05975,0.04841993055555555,0.5093019727071754,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Agricultural Economics,Food Science,0.06391666666666666,0.05432746527777778,0.6160187248335751,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Agricultural Economics,Horticulture,0.07625,0.061159270833333335,0.5677608737544024,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Agricultural Economics,Plant Pathology,0.06858333333333333,0.05547392361111111,0.5471532494340245,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Agricultural Economics,Plant Sciences,0.06275,0.0523625,0.572630904091118,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Agricultural Economics,Soil Science,0.06333333333333334,0.05246493055555556,0.562202425197099,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Agricultural Economics,Veterinary Medical Sciences,0.06808333333333333,0.05629159722222222,0.5816844538873939,1,,False,True,True,0.04,3,True
+Empirical,iid,0.1,Agricultural Engineering,Chemical Engineering,0.049833333333333334,0.044791583333333336,0.6792938161996798,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Agricultural Engineering,Mechanical Engineering,0.04833333333333333,0.04297983333333333,0.6342190164612123,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Agronomy,Animal Sciences,0.08141666666666666,0.06882291666666666,0.691371208980209,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Agronomy,Entomology,0.06483333333333334,0.052562500000000005,0.5341605570750942,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Agronomy,Food Science,0.06475,0.054364583333333334,0.5955731922733819,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Agronomy,Horticulture,0.09041666666666667,0.07407291666666667,0.6643657177743014,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Agronomy,Plant Pathology,0.07041666666666667,0.056218750000000005,0.5357299058651552,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Agronomy,Plant Sciences,0.064,0.052750000000000005,0.5573416257310636,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Agronomy,Soil Science,0.0745,0.06272916666666667,0.6494380610963656,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Agronomy,Veterinary Medical Sciences,0.06425,0.051479166666666666,0.513948970392552,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Anatomy,Epidemiology,0.01525,0.012791833333333334,0.2771478825236522,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Anatomy,Pathology,0.011916666666666667,0.011529666666666667,0.5978952597125364,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Animal Sciences,Entomology,0.051166666666666666,0.041276375,0.4608861259722476,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Animal Sciences,Food Science,0.05925,0.05087935416666666,0.6124306955051507,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Animal Sciences,"Health, Physical Education, Recreation",0.027083333333333334,0.0213825625,0.30746873649785117,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Animal Sciences,Horticulture,0.068,0.054826937500000006,0.5403038209574557,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Animal Sciences,Plant Pathology,0.05491666666666667,0.04347314583333334,0.45517883076242194,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Animal Sciences,Plant Sciences,0.05575,0.0466825,0.5419377505465163,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Animal Sciences,Soil Science,0.06733333333333333,0.05784604166666666,0.6580185664085202,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Animal Sciences,Veterinary Medical Sciences,0.057833333333333334,0.047540041666666664,0.5214880161346787,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Anthropology,Art History and Criticism,0.0525,0.0424185,0.4714987303855271,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Anthropology,Asian Languages,0.06066666666666667,0.047432666666666665,0.4712379730786788,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Anthropology,Asian Studies,0.06233333333333333,0.04812433333333333,0.46492736060599055,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Anthropology,Classics and Classical Languages,0.056,0.0470365,0.5499695503159717,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Anthropology,Evolutionary Biology,0.04775,0.041159,0.5518162987889814,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Anthropology,Germanic Languages and Literatures,0.05291666666666667,0.043394166666666664,0.4942694343930498,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Anthropology,History,0.05475,0.046924,0.5823965972720411,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Anthropology,Near and Middle Eastern Languages and Cultures,0.064,0.052020500000000004,0.5380189994422494,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Anthropology,Political Science,0.04858333333333333,0.04274633333333333,0.605799028287704,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Anthropology,Religious Studies,0.051583333333333335,0.042645833333333334,0.4992628723985952,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Anthropology,Slavic Languages and Literatures,0.057166666666666664,0.044699666666666665,0.4548572493607768,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Anthropology,Sociology,0.04541666666666667,0.04022316666666667,0.6016486608686976,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Anthropology,Spanish Language and Literature,0.04775,0.040886,0.538174489082309,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Art History and Criticism,0.058083333333333334,0.04539529166666667,0.4547823792236322,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Asian Languages,0.06741666666666667,0.05076105555555556,0.4545283541151925,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Asian Studies,0.06916666666666667,0.051283972222222224,0.44654952601168785,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Astronomy,0.05425,0.04571768055555556,0.5454215406452377,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Chemistry,0.048916666666666664,0.04248675,0.5771624182843831,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Civil Engineering,0.050583333333333334,0.04297541666666667,0.5401829763141547,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Classics and Classical Languages,0.05975,0.048469013888888884,0.5107818168629129,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Comparative Literature,0.057416666666666664,0.04456501388888889,0.4440385768174802,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Economics,0.04775,0.040248430555555555,0.5091804233317886,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Environmental Engineering,0.0545,0.04660576388888889,0.5760045145374579,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,French Language and Literature,0.05491666666666667,0.04271127777777778,0.4350450210874957,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Germanic Languages and Literatures,0.06025,0.04826548611111111,0.4954920426702578,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,History,0.050583333333333334,0.04073394444444445,0.4556673041259201,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,International Affairs,0.05975,0.05038326388888889,0.5763744529573204,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Linguistics,0.056,0.045438902777777776,0.4928631376357168,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Mathematics,0.04925,0.04287734722222222,0.5848971163400305,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Mechanical Engineering,0.051416666666666666,0.04326883333333333,0.5271161316400954,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Physics,0.05491666666666667,0.04672793055555556,0.5679616211224334,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Political Science,0.048,0.04065386111111111,0.5192770170555369,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Slavic Languages and Literatures,0.06483333333333334,0.049143027777777785,0.4507132697623729,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Spanish Language and Literature,0.050083333333333334,0.04144466666666667,0.49168247812764815,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Architecture,Urban and Regional Planning,0.061,0.05223044444444444,0.6154489961028747,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Art History and Criticism,Asian Languages,0.10558333333333333,0.08365391666666666,0.6643543174813226,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,Asian Studies,0.10191666666666667,0.078371625,0.6052432779786323,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,Astronomy,0.05633333333333333,0.04509935416666666,0.4772012430525701,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,Classics and Classical Languages,0.086,0.07114702083333332,0.6649838691231952,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,Comparative Literature,0.08366666666666667,0.0667456875,0.5898383596671608,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,Economics,0.054,0.044123145833333335,0.4950765578906955,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,Epidemiology,0.058583333333333334,0.043805750000000004,0.4103434640306556,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,Evolutionary Biology,0.051666666666666666,0.04074504166666666,0.4366718740669429,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,French Language and Literature,0.083,0.06692991666666667,0.6046374865645422,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,Gender Studies,0.051666666666666666,0.04102508333333334,0.44489459221713146,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,Germanic Languages and Literatures,0.08208333333333333,0.0663040625,0.6037029319439382,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,History,0.08433333333333333,0.07136524999999999,0.7080457800033662,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,International Affairs,0.07416666666666667,0.06183406250000001,0.62737809614854,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,Near and Middle Eastern Languages and Cultures,0.09775,0.07789935416666667,0.6440323636323709,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,Philosophy,0.05575,0.04584083333333333,0.5135798058002281,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,Physics,0.05391666666666667,0.0431350625,0.46500328448250633,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,Political Science,0.06325,0.053577791666666666,0.6069672491294352,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,Religious Studies,0.07325,0.05844010416666666,0.5469081453001796,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Art History and Criticism,Slavic Languages and Literatures,0.11141666666666666,0.09075820833333333,0.7382568655920241,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Art History and Criticism,Spanish Language and Literature,0.0635,0.052126,0.5484709463090799,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,Asian Studies,0.15658333333333332,0.1256757222222222,0.8674811167321331,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Asian Languages,Astronomy,0.06708333333333333,0.052336472222222215,0.4949635366198025,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,Chemistry,0.051666666666666666,0.0405535,0.43671040471820244,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,Classics and Classical Languages,0.08925,0.06975247222222222,0.5827087145925536,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,Comparative Literature,0.08691666666666667,0.06470447222222223,0.5110714477436636,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,Economics,0.05683333333333333,0.043867972222222225,0.43993748848006764,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,Epidemiology,0.06358333333333334,0.04418477777777778,0.3699359966061909,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,Evolutionary Biology,0.06325,0.04891316666666667,0.4685368475841179,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,French Language and Literature,0.08033333333333334,0.059238111111111116,0.47831445328292377,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,Gender Studies,0.058166666666666665,0.04419744444444444,0.42839296545060596,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,Germanic Languages and Literatures,0.09466666666666666,0.07395319444444444,0.6018352232129137,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,History,0.08483333333333333,0.06781011111111111,0.6013212068569145,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,International Affairs,0.08125,0.06506097222222222,0.5900103598233316,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,Linguistics,0.05975,0.04149669444444444,0.3568064268492291,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,Near and Middle Eastern Languages and Cultures,0.113,0.08694202777777779,0.6424526386404092,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Asian Languages,Philosophy,0.058416666666666665,0.04540888888888889,0.4547092900241724,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,Physics,0.06391666666666666,0.049763638888888885,0.4794852324941101,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,Political Science,0.06791666666666667,0.055219944444444446,0.5591314631922849,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,Religious Studies,0.08175,0.06230902777777778,0.5211849931806425,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,Slavic Languages and Literatures,0.13083333333333333,0.10371494444444444,0.7540505080838769,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Asian Languages,Spanish Language and Literature,0.06433333333333334,0.04940266666666668,0.46460848458270226,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Languages,Urban and Regional Planning,0.06375,0.048593111111111115,0.45390369181313023,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,Astronomy,0.0685,0.05266668055555556,0.48435339498743907,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,Chemistry,0.05308333333333334,0.04115141666666667,0.43093089193741196,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,Classics and Classical Languages,0.08525,0.0643160138888889,0.5224787951756106,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,Comparative Literature,0.0925,0.06865134722222221,0.527295450816924,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,Economics,0.057416666666666664,0.043496097222222224,0.42418112807602343,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,Epidemiology,0.06291666666666666,0.04208894444444444,0.3426727675068866,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,Evolutionary Biology,0.06341666666666666,0.04802358333333333,0.44733221350337193,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,French Language and Literature,0.07866666666666666,0.05601727777777778,0.4398371848309704,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,Gender Studies,0.06016666666666667,0.04516827777777778,0.4257320484897766,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,Germanic Languages and Literatures,0.094,0.0717604861111111,0.5678892872185264,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,History,0.08191666666666667,0.06363927777777778,0.5487757947655634,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,International Affairs,0.0825,0.06511826388888889,0.5742480678148122,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,Linguistics,0.060333333333333336,0.040735236111111114,0.34060188250544227,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,Near and Middle Eastern Languages and Cultures,0.10983333333333334,0.08185556944444444,0.5881894448166887,1,,False,True,True,0.04,3,True
+Empirical,iid,0.1,Asian Studies,Philosophy,0.05733333333333333,0.043367222222222224,0.4222913620101695,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,Physics,0.06375,0.04855426388888889,0.45493371248244097,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,Political Science,0.066,0.052367861111111115,0.5156326898649941,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,Religious Studies,0.08416666666666667,0.06329340277777779,0.5148218997371203,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,Slavic Languages and Literatures,0.12208333333333334,0.09296702777777778,0.6572728375071508,1,,False,True,True,0.04,3,True
+Empirical,iid,0.1,Asian Studies,Spanish Language and Literature,0.06275,0.046719333333333335,0.42725880562732466,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Asian Studies,Urban and Regional Planning,0.06725,0.05097644444444445,0.46303752833279904,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,Chemical Engineering,0.04733333333333333,0.04053934722222222,0.536084205681778,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,Chemistry,0.052333333333333336,0.04664029166666667,0.6691819464081741,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,Classics and Classical Languages,0.05533333333333333,0.04534515972222222,0.5047084844339772,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,Comparative Literature,0.058916666666666666,0.047537826388888885,0.5002699320280629,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,Economics,0.051333333333333335,0.04469145138888889,0.597153017968071,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,Evolutionary Biology,0.050833333333333335,0.043488875,0.5550267379484469,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,French Language and Literature,0.05425,0.043443361111111106,0.46736208989373407,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,Geology,0.04633333333333333,0.0407489375,0.5899199268562605,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,Germanic Languages and Literatures,0.06066666666666667,0.05005559027777778,0.5427389771957706,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,History,0.05266666666666667,0.04394602777777778,0.5192176551809867,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,International Affairs,0.060833333333333336,0.052540034722222226,0.6348150367897242,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,Linguistics,0.0535,0.04414921527777778,0.5057779773742808,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,Mathematics,0.051333333333333335,0.04569099305555556,0.6582950572199717,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,Near and Middle Eastern Languages and Cultures,0.05433333333333333,0.04098438194444444,0.4035036832741517,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,Physics,0.07041666666666667,0.06316636805555556,0.8108990167365246,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Astronomy,Political Science,0.050583333333333334,0.044079069444444445,0.5946592034113715,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,Slavic Languages and Literatures,0.063,0.049107819444444444,0.4756938202044628,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,Spanish Language and Literature,0.049,0.04135133333333334,0.518136304520518,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Astronomy,Urban and Regional Planning,0.050666666666666665,0.04290211111111111,0.5339313661490067,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Atmospheric Sciences and Meteorology,Geology,0.04675,0.041096,0.5916219977158155,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Atmospheric Sciences and Meteorology,Marine Sciences,0.05225,0.04504866666666667,0.5801192867210795,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Atmospheric Sciences and Meteorology,Materials Engineering,0.049666666666666665,0.04224533333333333,0.5366259253858222,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Biochemistry,Chemistry,0.035333333333333335,0.032642375,0.6647344346334358,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Biochemistry,Molecular Biology,0.03358333333333333,0.0319091875,0.81313520671309,1,,True,True,False,0.04,3,False
+Empirical,iid,0.1,Biological Sciences,Evolutionary Biology,0.03,0.027331208333333332,0.5618769215069972,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Biomedical Engineering,Operations Research,0.031083333333333334,0.02750925,0.49047427797029164,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Biophysics,International Affairs,0.0345,0.03031756944444445,0.5040677600404674,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Biophysics,Physiology,0.018583333333333334,0.01755325,0.5660026108611824,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Biostatistics,Classics and Classical Languages,0.057833333333333334,0.046810909722222224,0.49843923345745755,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Biostatistics,Epidemiology,0.08008333333333334,0.06911686111111112,0.7375834338685028,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Biostatistics,Pharmacology,0.015,0.013049694444444444,0.31398262551666695,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Biostatistics,Pharmacy,0.021583333333333333,0.015660479166666665,0.22094084377053805,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Biostatistics,Public Health,0.051666666666666666,0.04535215277777778,0.6210284994606505,1,,False,True,True,0.04,3,True
+Empirical,iid,0.1,Biostatistics,Slavic Languages and Literatures,0.05533333333333333,0.04000265277777778,0.3706987488628413,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Business Administration,Economics,0.04783333333333333,0.0425796875,0.6334332948008498,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Business Administration,Finance,0.034666666666666665,0.031446875,0.588228472784944,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Business Administration,Management,0.04,0.0368203125,0.6928589510042129,1,,True,True,False,0.04,3,False
+Empirical,iid,0.1,Business Administration,Operations Research,0.051666666666666666,0.046372916666666666,0.6874620121464873,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Cell Biology,Molecular Biology,0.031,0.029499041666666666,0.7921491547676363,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Chemical Engineering,Civil Engineering,0.04666666666666667,0.04060875,0.5657812913379064,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Chemical Engineering,Electrical Engineering,0.04708333333333333,0.041709375,0.6140831598873661,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Chemical Engineering,Environmental Engineering,0.05075,0.04446409722222223,0.6091214586287818,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Chemical Engineering,Materials Engineering,0.05416666666666667,0.047574611111111116,0.6377785534258188,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Chemical Engineering,Mechanical Engineering,0.05358333333333333,0.0470955,0.6359437417133343,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Chemical Engineering,Physics,0.04775,0.04122959722222222,0.5554688358625811,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Chemistry,Comparative Literature,0.04883333333333333,0.04025829166666667,0.4824106187885905,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Chemistry,Germanic Languages and Literatures,0.04958333333333333,0.041586874999999995,0.5134417120454292,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Chemistry,International Affairs,0.049416666666666664,0.043166875,0.5938871051018866,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Chemistry,Physics,0.0505,0.045036208333333334,0.6583231432283031,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Chemistry,Slavic Languages and Literatures,0.051916666666666667,0.04144758333333333,0.4571645101875214,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Chemistry,Urban and Regional Planning,0.0465,0.040648666666666666,0.5760358488759553,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Civil Engineering,Computer Engineering,0.04791666666666667,0.043234375000000005,0.6786550951100847,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Civil Engineering,Electrical Engineering,0.049833333333333334,0.04450520833333333,0.6578203516430268,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Civil Engineering,Environmental Engineering,0.06991666666666667,0.063684375,0.8758510862897119,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Civil Engineering,Mechanical Engineering,0.05175,0.0453175,0.6143391475061046,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,Comparative Literature,0.07216666666666667,0.057122159722222225,0.5309979538655509,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,Economics,0.052833333333333336,0.04405178472222222,0.519933533314251,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,English Language and Literature,0.043916666666666666,0.03804634027777778,0.5418457169625136,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,Epidemiology,0.057666666666666665,0.04452786111111111,0.43875962880902125,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,Evolutionary Biology,0.05633333333333333,0.046622874999999994,0.525603115137121,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,French Language and Literature,0.0765,0.062212027777777776,0.5911906654681665,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,Gender Studies,0.051333333333333335,0.04187186111111112,0.4776484202023311,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,Germanic Languages and Literatures,0.082,0.06797059027777778,0.6510024361359384,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,History,0.07933333333333334,0.06780336111111111,0.7076266754814289,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,International Affairs,0.06741666666666667,0.056451701388888886,0.6024999746101567,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,Music,0.04466666666666667,0.03468806944444444,0.3862587022538994,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,Near and Middle Eastern Languages and Cultures,0.08675,0.06910071527777778,0.6009451072906042,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,Philosophy,0.05775,0.048939722222222225,0.5767603022144421,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,Physics,0.05433333333333333,0.044747368055555556,0.5074245917225748,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,Political Science,0.06641666666666667,0.057817069444444445,0.688993222258556,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,Religious Studies,0.065,0.05183246527777778,0.5102508085451798,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,Slavic Languages and Literatures,0.09316666666666666,0.07479915277777777,0.6400246273551944,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,Social Work,0.033916666666666664,0.027117430555555554,0.36038777119258053,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,Sociology,0.0495,0.04184846527777778,0.5263509388423465,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Classics and Classical Languages,Spanish Language and Literature,0.06391666666666666,0.053804,0.5955143311595684,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Communication Disorders and Sciences,Special Education,0.024666666666666667,0.021895777777777778,0.4391258791695116,1,,True,True,False,0.04,3,False
+Empirical,iid,0.1,Communication Disorders and Sciences,Speech and Hearing Sciences,0.04325,0.03957108333333333,0.6946733790208337,1,,True,True,False,0.04,3,False
+Empirical,iid,0.1,Comparative Literature,Evolutionary Biology,0.05566666666666667,0.04460420833333334,0.4754338797434832,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Comparative Literature,French Language and Literature,0.09983333333333333,0.08355602777777778,0.750734557904922,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Comparative Literature,Gender Studies,0.05675,0.045971194444444446,0.49582369799927223,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Comparative Literature,Germanic Languages and Literatures,0.09075,0.07476725694444444,0.6770619864893275,1,,False,True,True,0.04,3,True
+Empirical,iid,0.1,Comparative Literature,History,0.07383333333333333,0.06069802777777778,0.5989395121201362,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Comparative Literature,International Affairs,0.06816666666666667,0.055675034722222225,0.5618183308969346,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Comparative Literature,Near and Middle Eastern Languages and Cultures,0.06766666666666667,0.047560048611111114,0.3910659123134058,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Comparative Literature,Physics,0.05375,0.04282936805555555,0.4591991680285017,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Comparative Literature,Political Science,0.055,0.045203069444444445,0.509310010023486,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Comparative Literature,Slavic Languages and Literatures,0.10583333333333333,0.08490848611111111,0.6869205603276785,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Comparative Literature,Spanish Language and Literature,0.06125,0.049729333333333334,0.5204100820992151,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Comparative Literature,Urban and Regional Planning,0.056416666666666664,0.04472144444444444,0.4648374951435898,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Computer Engineering,Computer Science,0.043916666666666666,0.0400953125,0.6913619188951965,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Computer Engineering,Electrical Engineering,0.05441666666666667,0.05026302083333334,0.8337446491963636,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Computer Engineering,Environmental Engineering,0.04808333333333333,0.04322482638888889,0.6671425578725523,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Computer Engineering,Information Science,0.028166666666666666,0.02499982638888889,0.4708120327558532,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Computer Engineering,Mechanical Engineering,0.04933333333333333,0.04431875,0.6742450336028935,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Computer Science,Electrical Engineering,0.050166666666666665,0.04581822916666666,0.7439207801532773,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Computer Science,Environmental Engineering,0.04616666666666667,0.0410803125,0.6206161080197387,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Computer Science,Linguistics,0.04925,0.04244535416666667,0.5627710022149777,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Computer Science,Materials Engineering,0.050083333333333334,0.044749250000000004,0.6615692480082815,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Computer Science,Mechanical Engineering,0.04975,0.044500250000000005,0.662668948816774,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Counselor Education,Curriculum and Instruction,0.01975,0.018393791666666666,0.5189656172905784,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Criminal Justice and Criminology,Music,0.018583333333333334,0.013684486111111113,0.21062813857807056,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Curriculum and Instruction,Education Administration,0.02675,0.025184569444444443,0.6629726925881805,1,,True,True,False,0.04,3,False
+Empirical,iid,0.1,Curriculum and Instruction,Educational Psychology,0.029916666666666668,0.028100916666666666,0.6888590875358422,1,,True,True,False,0.04,3,False
+Empirical,iid,0.1,Curriculum and Instruction,Special Education,0.0235,0.021288222222222222,0.4750233276185421,1,,False,True,False,0.04,3,False
+Empirical,iid,0.1,Ecology,Environmental Sciences,0.036,0.032902499999999994,0.6270607429051271,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Ecology,Evolutionary Biology,0.06116666666666667,0.055251666666666664,0.7785694524666266,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Ecology,Plant Pathology,0.04008333333333333,0.032132499999999994,0.3968969489989486,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Economics,Germanic Languages and Literatures,0.05383333333333333,0.04450413194444444,0.5116976351400296,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Economics,History,0.05475,0.04708286111111111,0.5898849585213081,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Economics,International Affairs,0.057916666666666665,0.050625243055555554,0.6486323750369413,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Economics,Linguistics,0.049916666666666665,0.041695506944444446,0.5065249422319583,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Economics,Mathematics,0.04625,0.04128928472222222,0.630814993124963,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Economics,Near and Middle Eastern Languages and Cultures,0.0535,0.041763673611111114,0.436016030571766,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Economics,Philosophy,0.04625,0.040391388888888886,0.5714446232190996,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Economics,Physics,0.05475,0.04837557638888889,0.6585392587668253,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Economics,Political Science,0.05216666666666667,0.04644815277777778,0.6644752738126789,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Economics,Slavic Languages and Literatures,0.05825,0.04603606944444445,0.47287869322228565,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Education,Germanic Languages and Literatures,0.029,0.023821631944444446,0.36104398712200514,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Education Administration,Educational Psychology,0.025666666666666667,0.02425254166666667,0.6702062322210888,1,,False,True,False,0.04,3,False
+Empirical,iid,0.1,Education Administration,Sociology,0.02475,0.022425131944444447,0.49002210157168213,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Electrical Engineering,Environmental Engineering,0.052583333333333336,0.047054687500000004,0.6838562493327508,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Electrical Engineering,Materials Engineering,0.0495,0.043702083333333336,0.6215331701206476,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Electrical Engineering,Mechanical Engineering,0.058416666666666665,0.05271041666666666,0.7550978628679541,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Electrical Engineering,Operations Research,0.0455,0.04020625,0.5960433699813584,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Entomology,Food Science,0.059583333333333335,0.051427319444444446,0.6262198567960232,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Entomology,Horticulture,0.07641666666666666,0.063581375,0.6338573829948922,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Entomology,Plant Pathology,0.081,0.06984990277777778,0.7398511965167643,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Entomology,Plant Sciences,0.06866666666666667,0.05983166666666667,0.7026579848172553,1,,False,True,True,0.04,3,True
+Empirical,iid,0.1,Entomology,Soil Science,0.06408333333333334,0.054839305555555565,0.6310649139265951,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Entomology,Veterinary Medical Sciences,0.058083333333333334,0.04805397222222222,0.5332509703182764,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Environmental Engineering,Linguistics,0.04933333333333333,0.04068184027777778,0.4828093551785482,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Environmental Engineering,Materials Engineering,0.04958333333333333,0.04280152777777778,0.5663988413210723,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Environmental Engineering,Mechanical Engineering,0.05541666666666667,0.04874208333333334,0.6496983958398027,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Environmental Health Sciences,Epidemiology,0.049833333333333334,0.04370697222222222,0.6099202971296591,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Environmental Health Sciences,Public Health,0.04325,0.039722430555555556,0.7112866461875957,1,,False,True,False,0.04,3,False
+Empirical,iid,0.1,Epidemiology,Near and Middle Eastern Languages and Cultures,0.06091666666666667,0.04335697222222222,0.3778968013422321,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Epidemiology,Public Health,0.0635,0.055973055555555554,0.709287534259317,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Epidemiology,Slavic Languages and Literatures,0.06283333333333334,0.04455905555555556,0.3821184371376908,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Evolutionary Biology,French Language and Literature,0.05616666666666666,0.04566049999999999,0.4975307602195316,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Evolutionary Biology,Germanic Languages and Literatures,0.06291666666666666,0.052600625,0.5776683045986608,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Evolutionary Biology,History,0.052333333333333336,0.04385516666666667,0.5248072206045085,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Evolutionary Biology,International Affairs,0.049916666666666665,0.04185395833333333,0.5122035658932366,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Evolutionary Biology,Physics,0.048916666666666664,0.04186795833333333,0.5443921583015826,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Evolutionary Biology,Political Science,0.049916666666666665,0.04359325,0.5956678842712583,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Evolutionary Biology,Slavic Languages and Literatures,0.06275,0.049244083333333334,0.48314793408526546,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Evolutionary Biology,Spanish Language and Literature,0.05216666666666667,0.04473066666666667,0.567687180256164,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,"Exercise Science, Kinesiology, Rehab, Health","Health, Physical Education, Recreation",0.016666666666666666,0.015082333333333333,0.3956948067335814,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Food Science,Horticulture,0.07033333333333333,0.0594701875,0.6391226659730922,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Food Science,Human Development and Family Sciences,0.029583333333333333,0.025740729166666667,0.44404380100465235,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Food Science,Nutrition Sciences,0.03641666666666667,0.0328233125,0.5846126743809802,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Food Science,Plant Pathology,0.06741666666666667,0.05797978472222222,0.6620311850612433,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Food Science,Plant Sciences,0.0665,0.059022500000000006,0.7472290719816169,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Food Science,Soil Science,0.06425,0.05642631944444445,0.6999823442207694,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Food Science,Veterinary Medical Sciences,0.06133333333333333,0.05284498611111111,0.6321635102242605,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Forestry and Forest Resources,Soil Science,0.0475,0.03904069444444445,0.46748272395982887,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,French Language and Literature,Gender Studies,0.0535,0.043263222222222224,0.47700764238310317,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,French Language and Literature,Germanic Languages and Literatures,0.09016666666666667,0.07498763888888889,0.6941792781764083,1,,False,True,True,0.04,3,True
+Empirical,iid,0.1,French Language and Literature,History,0.07616666666666666,0.06369188888888888,0.6424768681478198,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,French Language and Literature,International Affairs,0.06266666666666666,0.05080319444444444,0.5240725494978207,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,French Language and Literature,Near and Middle Eastern Languages and Cultures,0.06916666666666667,0.050071138888888894,0.4208817788720744,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,French Language and Literature,Philosophy,0.05125,0.04171777777777778,0.47519889378087316,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,French Language and Literature,Physics,0.052583333333333336,0.04221186111111111,0.46265675689420427,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,French Language and Literature,Political Science,0.05391666666666667,0.04461238888888889,0.5138480916361529,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,French Language and Literature,Slavic Languages and Literatures,0.09908333333333333,0.07921072222222222,0.6550951340831472,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,French Language and Literature,Spanish Language and Literature,0.06991666666666667,0.05897533333333334,0.6309115113202473,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Gender Studies,Germanic Languages and Literatures,0.059416666666666666,0.04936513888888889,0.5485739738021317,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Gender Studies,Slavic Languages and Literatures,0.06025,0.04709038888888889,0.4675042329522949,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Gender Studies,Spanish Language and Literature,0.051,0.043754666666666664,0.5618951671944451,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Gender Studies,Urban and Regional Planning,0.04958333333333333,0.04222822222222222,0.5386243474183986,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Genetics,International Affairs,0.04691666666666667,0.04112010416666667,0.5859412213275211,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Genetics,Neuroscience,0.0245,0.0226116875,0.5454591428205895,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Genetics,Slavic Languages and Literatures,0.051,0.041290125,0.47170019167180954,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Geography,Urban and Regional Planning,0.03166666666666667,0.026440666666666668,0.39500065528592343,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Geology,Physics,0.04575,0.04039047916666667,0.5957309008946776,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Germanic Languages and Literatures,History,0.07875,0.06650097222222222,0.676098111678029,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Germanic Languages and Literatures,International Affairs,0.07125,0.05960121527777777,0.6196748462723214,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Germanic Languages and Literatures,Near and Middle Eastern Languages and Cultures,0.07141666666666667,0.05266670138888889,0.4461872279459755,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Germanic Languages and Literatures,Philosophy,0.051333333333333335,0.041973611111111114,0.48188005400057976,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Germanic Languages and Literatures,Physics,0.05925,0.049066215277777776,0.5420200226098598,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Germanic Languages and Literatures,Political Science,0.06275,0.053614097222222226,0.6223957629820692,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Germanic Languages and Literatures,Religious Studies,0.058,0.044011284722222224,0.42206043038304747,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Germanic Languages and Literatures,Slavic Languages and Literatures,0.10433333333333333,0.08482034722222223,0.7070152928795863,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Germanic Languages and Literatures,Sociology,0.051083333333333335,0.04295461805555556,0.5263013490470723,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Germanic Languages and Literatures,Spanish Language and Literature,0.0685,0.05775666666666667,0.622742533486258,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Germanic Languages and Literatures,Statistics,0.042666666666666665,0.03587069444444444,0.477886409797,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Germanic Languages and Literatures,Urban and Regional Planning,0.05466666666666667,0.04376055555555556,0.4686423162305568,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,History,International Affairs,0.06533333333333333,0.05575986111111111,0.6317159418438548,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,History,Near and Middle Eastern Languages and Cultures,0.08125,0.06584047222222222,0.6078065192139814,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,History,Philosophy,0.05425,0.04655777777777778,0.5824333839069115,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,History,Physics,0.051583333333333335,0.04321386111111111,0.5201723252771361,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,History,Political Science,0.06175,0.05424172222222222,0.6861396255301153,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,History,Religious Studies,0.066,0.054503472222222224,0.5695425334669436,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,History,Slavic Languages and Literatures,0.09008333333333333,0.07404672222222222,0.672552205757485,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,History,Sociology,0.049,0.042319472222222224,0.5650101702916923,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,History,Spanish Language and Literature,0.057166666666666664,0.04833733333333333,0.5679112828869889,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Horticulture,Plant Pathology,0.08625,0.07139897916666665,0.6674558479673138,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Horticulture,Plant Sciences,0.07508333333333334,0.06331583333333334,0.6562618793757189,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Horticulture,Soil Science,0.07675,0.06443770833333333,0.6544464866379249,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Horticulture,Veterinary Medical Sciences,0.073,0.05964170833333333,0.5841231270178208,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Immunology,Microbiology,0.022166666666666668,0.021424111111111113,0.8082339671487422,1,,True,True,False,0.04,3,False
+Empirical,iid,0.1,Industrial Engineering,Mechanical Engineering,0.05266666666666667,0.04532116666666667,0.5783988158549803,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Industrial Engineering,Systems Engineering,0.06541666666666666,0.058668541666666664,0.7783199660982749,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Information Technology,Management Information Systems,0.025166666666666667,0.023442666666666667,0.5893355234106381,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,International Affairs,Linguistics,0.05458333333333333,0.04431809027777778,0.4868422851690954,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,International Affairs,Mathematics,0.050333333333333334,0.04413920138888889,0.6097963156287832,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,International Affairs,Near and Middle Eastern Languages and Cultures,0.06916666666666667,0.05451225694444445,0.5146282282227983,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,International Affairs,Philosophy,0.051833333333333335,0.04451805555555556,0.5695308164974126,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,International Affairs,Physics,0.0615,0.053540659722222224,0.6590751138128949,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,International Affairs,Political Science,0.060583333333333336,0.05344298611111111,0.6913480962142128,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,International Affairs,Religious Studies,0.056416666666666664,0.045483506944444446,0.4860522517203665,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,International Affairs,Slavic Languages and Literatures,0.08,0.06474923611111111,0.6014254973690489,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,International Affairs,Spanish Language and Literature,0.050666666666666665,0.04227,0.5078752877602521,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,International Affairs,Urban and Regional Planning,0.052583333333333336,0.04405944444444445,0.5257945930159384,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Linguistics,Materials Engineering,0.061,0.05192713888888889,0.6030727765188795,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Linguistics,Mechanical Engineering,0.050833333333333335,0.041903916666666666,0.4902014245717161,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Linguistics,Operations Research,0.049166666666666664,0.040882749999999995,0.4949229053354739,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Linguistics,Physics,0.05483333333333333,0.04585909027777778,0.5352500384310609,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Linguistics,Urban and Regional Planning,0.059333333333333335,0.049722555555555555,0.5626141070382032,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Management,Marketing,0.024416666666666666,0.0226321875,0.559496910398905,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Management Information Systems,Operations Research,0.035916666666666666,0.03222066666666667,0.5653914231131705,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Materials Engineering,Mechanical Engineering,0.058583333333333334,0.05158366666666667,0.6728529483800958,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Mathematics,Physics,0.052333333333333336,0.04691820138888889,0.6886930453813782,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Mechanical Engineering,Operations Research,0.052833333333333336,0.046442333333333335,0.6314574683784092,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Mechanical Engineering,Systems Engineering,0.05416666666666667,0.04783791666666667,0.6533582723677296,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Microbiology,Molecular Biology,0.022416666666666668,0.021309625000000002,0.662992626272878,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Music,"Theatre Literature, History and Criticism",0.03891666666666667,0.03214366666666667,0.4256615208458159,1,,False,True,False,0.04,3,False
+Empirical,iid,0.1,Natural Resources,Soil Science,0.04625,0.04041951388888889,0.5742405335251956,1,,True,False,True,0.04,3,False
+Empirical,iid,0.1,Near and Middle Eastern Languages and Cultures,Philosophy,0.057,0.04522527777777778,0.4714488138536134,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Near and Middle Eastern Languages and Cultures,Political Science,0.06125,0.04975684722222222,0.5244827058756537,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Near and Middle Eastern Languages and Cultures,Religious Studies,0.10216666666666667,0.0845685763888889,0.7363940989254347,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Near and Middle Eastern Languages and Cultures,Slavic Languages and Literatures,0.10566666666666667,0.08111893055555557,0.6139622468009563,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Near and Middle Eastern Languages and Cultures,Spanish Language and Literature,0.0555,0.04198466666666667,0.4110435203960775,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Nursing,Social Work,0.01075,0.009359583333333333,0.2618735051123154,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Pharmaceutical Sciences,Pharmacy,0.0295,0.026947666666666665,0.562418205560306,1,,True,True,False,0.04,3,False
+Empirical,iid,0.1,Philosophy,Physics,0.04666666666666667,0.04027138888888889,0.5473960590147893,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Philosophy,Political Science,0.04858333333333333,0.04284611111111111,0.6120280517474039,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Philosophy,Religious Studies,0.051166666666666666,0.042381944444444444,0.500107949135215,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Philosophy,Slavic Languages and Literatures,0.056666666666666664,0.04441277777777777,0.4555216123698234,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Physics,Political Science,0.05,0.04375765277777778,0.6014286191510602,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Physics,Slavic Languages and Literatures,0.06125,0.04791723611111111,0.47289308573614147,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Plant Pathology,Plant Sciences,0.08091666666666666,0.07069416666666667,0.7785121001881645,1,,True,True,True,0.04,3,True
+Empirical,iid,0.1,Plant Pathology,Soil Science,0.06841666666666667,0.05772090277777778,0.6228509135641951,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Plant Pathology,Veterinary Medical Sciences,0.06525,0.053645569444444444,0.558219654389181,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Plant Sciences,Soil Science,0.0675,0.05902500000000001,0.7061895669594505,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Plant Sciences,Veterinary Medical Sciences,0.06,0.050804999999999996,0.5861544010554426,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Political Science,Religious Studies,0.050583333333333334,0.04200868055555555,0.5012414006382387,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Political Science,Slavic Languages and Literatures,0.06783333333333333,0.05587247222222222,0.5794606544337308,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Political Science,Spanish Language and Literature,0.04841666666666666,0.04183133333333333,0.5611841785737625,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Psychology,Spanish Language and Literature,0.018583333333333334,0.016581333333333333,0.3925429253930128,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Religious Studies,Slavic Languages and Literatures,0.07708333333333334,0.058769097222222226,0.5034983423285171,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Religious Studies,Theological Studies,0.049,0.038878472222222224,0.4301245888261575,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Slavic Languages and Literatures,Spanish Language and Literature,0.06725,0.05318466666666667,0.5123081731664868,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Slavic Languages and Literatures,Urban and Regional Planning,0.05775,0.043471555555555555,0.4159128028322241,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Sociology,Spanish Language and Literature,0.04625,0.040390666666666665,0.57190214310809,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Soil Science,Veterinary Medical Sciences,0.0575,0.04787930555555556,0.5412807975556146,1,,False,False,True,0.04,3,False
+Empirical,iid,0.1,Spanish Language and Literature,"Theatre Literature, History and Criticism",0.03958333333333333,0.03271933333333333,0.43067823948981143,1,,True,False,False,0.04,3,False
+Empirical,iid,0.1,Special Education,Speech and Hearing Sciences,0.024916666666666667,0.021685333333333334,0.40473562775870453,1,,False,True,False,0.04,3,False
+Empirical,iid,0.1,Speech and Hearing Sciences,"Theatre Literature, History and Criticism",0.0275,0.022391,0.3374818531700483,1,,True,False,False,0.04,3,False
+E,iid,0.1,Accounting,Computer Engineering,0.020059895833333345,0.019173321874999993,0.6643495740572268,160,9.824114581425451e-05,True,False,False,0.04,3,False
+E,iid,0.1,Aerospace Engineering,Agricultural Engineering,0.03386666666666667,0.03190680299479165,0.7545495509736652,160,0.00014308180475720403,True,False,False,0.04,3,False
+E,iid,0.1,Agricultural Economics,Veterinary Medical Sciences,0.029650520833333333,0.02790962526041667,0.6987820839306467,160,0.00012170716727233203,True,False,False,0.04,3,False
+E,iid,0.1,Agricultural Engineering,Chemical Engineering,0.032883854166666664,0.03107754262152778,0.7643868144024748,160,0.00012283518526961547,True,False,False,0.04,3,False
+E,iid,0.1,Agricultural Engineering,Civil Engineering,0.03017760416666667,0.028564636631944435,0.7419960138930002,160,0.00010719014199536482,True,False,False,0.04,3,False
+E,iid,0.1,Agricultural Engineering,Computer Engineering,0.03220260416666666,0.03044725672743056,0.7592985774105413,160,9.520707336057785e-05,True,False,False,0.04,3,False
+E,iid,0.1,Agricultural Engineering,Electrical Engineering,0.03537031249999999,0.033452168706597264,0.7994015640234785,160,0.00010786180172673562,True,False,False,0.04,3,False
+E,iid,0.1,Agricultural Engineering,Environmental Engineering,0.03399010416666667,0.03212136853298613,0.7772852902612003,160,0.00012282758997122372,True,False,False,0.04,3,False
+E,iid,0.1,Agricultural Engineering,Evolutionary Biology,0.03839583333333334,0.035083390581597214,0.6485807652379438,160,0.00016930794896802205,True,False,False,0.04,3,False
+E,iid,0.1,Agricultural Engineering,Industrial Engineering,0.026798437499999987,0.02519409874131944,0.6561205535220548,160,0.00014025915634925995,True,False,False,0.04,3,False
+E,iid,0.1,Agricultural Engineering,Materials Engineering,0.03486822916666668,0.032842779774305546,0.7646891782094575,160,0.0001368704199644729,True,False,False,0.04,3,False
+E,iid,0.1,Agricultural Engineering,Speech and Hearing Sciences,0.02275312499999999,0.021243814539930555,0.5701284019421932,160,0.00015586016968170466,True,False,False,0.04,3,False
+E,iid,0.1,Agricultural Engineering,Systems Engineering,0.028036458333333347,0.026280897656250003,0.6551947839522791,160,0.00016117349080941999,True,False,False,0.04,3,False
+E,iid,0.1,Agricultural Engineering,Veterinary Medical Sciences,0.03072135416666666,0.028694566232638885,0.6680052678546785,160,0.00011314197891682888,True,False,False,0.04,3,False
+E,iid,0.1,Agronomy,Animal Sciences,0.029053124999999996,0.027244532031250008,0.6701859088088036,160,0.00014045427262411415,True,False,False,0.04,3,False
+E,iid,0.1,Agronomy,Horticulture,0.03443958333333332,0.0317752578125,0.6497889513834558,160,0.0002063626659420519,True,True,False,0.04,3,False
+E,iid,0.1,Agronomy,Plant Pathology,0.030536979166666665,0.028327733680555543,0.63311593436069,160,0.00018396551515972834,False,True,False,0.04,3,False
+E,iid,0.1,Agronomy,Veterinary Medical Sciences,0.03176510416666668,0.02959594995659721,0.6672325484525506,160,0.00012059678498221493,True,True,False,0.04,3,False
+E,iid,0.1,Anatomy,Epidemiology,0.022904687499999982,0.021438536328124987,0.5835245002851941,160,0.00014927283213259356,True,False,False,0.04,3,False
+E,iid,0.1,Anthropology,Art History and Criticism,0.03268489583333333,0.030712937413194457,0.7250775376512869,160,0.00012381859872271476,True,False,False,0.04,3,False
+E,iid,0.1,Architecture,Evolutionary Biology,0.03585989583333331,0.03261038841145833,0.6084346597432336,160,0.0002016490129583823,True,False,False,0.04,3,False
+E,iid,0.1,Art History and Criticism,Asian Languages,0.04503958333333334,0.0407071011284722,0.6639626865913323,160,0.00023650751984702144,False,False,True,0.04,3,False
+E,iid,0.1,Art History and Criticism,Asian Studies,0.04618125000000001,0.04152808980034724,0.6556232710897038,160,0.00022935580628366957,True,False,True,0.04,3,False
+E,iid,0.1,Art History and Criticism,Biomedical Engineering,0.03285625000000002,0.030778548567708335,0.7084536399431662,160,0.0001362812901659406,True,False,False,0.04,3,False
+E,iid,0.1,Art History and Criticism,Classics and Classical Languages,0.032242187499999984,0.030128558897569456,0.6880146226340742,160,0.0001593958703411211,True,False,False,0.04,3,False
+E,iid,0.1,Art History and Criticism,Economics,0.03506562499999999,0.032983971180555585,0.7586759259043738,160,9.549060709777695e-05,True,False,False,0.04,3,False
+E,iid,0.1,Art History and Criticism,Evolutionary Biology,0.04387447916666664,0.04013944331597224,0.7009165672603903,160,0.00019084788598996893,False,False,True,0.04,3,False
+E,iid,0.1,Art History and Criticism,History,0.032789583333333344,0.030862092013888905,0.7365791490166658,160,9.450844547998151e-05,True,False,False,0.04,3,False
+E,iid,0.1,Art History and Criticism,Microbiology,0.02823229166666668,0.02655996762152779,0.6788746099575274,160,0.00010686214887199093,True,False,False,0.04,3,False
+E,iid,0.1,Art History and Criticism,Near and Middle Eastern Languages and Cultures,0.045204166666666684,0.04023506158854166,0.6171537130351776,160,0.0002284468009654908,False,False,True,0.04,3,False
+E,iid,0.1,Art History and Criticism,Pharmacology,0.025121354166666672,0.023593316493055554,0.6299571557989698,160,0.0001193623359996698,True,False,False,0.04,3,False
+E,iid,0.1,Art History and Criticism,Philosophy,0.032116145833333345,0.030201183593749997,0.7230371553611468,160,0.00010898752240656173,True,False,False,0.04,3,False
+E,iid,0.1,Art History and Criticism,Physiology,0.028978645833333323,0.02722953198784721,0.6809296627340904,160,0.00011284137031946516,True,False,False,0.04,3,False
+E,iid,0.1,Art History and Criticism,Political Science,0.03439166666666667,0.032355592751736106,0.7520785784702129,160,0.0001118568999719706,True,False,False,0.04,3,False
+E,iid,0.1,Art History and Criticism,Social Work,0.02487135416666667,0.023361158723958334,0.6274347084880715,160,0.00010697809529310165,True,False,False,0.04,3,False
+E,iid,0.1,Asian Languages,Asian Studies,0.06295208333333333,0.055789955121527776,0.7209098484013481,160,0.0003141944099380318,True,True,True,0.04,3,True
+E,iid,0.1,Asian Languages,Business Administration,0.04626145833333332,0.04191295078124999,0.6826215818598091,160,0.00018141180237288645,False,False,True,0.04,3,False
+E,iid,0.1,Asian Languages,Comparative Literature,0.04619062500000002,0.041324225911458345,0.6378780017614014,160,0.0003176253549427948,False,False,True,0.04,3,False
+E,iid,0.1,Asian Languages,Evolutionary Biology,0.05474791666666666,0.04899884461805556,0.7000541350352197,160,0.00030230805065080554,False,True,True,0.04,3,True
+E,iid,0.1,Asian Languages,Germanic Languages and Literatures,0.04935208333333334,0.04413367730034719,0.6594343904067249,160,0.000324744918684739,False,False,True,0.04,3,False
+E,iid,0.1,Asian Languages,Linguistics,0.0479635416666667,0.04314337651909723,0.6692535865271664,160,0.00028372723997885157,False,False,True,0.04,3,False
+E,iid,0.1,Asian Languages,Near and Middle Eastern Languages and Cultures,0.06080104166666669,0.0531537302517361,0.6670618257606284,160,0.00037953616222465627,False,True,True,0.04,3,True
+E,iid,0.1,Asian Languages,Slavic Languages and Literatures,0.04973750000000003,0.04410572604166666,0.6360786026102604,160,0.00033518790580100677,False,False,True,0.04,3,False
+E,iid,0.1,Asian Studies,Atmospheric Sciences and Meteorology,0.03931145833333334,0.034989685243055554,0.5721931999831764,160,0.00023945390079313806,True,False,False,0.04,3,False
+E,iid,0.1,Asian Studies,Biophysics,0.03134166666666666,0.028023108376736116,0.519787582400132,160,0.00017795409821986117,True,False,False,0.04,3,False
+E,iid,0.1,Asian Studies,Biostatistics,0.04329479166666666,0.03883699752604163,0.6256324130673073,160,0.00023542507004038293,True,False,False,0.04,3,False
+E,iid,0.1,Asian Studies,Business Administration,0.04784791666666667,0.043178273828125,0.6807265119368425,160,0.00017825136384660623,True,False,True,0.04,3,False
+E,iid,0.1,Asian Studies,Cell Biology,0.04203958333333333,0.038017511284722236,0.6432711437387346,160,0.0001644097404194295,True,False,False,0.04,3,False
+E,iid,0.1,Asian Studies,Comparative Literature,0.047883854166666656,0.042660312977430566,0.6374937407536507,160,0.00033247817815122233,True,False,True,0.04,3,False
+E,iid,0.1,Asian Studies,Evolutionary Biology,0.05734010416666663,0.051166029340277794,0.7077318636424323,160,0.00029699654092465197,True,True,True,0.04,3,True
+E,iid,0.1,Asian Studies,French Language and Literature,0.04564843749999999,0.040696519444444454,0.6235575638540526,160,0.00030803547173968,True,False,True,0.04,3,False
+E,iid,0.1,Asian Studies,Gender Studies,0.04282343750000002,0.038017996744791685,0.5909483581025798,160,0.0003213652937886854,True,False,False,0.04,3,False
+E,iid,0.1,Asian Studies,Genetics,0.04635364583333333,0.0411208586371528,0.6147297282794262,160,0.0002799409184119934,False,False,True,0.04,3,False
+E,iid,0.1,Asian Studies,Germanic Languages and Literatures,0.0506,0.044998436241319405,0.650953517390212,160,0.00031538256241405815,True,False,True,0.04,3,False
+E,iid,0.1,Asian Studies,Information Science,0.033672395833333355,0.030135086631944436,0.5420254408809556,160,0.00019489524285574446,True,False,False,0.04,3,False
+E,iid,0.1,Asian Studies,International Affairs,0.03994843750000001,0.0358032963107639,0.5970183228126109,160,0.00021323555476652565,True,False,False,0.04,3,False
+E,iid,0.1,Asian Studies,Linguistics,0.05017708333333333,0.04500094817708334,0.6757057395912359,160,0.00026284052488166306,True,False,True,0.04,3,False
+E,iid,0.1,Asian Studies,Marine Sciences,0.03459583333333331,0.030899775954861097,0.5439467000064167,160,0.00021518524999711855,True,False,False,0.04,3,False
+E,iid,0.1,Asian Studies,Near and Middle Eastern Languages and Cultures,0.06484427083333334,0.05663381236979169,0.688310207959489,160,0.0003788283346616195,True,True,True,0.04,3,True
+E,iid,0.1,Asian Studies,Neuroscience,0.03934010416666666,0.03548735381944444,0.6127905938719626,160,0.00019412438266392602,True,False,False,0.04,3,False
+E,iid,0.1,Asian Studies,Operations Research,0.04150208333333333,0.037111505642361105,0.602297238281713,160,0.0002249679685725099,True,False,False,0.04,3,False
+E,iid,0.1,Asian Studies,Slavic Languages and Literatures,0.051251562500000014,0.045199467708333343,0.6305687162847222,160,0.0003538815357005307,False,False,True,0.04,3,False
+E,iid,0.1,Asian Studies,Spanish Language and Literature,0.04002239583333334,0.0357351986111111,0.5866321126567035,160,0.00022916338422152523,True,False,False,0.04,3,False
+E,iid,0.1,Asian Studies,Urban and Regional Planning,0.03797708333333333,0.033983973828125,0.5767939294179139,160,0.00022747240644093228,True,False,False,0.04,3,False
+E,iid,0.1,Astronomy,Biochemistry,0.029684374999999978,0.028230091623263898,0.7705974977367377,160,8.126989040099569e-05,True,False,False,0.04,3,False
+E,iid,0.1,Astronomy,Evolutionary Biology,0.03821666666666666,0.03510156723090277,0.6681242456988813,160,0.00016948688383596318,True,False,False,0.04,3,False
+E,iid,0.1,Astronomy,Management Information Systems,0.024488541666666676,0.02314540659722223,0.6565682945027752,160,0.00012770754917092796,True,False,False,0.04,3,False
+E,iid,0.1,Astronomy,Music,0.026155208333333336,0.02483318029513889,0.7098228905856035,160,8.986204703499209e-05,True,False,False,0.04,3,False
+E,iid,0.1,Astronomy,Pharmaceutical Sciences,0.02031510416666667,0.019198352256944447,0.5954908877451734,160,0.00012741236513644168,True,False,False,0.04,3,False
+E,iid,0.1,Astronomy,Pharmacy,0.0217109375,0.02045733363715279,0.6000763602696491,160,0.00011512045698316767,True,False,False,0.04,3,False
+E,iid,0.1,Astronomy,Sociology,0.029810416666666655,0.0283241384982639,0.7651177352466819,160,9.647809511865994e-05,True,False,False,0.04,3,False
+E,iid,0.1,Astronomy,Statistics,0.027707291666666654,0.026270302604166667,0.7212076316429632,160,0.00011502287847181519,True,False,False,0.04,3,False
+E,iid,0.1,Biological Sciences,Mathematics,0.023633854166666652,0.022764430295138884,0.7960284201553225,160,7.551663363669905e-05,True,False,False,0.04,3,False
+E,iid,0.1,Biomedical Engineering,Nursing,0.016291145833333333,0.015589954383680549,0.6064472246688716,160,6.490271076353995e-05,True,False,False,0.04,3,False
+E,iid,0.1,Business Administration,Evolutionary Biology,0.045296354166666684,0.04154849001736112,0.724185758079741,160,0.00017675924834542264,False,False,True,0.04,3,False
+E,iid,0.1,Business Administration,Near and Middle Eastern Languages and Cultures,0.04552447916666665,0.04054042148437498,0.6208974623764807,160,0.0002160962623446734,False,False,True,0.04,3,False
+E,iid,0.1,Chemistry,Physics,0.03210625000000002,0.03061338654513888,0.8244950176293292,160,9.774422118322647e-05,True,False,False,0.04,3,False
+E,iid,0.1,Communication Disorders and Sciences,Computer Engineering,0.020539583333333337,0.019470917404513892,0.61609644038892,160,0.00012712635350092808,True,False,False,0.04,3,False
+E,iid,0.1,Comparative Literature,Near and Middle Eastern Languages and Cultures,0.047112500000000015,0.04153189978298611,0.6030028855927932,160,0.00033175624241444117,False,False,True,0.04,3,False
+E,iid,0.1,Computer Engineering,"Exercise Science, Kinesiology, Rehab, Health",0.020599479166666664,0.01970570677083334,0.6801717750518866,160,7.562554764002362e-05,True,False,False,0.04,3,False
+E,iid,0.1,Computer Engineering,Geography,0.02290989583333332,0.02181745277777779,0.6831999610923306,160,0.00010355274419677372,True,False,False,0.04,3,False
+E,iid,0.1,Computer Engineering,Information Technology,0.02141666666666666,0.02031653776041667,0.6340476447503146,160,0.00010898676807071912,True,False,False,0.04,3,False
+E,iid,0.1,Computer Engineering,Marketing,0.020265625000000002,0.019336493055555563,0.65484002947597,160,9.98525011049112e-05,True,False,False,0.04,3,False
+E,iid,0.1,Computer Science,Physics,0.03605624999999998,0.03434057682291666,0.8651791356101821,160,8.580103794075616e-05,True,False,False,0.04,3,False
+E,iid,0.1,Counselor Education,Horticulture,0.01693072916666667,0.015757669704861112,0.4788470096254914,160,0.00010644064486887682,True,False,False,0.04,3,False
+E,iid,0.1,Criminal Justice and Criminology,Educational Psychology,0.016102604166666666,0.015427651388888883,0.6114138682069483,160,9.31508181323652e-05,True,False,False,0.04,3,False
+E,iid,0.1,Curriculum and Instruction,Educational Psychology,0.02006197916666666,0.019267881814236117,0.7048067467027825,160,8.602630587069728e-05,True,False,False,0.04,3,False
+E,iid,0.1,Ecology,Environmental Sciences,0.030084895833333326,0.028194858680555546,0.6794821309604705,160,0.00013854787413880966,True,False,False,0.04,3,False
+E,iid,0.1,Ecology,Evolutionary Biology,0.04387499999999998,0.04005582721354168,0.6923153754851425,160,0.00021499145663601894,True,False,True,0.04,3,False
+E,iid,0.1,Education,Evolutionary Biology,0.03129531249999999,0.028838583116319448,0.6151925913100922,160,0.00012190210603901076,True,False,False,0.04,3,False
+E,iid,0.1,Education Administration,Educational Psychology,0.018529687499999996,0.01782368077256944,0.6903810656626208,160,8.95980302272424e-05,True,False,False,0.04,3,False
+E,iid,0.1,Educational Psychology,"Health, Physical Education, Recreation",0.016284895833333344,0.015575879644097224,0.602257010571155,160,0.00010817861317290673,True,False,False,0.04,3,False
+E,iid,0.1,Educational Psychology,Veterinary Medical Sciences,0.022669270833333338,0.021282461024305564,0.5944919730300181,160,0.00011126246261881388,True,False,False,0.04,3,False
+E,iid,0.1,Electrical Engineering,Mechanical Engineering,0.0319421875,0.030468810373263887,0.8258449760300444,160,9.304377560477638e-05,True,False,False,0.04,3,False
+E,iid,0.1,English Language and Literature,History,0.026244270833333333,0.025188778081597203,0.8017549677690443,160,7.500218860228023e-05,True,False,False,0.04,3,False
+E,iid,0.1,Entomology,Veterinary Medical Sciences,0.02934583333333332,0.02758032664930556,0.6858461979372186,160,0.0001423069476531843,True,False,False,0.04,3,False
+E,iid,0.1,Environmental Health Sciences,Near and Middle Eastern Languages and Cultures,0.032472916666666664,0.028786052734374994,0.5088836248384447,160,0.00022460654998406816,True,False,False,0.04,3,False
+E,iid,0.1,Epidemiology,Immunology,0.0297328125,0.02792131822916666,0.6862083602513013,160,0.00015186324459840888,True,False,False,0.04,3,False
+E,iid,0.1,Epidemiology,Near and Middle Eastern Languages and Cultures,0.04522916666666669,0.0402830328125,0.6189633180134267,160,0.00021256933782762445,True,False,True,0.04,3,False
+E,iid,0.1,Epidemiology,Pathology,0.037595312499999985,0.03532467990451389,0.7790450573178755,160,0.0001358754850781611,True,False,False,0.04,3,False
+E,iid,0.1,Epidemiology,Public Health,0.038983333333333356,0.03661113315972221,0.7906150278045294,160,0.00012800832811620653,True,False,False,0.04,3,False
+E,iid,0.1,Evolutionary Biology,Germanic Languages and Literatures,0.047022395833333314,0.042523334418402774,0.6801449309839053,160,0.0002823499174589982,False,False,True,0.04,3,False
+E,iid,0.1,Evolutionary Biology,Linguistics,0.046949999999999985,0.04279629570312503,0.7106127195725577,160,0.0002541019433432513,False,False,True,0.04,3,False
+E,iid,0.1,Evolutionary Biology,Molecular Biology,0.03344427083333335,0.030862875824652757,0.6427486129780579,160,0.00013022330963911136,True,False,False,0.04,3,False
+E,iid,0.1,Evolutionary Biology,Near and Middle Eastern Languages and Cultures,0.05509062499999998,0.04850113541666669,0.6517501724528972,160,0.00031829418554990205,False,True,True,0.04,3,True
+E,iid,0.1,Evolutionary Biology,Physics,0.03780781250000002,0.03483724778645832,0.6784170066484199,160,0.00011848055939722763,True,False,False,0.04,3,False
+E,iid,0.1,Evolutionary Biology,Slavic Languages and Literatures,0.046468229166666666,0.041608780425347186,0.6421506781837841,160,0.00031576501495613173,False,False,True,0.04,3,False
+E,iid,0.1,Evolutionary Biology,"Theatre Literature, History and Criticism",0.02963229166666667,0.02679442916666666,0.5330895093510709,160,0.0002273506044255562,True,False,False,0.04,3,False
+E,iid,0.1,Finance,History,0.022981770833333325,0.02199850008680556,0.7246940091011111,160,0.00010368234072987551,True,False,False,0.04,3,False
+E,iid,0.1,Food Science,Veterinary Medical Sciences,0.027654166666666653,0.026040781553819448,0.6759954937890502,160,0.0001374942800916449,True,False,False,0.04,3,False
+E,iid,0.1,Forestry and Forest Resources,Horticulture,0.02546041666666667,0.02364591085069444,0.581087614494578,160,0.00014771031925450316,True,False,False,0.04,3,False
+E,iid,0.1,Genetics,Near and Middle Eastern Languages and Cultures,0.04838020833333333,0.04279390815972223,0.6210387837967783,160,0.000303180021062024,True,False,True,0.04,3,False
+E,iid,0.1,Geology,Physics,0.031456770833333335,0.02993818884548612,0.7997862123264253,160,0.0001013279892727977,True,False,False,0.04,3,False
+E,iid,0.1,Germanic Languages and Literatures,Near and Middle Eastern Languages and Cultures,0.049441145833333325,0.04346126111111111,0.6109684662225037,160,0.00033931204108589806,False,False,True,0.04,3,False
+E,iid,0.1,History,Psychology,0.023867708333333324,0.022946225390625012,0.7802045583504351,160,6.765125579197023e-05,True,False,False,0.04,3,False
+E,iid,0.1,Horticulture,Plant Pathology,0.03069635416666667,0.028375089409722214,0.6196509491828879,160,0.00018979357179145298,True,True,False,0.04,3,False
+E,iid,0.1,Horticulture,Soil Science,0.026303125000000017,0.024334997178819456,0.5753961277249805,160,0.0001469830326228225,True,False,False,0.04,3,False
+E,iid,0.1,Horticulture,Veterinary Medical Sciences,0.031079166666666658,0.028798650260416662,0.6341884278285439,160,0.00014931171979277265,False,True,False,0.04,3,False
+E,iid,0.1,Human Development and Family Sciences,Veterinary Medical Sciences,0.026169270833333324,0.02473946909722223,0.6808356781204521,160,0.00011054351056221241,True,False,False,0.04,3,False
+E,iid,0.1,Linguistics,Near and Middle Eastern Languages and Cultures,0.04762552083333334,0.0421031519097222,0.6145107902469552,160,0.0002657210405329296,False,False,True,0.04,3,False
+E,iid,0.1,Management,Physics,0.031525520833333334,0.030034351258680553,0.8094653885252289,160,9.2882938992253e-05,True,False,False,0.04,3,False
+E,iid,0.1,Mathematics,Physics,0.030694270833333325,0.029259766189236102,0.8033932033122305,160,8.591315175580705e-05,True,False,False,0.04,3,False
+E,iid,0.1,Natural Resources,Veterinary Medical Sciences,0.02668125000000001,0.025154371093749996,0.6705549414933243,160,0.00012661283927724488,True,False,False,0.04,3,False
+E,iid,0.1,Near and Middle Eastern Languages and Cultures,Religious Studies,0.03074427083333333,0.02739853350694445,0.5075074019642566,160,0.00017218225700454376,True,False,False,0.04,3,False
+E,iid,0.1,Near and Middle Eastern Languages and Cultures,Slavic Languages and Literatures,0.05167135416666666,0.04520802573784721,0.6129084883693371,160,0.0003583527886848067,True,False,True,0.04,3,False
+E,iid,0.1,Near and Middle Eastern Languages and Cultures,Theological Studies,0.020154687499999987,0.015952596918402777,0.2646195537130582,160,0.00011429452522479793,True,False,False,0.04,3,False
+E,iid,0.1,Nutrition Sciences,Veterinary Medical Sciences,0.02549322916666668,0.02412492282986111,0.6780261788508207,160,0.00012427857610875068,True,False,False,0.04,3,False
+E,iid,0.1,Plant Sciences,Veterinary Medical Sciences,0.0270625,0.025542962630208332,0.682563913702477,160,0.00012962880139196382,True,False,False,0.04,3,False
+E,iid,0.1,Special Education,Veterinary Medical Sciences,0.018437499999999985,0.017353573524305548,0.5460215029538801,160,0.00010618899129959218,True,False,False,0.04,3,False
+ER,iid,0.1,Accounting,Management Information Systems,0.02255208333333333,0.021503085026041657,0.686447839082361,160,0.00010908427815603698,True,True,False,0.04,3,False
+ER,iid,0.1,Accounting,Marketing,0.0214453125,0.020534333723958326,0.7020995201884503,160,0.00010026565251907813,False,True,False,0.04,3,False
+ER,iid,0.1,Aerospace Engineering,Electrical Engineering,0.03824166666666665,0.03608119240451388,0.8143291041072882,160,0.00011704810247989905,True,True,False,0.04,3,False
+ER,iid,0.1,Aerospace Engineering,Mechanical Engineering,0.03644895833333332,0.034401395095486106,0.796613648857598,160,9.528329443991734e-05,False,True,False,0.04,3,False
+ER,iid,0.1,Agricultural Economics,Educational Psychology,0.026252083333333336,0.024220792274305562,0.5640005372899471,160,0.00011626617439872138,True,False,False,0.04,3,False
+ER,iid,0.1,Agricultural Economics,Horticulture,0.03596562499999999,0.032402622439236105,0.5781450828680297,160,0.00015348409620175187,True,True,False,0.04,3,False
+ER,iid,0.1,Agricultural Economics,Plant Pathology,0.03357864583333333,0.03075245043402779,0.6115783346657552,160,0.00014086575731920225,False,True,False,0.04,3,False
+ER,iid,0.1,Agricultural Economics,"Theatre Literature, History and Criticism",0.031430208333333334,0.028794857942708342,0.5919588993430012,160,0.00016181629599767788,True,False,False,0.04,3,False
+ER,iid,0.1,Agricultural Engineering,Electrical Engineering,0.034710416666666674,0.032632094835069465,0.7501448351842797,160,0.00011913500378735891,True,False,False,0.04,3,False
+ER,iid,0.1,Agronomy,Animal Sciences,0.04151718750000001,0.038087508723958295,0.6917532335152493,160,0.00016541114604988445,True,True,False,0.04,3,False
+ER,iid,0.1,Agronomy,Horticulture,0.04292656249999998,0.03848404166666667,0.6192009032690778,160,0.00018085952703878974,True,True,False,0.04,3,False
+ER,iid,0.1,Agronomy,Natural Resources,0.023991145833333342,0.021566628949652767,0.46233091580566954,160,0.00010444750569858993,True,False,False,0.04,3,False
+ER,iid,0.1,Agronomy,Pharmacy,0.019276562499999986,0.017180382118055552,0.3952014298640167,160,9.70621374786539e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Agronomy,Soil Science,0.03061979166666668,0.027678218359375006,0.5407626765196906,160,0.00013917610476418493,True,False,False,0.04,3,False
+ER,iid,0.1,Agronomy,Veterinary Medical Sciences,0.0403328125,0.036886003602430543,0.6681861424759329,160,0.0001449386622551112,True,True,False,0.04,3,False
+ER,iid,0.1,Anatomy,Epidemiology,0.020864583333333332,0.01943153237847223,0.5352163897053906,160,0.00011825228626376427,True,False,False,0.04,3,False
+ER,iid,0.1,Animal Sciences,Veterinary Medical Sciences,0.03507968749999998,0.03249105894097223,0.6730204125042557,160,0.000136252251394458,False,True,False,0.04,3,False
+ER,iid,0.1,Anthropology,Asian Languages,0.03710572916666668,0.0327782724392361,0.5371390960776833,160,0.00012452456814800294,True,False,False,0.04,3,False
+ER,iid,0.1,Anthropology,Sociology,0.03439739583333333,0.03246928589409723,0.7735222362096873,160,0.00010324284085425806,True,True,False,0.04,3,False
+ER,iid,0.1,Architecture,Physics,0.0386390625,0.03584889305555555,0.716799733376909,160,0.00017636790233655075,True,False,False,0.04,3,False
+ER,iid,0.1,Art History and Criticism,Asian Languages,0.05282968750000002,0.04588528394097222,0.601847657654676,160,0.00024978644666183187,False,False,True,0.04,3,False
+ER,iid,0.1,Art History and Criticism,Asian Studies,0.05034010416666668,0.04287891896701389,0.5449533997841967,160,0.00022112840635990074,False,False,True,0.04,3,False
+ER,iid,0.1,Art History and Criticism,Classics and Classical Languages,0.045570833333333324,0.04164454118923611,0.7097884040748095,160,0.0001840929169903146,False,False,True,0.04,3,False
+ER,iid,0.1,Art History and Criticism,Comparative Literature,0.055569270833333316,0.049947806423611116,0.7208772492612159,160,0.00024063284315866307,False,False,True,0.04,3,False
+ER,iid,0.1,Art History and Criticism,Economics,0.046795833333333293,0.042845390755208324,0.728076062827568,160,0.00012930019352932099,False,False,True,0.04,3,False
+ER,iid,0.1,Art History and Criticism,French Language and Literature,0.051678125,0.04676506210937499,0.717878120929633,160,0.0002456140395716604,False,False,True,0.04,3,False
+ER,iid,0.1,Art History and Criticism,Genetics,0.0477770833333333,0.043336734722222235,0.6974298565112863,160,0.0002223254853301117,False,False,True,0.04,3,False
+ER,iid,0.1,Art History and Criticism,Germanic Languages and Literatures,0.04841927083333334,0.04326490403645833,0.6495005162686744,160,0.00028130310050077545,False,False,True,0.04,3,False
+ER,iid,0.1,Art History and Criticism,History,0.04629010416666666,0.04246806293402777,0.7330354317175469,160,0.00013526097208989884,False,False,True,0.04,3,False
+ER,iid,0.1,Art History and Criticism,International Affairs,0.054477083333333357,0.049669251953125014,0.7702197407100722,160,0.00018122743243327322,False,False,True,0.04,3,False
+ER,iid,0.1,Art History and Criticism,Linguistics,0.052337499999999995,0.04647678389756947,0.6581588658939425,160,0.000247221589990511,False,False,True,0.04,3,False
+ER,iid,0.1,Art History and Criticism,Near and Middle Eastern Languages and Cultures,0.061464062499999986,0.05375903637152777,0.6733818761052064,160,0.00022687661836962342,True,True,True,0.04,3,True
+ER,iid,0.1,Art History and Criticism,Philosophy,0.04427760416666668,0.04071206414930555,0.7261408468801525,160,0.00015921269339955839,True,False,True,0.04,3,False
+ER,iid,0.1,Art History and Criticism,Slavic Languages and Literatures,0.05991666666666666,0.05293975039062502,0.6931568915539535,160,0.00022558167589916794,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Languages,Asian Studies,0.07931458333333331,0.06898101263020834,0.7559219542660277,160,0.00031438618334904335,True,True,True,0.04,3,True
+ER,iid,0.1,Asian Languages,Astronomy,0.05470572916666666,0.048611383289930574,0.6775741340898074,160,0.00019184951821499185,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Languages,Comparative Literature,0.060802083333333326,0.05301796345486108,0.6600464383677991,160,0.00029573255899126435,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Languages,Ecology,0.04673072916666666,0.04090168220486109,0.5819905634254449,160,0.0002271130482363376,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Languages,Economics,0.04644322916666667,0.04096869453125002,0.6005293384965438,160,0.00015023100517920404,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Languages,Evolutionary Biology,0.05930000000000002,0.051934325,0.6630569069978101,160,0.0002619687375444102,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Languages,French Language and Literature,0.05335989583333335,0.046555474999999985,0.6164724398624812,160,0.00025704626024352495,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Languages,Gender Studies,0.05350520833333331,0.046981130251736114,0.6344607066267962,160,0.00027926131727150843,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Languages,Genetics,0.04654479166666667,0.04039585750868053,0.5607733660946863,160,0.0002875638937085828,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Languages,Germanic Languages and Literatures,0.05978906249999999,0.05264680490451388,0.6818684103252184,160,0.00026556216569880857,True,False,True,0.04,3,False
+ER,iid,0.1,Asian Languages,History,0.04694375000000002,0.04164813750000001,0.6201457174694174,160,0.00014447224444588295,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Languages,International Affairs,0.051397395833333304,0.04473650477430555,0.5983572671026838,160,0.00022983052283123687,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Languages,Linguistics,0.06389791666666664,0.055779675217013894,0.6810018491355778,160,0.0002772754453387647,True,True,True,0.04,3,True
+ER,iid,0.1,Asian Languages,Near and Middle Eastern Languages and Cultures,0.06296093750000001,0.052288504253472215,0.5650927985609298,160,0.0003314981060151167,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Languages,Physics,0.050035416666666645,0.044507282031250005,0.6495137877884637,160,0.00013787812016278732,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Languages,Slavic Languages and Literatures,0.06660937500000003,0.056944489192708336,0.6429240931198466,160,0.0003694323992598861,True,True,True,0.04,3,True
+ER,iid,0.1,Asian Languages,Spanish Language and Literature,0.045576041666666664,0.040156499956597244,0.5913138479066086,160,0.00020590688980041404,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Languages,Urban and Regional Planning,0.04681666666666666,0.041484373437499986,0.6155925153404964,160,0.00022017449106453532,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Studies,Astronomy,0.05541302083333334,0.048866372482638865,0.6597194811787601,160,0.00018433458158661494,True,False,True,0.04,3,False
+ER,iid,0.1,Asian Studies,Comparative Literature,0.059508333333333316,0.051143608289930566,0.6166829981008286,160,0.0003054847645704442,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Studies,Ecology,0.04870677083333332,0.04244764236111113,0.5849607519815592,160,0.00024270046427154297,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Studies,Evolutionary Biology,0.06231822916666667,0.05441009283854168,0.6727373988774796,160,0.0002744678934986739,True,True,True,0.04,3,True
+ER,iid,0.1,Asian Studies,French Language and Literature,0.053075000000000004,0.045766956119791695,0.5870735908175905,160,0.0002462973385853001,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Studies,Gender Studies,0.055850000000000025,0.04884279791666666,0.6386842529477325,160,0.000317633981850372,True,False,True,0.04,3,False
+ER,iid,0.1,Asian Studies,Germanic Languages and Literatures,0.05993697916666667,0.05226921384548612,0.6557170697351014,160,0.00027805427029584286,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Studies,History,0.045775000000000024,0.04008770151909722,0.5782160701151201,160,0.00013515454213641423,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Studies,International Affairs,0.04951822916666663,0.04236391848958333,0.5488092040474999,160,0.00022735060164925046,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Studies,Linguistics,0.06329427083333336,0.05457783541666668,0.6456152735328967,160,0.00024722926609064953,False,True,True,0.04,3,True
+ER,iid,0.1,Asian Studies,Near and Middle Eastern Languages and Cultures,0.06073385416666667,0.04927071562499998,0.5158597535873052,160,0.0003161870093073829,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Studies,Physics,0.0498125,0.04387577248263889,0.6201963667892503,160,0.00012245467085214071,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Studies,Slavic Languages and Literatures,0.06452864583333334,0.054151807899305536,0.5923649529771258,160,0.0003503262202835393,False,False,True,0.04,3,False
+ER,iid,0.1,Asian Studies,Spanish Language and Literature,0.04609166666666667,0.04027357821180557,0.5745204214892031,160,0.00020398136997046808,True,False,True,0.04,3,False
+ER,iid,0.1,Asian Studies,Urban and Regional Planning,0.04744635416666667,0.04172247300347219,0.5997035229160192,160,0.00022184312710276798,True,False,True,0.04,3,False
+ER,iid,0.1,Astronomy,Comparative Literature,0.04861250000000002,0.043678794357638884,0.6700784694381066,160,0.0002089447492065081,False,False,True,0.04,3,False
+ER,iid,0.1,Astronomy,Evolutionary Biology,0.05041354166666664,0.045748867795138884,0.7197841313790503,160,0.00017095126461029922,False,False,True,0.04,3,False
+ER,iid,0.1,Astronomy,Gender Studies,0.04527708333333334,0.041145626041666654,0.6847314093150512,160,0.00020857622349760926,False,False,True,0.04,3,False
+ER,iid,0.1,Astronomy,Geology,0.0440765625,0.040842217404513874,0.7619033558638265,160,0.00012900195762755089,False,False,True,0.04,3,False
+ER,iid,0.1,Astronomy,Germanic Languages and Literatures,0.04837447916666668,0.04385168854166668,0.6996755977086283,160,0.0002062020885244262,False,False,True,0.04,3,False
+ER,iid,0.1,Astronomy,Linguistics,0.05363229166666668,0.04849033385416665,0.7294933411446871,160,0.00017039443331304818,False,False,True,0.04,3,False
+ER,iid,0.1,Astronomy,Molecular Biology,0.036580208333333315,0.03406269696180554,0.7159024220059218,160,0.00013429884510683128,True,False,False,0.04,3,False
+ER,iid,0.1,Astronomy,Physics,0.048607291666666656,0.04510603194444446,0.8106117052535607,160,0.00012192551432060394,False,False,True,0.04,3,False
+ER,iid,0.1,Astronomy,Slavic Languages and Literatures,0.04950520833333334,0.04338467534722224,0.6036824554780499,160,0.00023257872540740366,False,False,True,0.04,3,False
+ER,iid,0.1,Astronomy,Urban and Regional Planning,0.043798437500000016,0.04042155933159723,0.738906328309531,160,0.00018735075200108,False,False,True,0.04,3,False
+ER,iid,0.1,Atmospheric Sciences and Meteorology,Linguistics,0.04897083333333333,0.043874963107638894,0.6628923290441302,160,0.00019825721401211358,True,False,True,0.04,3,False
+ER,iid,0.1,Biochemistry,Chemistry,0.03433281250000003,0.03255953867187501,0.8075842563126349,160,9.483027258868888e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Biological Sciences,Chemistry,0.026909375000000003,0.02557920503472222,0.7288718069153556,160,6.865017143503312e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Biomedical Engineering,Nursing,0.011348958333333336,0.010849780468749995,0.49847948832885314,160,4.674205934211939e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Biomedical Engineering,Operations Research,0.030419270833333328,0.028630717968750004,0.7077162369722054,160,0.00010817256781539897,True,False,False,0.04,3,False
+ER,iid,0.1,Biomedical Engineering,Pharmacology,0.020354166666666663,0.019428269053819454,0.6592419331254985,160,8.854884779234968e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Biophysics,Slavic Languages and Literatures,0.035990625000000005,0.031896131423611106,0.5366815312461954,160,0.00019338869193678696,True,False,False,0.04,3,False
+ER,iid,0.1,Biostatistics,Epidemiology,0.03718854166666664,0.03462019943576391,0.7200845089049079,160,0.00015452222339456306,True,False,False,0.04,3,False
+ER,iid,0.1,Business Administration,Near and Middle Eastern Languages and Cultures,0.043358854166666655,0.03784682881944444,0.5544499527744635,160,0.00016238487707693905,True,False,False,0.04,3,False
+ER,iid,0.1,Business Administration,Operations Research,0.0361546875,0.03366746276041667,0.7109637584640537,160,0.00012605864147597075,True,False,False,0.04,3,False
+ER,iid,0.1,Cell Biology,Comparative Literature,0.04123541666666668,0.037527794531249985,0.6584477254242979,160,0.00017196165300549626,True,False,False,0.04,3,False
+ER,iid,0.1,Chemical Engineering,Physics,0.03679479166666666,0.03434380334201388,0.730330985224071,160,0.00013503787863961296,True,False,False,0.04,3,False
+ER,iid,0.1,Chemistry,Physics,0.040371875,0.037758057465277765,0.7786455270503019,160,9.648463655267637e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Civil Engineering,Environmental Engineering,0.03405468750000001,0.03231801801215276,0.8096491338185565,160,0.00010567847279497,True,False,False,0.04,3,False
+ER,iid,0.1,Classics and Classical Languages,Comparative Literature,0.04492395833333335,0.04052094839409721,0.6555951418241364,160,0.0001996083096483909,False,False,True,0.04,3,False
+ER,iid,0.1,Classics and Classical Languages,Economics,0.04405572916666667,0.0409616890625,0.7800600724079583,160,0.00015479131619505076,False,False,True,0.04,3,False
+ER,iid,0.1,Classics and Classical Languages,History,0.044336458333333335,0.041342959852430555,0.7997926205719327,160,0.0001427314983449751,False,False,True,0.04,3,False
+ER,iid,0.1,Classics and Classical Languages,International Affairs,0.043849999999999986,0.040084253862847224,0.6965154150195508,160,0.00017130298140341906,False,False,True,0.04,3,False
+ER,iid,0.1,Classics and Classical Languages,Near and Middle Eastern Languages and Cultures,0.04800625000000002,0.04197117877604167,0.5891406902823821,160,0.00023218350524389472,False,False,True,0.04,3,False
+ER,iid,0.1,Classics and Classical Languages,Slavic Languages and Literatures,0.04887916666666665,0.04341483194444444,0.6370081752003697,160,0.00022054123359459103,True,False,True,0.04,3,False
+ER,iid,0.1,Communication Disorders and Sciences,Horticulture,0.025696875000000008,0.023344665842013886,0.5077152385873425,160,0.00012079722789548322,True,False,False,0.04,3,False
+ER,iid,0.1,Comparative Literature,Economics,0.04640833333333334,0.041978810156250004,0.6772906328645628,160,0.00014462375547960926,False,False,True,0.04,3,False
+ER,iid,0.1,Comparative Literature,Evolutionary Biology,0.04833906250000001,0.042378849001736094,0.595732860420583,160,0.0002510129709244819,False,False,True,0.04,3,False
+ER,iid,0.1,Comparative Literature,French Language and Literature,0.05202135416666668,0.04651377131076388,0.6777432110643161,160,0.00028420675764274,False,False,True,0.04,3,False
+ER,iid,0.1,Comparative Literature,Genetics,0.04902083333333332,0.04404119218750001,0.6726087504806488,160,0.0002972451123537548,False,False,True,0.04,3,False
+ER,iid,0.1,Comparative Literature,Germanic Languages and Literatures,0.053367708333333354,0.047588079904513886,0.6780972241528205,160,0.00030839254306768067,False,False,True,0.04,3,False
+ER,iid,0.1,Comparative Literature,History,0.045709375,0.04142436623263888,0.6789795670073396,160,0.00013780856843951527,False,False,True,0.04,3,False
+ER,iid,0.1,Comparative Literature,International Affairs,0.053435937499999975,0.0480459079427083,0.7070318375231059,160,0.00023781179269837712,False,False,True,0.04,3,False
+ER,iid,0.1,Comparative Literature,Linguistics,0.057977604166666676,0.051407226128472205,0.6908543049821371,160,0.00028822859902445923,False,False,True,0.04,3,False
+ER,iid,0.1,Comparative Literature,Near and Middle Eastern Languages and Cultures,0.060577083333333316,0.0519375049479167,0.6171539085800097,160,0.0003412543449105327,False,False,True,0.04,3,False
+ER,iid,0.1,Comparative Literature,Neuroscience,0.03689583333333333,0.033523251215277786,0.6155787375706906,160,0.00015458808234869486,True,False,False,0.04,3,False
+ER,iid,0.1,Comparative Literature,Physics,0.04726874999999999,0.04279469388020833,0.6873109051490658,160,0.00017665892469494204,False,False,True,0.04,3,False
+ER,iid,0.1,Comparative Literature,Slavic Languages and Literatures,0.06381458333333336,0.05599236753472224,0.6954550116837792,160,0.00034517595733913996,True,True,True,0.04,3,True
+ER,iid,0.1,Computer Engineering,Electrical Engineering,0.035775,0.03389704253472221,0.8178318888342787,160,9.366385993315981e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Computer Engineering,Statistics,0.03000052083333336,0.02854708194444444,0.778661011850163,160,0.00010406317671547068,True,False,False,0.04,3,False
+ER,iid,0.1,Computer Science,Physics,0.03996614583333333,0.037498854296875016,0.794908907418586,160,8.404958065503892e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Counselor Education,Horticulture,0.020130729166666656,0.01837920221354168,0.46101407376598125,160,0.00010607038714483292,True,False,False,0.04,3,False
+ER,iid,0.1,Criminal Justice and Criminology,Music,0.016797395833333336,0.01593330321180556,0.5593910583246187,160,9.427932297328255e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Curriculum and Instruction,Educational Psychology,0.024416666666666666,0.023293580815972215,0.7199018806688546,160,9.6981870888581e-05,True,True,False,0.04,3,False
+ER,iid,0.1,Ecology,Environmental Sciences,0.03246041666666667,0.030298175303819435,0.6851965600400185,160,0.00014206781229394636,True,False,False,0.04,3,False
+ER,iid,0.1,Ecology,Evolutionary Biology,0.04980833333333335,0.045349108463541676,0.7284513527318148,160,0.00025413064752188104,True,False,True,0.04,3,False
+ER,iid,0.1,Economics,Germanic Languages and Literatures,0.04409843749999998,0.04003668090277776,0.6719392622894855,160,0.00018229567678526944,False,False,True,0.04,3,False
+ER,iid,0.1,Economics,History,0.045745312500000024,0.04273309748263889,0.8240187751492876,160,0.00010884370308512948,False,False,True,0.04,3,False
+ER,iid,0.1,Economics,International Affairs,0.045811979166666655,0.0420226435329861,0.727946670379175,160,0.00011568945611073978,False,False,True,0.04,3,False
+ER,iid,0.1,Economics,Linguistics,0.04657604166666663,0.041959022222222225,0.6639076344496735,160,0.0001540958316877278,False,False,True,0.04,3,False
+ER,iid,0.1,Economics,Near and Middle Eastern Languages and Cultures,0.0500473958333333,0.0439753556423611,0.6156359429788762,160,0.00013969320611693768,False,False,True,0.04,3,False
+ER,iid,0.1,Economics,Slavic Languages and Literatures,0.05048125000000003,0.04498354231770835,0.6582512378338707,160,0.00015665327759889497,True,False,True,0.04,3,False
+ER,iid,0.1,Education,Evolutionary Biology,0.02957135416666668,0.026954206770833333,0.5582047991383519,160,0.0001193920845054206,True,False,False,0.04,3,False
+ER,iid,0.1,Education Administration,Educational Psychology,0.02149739583333334,0.020547582291666665,0.6890013933695944,160,8.665170505358212e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Educational Psychology,"Health, Physical Education, Recreation",0.017749479166666682,0.01679605989583333,0.5618316804074245,160,0.00010499150440297663,True,False,False,0.04,3,False
+ER,iid,0.1,Educational Psychology,Marketing,0.022450000000000008,0.021349963888888893,0.6664162493834375,160,9.792817783585908e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Electrical Engineering,Environmental Engineering,0.03655312500000001,0.03452246132812498,0.8024240452159164,160,0.0001151127119006879,True,False,False,0.04,3,False
+ER,iid,0.1,Electrical Engineering,Evolutionary Biology,0.03993072916666667,0.036475588020833324,0.6613821199389747,160,0.00012220498603218935,True,False,False,0.04,3,False
+ER,iid,0.1,Electrical Engineering,Mechanical Engineering,0.03744270833333334,0.03543594908854167,0.8283458507277894,160,9.080530452240533e-05,True,False,False,0.04,3,False
+ER,iid,0.1,English Language and Literature,History,0.03093645833333335,0.029073662499999993,0.7050035703866546,160,7.104270218717126e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Entomology,Plant Pathology,0.032281770833333355,0.029941212890624985,0.6511745823343278,160,0.0001570557349199605,True,False,False,0.04,3,False
+ER,iid,0.1,Environmental Engineering,Geography,0.026007812500000005,0.024580496527777766,0.676907730469974,160,0.00011732082172583269,True,False,False,0.04,3,False
+ER,iid,0.1,Environmental Health Sciences,Epidemiology,0.026567708333333336,0.024772565407986107,0.6112456588949768,160,0.00018279216900527552,True,False,False,0.04,3,False
+ER,iid,0.1,Epidemiology,Near and Middle Eastern Languages and Cultures,0.04190885416666668,0.0361220605902778,0.5171756813700412,160,0.00017601339353068144,True,False,False,0.04,3,False
+ER,iid,0.1,Epidemiology,Pathology,0.024568750000000007,0.02295159318576389,0.5959857855039239,160,9.489847933596788e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Epidemiology,Public Health,0.035842187500000004,0.03367534900173612,0.7596065605118513,160,0.00011219884447336119,True,False,False,0.04,3,False
+ER,iid,0.1,Evolutionary Biology,Gender Studies,0.04946197916666668,0.04447035138888889,0.6773765461424757,160,0.00033981982793356247,False,False,True,0.04,3,False
+ER,iid,0.1,Evolutionary Biology,Geology,0.04402447916666669,0.0401147099392361,0.6857138023444744,160,0.00016698509232336144,False,False,True,0.04,3,False
+ER,iid,0.1,Evolutionary Biology,Germanic Languages and Literatures,0.049623437499999985,0.044156566927083335,0.6456111110806528,160,0.0002541560017180315,False,False,True,0.04,3,False
+ER,iid,0.1,Evolutionary Biology,Linguistics,0.053603645833333324,0.047390728211805525,0.6532361436036428,160,0.00021474453522826378,False,False,True,0.04,3,False
+ER,iid,0.1,Evolutionary Biology,Physics,0.04489062500000003,0.040660359765625,0.6698528550908117,160,0.00012532704632342353,False,False,True,0.04,3,False
+ER,iid,0.1,Evolutionary Biology,Slavic Languages and Literatures,0.05043177083333335,0.043033567317708334,0.5485091885136979,160,0.0002799408200655033,False,False,True,0.04,3,False
+ER,iid,0.1,"Exercise Science, Kinesiology, Rehab, Health",Industrial Engineering,0.017267708333333347,0.01643615486111112,0.5883998128018015,160,5.8654862196599324e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Finance,Management,0.025331770833333333,0.02425638758680554,0.7651048308742521,160,7.637860540391505e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Food Science,Horticulture,0.03427812499999999,0.03143904869791665,0.6246338792112037,160,0.00015082039430128557,True,False,False,0.04,3,False
+ER,iid,0.1,Forestry and Forest Resources,Plant Pathology,0.026091145833333336,0.024025007291666678,0.5545376183268449,160,0.00013521234280119092,True,False,False,0.04,3,False
+ER,iid,0.1,French Language and Literature,Germanic Languages and Literatures,0.04933125000000001,0.04428279687499998,0.6714754772680618,160,0.00024129646447527416,False,False,True,0.04,3,False
+ER,iid,0.1,French Language and Literature,History,0.04496875000000001,0.04122420481770834,0.7184311490031098,160,0.00015632117115163346,False,False,True,0.04,3,False
+ER,iid,0.1,French Language and Literature,International Affairs,0.049191145833333345,0.0444813546875,0.6963971296221102,160,0.0002104954533045061,False,False,True,0.04,3,False
+ER,iid,0.1,French Language and Literature,Linguistics,0.049030208333333325,0.043289806640625,0.6187796200360435,160,0.00024164084942262569,False,False,True,0.04,3,False
+ER,iid,0.1,French Language and Literature,Near and Middle Eastern Languages and Cultures,0.055029687499999994,0.04747712517361111,0.6003352710125304,160,0.00028093117379179893,False,False,True,0.04,3,False
+ER,iid,0.1,French Language and Literature,Physics,0.04392187500000001,0.04001358085937498,0.6835346291361907,160,0.00016896864650269881,False,False,True,0.04,3,False
+ER,iid,0.1,French Language and Literature,Slavic Languages and Literatures,0.0543953125,0.047561524956597226,0.628619378987541,160,0.00028667332081087183,True,False,True,0.04,3,False
+ER,iid,0.1,Genetics,International Affairs,0.046246354166666656,0.04199164166666667,0.6895582029421602,160,0.00019141304542468534,False,False,True,0.04,3,False
+ER,iid,0.1,Genetics,Linguistics,0.04625781250000001,0.04106860807291669,0.6159461321485623,160,0.00025338224433924916,False,False,True,0.04,3,False
+ER,iid,0.1,Genetics,Near and Middle Eastern Languages and Cultures,0.05220625000000001,0.04538314674479168,0.6012663119982703,160,0.00030084872578637093,False,False,True,0.04,3,False
+ER,iid,0.1,Genetics,Slavic Languages and Literatures,0.052264062499999986,0.04608166757812501,0.6379222171169586,160,0.0003144291032076945,True,False,True,0.04,3,False
+ER,iid,0.1,Geology,Linguistics,0.04522916666666669,0.040920723437499994,0.6689653797701467,160,0.0001545774851227446,True,False,True,0.04,3,False
+ER,iid,0.1,Germanic Languages and Literatures,History,0.044879166666666685,0.04094957986111111,0.6981699692238558,160,0.0001553248961693967,False,False,True,0.04,3,False
+ER,iid,0.1,Germanic Languages and Literatures,International Affairs,0.04707499999999998,0.04213080911458331,0.6450140774202172,160,0.00023440242119439128,False,False,True,0.04,3,False
+ER,iid,0.1,Germanic Languages and Literatures,Linguistics,0.05347135416666664,0.04744805442708334,0.6633134171622964,160,0.00026188634230455153,False,False,True,0.04,3,False
+ER,iid,0.1,Germanic Languages and Literatures,Near and Middle Eastern Languages and Cultures,0.05358229166666666,0.04565981193576388,0.5647260016301426,160,0.0003167891831707373,False,False,True,0.04,3,False
+ER,iid,0.1,Germanic Languages and Literatures,Physics,0.04669895833333337,0.04259752200520832,0.7117033738770988,160,0.0001583674461654385,False,False,True,0.04,3,False
+ER,iid,0.1,Germanic Languages and Literatures,Slavic Languages and Literatures,0.05683697916666669,0.049664273350694434,0.6420427276425549,160,0.00031509745643480393,False,False,True,0.04,3,False
+ER,iid,0.1,History,International Affairs,0.04482291666666667,0.04115775264756942,0.7242757756328103,160,0.00012191606213263263,False,False,True,0.04,3,False
+ER,iid,0.1,History,Linguistics,0.044519791666666655,0.040052384375000014,0.6436855685264364,160,0.0001454804961422317,False,False,True,0.04,3,False
+ER,iid,0.1,History,Mathematics,0.03625833333333333,0.034081828645833354,0.7669180345682793,160,7.638740066167189e-05,True,False,False,0.04,3,False
+ER,iid,0.1,History,Near and Middle Eastern Languages and Cultures,0.04794843750000003,0.04207376514756947,0.5983158109455585,160,0.00012670098720340454,False,False,True,0.04,3,False
+ER,iid,0.1,History,Political Science,0.042841666666666674,0.040210475130208326,0.8265567165598501,160,9.287978463234152e-05,True,False,True,0.04,3,False
+ER,iid,0.1,History,Slavic Languages and Literatures,0.04876979166666667,0.04345141892361112,0.6459522627092559,160,0.00013141895531167412,True,False,True,0.04,3,False
+ER,iid,0.1,Horticulture,Human Development and Family Sciences,0.024636979166666666,0.022532021961805544,0.5169166986547671,160,0.00010468900387144891,True,False,False,0.04,3,False
+ER,iid,0.1,Horticulture,Nutrition Sciences,0.024574479166666663,0.02246960529513889,0.5155669859252139,160,0.00010871536075959646,True,False,False,0.04,3,False
+ER,iid,0.1,Horticulture,Plant Pathology,0.03697343749999998,0.03354543355034721,0.6095118483537046,160,0.00017073239056266654,True,True,False,0.04,3,False
+ER,iid,0.1,Horticulture,Special Education,0.02143958333333333,0.019445439322916674,0.45780746110935705,160,0.0001234079202952192,True,False,False,0.04,3,False
+ER,iid,0.1,Horticulture,Speech and Hearing Sciences,0.027819791666666677,0.02506608680555556,0.5053284958990463,160,0.000154657160098069,True,False,False,0.04,3,False
+ER,iid,0.1,Immunology,Political Science,0.0263546875,0.024858387890624997,0.6694298981800448,160,0.00010562975551306388,True,False,False,0.04,3,False
+ER,iid,0.1,Industrial Engineering,Sociology,0.026994791666666684,0.025287269357638885,0.6387441675896135,160,0.00011299797410412187,True,False,False,0.04,3,False
+ER,iid,0.1,Industrial Engineering,Systems Engineering,0.026687500000000013,0.025174398437499985,0.6741364724405629,160,0.00011886404952665397,False,True,False,0.04,3,False
+ER,iid,0.1,Information Science,Spanish Language and Literature,0.033400520833333336,0.031044062586805542,0.6727582492457187,160,0.0001398980130602881,True,False,False,0.04,3,False
+ER,iid,0.1,Information Technology,Management Information Systems,0.022342187499999992,0.02125159322916667,0.6662921229266462,160,0.00012406504099412568,True,False,False,0.04,3,False
+ER,iid,0.1,International Affairs,Linguistics,0.05243854166666667,0.04682076883680556,0.6758256150173547,160,0.00022541343842395187,False,False,True,0.04,3,False
+ER,iid,0.1,International Affairs,Near and Middle Eastern Languages and Cultures,0.056645312499999975,0.049257373263888904,0.6290857498993536,160,0.00022448931588259734,False,False,True,0.04,3,False
+ER,iid,0.1,International Affairs,Physics,0.04399895833333334,0.04017338906250001,0.6927751044891639,160,0.000143387327114931,False,False,True,0.04,3,False
+ER,iid,0.1,International Affairs,Slavic Languages and Literatures,0.0566473958333333,0.049957829340277767,0.6668738223015243,160,0.0002327067858470758,True,False,True,0.04,3,False
+ER,iid,0.1,Linguistics,Marine Sciences,0.04235781249999998,0.03771278489583333,0.5948666853880782,160,0.00018542191741197558,True,False,False,0.04,3,False
+ER,iid,0.1,Linguistics,Materials Engineering,0.042404166666666694,0.03821848511284724,0.6334530957608437,160,0.00014684972423529202,True,False,False,0.04,3,False
+ER,iid,0.1,Linguistics,Near and Middle Eastern Languages and Cultures,0.05776354166666664,0.04875707261284722,0.5686433519602702,160,0.0003285889832629795,False,False,True,0.04,3,False
+ER,iid,0.1,Linguistics,Physics,0.05055260416666668,0.04589024952256943,0.7228374868872813,160,0.00012817053242155963,True,False,True,0.04,3,False
+ER,iid,0.1,Linguistics,Slavic Languages and Literatures,0.062468749999999976,0.05431508771701391,0.6621932326316149,160,0.00034785961295990674,False,False,True,0.04,3,False
+ER,iid,0.1,Linguistics,Urban and Regional Planning,0.04477239583333334,0.04027489275173611,0.6449951317503324,160,0.00021675494168283394,False,False,True,0.04,3,False
+ER,iid,0.1,Management,Operations Research,0.03065208333333335,0.028877554123263892,0.7165486340357041,160,9.53049578683801e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Management Information Systems,Operations Research,0.024429687500000005,0.02276984778645833,0.5835857479814404,160,0.00010917753484978522,True,False,False,0.04,3,False
+ER,iid,0.1,Microbiology,Political Science,0.025386979166666667,0.024018801909722214,0.6754504118057194,160,9.195334767668983e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Music,Sociology,0.029693229166666675,0.028005019835069457,0.7110943079282732,160,7.948224137430356e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Near and Middle Eastern Languages and Cultures,Religious Studies,0.04872499999999998,0.04279430911458335,0.6056248836641822,160,0.00019618944860794177,True,False,True,0.04,3,False
+ER,iid,0.1,Near and Middle Eastern Languages and Cultures,Slavic Languages and Literatures,0.07342395833333332,0.06269951588541668,0.675911717900761,160,0.0003817254751143308,True,True,True,0.04,3,True
+ER,iid,0.1,Near and Middle Eastern Languages and Cultures,Theological Studies,0.02896718750000003,0.022878803428819445,0.31971041842684345,160,0.00015429144596304306,True,False,False,0.04,3,False
+ER,iid,0.1,Operations Research,Systems Engineering,0.028699479166666646,0.026796511718750006,0.6431645262984313,160,0.00013988564474260974,True,False,False,0.04,3,False
+ER,iid,0.1,Pharmaceutical Sciences,Veterinary Medical Sciences,0.02024427083333333,0.018834029991319452,0.5221887329491091,160,0.00011037631437195939,True,False,False,0.04,3,False
+ER,iid,0.1,Physics,Slavic Languages and Literatures,0.04817552083333331,0.04262391636284721,0.6208607006836996,160,0.00018599068409898026,False,False,True,0.04,3,False
+ER,iid,0.1,Physiology,Political Science,0.026378645833333336,0.024920671137152777,0.6797105462639716,160,9.161575565294019e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Plant Sciences,Veterinary Medical Sciences,0.03058281249999999,0.02856256644965277,0.6659045262600763,160,0.00015804533442205848,True,False,False,0.04,3,False
+ER,iid,0.1,Psychology,Sociology,0.023233854166666665,0.022119869704861114,0.6867478180758807,160,6.294231371103723e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Religious Studies,Slavic Languages and Literatures,0.04600885416666669,0.040640354861111096,0.6012066044496032,160,0.00019064751559892104,False,False,True,0.04,3,False
+ER,iid,0.1,Social Work,Sociology,0.02292135416666665,0.021691210677083326,0.6417624009796264,160,7.836150948404357e-05,True,False,False,0.04,3,False
+ER,iid,0.1,Sociology,"Theatre Literature, History and Criticism",0.031222395833333322,0.029095387239583343,0.6619564718984966,160,0.0001531603088924397,True,False,False,0.04,3,False

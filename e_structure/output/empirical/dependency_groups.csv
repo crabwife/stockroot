@@ -1,0 +1,5137 @@
+split,field,group_id
+0,Spanish Language and Literature,1
+0,Germanic Languages and Literatures,1
+0,Slavic Languages and Literatures,1
+0,Art History and Criticism,1
+0,History,1
+0,French Language and Literature,1
+0,Comparative Literature,1
+0,English Language and Literature,1
+0,Sociology,1
+0,Classics and Classical Languages,1
+0,Political Science,1
+0,International Affairs,1
+0,Asian Studies,1
+0,Asian Languages,1
+0,Anthropology,1
+0,Near and Middle Eastern Languages and Cultures,1
+0,Religious Studies,1
+0,Theological Studies,1
+0,Urban and Regional Planning,2
+0,Architecture,2
+0,Statistics,2
+0,Mathematics,2
+0,Philosophy,2
+0,Physics,2
+0,Astronomy,2
+0,Chemistry,2
+0,Geology,2
+0,Atmospheric Sciences and Meteorology,2
+0,Marine Sciences,2
+0,Biomedical Engineering,3
+0,Agricultural Engineering,3
+0,Chemical Engineering,3
+0,Materials Engineering,3
+0,Mechanical Engineering,3
+0,Aerospace Engineering,3
+0,Civil Engineering,3
+0,Environmental Engineering,3
+0,Electrical Engineering,3
+0,Computer Engineering,3
+0,Computer Science,3
+0,Systems Engineering,3
+0,Industrial Engineering,3
+0,Forestry and Forest Resources,4
+0,Natural Resources,4
+0,Environmental Sciences,4
+0,Entomology,4
+0,Plant Pathology,4
+0,Food Science,4
+0,Animal Sciences,4
+0,Plant Sciences,4
+0,Soil Science,4
+0,Agronomy,4
+0,Horticulture,4
+0,Agricultural Economics,4
+0,Nutrition Sciences,4
+0,Veterinary Medical Sciences,4
+0,Ecology,4
+0,Evolutionary Biology,4
+0,Biological Sciences,4
+0,Environmental Health Sciences,5
+0,Public Health,5
+0,Epidemiology,5
+0,Biostatistics,5
+0,Nursing,5
+0,Pharmacy,5
+0,Pharmaceutical Sciences,5
+0,Anatomy,5
+0,Cell Biology,5
+0,Neuroscience,5
+0,Pharmacology,5
+0,Physiology,5
+0,Pathology,5
+0,Genetics,5
+0,Immunology,5
+0,Microbiology,5
+0,Molecular Biology,5
+0,Biochemistry,5
+0,Biophysics,5
+0,"Health, Physical Education, Recreation",6
+0,"Exercise Science, Kinesiology, Rehab, Health",6
+0,Human Development and Family Sciences,6
+0,Special Education,6
+0,Educational Psychology,6
+0,Counselor Education,6
+0,Curriculum and Instruction,6
+0,Education,6
+0,Education Administration,6
+0,Psychology,6
+0,Communication Disorders and Sciences,6
+0,Speech and Hearing Sciences,6
+0,Criminal Justice and Criminology,6
+0,Social Work,6
+0,Music,6
+0,"Theatre Literature, History and Criticism",6
+0,Gender Studies,6
+0,Geography,6
+0,Linguistics,6
+0,Information Science,6
+0,Information Technology,6
+0,Operations Research,6
+0,Management Information Systems,6
+0,Business Administration,6
+0,Management,6
+0,Marketing,6
+0,Accounting,6
+0,Finance,6
+0,Economics,6
+1,Spanish Language and Literature,1
+1,Germanic Languages and Literatures,1
+1,Slavic Languages and Literatures,1
+1,Art History and Criticism,1
+1,History,1
+1,French Language and Literature,1
+1,Comparative Literature,1
+1,English Language and Literature,1
+1,Sociology,1
+1,Classics and Classical Languages,1
+1,Political Science,1
+1,International Affairs,1
+1,Asian Studies,1
+1,Asian Languages,1
+1,Anthropology,1
+1,Near and Middle Eastern Languages and Cultures,1
+1,Religious Studies,1
+1,Theological Studies,1
+1,Urban and Regional Planning,1
+1,Architecture,1
+1,Statistics,1
+1,Mathematics,1
+1,Philosophy,1
+1,Physics,2
+1,Astronomy,2
+1,Chemistry,2
+1,Geology,2
+1,Atmospheric Sciences and Meteorology,2
+1,Marine Sciences,2
+1,Biomedical Engineering,2
+1,Agricultural Engineering,2
+1,Chemical Engineering,2
+1,Materials Engineering,2
+1,Mechanical Engineering,2
+1,Aerospace Engineering,2
+1,Civil Engineering,2
+1,Environmental Engineering,2
+1,Electrical Engineering,2
+1,Computer Engineering,2
+1,Computer Science,2
+1,Systems Engineering,2
+1,Industrial Engineering,2
+1,Forestry and Forest Resources,3
+1,Natural Resources,3
+1,Environmental Sciences,3
+1,Entomology,3
+1,Plant Pathology,3
+1,Food Science,3
+1,Animal Sciences,3
+1,Plant Sciences,3
+1,Soil Science,3
+1,Agronomy,3
+1,Horticulture,3
+1,Agricultural Economics,3
+1,Nutrition Sciences,3
+1,Veterinary Medical Sciences,3
+1,Ecology,3
+1,Evolutionary Biology,3
+1,Biological Sciences,3
+1,Environmental Health Sciences,4
+1,Public Health,4
+1,Epidemiology,4
+1,Biostatistics,4
+1,Nursing,4
+1,Pharmacy,4
+1,Pharmaceutical Sciences,4
+1,Anatomy,4
+1,Cell Biology,4
+1,Neuroscience,4
+1,Pharmacology,4
+1,Physiology,4
+1,Pathology,4
+1,Genetics,4
+1,Immunology,4
+1,Microbiology,4
+1,Molecular Biology,4
+1,Biochemistry,4
+1,Biophysics,4
+1,"Health, Physical Education, Recreation",5
+1,"Exercise Science, Kinesiology, Rehab, Health",5
+1,Human Development and Family Sciences,5
+1,Special Education,5
+1,Educational Psychology,5
+1,Counselor Education,5
+1,Curriculum and Instruction,5
+1,Education,5
+1,Education Administration,5
+1,Psychology,5
+1,Communication Disorders and Sciences,5
+1,Speech and Hearing Sciences,5
+1,Criminal Justice and Criminology,5
+1,Social Work,1
+1,Music,5
+1,"Theatre Literature, History and Criticism",5
+1,Gender Studies,1
+1,Geography,5
+1,Linguistics,6
+1,Information Science,6
+1,Information Technology,6
+1,Operations Research,6
+1,Management Information Systems,6
+1,Business Administration,6
+1,Management,6
+1,Marketing,6
+1,Accounting,6
+1,Finance,6
+1,Economics,6
+2,Spanish Language and Literature,1
+2,Germanic Languages and Literatures,1
+2,Slavic Languages and Literatures,1
+2,Art History and Criticism,1
+2,History,1
+2,French Language and Literature,1
+2,Comparative Literature,1
+2,English Language and Literature,1
+2,Sociology,1
+2,Classics and Classical Languages,1
+2,Political Science,1
+2,International Affairs,1
+2,Asian Studies,1
+2,Asian Languages,1
+2,Anthropology,1
+2,Near and Middle Eastern Languages and Cultures,1
+2,Religious Studies,1
+2,Theological Studies,1
+2,Urban and Regional Planning,2
+2,Architecture,2
+2,Statistics,2
+2,Mathematics,2
+2,Philosophy,1
+2,Physics,2
+2,Astronomy,2
+2,Chemistry,2
+2,Geology,2
+2,Atmospheric Sciences and Meteorology,2
+2,Marine Sciences,2
+2,Biomedical Engineering,3
+2,Agricultural Engineering,4
+2,Chemical Engineering,4
+2,Materials Engineering,4
+2,Mechanical Engineering,4
+2,Aerospace Engineering,4
+2,Civil Engineering,4
+2,Environmental Engineering,4
+2,Electrical Engineering,4
+2,Computer Engineering,4
+2,Computer Science,4
+2,Systems Engineering,4
+2,Industrial Engineering,4
+2,Forestry and Forest Resources,5
+2,Natural Resources,5
+2,Environmental Sciences,5
+2,Entomology,5
+2,Plant Pathology,5
+2,Food Science,5
+2,Animal Sciences,5
+2,Plant Sciences,5
+2,Soil Science,5
+2,Agronomy,5
+2,Horticulture,5
+2,Agricultural Economics,5
+2,Nutrition Sciences,5
+2,Veterinary Medical Sciences,5
+2,Ecology,5
+2,Evolutionary Biology,5
+2,Biological Sciences,5
+2,Environmental Health Sciences,3
+2,Public Health,3
+2,Epidemiology,3
+2,Biostatistics,3
+2,Nursing,6
+2,Pharmacy,3
+2,Pharmaceutical Sciences,3
+2,Anatomy,3
+2,Cell Biology,3
+2,Neuroscience,3
+2,Pharmacology,3
+2,Physiology,3
+2,Pathology,3
+2,Genetics,3
+2,Immunology,3
+2,Microbiology,3
+2,Molecular Biology,3
+2,Biochemistry,3
+2,Biophysics,3
+2,"Health, Physical Education, Recreation",6
+2,"Exercise Science, Kinesiology, Rehab, Health",6
+2,Human Development and Family Sciences,6
+2,Special Education,6
+2,Educational Psychology,6
+2,Counselor Education,6
+2,Curriculum and Instruction,6
+2,Education,6
+2,Education Administration,6
+2,Psychology,6
+2,Communication Disorders and Sciences,6
+2,Speech and Hearing Sciences,6
+2,Criminal Justice and Criminology,6
+2,Social Work,6
+2,Music,6
+2,"Theatre Literature, History and Criticism",6
+2,Gender Studies,1
+2,Geography,2
+2,Linguistics,2
+2,Information Science,6
+2,Information Technology,6
+2,Operations Research,6
+2,Management Information Systems,6
+2,Business Administration,6
+2,Management,6
+2,Marketing,6
+2,Accounting,6
+2,Finance,6
+2,Economics,2
+3,Spanish Language and Literature,1
+3,Germanic Languages and Literatures,1
+3,Slavic Languages and Literatures,1
+3,Art History and Criticism,1
+3,History,1
+3,French Language and Literature,1
+3,Comparative Literature,1
+3,English Language and Literature,1
+3,Sociology,1
+3,Classics and Classical Languages,1
+3,Political Science,1
+3,International Affairs,1
+3,Asian Studies,1
+3,Asian Languages,1
+3,Anthropology,1
+3,Near and Middle Eastern Languages and Cultures,1
+3,Religious Studies,1
+3,Theological Studies,1
+3,Urban and Regional Planning,2
+3,Architecture,2
+3,Statistics,2
+3,Mathematics,2
+3,Philosophy,1
+3,Physics,2
+3,Astronomy,2
+3,Chemistry,2
+3,Geology,2
+3,Atmospheric Sciences and Meteorology,2
+3,Marine Sciences,2
+3,Biomedical Engineering,3
+3,Agricultural Engineering,3
+3,Chemical Engineering,3
+3,Materials Engineering,3
+3,Mechanical Engineering,3
+3,Aerospace Engineering,3
+3,Civil Engineering,3
+3,Environmental Engineering,3
+3,Electrical Engineering,3
+3,Computer Engineering,3
+3,Computer Science,3
+3,Systems Engineering,3
+3,Industrial Engineering,3
+3,Forestry and Forest Resources,4
+3,Natural Resources,4
+3,Environmental Sciences,4
+3,Entomology,4
+3,Plant Pathology,4
+3,Food Science,4
+3,Animal Sciences,4
+3,Plant Sciences,4
+3,Soil Science,4
+3,Agronomy,4
+3,Horticulture,4
+3,Agricultural Economics,4
+3,Nutrition Sciences,4
+3,Veterinary Medical Sciences,4
+3,Ecology,4
+3,Evolutionary Biology,4
+3,Biological Sciences,4
+3,Environmental Health Sciences,5
+3,Public Health,5
+3,Epidemiology,5
+3,Biostatistics,5
+3,Nursing,5
+3,Pharmacy,5
+3,Pharmaceutical Sciences,5
+3,Anatomy,5
+3,Cell Biology,5
+3,Neuroscience,5
+3,Pharmacology,5
+3,Physiology,5
+3,Pathology,5
+3,Genetics,5
+3,Immunology,5
+3,Microbiology,5
+3,Molecular Biology,5
+3,Biochemistry,5
+3,Biophysics,5
+3,"Health, Physical Education, Recreation",6
+3,"Exercise Science, Kinesiology, Rehab, Health",6
+3,Human Development and Family Sciences,6
+3,Special Education,6
+3,Educational Psychology,6
+3,Counselor Education,6
+3,Curriculum and Instruction,6
+3,Education,6
+3,Education Administration,6
+3,Psychology,6
+3,Communication Disorders and Sciences,6
+3,Speech and Hearing Sciences,6
+3,Criminal Justice and Criminology,6
+3,Social Work,5
+3,Music,6
+3,"Theatre Literature, History and Criticism",6
+3,Gender Studies,1
+3,Geography,2
+3,Linguistics,2
+3,Information Science,6
+3,Information Technology,6
+3,Operations Research,6
+3,Management Information Systems,6
+3,Business Administration,6
+3,Management,6
+3,Marketing,6
+3,Accounting,6
+3,Finance,2
+3,Economics,2
+4,Spanish Language and Literature,1
+4,Germanic Languages and Literatures,1
+4,Slavic Languages and Literatures,1
+4,Art History and Criticism,1
+4,History,1
+4,French Language and Literature,1
+4,Comparative Literature,1
+4,English Language and Literature,1
+4,Sociology,1
+4,Classics and Classical Languages,1
+4,Political Science,1
+4,International Affairs,1
+4,Asian Studies,1
+4,Asian Languages,1
+4,Anthropology,1
+4,Near and Middle Eastern Languages and Cultures,1
+4,Religious Studies,1
+4,Theological Studies,2
+4,Urban and Regional Planning,2
+4,Architecture,2
+4,Statistics,1
+4,Mathematics,1
+4,Philosophy,1
+4,Physics,3
+4,Astronomy,3
+4,Chemistry,3
+4,Geology,3
+4,Atmospheric Sciences and Meteorology,3
+4,Marine Sciences,3
+4,Biomedical Engineering,3
+4,Agricultural Engineering,3
+4,Chemical Engineering,3
+4,Materials Engineering,3
+4,Mechanical Engineering,3
+4,Aerospace Engineering,3
+4,Civil Engineering,3
+4,Environmental Engineering,3
+4,Electrical Engineering,3
+4,Computer Engineering,3
+4,Computer Science,3
+4,Systems Engineering,3
+4,Industrial Engineering,3
+4,Forestry and Forest Resources,4
+4,Natural Resources,4
+4,Environmental Sciences,4
+4,Entomology,4
+4,Plant Pathology,4
+4,Food Science,4
+4,Animal Sciences,4
+4,Plant Sciences,4
+4,Soil Science,4
+4,Agronomy,4
+4,Horticulture,4
+4,Agricultural Economics,4
+4,Nutrition Sciences,4
+4,Veterinary Medical Sciences,4
+4,Ecology,4
+4,Evolutionary Biology,4
+4,Biological Sciences,4
+4,Environmental Health Sciences,2
+4,Public Health,2
+4,Epidemiology,2
+4,Biostatistics,2
+4,Nursing,2
+4,Pharmacy,2
+4,Pharmaceutical Sciences,2
+4,Anatomy,2
+4,Cell Biology,2
+4,Neuroscience,2
+4,Pharmacology,2
+4,Physiology,2
+4,Pathology,2
+4,Genetics,2
+4,Immunology,2
+4,Microbiology,2
+4,Molecular Biology,2
+4,Biochemistry,3
+4,Biophysics,2
+4,"Health, Physical Education, Recreation",5
+4,"Exercise Science, Kinesiology, Rehab, Health",5
+4,Human Development and Family Sciences,5
+4,Special Education,5
+4,Educational Psychology,5
+4,Counselor Education,5
+4,Curriculum and Instruction,5
+4,Education,5
+4,Education Administration,5
+4,Psychology,2
+4,Communication Disorders and Sciences,2
+4,Speech and Hearing Sciences,2
+4,Criminal Justice and Criminology,2
+4,Social Work,2
+4,Music,2
+4,"Theatre Literature, History and Criticism",2
+4,Gender Studies,1
+4,Geography,2
+4,Linguistics,2
+4,Information Science,2
+4,Information Technology,6
+4,Operations Research,6
+4,Management Information Systems,6
+4,Business Administration,6
+4,Management,6
+4,Marketing,6
+4,Accounting,6
+4,Finance,6
+4,Economics,6
+5,Spanish Language and Literature,1
+5,Germanic Languages and Literatures,1
+5,Slavic Languages and Literatures,1
+5,Art History and Criticism,1
+5,History,1
+5,French Language and Literature,1
+5,Comparative Literature,1
+5,English Language and Literature,1
+5,Sociology,1
+5,Classics and Classical Languages,1
+5,Political Science,1
+5,International Affairs,1
+5,Asian Studies,1
+5,Asian Languages,1
+5,Anthropology,1
+5,Near and Middle Eastern Languages and Cultures,1
+5,Religious Studies,1
+5,Theological Studies,1
+5,Urban and Regional Planning,2
+5,Architecture,2
+5,Statistics,1
+5,Mathematics,1
+5,Philosophy,1
+5,Physics,3
+5,Astronomy,3
+5,Chemistry,3
+5,Geology,3
+5,Atmospheric Sciences and Meteorology,3
+5,Marine Sciences,3
+5,Biomedical Engineering,3
+5,Agricultural Engineering,3
+5,Chemical Engineering,3
+5,Materials Engineering,3
+5,Mechanical Engineering,3
+5,Aerospace Engineering,3
+5,Civil Engineering,3
+5,Environmental Engineering,3
+5,Electrical Engineering,3
+5,Computer Engineering,3
+5,Computer Science,3
+5,Systems Engineering,3
+5,Industrial Engineering,3
+5,Forestry and Forest Resources,4
+5,Natural Resources,4
+5,Environmental Sciences,4
+5,Entomology,4
+5,Plant Pathology,4
+5,Food Science,4
+5,Animal Sciences,4
+5,Plant Sciences,4
+5,Soil Science,4
+5,Agronomy,4
+5,Horticulture,4
+5,Agricultural Economics,4
+5,Nutrition Sciences,4
+5,Veterinary Medical Sciences,4
+5,Ecology,4
+5,Evolutionary Biology,4
+5,Biological Sciences,4
+5,Environmental Health Sciences,2
+5,Public Health,2
+5,Epidemiology,2
+5,Biostatistics,2
+5,Nursing,5
+5,Pharmacy,5
+5,Pharmaceutical Sciences,5
+5,Anatomy,5
+5,Cell Biology,5
+5,Neuroscience,5
+5,Pharmacology,5
+5,Physiology,5
+5,Pathology,5
+5,Genetics,5
+5,Immunology,5
+5,Microbiology,5
+5,Molecular Biology,5
+5,Biochemistry,5
+5,Biophysics,5
+5,"Health, Physical Education, Recreation",2
+5,"Exercise Science, Kinesiology, Rehab, Health",2
+5,Human Development and Family Sciences,2
+5,Special Education,2
+5,Educational Psychology,2
+5,Counselor Education,2
+5,Curriculum and Instruction,2
+5,Education,2
+5,Education Administration,2
+5,Psychology,2
+5,Communication Disorders and Sciences,5
+5,Speech and Hearing Sciences,5
+5,Criminal Justice and Criminology,2
+5,Social Work,2
+5,Music,2
+5,"Theatre Literature, History and Criticism",2
+5,Gender Studies,2
+5,Geography,2
+5,Linguistics,2
+5,Information Science,2
+5,Information Technology,6
+5,Operations Research,6
+5,Management Information Systems,6
+5,Business Administration,6
+5,Management,6
+5,Marketing,6
+5,Accounting,6
+5,Finance,6
+5,Economics,1
+6,Spanish Language and Literature,1
+6,Germanic Languages and Literatures,1
+6,Slavic Languages and Literatures,1
+6,Art History and Criticism,1
+6,History,1
+6,French Language and Literature,1
+6,Comparative Literature,1
+6,English Language and Literature,1
+6,Sociology,1
+6,Classics and Classical Languages,1
+6,Political Science,1
+6,International Affairs,1
+6,Asian Studies,1
+6,Asian Languages,1
+6,Anthropology,1
+6,Near and Middle Eastern Languages and Cultures,1
+6,Religious Studies,1
+6,Theological Studies,1
+6,Urban and Regional Planning,2
+6,Architecture,3
+6,Statistics,3
+6,Mathematics,3
+6,Philosophy,1
+6,Physics,3
+6,Astronomy,3
+6,Chemistry,3
+6,Geology,3
+6,Atmospheric Sciences and Meteorology,3
+6,Marine Sciences,3
+6,Biomedical Engineering,4
+6,Agricultural Engineering,4
+6,Chemical Engineering,4
+6,Materials Engineering,4
+6,Mechanical Engineering,4
+6,Aerospace Engineering,4
+6,Civil Engineering,4
+6,Environmental Engineering,4
+6,Electrical Engineering,4
+6,Computer Engineering,4
+6,Computer Science,4
+6,Systems Engineering,4
+6,Industrial Engineering,4
+6,Forestry and Forest Resources,5
+6,Natural Resources,5
+6,Environmental Sciences,5
+6,Entomology,5
+6,Plant Pathology,5
+6,Food Science,5
+6,Animal Sciences,5
+6,Plant Sciences,5
+6,Soil Science,5
+6,Agronomy,5
+6,Horticulture,5
+6,Agricultural Economics,5
+6,Nutrition Sciences,2
+6,Veterinary Medical Sciences,5
+6,Ecology,2
+6,Evolutionary Biology,2
+6,Biological Sciences,2
+6,Environmental Health Sciences,2
+6,Public Health,2
+6,Epidemiology,2
+6,Biostatistics,2
+6,Nursing,2
+6,Pharmacy,2
+6,Pharmaceutical Sciences,2
+6,Anatomy,2
+6,Cell Biology,2
+6,Neuroscience,2
+6,Pharmacology,2
+6,Physiology,2
+6,Pathology,2
+6,Genetics,2
+6,Immunology,2
+6,Microbiology,2
+6,Molecular Biology,2
+6,Biochemistry,3
+6,Biophysics,3
+6,"Health, Physical Education, Recreation",2
+6,"Exercise Science, Kinesiology, Rehab, Health",2
+6,Human Development and Family Sciences,2
+6,Special Education,2
+6,Educational Psychology,2
+6,Counselor Education,2
+6,Curriculum and Instruction,2
+6,Education,2
+6,Education Administration,2
+6,Psychology,2
+6,Communication Disorders and Sciences,2
+6,Speech and Hearing Sciences,2
+6,Criminal Justice and Criminology,2
+6,Social Work,2
+6,Music,2
+6,"Theatre Literature, History and Criticism",2
+6,Gender Studies,2
+6,Geography,2
+6,Linguistics,2
+6,Information Science,4
+6,Information Technology,6
+6,Operations Research,6
+6,Management Information Systems,6
+6,Business Administration,6
+6,Management,6
+6,Marketing,6
+6,Accounting,6
+6,Finance,6
+6,Economics,6
+7,Spanish Language and Literature,1
+7,Germanic Languages and Literatures,1
+7,Slavic Languages and Literatures,1
+7,Art History and Criticism,1
+7,History,1
+7,French Language and Literature,1
+7,Comparative Literature,1
+7,English Language and Literature,1
+7,Sociology,1
+7,Classics and Classical Languages,1
+7,Political Science,1
+7,International Affairs,1
+7,Asian Studies,1
+7,Asian Languages,1
+7,Anthropology,1
+7,Near and Middle Eastern Languages and Cultures,1
+7,Religious Studies,1
+7,Theological Studies,1
+7,Urban and Regional Planning,2
+7,Architecture,2
+7,Statistics,2
+7,Mathematics,2
+7,Philosophy,1
+7,Physics,2
+7,Astronomy,2
+7,Chemistry,2
+7,Geology,3
+7,Atmospheric Sciences and Meteorology,3
+7,Marine Sciences,3
+7,Biomedical Engineering,2
+7,Agricultural Engineering,2
+7,Chemical Engineering,2
+7,Materials Engineering,2
+7,Mechanical Engineering,2
+7,Aerospace Engineering,2
+7,Civil Engineering,2
+7,Environmental Engineering,2
+7,Electrical Engineering,2
+7,Computer Engineering,2
+7,Computer Science,2
+7,Systems Engineering,2
+7,Industrial Engineering,2
+7,Forestry and Forest Resources,4
+7,Natural Resources,4
+7,Environmental Sciences,4
+7,Entomology,4
+7,Plant Pathology,4
+7,Food Science,4
+7,Animal Sciences,4
+7,Plant Sciences,4
+7,Soil Science,4
+7,Agronomy,4
+7,Horticulture,4
+7,Agricultural Economics,4
+7,Nutrition Sciences,4
+7,Veterinary Medical Sciences,4
+7,Ecology,4
+7,Evolutionary Biology,4
+7,Biological Sciences,4
+7,Environmental Health Sciences,5
+7,Public Health,5
+7,Epidemiology,5
+7,Biostatistics,5
+7,Nursing,5
+7,Pharmacy,5
+7,Pharmaceutical Sciences,5
+7,Anatomy,5
+7,Cell Biology,5
+7,Neuroscience,5
+7,Pharmacology,5
+7,Physiology,5
+7,Pathology,5
+7,Genetics,5
+7,Immunology,5
+7,Microbiology,5
+7,Molecular Biology,5
+7,Biochemistry,5
+7,Biophysics,2
+7,"Health, Physical Education, Recreation",3
+7,"Exercise Science, Kinesiology, Rehab, Health",3
+7,Human Development and Family Sciences,3
+7,Special Education,3
+7,Educational Psychology,3
+7,Counselor Education,3
+7,Curriculum and Instruction,3
+7,Education,3
+7,Education Administration,3
+7,Psychology,3
+7,Communication Disorders and Sciences,3
+7,Speech and Hearing Sciences,3
+7,Criminal Justice and Criminology,3
+7,Social Work,3
+7,Music,3
+7,"Theatre Literature, History and Criticism",3
+7,Gender Studies,1
+7,Geography,3
+7,Linguistics,3
+7,Information Science,3
+7,Information Technology,6
+7,Operations Research,6
+7,Management Information Systems,6
+7,Business Administration,6
+7,Management,6
+7,Marketing,6
+7,Accounting,6
+7,Finance,6
+7,Economics,1
+8,Spanish Language and Literature,1
+8,Germanic Languages and Literatures,1
+8,Slavic Languages and Literatures,1
+8,Art History and Criticism,1
+8,History,1
+8,French Language and Literature,1
+8,Comparative Literature,1
+8,English Language and Literature,1
+8,Sociology,1
+8,Classics and Classical Languages,1
+8,Political Science,1
+8,International Affairs,1
+8,Asian Studies,1
+8,Asian Languages,1
+8,Anthropology,1
+8,Near and Middle Eastern Languages and Cultures,1
+8,Religious Studies,1
+8,Theological Studies,1
+8,Urban and Regional Planning,2
+8,Architecture,2
+8,Statistics,1
+8,Mathematics,1
+8,Philosophy,1
+8,Physics,1
+8,Astronomy,1
+8,Chemistry,1
+8,Geology,2
+8,Atmospheric Sciences and Meteorology,2
+8,Marine Sciences,2
+8,Biomedical Engineering,3
+8,Agricultural Engineering,3
+8,Chemical Engineering,3
+8,Materials Engineering,3
+8,Mechanical Engineering,3
+8,Aerospace Engineering,3
+8,Civil Engineering,3
+8,Environmental Engineering,3
+8,Electrical Engineering,3
+8,Computer Engineering,3
+8,Computer Science,3
+8,Systems Engineering,3
+8,Industrial Engineering,3
+8,Forestry and Forest Resources,4
+8,Natural Resources,4
+8,Environmental Sciences,4
+8,Entomology,4
+8,Plant Pathology,4
+8,Food Science,4
+8,Animal Sciences,4
+8,Plant Sciences,4
+8,Soil Science,4
+8,Agronomy,4
+8,Horticulture,4
+8,Agricultural Economics,4
+8,Nutrition Sciences,4
+8,Veterinary Medical Sciences,4
+8,Ecology,4
+8,Evolutionary Biology,4
+8,Biological Sciences,4
+8,Environmental Health Sciences,2
+8,Public Health,2
+8,Epidemiology,2
+8,Biostatistics,2
+8,Nursing,5
+8,Pharmacy,5
+8,Pharmaceutical Sciences,5
+8,Anatomy,5
+8,Cell Biology,5
+8,Neuroscience,5
+8,Pharmacology,5
+8,Physiology,5
+8,Pathology,5
+8,Genetics,2
+8,Immunology,5
+8,Microbiology,5
+8,Molecular Biology,5
+8,Biochemistry,5
+8,Biophysics,5
+8,"Health, Physical Education, Recreation",2
+8,"Exercise Science, Kinesiology, Rehab, Health",2
+8,Human Development and Family Sciences,2
+8,Special Education,2
+8,Educational Psychology,2
+8,Counselor Education,2
+8,Curriculum and Instruction,2
+8,Education,2
+8,Education Administration,2
+8,Psychology,2
+8,Communication Disorders and Sciences,5
+8,Speech and Hearing Sciences,5
+8,Criminal Justice and Criminology,2
+8,Social Work,2
+8,Music,1
+8,"Theatre Literature, History and Criticism",1
+8,Gender Studies,1
+8,Geography,2
+8,Linguistics,2
+8,Information Science,2
+8,Information Technology,6
+8,Operations Research,6
+8,Management Information Systems,6
+8,Business Administration,6
+8,Management,6
+8,Marketing,6
+8,Accounting,6
+8,Finance,6
+8,Economics,1
+9,Spanish Language and Literature,1
+9,Germanic Languages and Literatures,2
+9,Slavic Languages and Literatures,2
+9,Art History and Criticism,2
+9,History,2
+9,French Language and Literature,2
+9,Comparative Literature,2
+9,English Language and Literature,2
+9,Sociology,2
+9,Classics and Classical Languages,2
+9,Political Science,2
+9,International Affairs,3
+9,Asian Studies,2
+9,Asian Languages,2
+9,Anthropology,2
+9,Near and Middle Eastern Languages and Cultures,2
+9,Religious Studies,2
+9,Theological Studies,2
+9,Urban and Regional Planning,3
+9,Architecture,3
+9,Statistics,3
+9,Mathematics,3
+9,Philosophy,2
+9,Physics,3
+9,Astronomy,3
+9,Chemistry,3
+9,Geology,3
+9,Atmospheric Sciences and Meteorology,3
+9,Marine Sciences,3
+9,Biomedical Engineering,4
+9,Agricultural Engineering,4
+9,Chemical Engineering,4
+9,Materials Engineering,4
+9,Mechanical Engineering,4
+9,Aerospace Engineering,4
+9,Civil Engineering,4
+9,Environmental Engineering,4
+9,Electrical Engineering,4
+9,Computer Engineering,4
+9,Computer Science,4
+9,Systems Engineering,4
+9,Industrial Engineering,4
+9,Forestry and Forest Resources,5
+9,Natural Resources,5
+9,Environmental Sciences,5
+9,Entomology,5
+9,Plant Pathology,5
+9,Food Science,5
+9,Animal Sciences,5
+9,Plant Sciences,5
+9,Soil Science,5
+9,Agronomy,5
+9,Horticulture,5
+9,Agricultural Economics,5
+9,Nutrition Sciences,5
+9,Veterinary Medical Sciences,5
+9,Ecology,5
+9,Evolutionary Biology,5
+9,Biological Sciences,5
+9,Environmental Health Sciences,1
+9,Public Health,1
+9,Epidemiology,1
+9,Biostatistics,1
+9,Nursing,1
+9,Pharmacy,6
+9,Pharmaceutical Sciences,6
+9,Anatomy,6
+9,Cell Biology,6
+9,Neuroscience,6
+9,Pharmacology,6
+9,Physiology,6
+9,Pathology,6
+9,Genetics,6
+9,Immunology,6
+9,Microbiology,6
+9,Molecular Biology,6
+9,Biochemistry,6
+9,Biophysics,6
+9,"Health, Physical Education, Recreation",1
+9,"Exercise Science, Kinesiology, Rehab, Health",1
+9,Human Development and Family Sciences,1
+9,Special Education,1
+9,Educational Psychology,1
+9,Counselor Education,1
+9,Curriculum and Instruction,1
+9,Education,1
+9,Education Administration,1
+9,Psychology,1
+9,Communication Disorders and Sciences,1
+9,Speech and Hearing Sciences,1
+9,Criminal Justice and Criminology,1
+9,Social Work,1
+9,Music,1
+9,"Theatre Literature, History and Criticism",1
+9,Gender Studies,1
+9,Geography,1
+9,Linguistics,3
+9,Information Science,1
+9,Information Technology,1
+9,Operations Research,1
+9,Management Information Systems,1
+9,Business Administration,1
+9,Management,1
+9,Marketing,1
+9,Accounting,1
+9,Finance,1
+9,Economics,3
+10,Spanish Language and Literature,1
+10,Germanic Languages and Literatures,1
+10,Slavic Languages and Literatures,1
+10,Art History and Criticism,1
+10,History,1
+10,French Language and Literature,1
+10,Comparative Literature,1
+10,English Language and Literature,1
+10,Sociology,1
+10,Classics and Classical Languages,1
+10,Political Science,1
+10,International Affairs,1
+10,Asian Studies,1
+10,Asian Languages,1
+10,Anthropology,1
+10,Near and Middle Eastern Languages and Cultures,1
+10,Religious Studies,1
+10,Theological Studies,1
+10,Urban and Regional Planning,2
+10,Architecture,2
+10,Statistics,2
+10,Mathematics,1
+10,Philosophy,1
+10,Physics,2
+10,Astronomy,2
+10,Chemistry,2
+10,Geology,2
+10,Atmospheric Sciences and Meteorology,2
+10,Marine Sciences,2
+10,Biomedical Engineering,3
+10,Agricultural Engineering,3
+10,Chemical Engineering,3
+10,Materials Engineering,3
+10,Mechanical Engineering,3
+10,Aerospace Engineering,3
+10,Civil Engineering,3
+10,Environmental Engineering,3
+10,Electrical Engineering,3
+10,Computer Engineering,3
+10,Computer Science,3
+10,Systems Engineering,3
+10,Industrial Engineering,3
+10,Forestry and Forest Resources,4
+10,Natural Resources,4
+10,Environmental Sciences,4
+10,Entomology,4
+10,Plant Pathology,4
+10,Food Science,4
+10,Animal Sciences,4
+10,Plant Sciences,4
+10,Soil Science,4
+10,Agronomy,4
+10,Horticulture,4
+10,Agricultural Economics,4
+10,Nutrition Sciences,4
+10,Veterinary Medical Sciences,4
+10,Ecology,2
+10,Evolutionary Biology,2
+10,Biological Sciences,2
+10,Environmental Health Sciences,5
+10,Public Health,5
+10,Epidemiology,5
+10,Biostatistics,5
+10,Nursing,5
+10,Pharmacy,5
+10,Pharmaceutical Sciences,5
+10,Anatomy,5
+10,Cell Biology,5
+10,Neuroscience,5
+10,Pharmacology,5
+10,Physiology,5
+10,Pathology,5
+10,Genetics,2
+10,Immunology,5
+10,Microbiology,5
+10,Molecular Biology,5
+10,Biochemistry,5
+10,Biophysics,5
+10,"Health, Physical Education, Recreation",2
+10,"Exercise Science, Kinesiology, Rehab, Health",2
+10,Human Development and Family Sciences,2
+10,Special Education,2
+10,Educational Psychology,2
+10,Counselor Education,2
+10,Curriculum and Instruction,2
+10,Education,2
+10,Education Administration,2
+10,Psychology,2
+10,Communication Disorders and Sciences,5
+10,Speech and Hearing Sciences,5
+10,Criminal Justice and Criminology,2
+10,Social Work,5
+10,Music,2
+10,"Theatre Literature, History and Criticism",2
+10,Gender Studies,2
+10,Geography,2
+10,Linguistics,2
+10,Information Science,2
+10,Information Technology,6
+10,Operations Research,6
+10,Management Information Systems,6
+10,Business Administration,6
+10,Management,6
+10,Marketing,6
+10,Accounting,6
+10,Finance,6
+10,Economics,6
+11,Spanish Language and Literature,1
+11,Germanic Languages and Literatures,1
+11,Slavic Languages and Literatures,1
+11,Art History and Criticism,1
+11,History,1
+11,French Language and Literature,1
+11,Comparative Literature,1
+11,English Language and Literature,1
+11,Sociology,1
+11,Classics and Classical Languages,1
+11,Political Science,1
+11,International Affairs,1
+11,Asian Studies,1
+11,Asian Languages,1
+11,Anthropology,1
+11,Near and Middle Eastern Languages and Cultures,1
+11,Religious Studies,1
+11,Theological Studies,1
+11,Urban and Regional Planning,1
+11,Architecture,1
+11,Statistics,1
+11,Mathematics,1
+11,Philosophy,1
+11,Physics,1
+11,Astronomy,1
+11,Chemistry,1
+11,Geology,2
+11,Atmospheric Sciences and Meteorology,2
+11,Marine Sciences,2
+11,Biomedical Engineering,3
+11,Agricultural Engineering,3
+11,Chemical Engineering,3
+11,Materials Engineering,3
+11,Mechanical Engineering,3
+11,Aerospace Engineering,3
+11,Civil Engineering,3
+11,Environmental Engineering,3
+11,Electrical Engineering,3
+11,Computer Engineering,3
+11,Computer Science,3
+11,Systems Engineering,3
+11,Industrial Engineering,3
+11,Forestry and Forest Resources,4
+11,Natural Resources,4
+11,Environmental Sciences,4
+11,Entomology,4
+11,Plant Pathology,4
+11,Food Science,4
+11,Animal Sciences,4
+11,Plant Sciences,4
+11,Soil Science,4
+11,Agronomy,4
+11,Horticulture,4
+11,Agricultural Economics,4
+11,Nutrition Sciences,4
+11,Veterinary Medical Sciences,4
+11,Ecology,4
+11,Evolutionary Biology,4
+11,Biological Sciences,4
+11,Environmental Health Sciences,2
+11,Public Health,2
+11,Epidemiology,2
+11,Biostatistics,2
+11,Nursing,2
+11,Pharmacy,2
+11,Pharmaceutical Sciences,2
+11,Anatomy,5
+11,Cell Biology,5
+11,Neuroscience,5
+11,Pharmacology,5
+11,Physiology,5
+11,Pathology,5
+11,Genetics,5
+11,Immunology,5
+11,Microbiology,5
+11,Molecular Biology,5
+11,Biochemistry,5
+11,Biophysics,5
+11,"Health, Physical Education, Recreation",2
+11,"Exercise Science, Kinesiology, Rehab, Health",2
+11,Human Development and Family Sciences,2
+11,Special Education,2
+11,Educational Psychology,2
+11,Counselor Education,2
+11,Curriculum and Instruction,2
+11,Education,2
+11,Education Administration,2
+11,Psychology,2
+11,Communication Disorders and Sciences,2
+11,Speech and Hearing Sciences,2
+11,Criminal Justice and Criminology,2
+11,Social Work,2
+11,Music,2
+11,"Theatre Literature, History and Criticism",2
+11,Gender Studies,1
+11,Geography,2
+11,Linguistics,6
+11,Information Science,6
+11,Information Technology,6
+11,Operations Research,6
+11,Management Information Systems,6
+11,Business Administration,6
+11,Management,6
+11,Marketing,6
+11,Accounting,6
+11,Finance,6
+11,Economics,1
+12,Spanish Language and Literature,1
+12,Germanic Languages and Literatures,1
+12,Slavic Languages and Literatures,1
+12,Art History and Criticism,1
+12,History,1
+12,French Language and Literature,1
+12,Comparative Literature,1
+12,English Language and Literature,1
+12,Sociology,1
+12,Classics and Classical Languages,1
+12,Political Science,1
+12,International Affairs,1
+12,Asian Studies,1
+12,Asian Languages,1
+12,Anthropology,1
+12,Near and Middle Eastern Languages and Cultures,1
+12,Religious Studies,1
+12,Theological Studies,2
+12,Urban and Regional Planning,3
+12,Architecture,3
+12,Statistics,4
+12,Mathematics,4
+12,Philosophy,1
+12,Physics,4
+12,Astronomy,4
+12,Chemistry,4
+12,Geology,4
+12,Atmospheric Sciences and Meteorology,4
+12,Marine Sciences,4
+12,Biomedical Engineering,5
+12,Agricultural Engineering,5
+12,Chemical Engineering,5
+12,Materials Engineering,5
+12,Mechanical Engineering,5
+12,Aerospace Engineering,5
+12,Civil Engineering,5
+12,Environmental Engineering,5
+12,Electrical Engineering,5
+12,Computer Engineering,5
+12,Computer Science,5
+12,Systems Engineering,5
+12,Industrial Engineering,5
+12,Forestry and Forest Resources,6
+12,Natural Resources,6
+12,Environmental Sciences,6
+12,Entomology,6
+12,Plant Pathology,6
+12,Food Science,6
+12,Animal Sciences,6
+12,Plant Sciences,6
+12,Soil Science,6
+12,Agronomy,6
+12,Horticulture,6
+12,Agricultural Economics,6
+12,Nutrition Sciences,6
+12,Veterinary Medical Sciences,6
+12,Ecology,2
+12,Evolutionary Biology,2
+12,Biological Sciences,2
+12,Environmental Health Sciences,2
+12,Public Health,2
+12,Epidemiology,2
+12,Biostatistics,2
+12,Nursing,2
+12,Pharmacy,2
+12,Pharmaceutical Sciences,2
+12,Anatomy,2
+12,Cell Biology,2
+12,Neuroscience,2
+12,Pharmacology,2
+12,Physiology,2
+12,Pathology,2
+12,Genetics,2
+12,Immunology,2
+12,Microbiology,2
+12,Molecular Biology,2
+12,Biochemistry,2
+12,Biophysics,2
+12,"Health, Physical Education, Recreation",3
+12,"Exercise Science, Kinesiology, Rehab, Health",3
+12,Human Development and Family Sciences,3
+12,Special Education,3
+12,Educational Psychology,3
+12,Counselor Education,3
+12,Curriculum and Instruction,3
+12,Education,3
+12,Education Administration,3
+12,Psychology,3
+12,Communication Disorders and Sciences,3
+12,Speech and Hearing Sciences,3
+12,Criminal Justice and Criminology,3
+12,Social Work,3
+12,Music,3
+12,"Theatre Literature, History and Criticism",3
+12,Gender Studies,3
+12,Geography,3
+12,Linguistics,3
+12,Information Science,3
+12,Information Technology,3
+12,Operations Research,3
+12,Management Information Systems,3
+12,Business Administration,3
+12,Management,3
+12,Marketing,3
+12,Accounting,3
+12,Finance,3
+12,Economics,4
+13,Spanish Language and Literature,1
+13,Germanic Languages and Literatures,1
+13,Slavic Languages and Literatures,1
+13,Art History and Criticism,1
+13,History,1
+13,French Language and Literature,1
+13,Comparative Literature,1
+13,English Language and Literature,1
+13,Sociology,1
+13,Classics and Classical Languages,1
+13,Political Science,1
+13,International Affairs,2
+13,Asian Studies,1
+13,Asian Languages,1
+13,Anthropology,1
+13,Near and Middle Eastern Languages and Cultures,1
+13,Religious Studies,1
+13,Theological Studies,1
+13,Urban and Regional Planning,2
+13,Architecture,2
+13,Statistics,2
+13,Mathematics,2
+13,Philosophy,2
+13,Physics,2
+13,Astronomy,2
+13,Chemistry,2
+13,Geology,2
+13,Atmospheric Sciences and Meteorology,2
+13,Marine Sciences,2
+13,Biomedical Engineering,3
+13,Agricultural Engineering,3
+13,Chemical Engineering,3
+13,Materials Engineering,3
+13,Mechanical Engineering,3
+13,Aerospace Engineering,3
+13,Civil Engineering,3
+13,Environmental Engineering,3
+13,Electrical Engineering,3
+13,Computer Engineering,3
+13,Computer Science,3
+13,Systems Engineering,3
+13,Industrial Engineering,3
+13,Forestry and Forest Resources,4
+13,Natural Resources,4
+13,Environmental Sciences,4
+13,Entomology,4
+13,Plant Pathology,4
+13,Food Science,4
+13,Animal Sciences,4
+13,Plant Sciences,4
+13,Soil Science,4
+13,Agronomy,4
+13,Horticulture,4
+13,Agricultural Economics,4
+13,Nutrition Sciences,4
+13,Veterinary Medical Sciences,4
+13,Ecology,4
+13,Evolutionary Biology,4
+13,Biological Sciences,4
+13,Environmental Health Sciences,5
+13,Public Health,5
+13,Epidemiology,5
+13,Biostatistics,5
+13,Nursing,6
+13,Pharmacy,6
+13,Pharmaceutical Sciences,6
+13,Anatomy,5
+13,Cell Biology,5
+13,Neuroscience,5
+13,Pharmacology,5
+13,Physiology,5
+13,Pathology,5
+13,Genetics,6
+13,Immunology,5
+13,Microbiology,5
+13,Molecular Biology,5
+13,Biochemistry,5
+13,Biophysics,5
+13,"Health, Physical Education, Recreation",6
+13,"Exercise Science, Kinesiology, Rehab, Health",6
+13,Human Development and Family Sciences,4
+13,Special Education,6
+13,Educational Psychology,6
+13,Counselor Education,6
+13,Curriculum and Instruction,6
+13,Education,6
+13,Education Administration,6
+13,Psychology,6
+13,Communication Disorders and Sciences,6
+13,Speech and Hearing Sciences,6
+13,Criminal Justice and Criminology,6
+13,Social Work,6
+13,Music,6
+13,"Theatre Literature, History and Criticism",6
+13,Gender Studies,1
+13,Geography,6
+13,Linguistics,2
+13,Information Science,6
+13,Information Technology,6
+13,Operations Research,6
+13,Management Information Systems,6
+13,Business Administration,6
+13,Management,6
+13,Marketing,6
+13,Accounting,6
+13,Finance,6
+13,Economics,2
+14,Spanish Language and Literature,1
+14,Germanic Languages and Literatures,1
+14,Slavic Languages and Literatures,1
+14,Art History and Criticism,1
+14,History,1
+14,French Language and Literature,1
+14,Comparative Literature,1
+14,English Language and Literature,1
+14,Sociology,1
+14,Classics and Classical Languages,1
+14,Political Science,1
+14,International Affairs,1
+14,Asian Studies,1
+14,Asian Languages,1
+14,Anthropology,1
+14,Near and Middle Eastern Languages and Cultures,1
+14,Religious Studies,1
+14,Theological Studies,1
+14,Urban and Regional Planning,1
+14,Architecture,1
+14,Statistics,1
+14,Mathematics,1
+14,Philosophy,1
+14,Physics,1
+14,Astronomy,1
+14,Chemistry,1
+14,Geology,2
+14,Atmospheric Sciences and Meteorology,2
+14,Marine Sciences,2
+14,Biomedical Engineering,3
+14,Agricultural Engineering,3
+14,Chemical Engineering,3
+14,Materials Engineering,3
+14,Mechanical Engineering,3
+14,Aerospace Engineering,3
+14,Civil Engineering,3
+14,Environmental Engineering,3
+14,Electrical Engineering,3
+14,Computer Engineering,3
+14,Computer Science,3
+14,Systems Engineering,3
+14,Industrial Engineering,3
+14,Forestry and Forest Resources,4
+14,Natural Resources,4
+14,Environmental Sciences,4
+14,Entomology,4
+14,Plant Pathology,4
+14,Food Science,4
+14,Animal Sciences,4
+14,Plant Sciences,4
+14,Soil Science,4
+14,Agronomy,4
+14,Horticulture,4
+14,Agricultural Economics,4
+14,Nutrition Sciences,4
+14,Veterinary Medical Sciences,4
+14,Ecology,4
+14,Evolutionary Biology,4
+14,Biological Sciences,4
+14,Environmental Health Sciences,5
+14,Public Health,5
+14,Epidemiology,5
+14,Biostatistics,5
+14,Nursing,5
+14,Pharmacy,5
+14,Pharmaceutical Sciences,5
+14,Anatomy,5
+14,Cell Biology,5
+14,Neuroscience,5
+14,Pharmacology,5
+14,Physiology,5
+14,Pathology,5
+14,Genetics,5
+14,Immunology,5
+14,Microbiology,5
+14,Molecular Biology,5
+14,Biochemistry,5
+14,Biophysics,5
+14,"Health, Physical Education, Recreation",2
+14,"Exercise Science, Kinesiology, Rehab, Health",2
+14,Human Development and Family Sciences,2
+14,Special Education,2
+14,Educational Psychology,2
+14,Counselor Education,2
+14,Curriculum and Instruction,2
+14,Education,2
+14,Education Administration,2
+14,Psychology,2
+14,Communication Disorders and Sciences,2
+14,Speech and Hearing Sciences,2
+14,Criminal Justice and Criminology,2
+14,Social Work,2
+14,Music,2
+14,"Theatre Literature, History and Criticism",2
+14,Gender Studies,1
+14,Geography,2
+14,Linguistics,3
+14,Information Science,6
+14,Information Technology,6
+14,Operations Research,6
+14,Management Information Systems,6
+14,Business Administration,6
+14,Management,6
+14,Marketing,6
+14,Accounting,6
+14,Finance,6
+14,Economics,1
+15,Spanish Language and Literature,1
+15,Germanic Languages and Literatures,1
+15,Slavic Languages and Literatures,1
+15,Art History and Criticism,1
+15,History,1
+15,French Language and Literature,1
+15,Comparative Literature,1
+15,English Language and Literature,1
+15,Sociology,1
+15,Classics and Classical Languages,1
+15,Political Science,1
+15,International Affairs,1
+15,Asian Studies,1
+15,Asian Languages,1
+15,Anthropology,1
+15,Near and Middle Eastern Languages and Cultures,1
+15,Religious Studies,1
+15,Theological Studies,1
+15,Urban and Regional Planning,2
+15,Architecture,2
+15,Statistics,2
+15,Mathematics,2
+15,Philosophy,1
+15,Physics,2
+15,Astronomy,2
+15,Chemistry,2
+15,Geology,2
+15,Atmospheric Sciences and Meteorology,2
+15,Marine Sciences,2
+15,Biomedical Engineering,3
+15,Agricultural Engineering,3
+15,Chemical Engineering,3
+15,Materials Engineering,3
+15,Mechanical Engineering,3
+15,Aerospace Engineering,3
+15,Civil Engineering,3
+15,Environmental Engineering,3
+15,Electrical Engineering,3
+15,Computer Engineering,3
+15,Computer Science,3
+15,Systems Engineering,3
+15,Industrial Engineering,3
+15,Forestry and Forest Resources,4
+15,Natural Resources,4
+15,Environmental Sciences,4
+15,Entomology,4
+15,Plant Pathology,4
+15,Food Science,4
+15,Animal Sciences,4
+15,Plant Sciences,4
+15,Soil Science,4
+15,Agronomy,4
+15,Horticulture,4
+15,Agricultural Economics,4
+15,Nutrition Sciences,4
+15,Veterinary Medical Sciences,4
+15,Ecology,5
+15,Evolutionary Biology,5
+15,Biological Sciences,5
+15,Environmental Health Sciences,5
+15,Public Health,5
+15,Epidemiology,5
+15,Biostatistics,5
+15,Nursing,5
+15,Pharmacy,5
+15,Pharmaceutical Sciences,5
+15,Anatomy,5
+15,Cell Biology,5
+15,Neuroscience,5
+15,Pharmacology,5
+15,Physiology,5
+15,Pathology,5
+15,Genetics,5
+15,Immunology,5
+15,Microbiology,5
+15,Molecular Biology,5
+15,Biochemistry,5
+15,Biophysics,5
+15,"Health, Physical Education, Recreation",6
+15,"Exercise Science, Kinesiology, Rehab, Health",6
+15,Human Development and Family Sciences,6
+15,Special Education,6
+15,Educational Psychology,6
+15,Counselor Education,6
+15,Curriculum and Instruction,6
+15,Education,6
+15,Education Administration,6
+15,Psychology,6
+15,Communication Disorders and Sciences,6
+15,Speech and Hearing Sciences,6
+15,Criminal Justice and Criminology,6
+15,Social Work,2
+15,Music,6
+15,"Theatre Literature, History and Criticism",6
+15,Gender Studies,1
+15,Geography,6
+15,Linguistics,2
+15,Information Science,2
+15,Information Technology,2
+15,Operations Research,2
+15,Management Information Systems,2
+15,Business Administration,2
+15,Management,2
+15,Marketing,2
+15,Accounting,2
+15,Finance,2
+15,Economics,2
+16,Spanish Language and Literature,1
+16,Germanic Languages and Literatures,1
+16,Slavic Languages and Literatures,1
+16,Art History and Criticism,1
+16,History,1
+16,French Language and Literature,1
+16,Comparative Literature,1
+16,English Language and Literature,1
+16,Sociology,1
+16,Classics and Classical Languages,1
+16,Political Science,1
+16,International Affairs,1
+16,Asian Studies,1
+16,Asian Languages,1
+16,Anthropology,1
+16,Near and Middle Eastern Languages and Cultures,1
+16,Religious Studies,1
+16,Theological Studies,1
+16,Urban and Regional Planning,2
+16,Architecture,2
+16,Statistics,1
+16,Mathematics,1
+16,Philosophy,1
+16,Physics,1
+16,Astronomy,1
+16,Chemistry,1
+16,Geology,2
+16,Atmospheric Sciences and Meteorology,2
+16,Marine Sciences,2
+16,Biomedical Engineering,2
+16,Agricultural Engineering,3
+16,Chemical Engineering,3
+16,Materials Engineering,3
+16,Mechanical Engineering,3
+16,Aerospace Engineering,3
+16,Civil Engineering,3
+16,Environmental Engineering,3
+16,Electrical Engineering,3
+16,Computer Engineering,3
+16,Computer Science,3
+16,Systems Engineering,3
+16,Industrial Engineering,3
+16,Forestry and Forest Resources,4
+16,Natural Resources,4
+16,Environmental Sciences,4
+16,Entomology,4
+16,Plant Pathology,4
+16,Food Science,4
+16,Animal Sciences,4
+16,Plant Sciences,4
+16,Soil Science,4
+16,Agronomy,4
+16,Horticulture,4
+16,Agricultural Economics,4
+16,Nutrition Sciences,4
+16,Veterinary Medical Sciences,4
+16,Ecology,4
+16,Evolutionary Biology,4
+16,Biological Sciences,4
+16,Environmental Health Sciences,2
+16,Public Health,2
+16,Epidemiology,2
+16,Biostatistics,2
+16,Nursing,2
+16,Pharmacy,2
+16,Pharmaceutical Sciences,2
+16,Anatomy,5
+16,Cell Biology,5
+16,Neuroscience,5
+16,Pharmacology,5
+16,Physiology,5
+16,Pathology,5
+16,Genetics,5
+16,Immunology,5
+16,Microbiology,5
+16,Molecular Biology,5
+16,Biochemistry,5
+16,Biophysics,5
+16,"Health, Physical Education, Recreation",2
+16,"Exercise Science, Kinesiology, Rehab, Health",2
+16,Human Development and Family Sciences,2
+16,Special Education,2
+16,Educational Psychology,2
+16,Counselor Education,2
+16,Curriculum and Instruction,2
+16,Education,2
+16,Education Administration,2
+16,Psychology,2
+16,Communication Disorders and Sciences,2
+16,Speech and Hearing Sciences,2
+16,Criminal Justice and Criminology,2
+16,Social Work,2
+16,Music,2
+16,"Theatre Literature, History and Criticism",2
+16,Gender Studies,2
+16,Geography,2
+16,Linguistics,2
+16,Information Science,6
+16,Information Technology,6
+16,Operations Research,6
+16,Management Information Systems,6
+16,Business Administration,6
+16,Management,6
+16,Marketing,6
+16,Accounting,6
+16,Finance,6
+16,Economics,1
+17,Spanish Language and Literature,1
+17,Germanic Languages and Literatures,1
+17,Slavic Languages and Literatures,1
+17,Art History and Criticism,1
+17,History,1
+17,French Language and Literature,1
+17,Comparative Literature,1
+17,English Language and Literature,1
+17,Sociology,2
+17,Classics and Classical Languages,1
+17,Political Science,1
+17,International Affairs,1
+17,Asian Studies,1
+17,Asian Languages,1
+17,Anthropology,1
+17,Near and Middle Eastern Languages and Cultures,1
+17,Religious Studies,1
+17,Theological Studies,1
+17,Urban and Regional Planning,2
+17,Architecture,3
+17,Statistics,4
+17,Mathematics,4
+17,Philosophy,1
+17,Physics,4
+17,Astronomy,4
+17,Chemistry,4
+17,Geology,4
+17,Atmospheric Sciences and Meteorology,4
+17,Marine Sciences,4
+17,Biomedical Engineering,3
+17,Agricultural Engineering,3
+17,Chemical Engineering,3
+17,Materials Engineering,3
+17,Mechanical Engineering,3
+17,Aerospace Engineering,3
+17,Civil Engineering,3
+17,Environmental Engineering,3
+17,Electrical Engineering,3
+17,Computer Engineering,3
+17,Computer Science,3
+17,Systems Engineering,3
+17,Industrial Engineering,3
+17,Forestry and Forest Resources,5
+17,Natural Resources,5
+17,Environmental Sciences,5
+17,Entomology,5
+17,Plant Pathology,5
+17,Food Science,5
+17,Animal Sciences,5
+17,Plant Sciences,5
+17,Soil Science,5
+17,Agronomy,5
+17,Horticulture,5
+17,Agricultural Economics,5
+17,Nutrition Sciences,5
+17,Veterinary Medical Sciences,5
+17,Ecology,5
+17,Evolutionary Biology,5
+17,Biological Sciences,5
+17,Environmental Health Sciences,2
+17,Public Health,2
+17,Epidemiology,2
+17,Biostatistics,2
+17,Nursing,2
+17,Pharmacy,2
+17,Pharmaceutical Sciences,2
+17,Anatomy,2
+17,Cell Biology,2
+17,Neuroscience,2
+17,Pharmacology,2
+17,Physiology,2
+17,Pathology,2
+17,Genetics,2
+17,Immunology,5
+17,Microbiology,5
+17,Molecular Biology,2
+17,Biochemistry,2
+17,Biophysics,2
+17,"Health, Physical Education, Recreation",2
+17,"Exercise Science, Kinesiology, Rehab, Health",2
+17,Human Development and Family Sciences,2
+17,Special Education,2
+17,Educational Psychology,2
+17,Counselor Education,2
+17,Curriculum and Instruction,2
+17,Education,2
+17,Education Administration,2
+17,Psychology,2
+17,Communication Disorders and Sciences,2
+17,Speech and Hearing Sciences,2
+17,Criminal Justice and Criminology,2
+17,Social Work,2
+17,Music,2
+17,"Theatre Literature, History and Criticism",2
+17,Gender Studies,2
+17,Geography,2
+17,Linguistics,2
+17,Information Science,6
+17,Information Technology,6
+17,Operations Research,6
+17,Management Information Systems,6
+17,Business Administration,6
+17,Management,6
+17,Marketing,6
+17,Accounting,6
+17,Finance,6
+17,Economics,4
+18,Spanish Language and Literature,1
+18,Germanic Languages and Literatures,1
+18,Slavic Languages and Literatures,1
+18,Art History and Criticism,1
+18,History,1
+18,French Language and Literature,1
+18,Comparative Literature,1
+18,English Language and Literature,1
+18,Sociology,2
+18,Classics and Classical Languages,1
+18,Political Science,1
+18,International Affairs,1
+18,Asian Studies,1
+18,Asian Languages,1
+18,Anthropology,1
+18,Near and Middle Eastern Languages and Cultures,1
+18,Religious Studies,1
+18,Theological Studies,1
+18,Urban and Regional Planning,3
+18,Architecture,3
+18,Statistics,3
+18,Mathematics,3
+18,Philosophy,1
+18,Physics,3
+18,Astronomy,3
+18,Chemistry,3
+18,Geology,3
+18,Atmospheric Sciences and Meteorology,3
+18,Marine Sciences,3
+18,Biomedical Engineering,4
+18,Agricultural Engineering,4
+18,Chemical Engineering,4
+18,Materials Engineering,4
+18,Mechanical Engineering,4
+18,Aerospace Engineering,4
+18,Civil Engineering,4
+18,Environmental Engineering,4
+18,Electrical Engineering,4
+18,Computer Engineering,4
+18,Computer Science,4
+18,Systems Engineering,4
+18,Industrial Engineering,4
+18,Forestry and Forest Resources,5
+18,Natural Resources,5
+18,Environmental Sciences,5
+18,Entomology,5
+18,Plant Pathology,5
+18,Food Science,5
+18,Animal Sciences,5
+18,Plant Sciences,5
+18,Soil Science,5
+18,Agronomy,5
+18,Horticulture,5
+18,Agricultural Economics,5
+18,Nutrition Sciences,5
+18,Veterinary Medical Sciences,5
+18,Ecology,5
+18,Evolutionary Biology,5
+18,Biological Sciences,5
+18,Environmental Health Sciences,2
+18,Public Health,2
+18,Epidemiology,2
+18,Biostatistics,2
+18,Nursing,2
+18,Pharmacy,2
+18,Pharmaceutical Sciences,2
+18,Anatomy,2
+18,Cell Biology,2
+18,Neuroscience,2
+18,Pharmacology,2
+18,Physiology,2
+18,Pathology,2
+18,Genetics,2
+18,Immunology,2
+18,Microbiology,2
+18,Molecular Biology,2
+18,Biochemistry,3
+18,Biophysics,3
+18,"Health, Physical Education, Recreation",2
+18,"Exercise Science, Kinesiology, Rehab, Health",2
+18,Human Development and Family Sciences,2
+18,Special Education,2
+18,Educational Psychology,2
+18,Counselor Education,2
+18,Curriculum and Instruction,2
+18,Education,2
+18,Education Administration,2
+18,Psychology,2
+18,Communication Disorders and Sciences,2
+18,Speech and Hearing Sciences,2
+18,Criminal Justice and Criminology,2
+18,Social Work,2
+18,Music,2
+18,"Theatre Literature, History and Criticism",2
+18,Gender Studies,2
+18,Geography,2
+18,Linguistics,3
+18,Information Science,4
+18,Information Technology,6
+18,Operations Research,6
+18,Management Information Systems,6
+18,Business Administration,6
+18,Management,6
+18,Marketing,6
+18,Accounting,6
+18,Finance,6
+18,Economics,3
+19,Spanish Language and Literature,1
+19,Germanic Languages and Literatures,1
+19,Slavic Languages and Literatures,1
+19,Art History and Criticism,1
+19,History,1
+19,French Language and Literature,1
+19,Comparative Literature,1
+19,English Language and Literature,1
+19,Sociology,1
+19,Classics and Classical Languages,1
+19,Political Science,1
+19,International Affairs,1
+19,Asian Studies,1
+19,Asian Languages,1
+19,Anthropology,1
+19,Near and Middle Eastern Languages and Cultures,1
+19,Religious Studies,1
+19,Theological Studies,1
+19,Urban and Regional Planning,2
+19,Architecture,1
+19,Statistics,1
+19,Mathematics,1
+19,Philosophy,1
+19,Physics,1
+19,Astronomy,1
+19,Chemistry,3
+19,Geology,2
+19,Atmospheric Sciences and Meteorology,2
+19,Marine Sciences,2
+19,Biomedical Engineering,3
+19,Agricultural Engineering,3
+19,Chemical Engineering,3
+19,Materials Engineering,3
+19,Mechanical Engineering,3
+19,Aerospace Engineering,3
+19,Civil Engineering,3
+19,Environmental Engineering,3
+19,Electrical Engineering,3
+19,Computer Engineering,3
+19,Computer Science,3
+19,Systems Engineering,3
+19,Industrial Engineering,3
+19,Forestry and Forest Resources,4
+19,Natural Resources,4
+19,Environmental Sciences,4
+19,Entomology,4
+19,Plant Pathology,4
+19,Food Science,4
+19,Animal Sciences,4
+19,Plant Sciences,4
+19,Soil Science,4
+19,Agronomy,4
+19,Horticulture,4
+19,Agricultural Economics,4
+19,Nutrition Sciences,4
+19,Veterinary Medical Sciences,4
+19,Ecology,5
+19,Evolutionary Biology,5
+19,Biological Sciences,5
+19,Environmental Health Sciences,5
+19,Public Health,5
+19,Epidemiology,5
+19,Biostatistics,5
+19,Nursing,5
+19,Pharmacy,5
+19,Pharmaceutical Sciences,5
+19,Anatomy,5
+19,Cell Biology,5
+19,Neuroscience,5
+19,Pharmacology,5
+19,Physiology,5
+19,Pathology,5
+19,Genetics,5
+19,Immunology,5
+19,Microbiology,5
+19,Molecular Biology,5
+19,Biochemistry,5
+19,Biophysics,5
+19,"Health, Physical Education, Recreation",6
+19,"Exercise Science, Kinesiology, Rehab, Health",6
+19,Human Development and Family Sciences,6
+19,Special Education,6
+19,Educational Psychology,6
+19,Counselor Education,6
+19,Curriculum and Instruction,6
+19,Education,6
+19,Education Administration,6
+19,Psychology,2
+19,Communication Disorders and Sciences,2
+19,Speech and Hearing Sciences,2
+19,Criminal Justice and Criminology,2
+19,Social Work,2
+19,Music,2
+19,"Theatre Literature, History and Criticism",2
+19,Gender Studies,1
+19,Geography,2
+19,Linguistics,2
+19,Information Science,2
+19,Information Technology,2
+19,Operations Research,2
+19,Management Information Systems,2
+19,Business Administration,2
+19,Management,2
+19,Marketing,2
+19,Accounting,2
+19,Finance,2
+19,Economics,1
+20,Spanish Language and Literature,1
+20,Germanic Languages and Literatures,1
+20,Slavic Languages and Literatures,1
+20,Art History and Criticism,1
+20,History,1
+20,French Language and Literature,1
+20,Comparative Literature,1
+20,English Language and Literature,1
+20,Sociology,1
+20,Classics and Classical Languages,1
+20,Political Science,1
+20,International Affairs,1
+20,Asian Studies,1
+20,Asian Languages,1
+20,Anthropology,1
+20,Near and Middle Eastern Languages and Cultures,1
+20,Religious Studies,1
+20,Theological Studies,1
+20,Urban and Regional Planning,2
+20,Architecture,2
+20,Statistics,3
+20,Mathematics,2
+20,Philosophy,1
+20,Physics,2
+20,Astronomy,2
+20,Chemistry,2
+20,Geology,2
+20,Atmospheric Sciences and Meteorology,2
+20,Marine Sciences,2
+20,Biomedical Engineering,2
+20,Agricultural Engineering,2
+20,Chemical Engineering,2
+20,Materials Engineering,2
+20,Mechanical Engineering,2
+20,Aerospace Engineering,2
+20,Civil Engineering,2
+20,Environmental Engineering,2
+20,Electrical Engineering,2
+20,Computer Engineering,2
+20,Computer Science,2
+20,Systems Engineering,2
+20,Industrial Engineering,2
+20,Forestry and Forest Resources,4
+20,Natural Resources,4
+20,Environmental Sciences,4
+20,Entomology,4
+20,Plant Pathology,4
+20,Food Science,4
+20,Animal Sciences,4
+20,Plant Sciences,4
+20,Soil Science,4
+20,Agronomy,4
+20,Horticulture,4
+20,Agricultural Economics,4
+20,Nutrition Sciences,4
+20,Veterinary Medical Sciences,4
+20,Ecology,5
+20,Evolutionary Biology,5
+20,Biological Sciences,5
+20,Environmental Health Sciences,5
+20,Public Health,5
+20,Epidemiology,5
+20,Biostatistics,5
+20,Nursing,5
+20,Pharmacy,5
+20,Pharmaceutical Sciences,5
+20,Anatomy,5
+20,Cell Biology,5
+20,Neuroscience,5
+20,Pharmacology,5
+20,Physiology,5
+20,Pathology,5
+20,Genetics,5
+20,Immunology,5
+20,Microbiology,5
+20,Molecular Biology,5
+20,Biochemistry,5
+20,Biophysics,5
+20,"Health, Physical Education, Recreation",6
+20,"Exercise Science, Kinesiology, Rehab, Health",6
+20,Human Development and Family Sciences,6
+20,Special Education,6
+20,Educational Psychology,6
+20,Counselor Education,6
+20,Curriculum and Instruction,6
+20,Education,6
+20,Education Administration,6
+20,Psychology,6
+20,Communication Disorders and Sciences,6
+20,Speech and Hearing Sciences,6
+20,Criminal Justice and Criminology,6
+20,Social Work,5
+20,Music,6
+20,"Theatre Literature, History and Criticism",6
+20,Gender Studies,1
+20,Geography,6
+20,Linguistics,3
+20,Information Science,3
+20,Information Technology,3
+20,Operations Research,3
+20,Management Information Systems,3
+20,Business Administration,3
+20,Management,3
+20,Marketing,3
+20,Accounting,3
+20,Finance,3
+20,Economics,3
+21,Spanish Language and Literature,1
+21,Germanic Languages and Literatures,1
+21,Slavic Languages and Literatures,1
+21,Art History and Criticism,1
+21,History,1
+21,French Language and Literature,1
+21,Comparative Literature,1
+21,English Language and Literature,1
+21,Sociology,1
+21,Classics and Classical Languages,1
+21,Political Science,1
+21,International Affairs,1
+21,Asian Studies,1
+21,Asian Languages,1
+21,Anthropology,1
+21,Near and Middle Eastern Languages and Cultures,1
+21,Religious Studies,1
+21,Theological Studies,1
+21,Urban and Regional Planning,2
+21,Architecture,2
+21,Statistics,1
+21,Mathematics,1
+21,Philosophy,1
+21,Physics,1
+21,Astronomy,1
+21,Chemistry,1
+21,Geology,3
+21,Atmospheric Sciences and Meteorology,3
+21,Marine Sciences,3
+21,Biomedical Engineering,2
+21,Agricultural Engineering,2
+21,Chemical Engineering,2
+21,Materials Engineering,2
+21,Mechanical Engineering,2
+21,Aerospace Engineering,2
+21,Civil Engineering,2
+21,Environmental Engineering,2
+21,Electrical Engineering,2
+21,Computer Engineering,2
+21,Computer Science,2
+21,Systems Engineering,2
+21,Industrial Engineering,2
+21,Forestry and Forest Resources,4
+21,Natural Resources,4
+21,Environmental Sciences,4
+21,Entomology,4
+21,Plant Pathology,4
+21,Food Science,4
+21,Animal Sciences,4
+21,Plant Sciences,4
+21,Soil Science,4
+21,Agronomy,4
+21,Horticulture,4
+21,Agricultural Economics,4
+21,Nutrition Sciences,4
+21,Veterinary Medical Sciences,4
+21,Ecology,4
+21,Evolutionary Biology,4
+21,Biological Sciences,4
+21,Environmental Health Sciences,3
+21,Public Health,3
+21,Epidemiology,3
+21,Biostatistics,3
+21,Nursing,3
+21,Pharmacy,3
+21,Pharmaceutical Sciences,3
+21,Anatomy,5
+21,Cell Biology,5
+21,Neuroscience,5
+21,Pharmacology,5
+21,Physiology,5
+21,Pathology,5
+21,Genetics,5
+21,Immunology,5
+21,Microbiology,5
+21,Molecular Biology,5
+21,Biochemistry,1
+21,Biophysics,5
+21,"Health, Physical Education, Recreation",3
+21,"Exercise Science, Kinesiology, Rehab, Health",3
+21,Human Development and Family Sciences,3
+21,Special Education,3
+21,Educational Psychology,3
+21,Counselor Education,3
+21,Curriculum and Instruction,3
+21,Education,3
+21,Education Administration,3
+21,Psychology,5
+21,Communication Disorders and Sciences,3
+21,Speech and Hearing Sciences,3
+21,Criminal Justice and Criminology,3
+21,Social Work,3
+21,Music,3
+21,"Theatre Literature, History and Criticism",3
+21,Gender Studies,3
+21,Geography,3
+21,Linguistics,3
+21,Information Science,3
+21,Information Technology,6
+21,Operations Research,6
+21,Management Information Systems,6
+21,Business Administration,6
+21,Management,6
+21,Marketing,6
+21,Accounting,6
+21,Finance,6
+21,Economics,1
+22,Spanish Language and Literature,1
+22,Germanic Languages and Literatures,1
+22,Slavic Languages and Literatures,1
+22,Art History and Criticism,1
+22,History,1
+22,French Language and Literature,1
+22,Comparative Literature,1
+22,English Language and Literature,1
+22,Sociology,1
+22,Classics and Classical Languages,1
+22,Political Science,1
+22,International Affairs,1
+22,Asian Studies,1
+22,Asian Languages,1
+22,Anthropology,1
+22,Near and Middle Eastern Languages and Cultures,1
+22,Religious Studies,2
+22,Theological Studies,2
+22,Urban and Regional Planning,3
+22,Architecture,3
+22,Statistics,2
+22,Mathematics,2
+22,Philosophy,2
+22,Physics,2
+22,Astronomy,2
+22,Chemistry,2
+22,Geology,2
+22,Atmospheric Sciences and Meteorology,2
+22,Marine Sciences,2
+22,Biomedical Engineering,4
+22,Agricultural Engineering,4
+22,Chemical Engineering,4
+22,Materials Engineering,4
+22,Mechanical Engineering,4
+22,Aerospace Engineering,4
+22,Civil Engineering,4
+22,Environmental Engineering,4
+22,Electrical Engineering,4
+22,Computer Engineering,4
+22,Computer Science,4
+22,Systems Engineering,4
+22,Industrial Engineering,4
+22,Forestry and Forest Resources,5
+22,Natural Resources,5
+22,Environmental Sciences,5
+22,Entomology,5
+22,Plant Pathology,5
+22,Food Science,5
+22,Animal Sciences,5
+22,Plant Sciences,5
+22,Soil Science,5
+22,Agronomy,5
+22,Horticulture,5
+22,Agricultural Economics,5
+22,Nutrition Sciences,5
+22,Veterinary Medical Sciences,5
+22,Ecology,6
+22,Evolutionary Biology,6
+22,Biological Sciences,6
+22,Environmental Health Sciences,6
+22,Public Health,6
+22,Epidemiology,6
+22,Biostatistics,6
+22,Nursing,6
+22,Pharmacy,6
+22,Pharmaceutical Sciences,6
+22,Anatomy,6
+22,Cell Biology,6
+22,Neuroscience,6
+22,Pharmacology,6
+22,Physiology,6
+22,Pathology,6
+22,Genetics,6
+22,Immunology,6
+22,Microbiology,6
+22,Molecular Biology,6
+22,Biochemistry,6
+22,Biophysics,6
+22,"Health, Physical Education, Recreation",3
+22,"Exercise Science, Kinesiology, Rehab, Health",3
+22,Human Development and Family Sciences,3
+22,Special Education,3
+22,Educational Psychology,3
+22,Counselor Education,3
+22,Curriculum and Instruction,3
+22,Education,3
+22,Education Administration,3
+22,Psychology,3
+22,Communication Disorders and Sciences,3
+22,Speech and Hearing Sciences,3
+22,Criminal Justice and Criminology,3
+22,Social Work,3
+22,Music,3
+22,"Theatre Literature, History and Criticism",3
+22,Gender Studies,1
+22,Geography,3
+22,Linguistics,3
+22,Information Science,4
+22,Information Technology,4
+22,Operations Research,4
+22,Management Information Systems,4
+22,Business Administration,3
+22,Management,3
+22,Marketing,3
+22,Accounting,3
+22,Finance,3
+22,Economics,3
+23,Spanish Language and Literature,1
+23,Germanic Languages and Literatures,1
+23,Slavic Languages and Literatures,1
+23,Art History and Criticism,1
+23,History,1
+23,French Language and Literature,1
+23,Comparative Literature,1
+23,English Language and Literature,1
+23,Sociology,1
+23,Classics and Classical Languages,1
+23,Political Science,1
+23,International Affairs,1
+23,Asian Studies,1
+23,Asian Languages,1
+23,Anthropology,1
+23,Near and Middle Eastern Languages and Cultures,1
+23,Religious Studies,1
+23,Theological Studies,2
+23,Urban and Regional Planning,2
+23,Architecture,2
+23,Statistics,2
+23,Mathematics,2
+23,Philosophy,2
+23,Physics,2
+23,Astronomy,2
+23,Chemistry,2
+23,Geology,2
+23,Atmospheric Sciences and Meteorology,2
+23,Marine Sciences,2
+23,Biomedical Engineering,3
+23,Agricultural Engineering,3
+23,Chemical Engineering,3
+23,Materials Engineering,3
+23,Mechanical Engineering,3
+23,Aerospace Engineering,3
+23,Civil Engineering,3
+23,Environmental Engineering,3
+23,Electrical Engineering,3
+23,Computer Engineering,3
+23,Computer Science,3
+23,Systems Engineering,3
+23,Industrial Engineering,3
+23,Forestry and Forest Resources,4
+23,Natural Resources,4
+23,Environmental Sciences,4
+23,Entomology,4
+23,Plant Pathology,4
+23,Food Science,4
+23,Animal Sciences,4
+23,Plant Sciences,4
+23,Soil Science,4
+23,Agronomy,4
+23,Horticulture,4
+23,Agricultural Economics,4
+23,Nutrition Sciences,4
+23,Veterinary Medical Sciences,4
+23,Ecology,5
+23,Evolutionary Biology,5
+23,Biological Sciences,5
+23,Environmental Health Sciences,5
+23,Public Health,5
+23,Epidemiology,5
+23,Biostatistics,5
+23,Nursing,5
+23,Pharmacy,5
+23,Pharmaceutical Sciences,5
+23,Anatomy,5
+23,Cell Biology,5
+23,Neuroscience,5
+23,Pharmacology,5
+23,Physiology,5
+23,Pathology,5
+23,Genetics,5
+23,Immunology,5
+23,Microbiology,5
+23,Molecular Biology,5
+23,Biochemistry,5
+23,Biophysics,5
+23,"Health, Physical Education, Recreation",6
+23,"Exercise Science, Kinesiology, Rehab, Health",6
+23,Human Development and Family Sciences,6
+23,Special Education,6
+23,Educational Psychology,6
+23,Counselor Education,6
+23,Curriculum and Instruction,6
+23,Education,6
+23,Education Administration,6
+23,Psychology,6
+23,Communication Disorders and Sciences,6
+23,Speech and Hearing Sciences,6
+23,Criminal Justice and Criminology,6
+23,Social Work,5
+23,Music,6
+23,"Theatre Literature, History and Criticism",6
+23,Gender Studies,6
+23,Geography,6
+23,Linguistics,6
+23,Information Science,6
+23,Information Technology,6
+23,Operations Research,6
+23,Management Information Systems,6
+23,Business Administration,6
+23,Management,6
+23,Marketing,6
+23,Accounting,6
+23,Finance,2
+23,Economics,2
+24,Spanish Language and Literature,1
+24,Germanic Languages and Literatures,1
+24,Slavic Languages and Literatures,1
+24,Art History and Criticism,1
+24,History,1
+24,French Language and Literature,1
+24,Comparative Literature,1
+24,English Language and Literature,1
+24,Sociology,2
+24,Classics and Classical Languages,1
+24,Political Science,1
+24,International Affairs,1
+24,Asian Studies,1
+24,Asian Languages,1
+24,Anthropology,2
+24,Near and Middle Eastern Languages and Cultures,1
+24,Religious Studies,2
+24,Theological Studies,2
+24,Urban and Regional Planning,2
+24,Architecture,2
+24,Statistics,2
+24,Mathematics,2
+24,Philosophy,2
+24,Physics,2
+24,Astronomy,2
+24,Chemistry,2
+24,Geology,2
+24,Atmospheric Sciences and Meteorology,2
+24,Marine Sciences,2
+24,Biomedical Engineering,3
+24,Agricultural Engineering,3
+24,Chemical Engineering,3
+24,Materials Engineering,3
+24,Mechanical Engineering,3
+24,Aerospace Engineering,3
+24,Civil Engineering,3
+24,Environmental Engineering,3
+24,Electrical Engineering,3
+24,Computer Engineering,3
+24,Computer Science,3
+24,Systems Engineering,3
+24,Industrial Engineering,3
+24,Forestry and Forest Resources,4
+24,Natural Resources,4
+24,Environmental Sciences,4
+24,Entomology,4
+24,Plant Pathology,4
+24,Food Science,4
+24,Animal Sciences,4
+24,Plant Sciences,4
+24,Soil Science,4
+24,Agronomy,4
+24,Horticulture,4
+24,Agricultural Economics,4
+24,Nutrition Sciences,4
+24,Veterinary Medical Sciences,4
+24,Ecology,5
+24,Evolutionary Biology,5
+24,Biological Sciences,5
+24,Environmental Health Sciences,2
+24,Public Health,2
+24,Epidemiology,2
+24,Biostatistics,2
+24,Nursing,5
+24,Pharmacy,5
+24,Pharmaceutical Sciences,5
+24,Anatomy,5
+24,Cell Biology,5
+24,Neuroscience,5
+24,Pharmacology,5
+24,Physiology,5
+24,Pathology,5
+24,Genetics,5
+24,Immunology,5
+24,Microbiology,5
+24,Molecular Biology,5
+24,Biochemistry,5
+24,Biophysics,5
+24,"Health, Physical Education, Recreation",6
+24,"Exercise Science, Kinesiology, Rehab, Health",6
+24,Human Development and Family Sciences,6
+24,Special Education,6
+24,Educational Psychology,6
+24,Counselor Education,6
+24,Curriculum and Instruction,6
+24,Education,6
+24,Education Administration,6
+24,Psychology,2
+24,Communication Disorders and Sciences,5
+24,Speech and Hearing Sciences,5
+24,Criminal Justice and Criminology,2
+24,Social Work,2
+24,Music,2
+24,"Theatre Literature, History and Criticism",2
+24,Gender Studies,2
+24,Geography,2
+24,Linguistics,2
+24,Information Science,6
+24,Information Technology,6
+24,Operations Research,6
+24,Management Information Systems,6
+24,Business Administration,6
+24,Management,6
+24,Marketing,6
+24,Accounting,6
+24,Finance,6
+24,Economics,2
+25,Spanish Language and Literature,1
+25,Germanic Languages and Literatures,1
+25,Slavic Languages and Literatures,1
+25,Art History and Criticism,1
+25,History,1
+25,French Language and Literature,1
+25,Comparative Literature,1
+25,English Language and Literature,1
+25,Sociology,1
+25,Classics and Classical Languages,1
+25,Political Science,1
+25,International Affairs,1
+25,Asian Studies,1
+25,Asian Languages,1
+25,Anthropology,1
+25,Near and Middle Eastern Languages and Cultures,1
+25,Religious Studies,1
+25,Theological Studies,1
+25,Urban and Regional Planning,1
+25,Architecture,1
+25,Statistics,1
+25,Mathematics,1
+25,Philosophy,1
+25,Physics,1
+25,Astronomy,1
+25,Chemistry,1
+25,Geology,2
+25,Atmospheric Sciences and Meteorology,2
+25,Marine Sciences,2
+25,Biomedical Engineering,3
+25,Agricultural Engineering,3
+25,Chemical Engineering,3
+25,Materials Engineering,3
+25,Mechanical Engineering,3
+25,Aerospace Engineering,3
+25,Civil Engineering,3
+25,Environmental Engineering,3
+25,Electrical Engineering,3
+25,Computer Engineering,3
+25,Computer Science,3
+25,Systems Engineering,3
+25,Industrial Engineering,3
+25,Forestry and Forest Resources,4
+25,Natural Resources,4
+25,Environmental Sciences,4
+25,Entomology,4
+25,Plant Pathology,4
+25,Food Science,4
+25,Animal Sciences,4
+25,Plant Sciences,4
+25,Soil Science,4
+25,Agronomy,4
+25,Horticulture,4
+25,Agricultural Economics,4
+25,Nutrition Sciences,4
+25,Veterinary Medical Sciences,4
+25,Ecology,2
+25,Evolutionary Biology,2
+25,Biological Sciences,2
+25,Environmental Health Sciences,2
+25,Public Health,2
+25,Epidemiology,2
+25,Biostatistics,2
+25,Nursing,2
+25,Pharmacy,2
+25,Pharmaceutical Sciences,2
+25,Anatomy,2
+25,Cell Biology,2
+25,Neuroscience,2
+25,Pharmacology,2
+25,Physiology,2
+25,Pathology,2
+25,Genetics,5
+25,Immunology,2
+25,Microbiology,2
+25,Molecular Biology,2
+25,Biochemistry,2
+25,Biophysics,2
+25,"Health, Physical Education, Recreation",5
+25,"Exercise Science, Kinesiology, Rehab, Health",5
+25,Human Development and Family Sciences,5
+25,Special Education,5
+25,Educational Psychology,5
+25,Counselor Education,5
+25,Curriculum and Instruction,5
+25,Education,5
+25,Education Administration,5
+25,Psychology,5
+25,Communication Disorders and Sciences,5
+25,Speech and Hearing Sciences,5
+25,Criminal Justice and Criminology,5
+25,Social Work,5
+25,Music,5
+25,"Theatre Literature, History and Criticism",5
+25,Gender Studies,1
+25,Geography,5
+25,Linguistics,5
+25,Information Science,5
+25,Information Technology,6
+25,Operations Research,6
+25,Management Information Systems,6
+25,Business Administration,6
+25,Management,6
+25,Marketing,6
+25,Accounting,6
+25,Finance,6
+25,Economics,1
+26,Spanish Language and Literature,1
+26,Germanic Languages and Literatures,1
+26,Slavic Languages and Literatures,1
+26,Art History and Criticism,1
+26,History,1
+26,French Language and Literature,1
+26,Comparative Literature,1
+26,English Language and Literature,1
+26,Sociology,1
+26,Classics and Classical Languages,1
+26,Political Science,1
+26,International Affairs,1
+26,Asian Studies,1
+26,Asian Languages,1
+26,Anthropology,1
+26,Near and Middle Eastern Languages and Cultures,1
+26,Religious Studies,1
+26,Theological Studies,1
+26,Urban and Regional Planning,2
+26,Architecture,2
+26,Statistics,2
+26,Mathematics,2
+26,Philosophy,1
+26,Physics,2
+26,Astronomy,2
+26,Chemistry,2
+26,Geology,2
+26,Atmospheric Sciences and Meteorology,2
+26,Marine Sciences,2
+26,Biomedical Engineering,3
+26,Agricultural Engineering,3
+26,Chemical Engineering,3
+26,Materials Engineering,3
+26,Mechanical Engineering,3
+26,Aerospace Engineering,3
+26,Civil Engineering,3
+26,Environmental Engineering,3
+26,Electrical Engineering,3
+26,Computer Engineering,3
+26,Computer Science,3
+26,Systems Engineering,3
+26,Industrial Engineering,3
+26,Forestry and Forest Resources,4
+26,Natural Resources,4
+26,Environmental Sciences,4
+26,Entomology,4
+26,Plant Pathology,4
+26,Food Science,4
+26,Animal Sciences,4
+26,Plant Sciences,4
+26,Soil Science,4
+26,Agronomy,4
+26,Horticulture,4
+26,Agricultural Economics,4
+26,Nutrition Sciences,4
+26,Veterinary Medical Sciences,4
+26,Ecology,5
+26,Evolutionary Biology,5
+26,Biological Sciences,5
+26,Environmental Health Sciences,5
+26,Public Health,5
+26,Epidemiology,5
+26,Biostatistics,5
+26,Nursing,5
+26,Pharmacy,5
+26,Pharmaceutical Sciences,5
+26,Anatomy,5
+26,Cell Biology,5
+26,Neuroscience,5
+26,Pharmacology,5
+26,Physiology,5
+26,Pathology,5
+26,Genetics,5
+26,Immunology,5
+26,Microbiology,5
+26,Molecular Biology,5
+26,Biochemistry,5
+26,Biophysics,5
+26,"Health, Physical Education, Recreation",6
+26,"Exercise Science, Kinesiology, Rehab, Health",6
+26,Human Development and Family Sciences,6
+26,Special Education,6
+26,Educational Psychology,6
+26,Counselor Education,6
+26,Curriculum and Instruction,6
+26,Education,6
+26,Education Administration,6
+26,Psychology,5
+26,Communication Disorders and Sciences,5
+26,Speech and Hearing Sciences,5
+26,Criminal Justice and Criminology,2
+26,Social Work,2
+26,Music,2
+26,"Theatre Literature, History and Criticism",2
+26,Gender Studies,2
+26,Geography,2
+26,Linguistics,2
+26,Information Science,2
+26,Information Technology,6
+26,Operations Research,6
+26,Management Information Systems,6
+26,Business Administration,6
+26,Management,6
+26,Marketing,6
+26,Accounting,6
+26,Finance,6
+26,Economics,1
+27,Spanish Language and Literature,1
+27,Germanic Languages and Literatures,1
+27,Slavic Languages and Literatures,1
+27,Art History and Criticism,1
+27,History,1
+27,French Language and Literature,1
+27,Comparative Literature,1
+27,English Language and Literature,1
+27,Sociology,1
+27,Classics and Classical Languages,1
+27,Political Science,1
+27,International Affairs,1
+27,Asian Studies,1
+27,Asian Languages,1
+27,Anthropology,1
+27,Near and Middle Eastern Languages and Cultures,1
+27,Religious Studies,1
+27,Theological Studies,1
+27,Urban and Regional Planning,1
+27,Architecture,1
+27,Statistics,1
+27,Mathematics,1
+27,Philosophy,1
+27,Physics,1
+27,Astronomy,1
+27,Chemistry,1
+27,Geology,2
+27,Atmospheric Sciences and Meteorology,2
+27,Marine Sciences,2
+27,Biomedical Engineering,3
+27,Agricultural Engineering,3
+27,Chemical Engineering,3
+27,Materials Engineering,3
+27,Mechanical Engineering,3
+27,Aerospace Engineering,3
+27,Civil Engineering,3
+27,Environmental Engineering,3
+27,Electrical Engineering,3
+27,Computer Engineering,3
+27,Computer Science,3
+27,Systems Engineering,3
+27,Industrial Engineering,3
+27,Forestry and Forest Resources,2
+27,Natural Resources,2
+27,Environmental Sciences,2
+27,Entomology,2
+27,Plant Pathology,2
+27,Food Science,2
+27,Animal Sciences,2
+27,Plant Sciences,2
+27,Soil Science,2
+27,Agronomy,2
+27,Horticulture,2
+27,Agricultural Economics,2
+27,Nutrition Sciences,2
+27,Veterinary Medical Sciences,2
+27,Ecology,2
+27,Evolutionary Biology,2
+27,Biological Sciences,2
+27,Environmental Health Sciences,4
+27,Public Health,4
+27,Epidemiology,4
+27,Biostatistics,4
+27,Nursing,4
+27,Pharmacy,4
+27,Pharmaceutical Sciences,4
+27,Anatomy,4
+27,Cell Biology,4
+27,Neuroscience,4
+27,Pharmacology,4
+27,Physiology,4
+27,Pathology,4
+27,Genetics,4
+27,Immunology,4
+27,Microbiology,4
+27,Molecular Biology,4
+27,Biochemistry,4
+27,Biophysics,4
+27,"Health, Physical Education, Recreation",5
+27,"Exercise Science, Kinesiology, Rehab, Health",5
+27,Human Development and Family Sciences,5
+27,Special Education,5
+27,Educational Psychology,5
+27,Counselor Education,5
+27,Curriculum and Instruction,5
+27,Education,5
+27,Education Administration,5
+27,Psychology,5
+27,Communication Disorders and Sciences,5
+27,Speech and Hearing Sciences,5
+27,Criminal Justice and Criminology,1
+27,Social Work,1
+27,Music,5
+27,"Theatre Literature, History and Criticism",5
+27,Gender Studies,1
+27,Geography,1
+27,Linguistics,1
+27,Information Science,6
+27,Information Technology,6
+27,Operations Research,6
+27,Management Information Systems,6
+27,Business Administration,6
+27,Management,6
+27,Marketing,6
+27,Accounting,6
+27,Finance,6
+27,Economics,1
+28,Spanish Language and Literature,1
+28,Germanic Languages and Literatures,2
+28,Slavic Languages and Literatures,2
+28,Art History and Criticism,2
+28,History,2
+28,French Language and Literature,2
+28,Comparative Literature,2
+28,English Language and Literature,2
+28,Sociology,2
+28,Classics and Classical Languages,2
+28,Political Science,2
+28,International Affairs,2
+28,Asian Studies,2
+28,Asian Languages,2
+28,Anthropology,2
+28,Near and Middle Eastern Languages and Cultures,2
+28,Religious Studies,2
+28,Theological Studies,3
+28,Urban and Regional Planning,1
+28,Architecture,1
+28,Statistics,1
+28,Mathematics,1
+28,Philosophy,1
+28,Physics,1
+28,Astronomy,1
+28,Chemistry,1
+28,Geology,1
+28,Atmospheric Sciences and Meteorology,1
+28,Marine Sciences,1
+28,Biomedical Engineering,4
+28,Agricultural Engineering,4
+28,Chemical Engineering,4
+28,Materials Engineering,4
+28,Mechanical Engineering,4
+28,Aerospace Engineering,4
+28,Civil Engineering,4
+28,Environmental Engineering,4
+28,Electrical Engineering,4
+28,Computer Engineering,4
+28,Computer Science,4
+28,Systems Engineering,4
+28,Industrial Engineering,4
+28,Forestry and Forest Resources,5
+28,Natural Resources,5
+28,Environmental Sciences,5
+28,Entomology,5
+28,Plant Pathology,5
+28,Food Science,5
+28,Animal Sciences,5
+28,Plant Sciences,5
+28,Soil Science,5
+28,Agronomy,5
+28,Horticulture,5
+28,Agricultural Economics,5
+28,Nutrition Sciences,3
+28,Veterinary Medical Sciences,5
+28,Ecology,5
+28,Evolutionary Biology,5
+28,Biological Sciences,5
+28,Environmental Health Sciences,6
+28,Public Health,6
+28,Epidemiology,6
+28,Biostatistics,6
+28,Nursing,3
+28,Pharmacy,6
+28,Pharmaceutical Sciences,6
+28,Anatomy,6
+28,Cell Biology,6
+28,Neuroscience,6
+28,Pharmacology,6
+28,Physiology,6
+28,Pathology,6
+28,Genetics,6
+28,Immunology,6
+28,Microbiology,6
+28,Molecular Biology,6
+28,Biochemistry,6
+28,Biophysics,6
+28,"Health, Physical Education, Recreation",3
+28,"Exercise Science, Kinesiology, Rehab, Health",3
+28,Human Development and Family Sciences,3
+28,Special Education,3
+28,Educational Psychology,3
+28,Counselor Education,3
+28,Curriculum and Instruction,3
+28,Education,3
+28,Education Administration,3
+28,Psychology,3
+28,Communication Disorders and Sciences,3
+28,Speech and Hearing Sciences,3
+28,Criminal Justice and Criminology,3
+28,Social Work,3
+28,Music,3
+28,"Theatre Literature, History and Criticism",3
+28,Gender Studies,3
+28,Geography,3
+28,Linguistics,1
+28,Information Science,3
+28,Information Technology,3
+28,Operations Research,3
+28,Management Information Systems,3
+28,Business Administration,3
+28,Management,3
+28,Marketing,3
+28,Accounting,3
+28,Finance,1
+28,Economics,1
+29,Spanish Language and Literature,1
+29,Germanic Languages and Literatures,1
+29,Slavic Languages and Literatures,1
+29,Art History and Criticism,1
+29,History,1
+29,French Language and Literature,1
+29,Comparative Literature,1
+29,English Language and Literature,1
+29,Sociology,1
+29,Classics and Classical Languages,1
+29,Political Science,1
+29,International Affairs,1
+29,Asian Studies,1
+29,Asian Languages,1
+29,Anthropology,1
+29,Near and Middle Eastern Languages and Cultures,1
+29,Religious Studies,1
+29,Theological Studies,1
+29,Urban and Regional Planning,2
+29,Architecture,3
+29,Statistics,4
+29,Mathematics,5
+29,Philosophy,1
+29,Physics,5
+29,Astronomy,5
+29,Chemistry,3
+29,Geology,5
+29,Atmospheric Sciences and Meteorology,5
+29,Marine Sciences,5
+29,Biomedical Engineering,6
+29,Agricultural Engineering,3
+29,Chemical Engineering,3
+29,Materials Engineering,3
+29,Mechanical Engineering,3
+29,Aerospace Engineering,3
+29,Civil Engineering,3
+29,Environmental Engineering,3
+29,Electrical Engineering,3
+29,Computer Engineering,3
+29,Computer Science,3
+29,Systems Engineering,3
+29,Industrial Engineering,3
+29,Forestry and Forest Resources,4
+29,Natural Resources,4
+29,Environmental Sciences,5
+29,Entomology,4
+29,Plant Pathology,4
+29,Food Science,4
+29,Animal Sciences,4
+29,Plant Sciences,4
+29,Soil Science,4
+29,Agronomy,4
+29,Horticulture,4
+29,Agricultural Economics,4
+29,Nutrition Sciences,4
+29,Veterinary Medical Sciences,4
+29,Ecology,4
+29,Evolutionary Biology,4
+29,Biological Sciences,4
+29,Environmental Health Sciences,6
+29,Public Health,6
+29,Epidemiology,6
+29,Biostatistics,6
+29,Nursing,6
+29,Pharmacy,6
+29,Pharmaceutical Sciences,6
+29,Anatomy,6
+29,Cell Biology,6
+29,Neuroscience,6
+29,Pharmacology,6
+29,Physiology,6
+29,Pathology,6
+29,Genetics,6
+29,Immunology,6
+29,Microbiology,6
+29,Molecular Biology,6
+29,Biochemistry,6
+29,Biophysics,6
+29,"Health, Physical Education, Recreation",2
+29,"Exercise Science, Kinesiology, Rehab, Health",2
+29,Human Development and Family Sciences,4
+29,Special Education,2
+29,Educational Psychology,2
+29,Counselor Education,2
+29,Curriculum and Instruction,2
+29,Education,2
+29,Education Administration,2
+29,Psychology,2
+29,Communication Disorders and Sciences,2
+29,Speech and Hearing Sciences,2
+29,Criminal Justice and Criminology,2
+29,Social Work,2
+29,Music,2
+29,"Theatre Literature, History and Criticism",2
+29,Gender Studies,2
+29,Geography,2
+29,Linguistics,2
+29,Information Science,2
+29,Information Technology,2
+29,Operations Research,2
+29,Management Information Systems,2
+29,Business Administration,2
+29,Management,2
+29,Marketing,2
+29,Accounting,2
+29,Finance,2
+29,Economics,1
+30,Spanish Language and Literature,1
+30,Germanic Languages and Literatures,1
+30,Slavic Languages and Literatures,1
+30,Art History and Criticism,1
+30,History,1
+30,French Language and Literature,1
+30,Comparative Literature,1
+30,English Language and Literature,1
+30,Sociology,1
+30,Classics and Classical Languages,1
+30,Political Science,1
+30,International Affairs,1
+30,Asian Studies,1
+30,Asian Languages,1
+30,Anthropology,1
+30,Near and Middle Eastern Languages and Cultures,1
+30,Religious Studies,1
+30,Theological Studies,1
+30,Urban and Regional Planning,2
+30,Architecture,3
+30,Statistics,3
+30,Mathematics,3
+30,Philosophy,1
+30,Physics,3
+30,Astronomy,3
+30,Chemistry,3
+30,Geology,2
+30,Atmospheric Sciences and Meteorology,2
+30,Marine Sciences,2
+30,Biomedical Engineering,2
+30,Agricultural Engineering,4
+30,Chemical Engineering,4
+30,Materials Engineering,4
+30,Mechanical Engineering,4
+30,Aerospace Engineering,4
+30,Civil Engineering,4
+30,Environmental Engineering,4
+30,Electrical Engineering,4
+30,Computer Engineering,4
+30,Computer Science,4
+30,Systems Engineering,4
+30,Industrial Engineering,4
+30,Forestry and Forest Resources,5
+30,Natural Resources,5
+30,Environmental Sciences,5
+30,Entomology,5
+30,Plant Pathology,5
+30,Food Science,5
+30,Animal Sciences,5
+30,Plant Sciences,5
+30,Soil Science,5
+30,Agronomy,5
+30,Horticulture,5
+30,Agricultural Economics,5
+30,Nutrition Sciences,5
+30,Veterinary Medical Sciences,5
+30,Ecology,5
+30,Evolutionary Biology,5
+30,Biological Sciences,5
+30,Environmental Health Sciences,2
+30,Public Health,2
+30,Epidemiology,2
+30,Biostatistics,2
+30,Nursing,2
+30,Pharmacy,2
+30,Pharmaceutical Sciences,2
+30,Anatomy,2
+30,Cell Biology,2
+30,Neuroscience,2
+30,Pharmacology,2
+30,Physiology,2
+30,Pathology,2
+30,Genetics,2
+30,Immunology,2
+30,Microbiology,2
+30,Molecular Biology,2
+30,Biochemistry,2
+30,Biophysics,2
+30,"Health, Physical Education, Recreation",6
+30,"Exercise Science, Kinesiology, Rehab, Health",6
+30,Human Development and Family Sciences,6
+30,Special Education,6
+30,Educational Psychology,6
+30,Counselor Education,6
+30,Curriculum and Instruction,6
+30,Education,6
+30,Education Administration,6
+30,Psychology,2
+30,Communication Disorders and Sciences,6
+30,Speech and Hearing Sciences,6
+30,Criminal Justice and Criminology,2
+30,Social Work,2
+30,Music,2
+30,"Theatre Literature, History and Criticism",2
+30,Gender Studies,2
+30,Geography,2
+30,Linguistics,2
+30,Information Science,6
+30,Information Technology,6
+30,Operations Research,6
+30,Management Information Systems,6
+30,Business Administration,6
+30,Management,6
+30,Marketing,6
+30,Accounting,6
+30,Finance,3
+30,Economics,3
+31,Spanish Language and Literature,1
+31,Germanic Languages and Literatures,1
+31,Slavic Languages and Literatures,1
+31,Art History and Criticism,1
+31,History,1
+31,French Language and Literature,1
+31,Comparative Literature,1
+31,English Language and Literature,1
+31,Sociology,1
+31,Classics and Classical Languages,1
+31,Political Science,1
+31,International Affairs,2
+31,Asian Studies,1
+31,Asian Languages,1
+31,Anthropology,1
+31,Near and Middle Eastern Languages and Cultures,1
+31,Religious Studies,1
+31,Theological Studies,3
+31,Urban and Regional Planning,2
+31,Architecture,2
+31,Statistics,2
+31,Mathematics,2
+31,Philosophy,2
+31,Physics,2
+31,Astronomy,2
+31,Chemistry,2
+31,Geology,2
+31,Atmospheric Sciences and Meteorology,2
+31,Marine Sciences,2
+31,Biomedical Engineering,4
+31,Agricultural Engineering,4
+31,Chemical Engineering,4
+31,Materials Engineering,4
+31,Mechanical Engineering,4
+31,Aerospace Engineering,4
+31,Civil Engineering,4
+31,Environmental Engineering,4
+31,Electrical Engineering,4
+31,Computer Engineering,4
+31,Computer Science,4
+31,Systems Engineering,4
+31,Industrial Engineering,4
+31,Forestry and Forest Resources,5
+31,Natural Resources,5
+31,Environmental Sciences,5
+31,Entomology,5
+31,Plant Pathology,5
+31,Food Science,5
+31,Animal Sciences,5
+31,Plant Sciences,5
+31,Soil Science,5
+31,Agronomy,5
+31,Horticulture,5
+31,Agricultural Economics,5
+31,Nutrition Sciences,5
+31,Veterinary Medical Sciences,5
+31,Ecology,5
+31,Evolutionary Biology,5
+31,Biological Sciences,5
+31,Environmental Health Sciences,6
+31,Public Health,6
+31,Epidemiology,6
+31,Biostatistics,6
+31,Nursing,6
+31,Pharmacy,6
+31,Pharmaceutical Sciences,6
+31,Anatomy,6
+31,Cell Biology,6
+31,Neuroscience,6
+31,Pharmacology,6
+31,Physiology,6
+31,Pathology,6
+31,Genetics,6
+31,Immunology,6
+31,Microbiology,6
+31,Molecular Biology,6
+31,Biochemistry,2
+31,Biophysics,2
+31,"Health, Physical Education, Recreation",3
+31,"Exercise Science, Kinesiology, Rehab, Health",3
+31,Human Development and Family Sciences,3
+31,Special Education,3
+31,Educational Psychology,3
+31,Counselor Education,3
+31,Curriculum and Instruction,3
+31,Education,3
+31,Education Administration,3
+31,Psychology,3
+31,Communication Disorders and Sciences,3
+31,Speech and Hearing Sciences,3
+31,Criminal Justice and Criminology,3
+31,Social Work,3
+31,Music,3
+31,"Theatre Literature, History and Criticism",3
+31,Gender Studies,3
+31,Geography,3
+31,Linguistics,3
+31,Information Science,4
+31,Information Technology,4
+31,Operations Research,3
+31,Management Information Systems,3
+31,Business Administration,3
+31,Management,3
+31,Marketing,3
+31,Accounting,3
+31,Finance,3
+31,Economics,3
+32,Spanish Language and Literature,1
+32,Germanic Languages and Literatures,1
+32,Slavic Languages and Literatures,1
+32,Art History and Criticism,1
+32,History,1
+32,French Language and Literature,1
+32,Comparative Literature,1
+32,English Language and Literature,1
+32,Sociology,1
+32,Classics and Classical Languages,1
+32,Political Science,1
+32,International Affairs,1
+32,Asian Studies,1
+32,Asian Languages,1
+32,Anthropology,1
+32,Near and Middle Eastern Languages and Cultures,1
+32,Religious Studies,1
+32,Theological Studies,2
+32,Urban and Regional Planning,2
+32,Architecture,1
+32,Statistics,1
+32,Mathematics,1
+32,Philosophy,1
+32,Physics,1
+32,Astronomy,1
+32,Chemistry,1
+32,Geology,3
+32,Atmospheric Sciences and Meteorology,3
+32,Marine Sciences,3
+32,Biomedical Engineering,4
+32,Agricultural Engineering,4
+32,Chemical Engineering,4
+32,Materials Engineering,4
+32,Mechanical Engineering,4
+32,Aerospace Engineering,4
+32,Civil Engineering,4
+32,Environmental Engineering,4
+32,Electrical Engineering,4
+32,Computer Engineering,4
+32,Computer Science,4
+32,Systems Engineering,4
+32,Industrial Engineering,4
+32,Forestry and Forest Resources,3
+32,Natural Resources,3
+32,Environmental Sciences,3
+32,Entomology,3
+32,Plant Pathology,3
+32,Food Science,3
+32,Animal Sciences,3
+32,Plant Sciences,3
+32,Soil Science,3
+32,Agronomy,3
+32,Horticulture,3
+32,Agricultural Economics,3
+32,Nutrition Sciences,3
+32,Veterinary Medical Sciences,3
+32,Ecology,3
+32,Evolutionary Biology,3
+32,Biological Sciences,3
+32,Environmental Health Sciences,2
+32,Public Health,2
+32,Epidemiology,2
+32,Biostatistics,2
+32,Nursing,2
+32,Pharmacy,2
+32,Pharmaceutical Sciences,2
+32,Anatomy,2
+32,Cell Biology,2
+32,Neuroscience,2
+32,Pharmacology,2
+32,Physiology,2
+32,Pathology,2
+32,Genetics,2
+32,Immunology,2
+32,Microbiology,2
+32,Molecular Biology,2
+32,Biochemistry,2
+32,Biophysics,2
+32,"Health, Physical Education, Recreation",5
+32,"Exercise Science, Kinesiology, Rehab, Health",5
+32,Human Development and Family Sciences,5
+32,Special Education,5
+32,Educational Psychology,5
+32,Counselor Education,5
+32,Curriculum and Instruction,5
+32,Education,5
+32,Education Administration,5
+32,Psychology,5
+32,Communication Disorders and Sciences,5
+32,Speech and Hearing Sciences,5
+32,Criminal Justice and Criminology,2
+32,Social Work,2
+32,Music,5
+32,"Theatre Literature, History and Criticism",5
+32,Gender Studies,2
+32,Geography,2
+32,Linguistics,2
+32,Information Science,6
+32,Information Technology,6
+32,Operations Research,6
+32,Management Information Systems,6
+32,Business Administration,6
+32,Management,6
+32,Marketing,6
+32,Accounting,6
+32,Finance,6
+32,Economics,1
+33,Spanish Language and Literature,1
+33,Germanic Languages and Literatures,1
+33,Slavic Languages and Literatures,1
+33,Art History and Criticism,1
+33,History,1
+33,French Language and Literature,1
+33,Comparative Literature,1
+33,English Language and Literature,1
+33,Sociology,1
+33,Classics and Classical Languages,1
+33,Political Science,1
+33,International Affairs,1
+33,Asian Studies,1
+33,Asian Languages,1
+33,Anthropology,1
+33,Near and Middle Eastern Languages and Cultures,1
+33,Religious Studies,1
+33,Theological Studies,1
+33,Urban and Regional Planning,2
+33,Architecture,2
+33,Statistics,2
+33,Mathematics,2
+33,Philosophy,1
+33,Physics,2
+33,Astronomy,2
+33,Chemistry,2
+33,Geology,2
+33,Atmospheric Sciences and Meteorology,2
+33,Marine Sciences,2
+33,Biomedical Engineering,3
+33,Agricultural Engineering,3
+33,Chemical Engineering,3
+33,Materials Engineering,3
+33,Mechanical Engineering,3
+33,Aerospace Engineering,3
+33,Civil Engineering,3
+33,Environmental Engineering,3
+33,Electrical Engineering,3
+33,Computer Engineering,3
+33,Computer Science,3
+33,Systems Engineering,3
+33,Industrial Engineering,3
+33,Forestry and Forest Resources,4
+33,Natural Resources,4
+33,Environmental Sciences,4
+33,Entomology,4
+33,Plant Pathology,4
+33,Food Science,4
+33,Animal Sciences,4
+33,Plant Sciences,4
+33,Soil Science,4
+33,Agronomy,4
+33,Horticulture,4
+33,Agricultural Economics,4
+33,Nutrition Sciences,4
+33,Veterinary Medical Sciences,4
+33,Ecology,5
+33,Evolutionary Biology,5
+33,Biological Sciences,5
+33,Environmental Health Sciences,5
+33,Public Health,5
+33,Epidemiology,5
+33,Biostatistics,5
+33,Nursing,6
+33,Pharmacy,5
+33,Pharmaceutical Sciences,5
+33,Anatomy,5
+33,Cell Biology,5
+33,Neuroscience,5
+33,Pharmacology,5
+33,Physiology,5
+33,Pathology,5
+33,Genetics,5
+33,Immunology,5
+33,Microbiology,5
+33,Molecular Biology,5
+33,Biochemistry,5
+33,Biophysics,5
+33,"Health, Physical Education, Recreation",6
+33,"Exercise Science, Kinesiology, Rehab, Health",6
+33,Human Development and Family Sciences,6
+33,Special Education,6
+33,Educational Psychology,6
+33,Counselor Education,6
+33,Curriculum and Instruction,6
+33,Education,6
+33,Education Administration,6
+33,Psychology,6
+33,Communication Disorders and Sciences,6
+33,Speech and Hearing Sciences,6
+33,Criminal Justice and Criminology,6
+33,Social Work,6
+33,Music,6
+33,"Theatre Literature, History and Criticism",6
+33,Gender Studies,1
+33,Geography,2
+33,Linguistics,2
+33,Information Science,6
+33,Information Technology,6
+33,Operations Research,6
+33,Management Information Systems,6
+33,Business Administration,6
+33,Management,6
+33,Marketing,6
+33,Accounting,6
+33,Finance,2
+33,Economics,2
+34,Spanish Language and Literature,1
+34,Germanic Languages and Literatures,1
+34,Slavic Languages and Literatures,1
+34,Art History and Criticism,1
+34,History,1
+34,French Language and Literature,1
+34,Comparative Literature,1
+34,English Language and Literature,1
+34,Sociology,1
+34,Classics and Classical Languages,1
+34,Political Science,1
+34,International Affairs,1
+34,Asian Studies,1
+34,Asian Languages,1
+34,Anthropology,1
+34,Near and Middle Eastern Languages and Cultures,1
+34,Religious Studies,1
+34,Theological Studies,2
+34,Urban and Regional Planning,3
+34,Architecture,3
+34,Statistics,3
+34,Mathematics,3
+34,Philosophy,3
+34,Physics,3
+34,Astronomy,3
+34,Chemistry,3
+34,Geology,2
+34,Atmospheric Sciences and Meteorology,2
+34,Marine Sciences,2
+34,Biomedical Engineering,4
+34,Agricultural Engineering,4
+34,Chemical Engineering,4
+34,Materials Engineering,4
+34,Mechanical Engineering,4
+34,Aerospace Engineering,4
+34,Civil Engineering,4
+34,Environmental Engineering,4
+34,Electrical Engineering,4
+34,Computer Engineering,4
+34,Computer Science,4
+34,Systems Engineering,4
+34,Industrial Engineering,4
+34,Forestry and Forest Resources,5
+34,Natural Resources,5
+34,Environmental Sciences,5
+34,Entomology,5
+34,Plant Pathology,5
+34,Food Science,5
+34,Animal Sciences,5
+34,Plant Sciences,5
+34,Soil Science,5
+34,Agronomy,5
+34,Horticulture,5
+34,Agricultural Economics,5
+34,Nutrition Sciences,5
+34,Veterinary Medical Sciences,5
+34,Ecology,2
+34,Evolutionary Biology,2
+34,Biological Sciences,2
+34,Environmental Health Sciences,2
+34,Public Health,2
+34,Epidemiology,2
+34,Biostatistics,2
+34,Nursing,2
+34,Pharmacy,2
+34,Pharmaceutical Sciences,2
+34,Anatomy,2
+34,Cell Biology,2
+34,Neuroscience,2
+34,Pharmacology,2
+34,Physiology,2
+34,Pathology,2
+34,Genetics,2
+34,Immunology,2
+34,Microbiology,2
+34,Molecular Biology,2
+34,Biochemistry,2
+34,Biophysics,2
+34,"Health, Physical Education, Recreation",6
+34,"Exercise Science, Kinesiology, Rehab, Health",6
+34,Human Development and Family Sciences,6
+34,Special Education,6
+34,Educational Psychology,6
+34,Counselor Education,6
+34,Curriculum and Instruction,6
+34,Education,6
+34,Education Administration,6
+34,Psychology,2
+34,Communication Disorders and Sciences,2
+34,Speech and Hearing Sciences,2
+34,Criminal Justice and Criminology,2
+34,Social Work,2
+34,Music,2
+34,"Theatre Literature, History and Criticism",2
+34,Gender Studies,2
+34,Geography,3
+34,Linguistics,3
+34,Information Science,4
+34,Information Technology,4
+34,Operations Research,6
+34,Management Information Systems,6
+34,Business Administration,6
+34,Management,6
+34,Marketing,6
+34,Accounting,6
+34,Finance,6
+34,Economics,3
+35,Spanish Language and Literature,1
+35,Germanic Languages and Literatures,1
+35,Slavic Languages and Literatures,1
+35,Art History and Criticism,1
+35,History,1
+35,French Language and Literature,1
+35,Comparative Literature,1
+35,English Language and Literature,1
+35,Sociology,1
+35,Classics and Classical Languages,1
+35,Political Science,1
+35,International Affairs,1
+35,Asian Studies,1
+35,Asian Languages,1
+35,Anthropology,1
+35,Near and Middle Eastern Languages and Cultures,1
+35,Religious Studies,1
+35,Theological Studies,1
+35,Urban and Regional Planning,1
+35,Architecture,1
+35,Statistics,1
+35,Mathematics,1
+35,Philosophy,1
+35,Physics,1
+35,Astronomy,1
+35,Chemistry,1
+35,Geology,2
+35,Atmospheric Sciences and Meteorology,2
+35,Marine Sciences,2
+35,Biomedical Engineering,3
+35,Agricultural Engineering,3
+35,Chemical Engineering,3
+35,Materials Engineering,3
+35,Mechanical Engineering,3
+35,Aerospace Engineering,3
+35,Civil Engineering,3
+35,Environmental Engineering,3
+35,Electrical Engineering,3
+35,Computer Engineering,3
+35,Computer Science,3
+35,Systems Engineering,4
+35,Industrial Engineering,4
+35,Forestry and Forest Resources,5
+35,Natural Resources,5
+35,Environmental Sciences,5
+35,Entomology,5
+35,Plant Pathology,5
+35,Food Science,5
+35,Animal Sciences,5
+35,Plant Sciences,5
+35,Soil Science,5
+35,Agronomy,5
+35,Horticulture,5
+35,Agricultural Economics,5
+35,Nutrition Sciences,5
+35,Veterinary Medical Sciences,5
+35,Ecology,5
+35,Evolutionary Biology,5
+35,Biological Sciences,5
+35,Environmental Health Sciences,2
+35,Public Health,2
+35,Epidemiology,2
+35,Biostatistics,2
+35,Nursing,2
+35,Pharmacy,2
+35,Pharmaceutical Sciences,2
+35,Anatomy,2
+35,Cell Biology,2
+35,Neuroscience,2
+35,Pharmacology,2
+35,Physiology,2
+35,Pathology,2
+35,Genetics,2
+35,Immunology,5
+35,Microbiology,5
+35,Molecular Biology,5
+35,Biochemistry,5
+35,Biophysics,2
+35,"Health, Physical Education, Recreation",6
+35,"Exercise Science, Kinesiology, Rehab, Health",6
+35,Human Development and Family Sciences,6
+35,Special Education,6
+35,Educational Psychology,6
+35,Counselor Education,6
+35,Curriculum and Instruction,6
+35,Education,6
+35,Education Administration,6
+35,Psychology,2
+35,Communication Disorders and Sciences,2
+35,Speech and Hearing Sciences,2
+35,Criminal Justice and Criminology,2
+35,Social Work,2
+35,Music,2
+35,"Theatre Literature, History and Criticism",2
+35,Gender Studies,1
+35,Geography,6
+35,Linguistics,2
+35,Information Science,2
+35,Information Technology,4
+35,Operations Research,4
+35,Management Information Systems,4
+35,Business Administration,4
+35,Management,4
+35,Marketing,4
+35,Accounting,4
+35,Finance,4
+35,Economics,1
+36,Spanish Language and Literature,1
+36,Germanic Languages and Literatures,1
+36,Slavic Languages and Literatures,1
+36,Art History and Criticism,1
+36,History,1
+36,French Language and Literature,1
+36,Comparative Literature,1
+36,English Language and Literature,1
+36,Sociology,1
+36,Classics and Classical Languages,1
+36,Political Science,1
+36,International Affairs,1
+36,Asian Studies,1
+36,Asian Languages,1
+36,Anthropology,1
+36,Near and Middle Eastern Languages and Cultures,1
+36,Religious Studies,1
+36,Theological Studies,1
+36,Urban and Regional Planning,2
+36,Architecture,2
+36,Statistics,2
+36,Mathematics,2
+36,Philosophy,1
+36,Physics,2
+36,Astronomy,2
+36,Chemistry,2
+36,Geology,3
+36,Atmospheric Sciences and Meteorology,3
+36,Marine Sciences,3
+36,Biomedical Engineering,4
+36,Agricultural Engineering,4
+36,Chemical Engineering,4
+36,Materials Engineering,4
+36,Mechanical Engineering,4
+36,Aerospace Engineering,4
+36,Civil Engineering,4
+36,Environmental Engineering,4
+36,Electrical Engineering,4
+36,Computer Engineering,4
+36,Computer Science,4
+36,Systems Engineering,4
+36,Industrial Engineering,4
+36,Forestry and Forest Resources,5
+36,Natural Resources,5
+36,Environmental Sciences,5
+36,Entomology,5
+36,Plant Pathology,5
+36,Food Science,5
+36,Animal Sciences,5
+36,Plant Sciences,5
+36,Soil Science,5
+36,Agronomy,5
+36,Horticulture,5
+36,Agricultural Economics,5
+36,Nutrition Sciences,5
+36,Veterinary Medical Sciences,5
+36,Ecology,3
+36,Evolutionary Biology,3
+36,Biological Sciences,3
+36,Environmental Health Sciences,3
+36,Public Health,3
+36,Epidemiology,3
+36,Biostatistics,3
+36,Nursing,6
+36,Pharmacy,3
+36,Pharmaceutical Sciences,3
+36,Anatomy,3
+36,Cell Biology,3
+36,Neuroscience,3
+36,Pharmacology,3
+36,Physiology,3
+36,Pathology,3
+36,Genetics,3
+36,Immunology,3
+36,Microbiology,3
+36,Molecular Biology,3
+36,Biochemistry,3
+36,Biophysics,3
+36,"Health, Physical Education, Recreation",6
+36,"Exercise Science, Kinesiology, Rehab, Health",6
+36,Human Development and Family Sciences,6
+36,Special Education,6
+36,Educational Psychology,6
+36,Counselor Education,6
+36,Curriculum and Instruction,6
+36,Education,6
+36,Education Administration,6
+36,Psychology,6
+36,Communication Disorders and Sciences,6
+36,Speech and Hearing Sciences,6
+36,Criminal Justice and Criminology,6
+36,Social Work,6
+36,Music,6
+36,"Theatre Literature, History and Criticism",6
+36,Gender Studies,1
+36,Geography,6
+36,Linguistics,6
+36,Information Science,6
+36,Information Technology,6
+36,Operations Research,6
+36,Management Information Systems,6
+36,Business Administration,6
+36,Management,6
+36,Marketing,6
+36,Accounting,6
+36,Finance,2
+36,Economics,2
+37,Spanish Language and Literature,1
+37,Germanic Languages and Literatures,1
+37,Slavic Languages and Literatures,1
+37,Art History and Criticism,1
+37,History,1
+37,French Language and Literature,1
+37,Comparative Literature,1
+37,English Language and Literature,1
+37,Sociology,1
+37,Classics and Classical Languages,1
+37,Political Science,1
+37,International Affairs,1
+37,Asian Studies,1
+37,Asian Languages,1
+37,Anthropology,1
+37,Near and Middle Eastern Languages and Cultures,1
+37,Religious Studies,1
+37,Theological Studies,1
+37,Urban and Regional Planning,2
+37,Architecture,2
+37,Statistics,2
+37,Mathematics,2
+37,Philosophy,1
+37,Physics,2
+37,Astronomy,2
+37,Chemistry,2
+37,Geology,2
+37,Atmospheric Sciences and Meteorology,2
+37,Marine Sciences,2
+37,Biomedical Engineering,3
+37,Agricultural Engineering,3
+37,Chemical Engineering,3
+37,Materials Engineering,3
+37,Mechanical Engineering,3
+37,Aerospace Engineering,3
+37,Civil Engineering,3
+37,Environmental Engineering,3
+37,Electrical Engineering,3
+37,Computer Engineering,3
+37,Computer Science,3
+37,Systems Engineering,3
+37,Industrial Engineering,3
+37,Forestry and Forest Resources,4
+37,Natural Resources,4
+37,Environmental Sciences,4
+37,Entomology,4
+37,Plant Pathology,4
+37,Food Science,4
+37,Animal Sciences,4
+37,Plant Sciences,4
+37,Soil Science,4
+37,Agronomy,4
+37,Horticulture,4
+37,Agricultural Economics,4
+37,Nutrition Sciences,4
+37,Veterinary Medical Sciences,4
+37,Ecology,4
+37,Evolutionary Biology,4
+37,Biological Sciences,4
+37,Environmental Health Sciences,2
+37,Public Health,2
+37,Epidemiology,2
+37,Biostatistics,2
+37,Nursing,5
+37,Pharmacy,5
+37,Pharmaceutical Sciences,5
+37,Anatomy,5
+37,Cell Biology,5
+37,Neuroscience,5
+37,Pharmacology,5
+37,Physiology,5
+37,Pathology,5
+37,Genetics,5
+37,Immunology,5
+37,Microbiology,5
+37,Molecular Biology,5
+37,Biochemistry,5
+37,Biophysics,5
+37,"Health, Physical Education, Recreation",6
+37,"Exercise Science, Kinesiology, Rehab, Health",6
+37,Human Development and Family Sciences,6
+37,Special Education,6
+37,Educational Psychology,6
+37,Counselor Education,6
+37,Curriculum and Instruction,6
+37,Education,6
+37,Education Administration,6
+37,Psychology,6
+37,Communication Disorders and Sciences,5
+37,Speech and Hearing Sciences,5
+37,Criminal Justice and Criminology,2
+37,Social Work,2
+37,Music,2
+37,"Theatre Literature, History and Criticism",2
+37,Gender Studies,2
+37,Geography,2
+37,Linguistics,2
+37,Information Science,2
+37,Information Technology,2
+37,Operations Research,6
+37,Management Information Systems,6
+37,Business Administration,6
+37,Management,6
+37,Marketing,6
+37,Accounting,6
+37,Finance,6
+37,Economics,2
+38,Spanish Language and Literature,1
+38,Germanic Languages and Literatures,1
+38,Slavic Languages and Literatures,1
+38,Art History and Criticism,1
+38,History,1
+38,French Language and Literature,1
+38,Comparative Literature,1
+38,English Language and Literature,1
+38,Sociology,1
+38,Classics and Classical Languages,1
+38,Political Science,1
+38,International Affairs,1
+38,Asian Studies,1
+38,Asian Languages,1
+38,Anthropology,1
+38,Near and Middle Eastern Languages and Cultures,1
+38,Religious Studies,1
+38,Theological Studies,1
+38,Urban and Regional Planning,2
+38,Architecture,2
+38,Statistics,3
+38,Mathematics,3
+38,Philosophy,1
+38,Physics,3
+38,Astronomy,3
+38,Chemistry,3
+38,Geology,3
+38,Atmospheric Sciences and Meteorology,3
+38,Marine Sciences,3
+38,Biomedical Engineering,2
+38,Agricultural Engineering,2
+38,Chemical Engineering,2
+38,Materials Engineering,2
+38,Mechanical Engineering,2
+38,Aerospace Engineering,2
+38,Civil Engineering,2
+38,Environmental Engineering,2
+38,Electrical Engineering,2
+38,Computer Engineering,2
+38,Computer Science,2
+38,Systems Engineering,2
+38,Industrial Engineering,2
+38,Forestry and Forest Resources,4
+38,Natural Resources,4
+38,Environmental Sciences,4
+38,Entomology,4
+38,Plant Pathology,4
+38,Food Science,4
+38,Animal Sciences,4
+38,Plant Sciences,4
+38,Soil Science,4
+38,Agronomy,4
+38,Horticulture,4
+38,Agricultural Economics,4
+38,Nutrition Sciences,4
+38,Veterinary Medical Sciences,4
+38,Ecology,4
+38,Evolutionary Biology,4
+38,Biological Sciences,4
+38,Environmental Health Sciences,5
+38,Public Health,5
+38,Epidemiology,5
+38,Biostatistics,5
+38,Nursing,5
+38,Pharmacy,5
+38,Pharmaceutical Sciences,5
+38,Anatomy,5
+38,Cell Biology,5
+38,Neuroscience,5
+38,Pharmacology,5
+38,Physiology,5
+38,Pathology,5
+38,Genetics,5
+38,Immunology,5
+38,Microbiology,5
+38,Molecular Biology,5
+38,Biochemistry,5
+38,Biophysics,5
+38,"Health, Physical Education, Recreation",6
+38,"Exercise Science, Kinesiology, Rehab, Health",6
+38,Human Development and Family Sciences,6
+38,Special Education,6
+38,Educational Psychology,6
+38,Counselor Education,6
+38,Curriculum and Instruction,6
+38,Education,6
+38,Education Administration,6
+38,Psychology,6
+38,Communication Disorders and Sciences,5
+38,Speech and Hearing Sciences,5
+38,Criminal Justice and Criminology,6
+38,Social Work,6
+38,Music,6
+38,"Theatre Literature, History and Criticism",6
+38,Gender Studies,6
+38,Geography,6
+38,Linguistics,2
+38,Information Science,2
+38,Information Technology,3
+38,Operations Research,3
+38,Management Information Systems,3
+38,Business Administration,3
+38,Management,3
+38,Marketing,3
+38,Accounting,3
+38,Finance,3
+38,Economics,3
+39,Spanish Language and Literature,1
+39,Germanic Languages and Literatures,2
+39,Slavic Languages and Literatures,2
+39,Art History and Criticism,2
+39,History,2
+39,French Language and Literature,2
+39,Comparative Literature,2
+39,English Language and Literature,2
+39,Sociology,1
+39,Classics and Classical Languages,2
+39,Political Science,2
+39,International Affairs,2
+39,Asian Studies,2
+39,Asian Languages,2
+39,Anthropology,2
+39,Near and Middle Eastern Languages and Cultures,2
+39,Religious Studies,2
+39,Theological Studies,2
+39,Urban and Regional Planning,1
+39,Architecture,1
+39,Statistics,1
+39,Mathematics,1
+39,Philosophy,1
+39,Physics,1
+39,Astronomy,1
+39,Chemistry,1
+39,Geology,1
+39,Atmospheric Sciences and Meteorology,1
+39,Marine Sciences,1
+39,Biomedical Engineering,3
+39,Agricultural Engineering,3
+39,Chemical Engineering,3
+39,Materials Engineering,3
+39,Mechanical Engineering,3
+39,Aerospace Engineering,3
+39,Civil Engineering,3
+39,Environmental Engineering,3
+39,Electrical Engineering,3
+39,Computer Engineering,3
+39,Computer Science,3
+39,Systems Engineering,3
+39,Industrial Engineering,3
+39,Forestry and Forest Resources,4
+39,Natural Resources,4
+39,Environmental Sciences,4
+39,Entomology,4
+39,Plant Pathology,4
+39,Food Science,4
+39,Animal Sciences,4
+39,Plant Sciences,4
+39,Soil Science,4
+39,Agronomy,4
+39,Horticulture,4
+39,Agricultural Economics,4
+39,Nutrition Sciences,4
+39,Veterinary Medical Sciences,4
+39,Ecology,4
+39,Evolutionary Biology,4
+39,Biological Sciences,4
+39,Environmental Health Sciences,1
+39,Public Health,1
+39,Epidemiology,1
+39,Biostatistics,1
+39,Nursing,5
+39,Pharmacy,5
+39,Pharmaceutical Sciences,5
+39,Anatomy,5
+39,Cell Biology,5
+39,Neuroscience,5
+39,Pharmacology,5
+39,Physiology,5
+39,Pathology,5
+39,Genetics,5
+39,Immunology,5
+39,Microbiology,5
+39,Molecular Biology,5
+39,Biochemistry,5
+39,Biophysics,5
+39,"Health, Physical Education, Recreation",6
+39,"Exercise Science, Kinesiology, Rehab, Health",6
+39,Human Development and Family Sciences,6
+39,Special Education,6
+39,Educational Psychology,6
+39,Counselor Education,6
+39,Curriculum and Instruction,6
+39,Education,6
+39,Education Administration,6
+39,Psychology,1
+39,Communication Disorders and Sciences,5
+39,Speech and Hearing Sciences,5
+39,Criminal Justice and Criminology,1
+39,Social Work,1
+39,Music,1
+39,"Theatre Literature, History and Criticism",1
+39,Gender Studies,1
+39,Geography,1
+39,Linguistics,1
+39,Information Science,6
+39,Information Technology,6
+39,Operations Research,6
+39,Management Information Systems,6
+39,Business Administration,6
+39,Management,6
+39,Marketing,6
+39,Accounting,6
+39,Finance,1
+39,Economics,1
+40,Spanish Language and Literature,1
+40,Germanic Languages and Literatures,2
+40,Slavic Languages and Literatures,2
+40,Art History and Criticism,2
+40,History,2
+40,French Language and Literature,2
+40,Comparative Literature,2
+40,English Language and Literature,2
+40,Sociology,2
+40,Classics and Classical Languages,2
+40,Political Science,2
+40,International Affairs,2
+40,Asian Studies,2
+40,Asian Languages,2
+40,Anthropology,2
+40,Near and Middle Eastern Languages and Cultures,2
+40,Religious Studies,2
+40,Theological Studies,2
+40,Urban and Regional Planning,1
+40,Architecture,1
+40,Statistics,2
+40,Mathematics,2
+40,Philosophy,2
+40,Physics,3
+40,Astronomy,3
+40,Chemistry,3
+40,Geology,3
+40,Atmospheric Sciences and Meteorology,3
+40,Marine Sciences,3
+40,Biomedical Engineering,3
+40,Agricultural Engineering,3
+40,Chemical Engineering,3
+40,Materials Engineering,3
+40,Mechanical Engineering,3
+40,Aerospace Engineering,3
+40,Civil Engineering,3
+40,Environmental Engineering,3
+40,Electrical Engineering,3
+40,Computer Engineering,3
+40,Computer Science,3
+40,Systems Engineering,3
+40,Industrial Engineering,3
+40,Forestry and Forest Resources,4
+40,Natural Resources,4
+40,Environmental Sciences,4
+40,Entomology,4
+40,Plant Pathology,4
+40,Food Science,4
+40,Animal Sciences,4
+40,Plant Sciences,4
+40,Soil Science,4
+40,Agronomy,4
+40,Horticulture,4
+40,Agricultural Economics,4
+40,Nutrition Sciences,4
+40,Veterinary Medical Sciences,4
+40,Ecology,5
+40,Evolutionary Biology,5
+40,Biological Sciences,5
+40,Environmental Health Sciences,1
+40,Public Health,1
+40,Epidemiology,1
+40,Biostatistics,1
+40,Nursing,5
+40,Pharmacy,5
+40,Pharmaceutical Sciences,5
+40,Anatomy,5
+40,Cell Biology,5
+40,Neuroscience,5
+40,Pharmacology,5
+40,Physiology,5
+40,Pathology,5
+40,Genetics,1
+40,Immunology,5
+40,Microbiology,5
+40,Molecular Biology,5
+40,Biochemistry,5
+40,Biophysics,5
+40,"Health, Physical Education, Recreation",6
+40,"Exercise Science, Kinesiology, Rehab, Health",6
+40,Human Development and Family Sciences,6
+40,Special Education,6
+40,Educational Psychology,6
+40,Counselor Education,6
+40,Curriculum and Instruction,6
+40,Education,6
+40,Education Administration,6
+40,Psychology,1
+40,Communication Disorders and Sciences,6
+40,Speech and Hearing Sciences,6
+40,Criminal Justice and Criminology,1
+40,Social Work,1
+40,Music,1
+40,"Theatre Literature, History and Criticism",1
+40,Gender Studies,1
+40,Geography,6
+40,Linguistics,1
+40,Information Science,1
+40,Information Technology,6
+40,Operations Research,6
+40,Management Information Systems,6
+40,Business Administration,6
+40,Management,6
+40,Marketing,6
+40,Accounting,6
+40,Finance,6
+40,Economics,2
+41,Spanish Language and Literature,1
+41,Germanic Languages and Literatures,1
+41,Slavic Languages and Literatures,1
+41,Art History and Criticism,1
+41,History,1
+41,French Language and Literature,1
+41,Comparative Literature,1
+41,English Language and Literature,1
+41,Sociology,1
+41,Classics and Classical Languages,1
+41,Political Science,1
+41,International Affairs,1
+41,Asian Studies,1
+41,Asian Languages,1
+41,Anthropology,1
+41,Near and Middle Eastern Languages and Cultures,1
+41,Religious Studies,1
+41,Theological Studies,2
+41,Urban and Regional Planning,3
+41,Architecture,3
+41,Statistics,4
+41,Mathematics,3
+41,Philosophy,1
+41,Physics,3
+41,Astronomy,3
+41,Chemistry,3
+41,Geology,3
+41,Atmospheric Sciences and Meteorology,3
+41,Marine Sciences,3
+41,Biomedical Engineering,5
+41,Agricultural Engineering,5
+41,Chemical Engineering,5
+41,Materials Engineering,5
+41,Mechanical Engineering,5
+41,Aerospace Engineering,5
+41,Civil Engineering,5
+41,Environmental Engineering,5
+41,Electrical Engineering,5
+41,Computer Engineering,5
+41,Computer Science,5
+41,Systems Engineering,5
+41,Industrial Engineering,5
+41,Forestry and Forest Resources,6
+41,Natural Resources,6
+41,Environmental Sciences,6
+41,Entomology,6
+41,Plant Pathology,6
+41,Food Science,6
+41,Animal Sciences,6
+41,Plant Sciences,6
+41,Soil Science,6
+41,Agronomy,6
+41,Horticulture,6
+41,Agricultural Economics,6
+41,Nutrition Sciences,6
+41,Veterinary Medical Sciences,6
+41,Ecology,6
+41,Evolutionary Biology,6
+41,Biological Sciences,6
+41,Environmental Health Sciences,2
+41,Public Health,2
+41,Epidemiology,2
+41,Biostatistics,2
+41,Nursing,2
+41,Pharmacy,2
+41,Pharmaceutical Sciences,2
+41,Anatomy,2
+41,Cell Biology,2
+41,Neuroscience,2
+41,Pharmacology,2
+41,Physiology,2
+41,Pathology,2
+41,Genetics,2
+41,Immunology,2
+41,Microbiology,2
+41,Molecular Biology,2
+41,Biochemistry,2
+41,Biophysics,2
+41,"Health, Physical Education, Recreation",2
+41,"Exercise Science, Kinesiology, Rehab, Health",2
+41,Human Development and Family Sciences,2
+41,Special Education,2
+41,Educational Psychology,2
+41,Counselor Education,2
+41,Curriculum and Instruction,2
+41,Education,2
+41,Education Administration,2
+41,Psychology,2
+41,Communication Disorders and Sciences,2
+41,Speech and Hearing Sciences,2
+41,Criminal Justice and Criminology,2
+41,Social Work,2
+41,Music,2
+41,"Theatre Literature, History and Criticism",2
+41,Gender Studies,2
+41,Geography,3
+41,Linguistics,3
+41,Information Science,5
+41,Information Technology,5
+41,Operations Research,4
+41,Management Information Systems,4
+41,Business Administration,4
+41,Management,4
+41,Marketing,4
+41,Accounting,4
+41,Finance,4
+41,Economics,4
+42,Spanish Language and Literature,1
+42,Germanic Languages and Literatures,1
+42,Slavic Languages and Literatures,1
+42,Art History and Criticism,1
+42,History,1
+42,French Language and Literature,1
+42,Comparative Literature,1
+42,English Language and Literature,1
+42,Sociology,1
+42,Classics and Classical Languages,1
+42,Political Science,1
+42,International Affairs,1
+42,Asian Studies,1
+42,Asian Languages,1
+42,Anthropology,1
+42,Near and Middle Eastern Languages and Cultures,1
+42,Religious Studies,2
+42,Theological Studies,3
+42,Urban and Regional Planning,4
+42,Architecture,4
+42,Statistics,2
+42,Mathematics,2
+42,Philosophy,2
+42,Physics,2
+42,Astronomy,2
+42,Chemistry,2
+42,Geology,2
+42,Atmospheric Sciences and Meteorology,2
+42,Marine Sciences,2
+42,Biomedical Engineering,4
+42,Agricultural Engineering,4
+42,Chemical Engineering,4
+42,Materials Engineering,4
+42,Mechanical Engineering,4
+42,Aerospace Engineering,4
+42,Civil Engineering,4
+42,Environmental Engineering,4
+42,Electrical Engineering,4
+42,Computer Engineering,4
+42,Computer Science,4
+42,Systems Engineering,4
+42,Industrial Engineering,4
+42,Forestry and Forest Resources,5
+42,Natural Resources,5
+42,Environmental Sciences,5
+42,Entomology,5
+42,Plant Pathology,5
+42,Food Science,5
+42,Animal Sciences,5
+42,Plant Sciences,5
+42,Soil Science,5
+42,Agronomy,5
+42,Horticulture,5
+42,Agricultural Economics,5
+42,Nutrition Sciences,5
+42,Veterinary Medical Sciences,5
+42,Ecology,6
+42,Evolutionary Biology,6
+42,Biological Sciences,6
+42,Environmental Health Sciences,6
+42,Public Health,6
+42,Epidemiology,6
+42,Biostatistics,6
+42,Nursing,6
+42,Pharmacy,6
+42,Pharmaceutical Sciences,6
+42,Anatomy,6
+42,Cell Biology,6
+42,Neuroscience,6
+42,Pharmacology,6
+42,Physiology,6
+42,Pathology,6
+42,Genetics,6
+42,Immunology,6
+42,Microbiology,6
+42,Molecular Biology,6
+42,Biochemistry,6
+42,Biophysics,6
+42,"Health, Physical Education, Recreation",3
+42,"Exercise Science, Kinesiology, Rehab, Health",3
+42,Human Development and Family Sciences,3
+42,Special Education,3
+42,Educational Psychology,3
+42,Counselor Education,3
+42,Curriculum and Instruction,3
+42,Education,3
+42,Education Administration,3
+42,Psychology,3
+42,Communication Disorders and Sciences,3
+42,Speech and Hearing Sciences,3
+42,Criminal Justice and Criminology,3
+42,Social Work,6
+42,Music,3
+42,"Theatre Literature, History and Criticism",3
+42,Gender Studies,3
+42,Geography,3
+42,Linguistics,2
+42,Information Science,2
+42,Information Technology,2
+42,Operations Research,2
+42,Management Information Systems,2
+42,Business Administration,2
+42,Management,2
+42,Marketing,2
+42,Accounting,2
+42,Finance,2
+42,Economics,2
+43,Spanish Language and Literature,1
+43,Germanic Languages and Literatures,1
+43,Slavic Languages and Literatures,1
+43,Art History and Criticism,1
+43,History,1
+43,French Language and Literature,1
+43,Comparative Literature,1
+43,English Language and Literature,1
+43,Sociology,1
+43,Classics and Classical Languages,1
+43,Political Science,1
+43,International Affairs,1
+43,Asian Studies,1
+43,Asian Languages,1
+43,Anthropology,1
+43,Near and Middle Eastern Languages and Cultures,1
+43,Religious Studies,1
+43,Theological Studies,1
+43,Urban and Regional Planning,2
+43,Architecture,2
+43,Statistics,2
+43,Mathematics,2
+43,Philosophy,1
+43,Physics,2
+43,Astronomy,2
+43,Chemistry,3
+43,Geology,2
+43,Atmospheric Sciences and Meteorology,2
+43,Marine Sciences,2
+43,Biomedical Engineering,4
+43,Agricultural Engineering,4
+43,Chemical Engineering,4
+43,Materials Engineering,4
+43,Mechanical Engineering,4
+43,Aerospace Engineering,4
+43,Civil Engineering,4
+43,Environmental Engineering,4
+43,Electrical Engineering,4
+43,Computer Engineering,4
+43,Computer Science,4
+43,Systems Engineering,4
+43,Industrial Engineering,4
+43,Forestry and Forest Resources,5
+43,Natural Resources,5
+43,Environmental Sciences,5
+43,Entomology,5
+43,Plant Pathology,5
+43,Food Science,5
+43,Animal Sciences,5
+43,Plant Sciences,5
+43,Soil Science,5
+43,Agronomy,5
+43,Horticulture,5
+43,Agricultural Economics,5
+43,Nutrition Sciences,5
+43,Veterinary Medical Sciences,5
+43,Ecology,5
+43,Evolutionary Biology,5
+43,Biological Sciences,5
+43,Environmental Health Sciences,3
+43,Public Health,3
+43,Epidemiology,3
+43,Biostatistics,3
+43,Nursing,3
+43,Pharmacy,3
+43,Pharmaceutical Sciences,3
+43,Anatomy,3
+43,Cell Biology,3
+43,Neuroscience,3
+43,Pharmacology,3
+43,Physiology,3
+43,Pathology,3
+43,Genetics,3
+43,Immunology,3
+43,Microbiology,3
+43,Molecular Biology,3
+43,Biochemistry,3
+43,Biophysics,3
+43,"Health, Physical Education, Recreation",6
+43,"Exercise Science, Kinesiology, Rehab, Health",6
+43,Human Development and Family Sciences,6
+43,Special Education,6
+43,Educational Psychology,6
+43,Counselor Education,6
+43,Curriculum and Instruction,6
+43,Education,6
+43,Education Administration,6
+43,Psychology,6
+43,Communication Disorders and Sciences,6
+43,Speech and Hearing Sciences,6
+43,Criminal Justice and Criminology,6
+43,Social Work,6
+43,Music,6
+43,"Theatre Literature, History and Criticism",6
+43,Gender Studies,6
+43,Geography,6
+43,Linguistics,2
+43,Information Science,6
+43,Information Technology,6
+43,Operations Research,6
+43,Management Information Systems,6
+43,Business Administration,6
+43,Management,6
+43,Marketing,6
+43,Accounting,6
+43,Finance,6
+43,Economics,2
+44,Spanish Language and Literature,1
+44,Germanic Languages and Literatures,2
+44,Slavic Languages and Literatures,2
+44,Art History and Criticism,2
+44,History,2
+44,French Language and Literature,2
+44,Comparative Literature,2
+44,English Language and Literature,2
+44,Sociology,2
+44,Classics and Classical Languages,2
+44,Political Science,2
+44,International Affairs,2
+44,Asian Studies,2
+44,Asian Languages,2
+44,Anthropology,2
+44,Near and Middle Eastern Languages and Cultures,2
+44,Religious Studies,2
+44,Theological Studies,2
+44,Urban and Regional Planning,3
+44,Architecture,3
+44,Statistics,3
+44,Mathematics,3
+44,Philosophy,2
+44,Physics,3
+44,Astronomy,3
+44,Chemistry,3
+44,Geology,3
+44,Atmospheric Sciences and Meteorology,3
+44,Marine Sciences,3
+44,Biomedical Engineering,1
+44,Agricultural Engineering,3
+44,Chemical Engineering,3
+44,Materials Engineering,3
+44,Mechanical Engineering,3
+44,Aerospace Engineering,3
+44,Civil Engineering,3
+44,Environmental Engineering,3
+44,Electrical Engineering,3
+44,Computer Engineering,3
+44,Computer Science,3
+44,Systems Engineering,3
+44,Industrial Engineering,3
+44,Forestry and Forest Resources,4
+44,Natural Resources,4
+44,Environmental Sciences,4
+44,Entomology,4
+44,Plant Pathology,4
+44,Food Science,4
+44,Animal Sciences,4
+44,Plant Sciences,4
+44,Soil Science,4
+44,Agronomy,4
+44,Horticulture,4
+44,Agricultural Economics,4
+44,Nutrition Sciences,4
+44,Veterinary Medical Sciences,4
+44,Ecology,5
+44,Evolutionary Biology,5
+44,Biological Sciences,5
+44,Environmental Health Sciences,5
+44,Public Health,5
+44,Epidemiology,5
+44,Biostatistics,5
+44,Nursing,5
+44,Pharmacy,5
+44,Pharmaceutical Sciences,5
+44,Anatomy,5
+44,Cell Biology,5
+44,Neuroscience,5
+44,Pharmacology,5
+44,Physiology,5
+44,Pathology,5
+44,Genetics,5
+44,Immunology,5
+44,Microbiology,5
+44,Molecular Biology,5
+44,Biochemistry,5
+44,Biophysics,5
+44,"Health, Physical Education, Recreation",1
+44,"Exercise Science, Kinesiology, Rehab, Health",1
+44,Human Development and Family Sciences,1
+44,Special Education,1
+44,Educational Psychology,1
+44,Counselor Education,1
+44,Curriculum and Instruction,1
+44,Education,1
+44,Education Administration,1
+44,Psychology,1
+44,Communication Disorders and Sciences,1
+44,Speech and Hearing Sciences,1
+44,Criminal Justice and Criminology,1
+44,Social Work,1
+44,Music,1
+44,"Theatre Literature, History and Criticism",1
+44,Gender Studies,1
+44,Geography,1
+44,Linguistics,1
+44,Information Science,6
+44,Information Technology,6
+44,Operations Research,6
+44,Management Information Systems,6
+44,Business Administration,6
+44,Management,6
+44,Marketing,6
+44,Accounting,6
+44,Finance,6
+44,Economics,2
+45,Spanish Language and Literature,1
+45,Germanic Languages and Literatures,1
+45,Slavic Languages and Literatures,1
+45,Art History and Criticism,1
+45,History,1
+45,French Language and Literature,1
+45,Comparative Literature,1
+45,English Language and Literature,1
+45,Sociology,1
+45,Classics and Classical Languages,1
+45,Political Science,1
+45,International Affairs,1
+45,Asian Studies,1
+45,Asian Languages,1
+45,Anthropology,1
+45,Near and Middle Eastern Languages and Cultures,1
+45,Religious Studies,1
+45,Theological Studies,1
+45,Urban and Regional Planning,2
+45,Architecture,2
+45,Statistics,2
+45,Mathematics,2
+45,Philosophy,1
+45,Physics,2
+45,Astronomy,2
+45,Chemistry,2
+45,Geology,3
+45,Atmospheric Sciences and Meteorology,3
+45,Marine Sciences,3
+45,Biomedical Engineering,2
+45,Agricultural Engineering,2
+45,Chemical Engineering,2
+45,Materials Engineering,2
+45,Mechanical Engineering,2
+45,Aerospace Engineering,2
+45,Civil Engineering,2
+45,Environmental Engineering,2
+45,Electrical Engineering,2
+45,Computer Engineering,2
+45,Computer Science,2
+45,Systems Engineering,2
+45,Industrial Engineering,2
+45,Forestry and Forest Resources,4
+45,Natural Resources,4
+45,Environmental Sciences,4
+45,Entomology,4
+45,Plant Pathology,4
+45,Food Science,4
+45,Animal Sciences,4
+45,Plant Sciences,4
+45,Soil Science,4
+45,Agronomy,4
+45,Horticulture,4
+45,Agricultural Economics,4
+45,Nutrition Sciences,4
+45,Veterinary Medical Sciences,4
+45,Ecology,4
+45,Evolutionary Biology,4
+45,Biological Sciences,4
+45,Environmental Health Sciences,3
+45,Public Health,3
+45,Epidemiology,3
+45,Biostatistics,3
+45,Nursing,3
+45,Pharmacy,3
+45,Pharmaceutical Sciences,3
+45,Anatomy,5
+45,Cell Biology,5
+45,Neuroscience,5
+45,Pharmacology,5
+45,Physiology,5
+45,Pathology,5
+45,Genetics,5
+45,Immunology,5
+45,Microbiology,5
+45,Molecular Biology,5
+45,Biochemistry,5
+45,Biophysics,5
+45,"Health, Physical Education, Recreation",3
+45,"Exercise Science, Kinesiology, Rehab, Health",3
+45,Human Development and Family Sciences,3
+45,Special Education,3
+45,Educational Psychology,3
+45,Counselor Education,3
+45,Curriculum and Instruction,3
+45,Education,3
+45,Education Administration,3
+45,Psychology,3
+45,Communication Disorders and Sciences,3
+45,Speech and Hearing Sciences,3
+45,Criminal Justice and Criminology,3
+45,Social Work,3
+45,Music,3
+45,"Theatre Literature, History and Criticism",3
+45,Gender Studies,3
+45,Geography,3
+45,Linguistics,3
+45,Information Science,3
+45,Information Technology,6
+45,Operations Research,6
+45,Management Information Systems,6
+45,Business Administration,6
+45,Management,6
+45,Marketing,6
+45,Accounting,6
+45,Finance,6
+45,Economics,2
+46,Spanish Language and Literature,1
+46,Germanic Languages and Literatures,1
+46,Slavic Languages and Literatures,1
+46,Art History and Criticism,1
+46,History,1
+46,French Language and Literature,1
+46,Comparative Literature,1
+46,English Language and Literature,1
+46,Sociology,1
+46,Classics and Classical Languages,1
+46,Political Science,1
+46,International Affairs,1
+46,Asian Studies,1
+46,Asian Languages,1
+46,Anthropology,1
+46,Near and Middle Eastern Languages and Cultures,1
+46,Religious Studies,1
+46,Theological Studies,1
+46,Urban and Regional Planning,2
+46,Architecture,3
+46,Statistics,1
+46,Mathematics,1
+46,Philosophy,1
+46,Physics,1
+46,Astronomy,1
+46,Chemistry,3
+46,Geology,2
+46,Atmospheric Sciences and Meteorology,2
+46,Marine Sciences,2
+46,Biomedical Engineering,2
+46,Agricultural Engineering,3
+46,Chemical Engineering,3
+46,Materials Engineering,3
+46,Mechanical Engineering,3
+46,Aerospace Engineering,3
+46,Civil Engineering,3
+46,Environmental Engineering,3
+46,Electrical Engineering,3
+46,Computer Engineering,3
+46,Computer Science,3
+46,Systems Engineering,3
+46,Industrial Engineering,3
+46,Forestry and Forest Resources,4
+46,Natural Resources,4
+46,Environmental Sciences,4
+46,Entomology,4
+46,Plant Pathology,4
+46,Food Science,4
+46,Animal Sciences,4
+46,Plant Sciences,4
+46,Soil Science,4
+46,Agronomy,4
+46,Horticulture,4
+46,Agricultural Economics,4
+46,Nutrition Sciences,4
+46,Veterinary Medical Sciences,4
+46,Ecology,4
+46,Evolutionary Biology,4
+46,Biological Sciences,4
+46,Environmental Health Sciences,2
+46,Public Health,2
+46,Epidemiology,2
+46,Biostatistics,2
+46,Nursing,2
+46,Pharmacy,2
+46,Pharmaceutical Sciences,2
+46,Anatomy,2
+46,Cell Biology,2
+46,Neuroscience,2
+46,Pharmacology,2
+46,Physiology,2
+46,Pathology,2
+46,Genetics,2
+46,Immunology,2
+46,Microbiology,2
+46,Molecular Biology,2
+46,Biochemistry,2
+46,Biophysics,2
+46,"Health, Physical Education, Recreation",5
+46,"Exercise Science, Kinesiology, Rehab, Health",5
+46,Human Development and Family Sciences,5
+46,Special Education,5
+46,Educational Psychology,5
+46,Counselor Education,5
+46,Curriculum and Instruction,5
+46,Education,5
+46,Education Administration,5
+46,Psychology,2
+46,Communication Disorders and Sciences,2
+46,Speech and Hearing Sciences,2
+46,Criminal Justice and Criminology,2
+46,Social Work,2
+46,Music,2
+46,"Theatre Literature, History and Criticism",2
+46,Gender Studies,1
+46,Geography,2
+46,Linguistics,2
+46,Information Science,6
+46,Information Technology,6
+46,Operations Research,6
+46,Management Information Systems,6
+46,Business Administration,6
+46,Management,6
+46,Marketing,6
+46,Accounting,6
+46,Finance,6
+46,Economics,1
+47,Spanish Language and Literature,1
+47,Germanic Languages and Literatures,1
+47,Slavic Languages and Literatures,1
+47,Art History and Criticism,1
+47,History,1
+47,French Language and Literature,1
+47,Comparative Literature,1
+47,English Language and Literature,1
+47,Sociology,1
+47,Classics and Classical Languages,1
+47,Political Science,1
+47,International Affairs,1
+47,Asian Studies,1
+47,Asian Languages,1
+47,Anthropology,1
+47,Near and Middle Eastern Languages and Cultures,1
+47,Religious Studies,1
+47,Theological Studies,1
+47,Urban and Regional Planning,1
+47,Architecture,1
+47,Statistics,2
+47,Mathematics,1
+47,Philosophy,1
+47,Physics,3
+47,Astronomy,3
+47,Chemistry,3
+47,Geology,3
+47,Atmospheric Sciences and Meteorology,3
+47,Marine Sciences,3
+47,Biomedical Engineering,4
+47,Agricultural Engineering,4
+47,Chemical Engineering,4
+47,Materials Engineering,4
+47,Mechanical Engineering,4
+47,Aerospace Engineering,4
+47,Civil Engineering,4
+47,Environmental Engineering,4
+47,Electrical Engineering,4
+47,Computer Engineering,4
+47,Computer Science,4
+47,Systems Engineering,4
+47,Industrial Engineering,4
+47,Forestry and Forest Resources,5
+47,Natural Resources,5
+47,Environmental Sciences,5
+47,Entomology,5
+47,Plant Pathology,5
+47,Food Science,5
+47,Animal Sciences,5
+47,Plant Sciences,5
+47,Soil Science,5
+47,Agronomy,5
+47,Horticulture,5
+47,Agricultural Economics,5
+47,Nutrition Sciences,5
+47,Veterinary Medical Sciences,5
+47,Ecology,5
+47,Evolutionary Biology,5
+47,Biological Sciences,5
+47,Environmental Health Sciences,6
+47,Public Health,6
+47,Epidemiology,6
+47,Biostatistics,6
+47,Nursing,6
+47,Pharmacy,6
+47,Pharmaceutical Sciences,6
+47,Anatomy,6
+47,Cell Biology,6
+47,Neuroscience,6
+47,Pharmacology,6
+47,Physiology,6
+47,Pathology,6
+47,Genetics,6
+47,Immunology,6
+47,Microbiology,6
+47,Molecular Biology,6
+47,Biochemistry,6
+47,Biophysics,6
+47,"Health, Physical Education, Recreation",2
+47,"Exercise Science, Kinesiology, Rehab, Health",2
+47,Human Development and Family Sciences,5
+47,Special Education,2
+47,Educational Psychology,2
+47,Counselor Education,2
+47,Curriculum and Instruction,2
+47,Education,2
+47,Education Administration,2
+47,Psychology,2
+47,Communication Disorders and Sciences,2
+47,Speech and Hearing Sciences,2
+47,Criminal Justice and Criminology,2
+47,Social Work,2
+47,Music,2
+47,"Theatre Literature, History and Criticism",2
+47,Gender Studies,1
+47,Geography,2
+47,Linguistics,2
+47,Information Science,2
+47,Information Technology,2
+47,Operations Research,2
+47,Management Information Systems,2
+47,Business Administration,2
+47,Management,2
+47,Marketing,2
+47,Accounting,2
+47,Finance,2
+47,Economics,2

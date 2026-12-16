@@ -1,0 +1,2890 @@
+model,scenario,threshold,field,p,supported_networks,networks,draws
+Empirical,iid,0.05,Accounting,0.44708333333333333,1,1,12000
+Empirical,iid,0.05,Aerospace Engineering,0.415,1,1,12000
+Empirical,iid,0.05,Agricultural Economics,0.42133333333333334,1,1,12000
+Empirical,iid,0.05,Agricultural Engineering,0.4365,1,1,12000
+Empirical,iid,0.05,Agronomy,0.44275,1,1,12000
+Empirical,iid,0.05,Anatomy,0.4635,1,1,12000
+Empirical,iid,0.05,Animal Sciences,0.423,1,1,12000
+Empirical,iid,0.05,Anthropology,0.4165,1,1,12000
+Empirical,iid,0.05,Architecture,0.42233333333333334,1,1,12000
+Empirical,iid,0.05,Art History and Criticism,0.38475,1,1,12000
+Empirical,iid,0.05,Asian Languages,0.393,1,1,12000
+Empirical,iid,0.05,Asian Studies,0.37866666666666665,1,1,12000
+Empirical,iid,0.05,Astronomy,0.42291666666666666,1,1,12000
+Empirical,iid,0.05,Atmospheric Sciences and Meteorology,0.412,1,1,12000
+Empirical,iid,0.05,Biochemistry,0.4429166666666667,1,1,12000
+Empirical,iid,0.05,Biological Sciences,0.44625,1,1,12000
+Empirical,iid,0.05,Biomedical Engineering,0.4495,1,1,12000
+Empirical,iid,0.05,Biophysics,0.429,1,1,12000
+Empirical,iid,0.05,Biostatistics,0.39466666666666667,1,1,12000
+Empirical,iid,0.05,Business Administration,0.43625,1,1,12000
+Empirical,iid,0.05,Cell Biology,0.443,1,1,12000
+Empirical,iid,0.05,Chemical Engineering,0.42,1,1,12000
+Empirical,iid,0.05,Chemistry,0.42141666666666666,1,1,12000
+Empirical,iid,0.05,Civil Engineering,0.4171666666666667,1,1,12000
+Empirical,iid,0.05,Classics and Classical Languages,0.40008333333333335,1,1,12000
+Empirical,iid,0.05,Communication Disorders and Sciences,0.44625,1,1,12000
+Empirical,iid,0.05,Comparative Literature,0.3714166666666667,1,1,12000
+Empirical,iid,0.05,Computer Engineering,0.4266666666666667,1,1,12000
+Empirical,iid,0.05,Computer Science,0.4205,1,1,12000
+Empirical,iid,0.05,Counselor Education,0.44658333333333333,1,1,12000
+Empirical,iid,0.05,Criminal Justice and Criminology,0.4240833333333333,1,1,12000
+Empirical,iid,0.05,Curriculum and Instruction,0.43816666666666665,1,1,12000
+Empirical,iid,0.05,Ecology,0.4365833333333333,1,1,12000
+Empirical,iid,0.05,Economics,0.43025,1,1,12000
+Empirical,iid,0.05,Education,0.4345833333333333,1,1,12000
+Empirical,iid,0.05,Education Administration,0.43716666666666665,1,1,12000
+Empirical,iid,0.05,Educational Psychology,0.4415,1,1,12000
+Empirical,iid,0.05,Electrical Engineering,0.41083333333333333,1,1,12000
+Empirical,iid,0.05,English Language and Literature,0.43775,1,1,12000
+Empirical,iid,0.05,Entomology,0.42733333333333334,1,1,12000
+Empirical,iid,0.05,Environmental Engineering,0.415,1,1,12000
+Empirical,iid,0.05,Environmental Health Sciences,0.42133333333333334,1,1,12000
+Empirical,iid,0.05,Environmental Sciences,0.44616666666666666,1,1,12000
+Empirical,iid,0.05,Epidemiology,0.3724166666666667,1,1,12000
+Empirical,iid,0.05,Evolutionary Biology,0.42325,1,1,12000
+Empirical,iid,0.05,"Exercise Science, Kinesiology, Rehab, Health",0.442,1,1,12000
+Empirical,iid,0.05,Finance,0.44958333333333333,1,1,12000
+Empirical,iid,0.05,Food Science,0.43725,1,1,12000
+Empirical,iid,0.05,Forestry and Forest Resources,0.41208333333333336,1,1,12000
+Empirical,iid,0.05,French Language and Literature,0.4053333333333333,1,1,12000
+Empirical,iid,0.05,Gender Studies,0.41533333333333333,1,1,12000
+Empirical,iid,0.05,Genetics,0.4251666666666667,1,1,12000
+Empirical,iid,0.05,Geography,0.4405833333333333,1,1,12000
+Empirical,iid,0.05,Geology,0.43125,1,1,12000
+Empirical,iid,0.05,Germanic Languages and Literatures,0.4081666666666667,1,1,12000
+Empirical,iid,0.05,"Health, Physical Education, Recreation",0.42633333333333334,1,1,12000
+Empirical,iid,0.05,History,0.4175833333333333,1,1,12000
+Empirical,iid,0.05,Horticulture,0.43041666666666667,1,1,12000
+Empirical,iid,0.05,Human Development and Family Sciences,0.44016666666666665,1,1,12000
+Empirical,iid,0.05,Immunology,0.44683333333333336,1,1,12000
+Empirical,iid,0.05,Industrial Engineering,0.42133333333333334,1,1,12000
+Empirical,iid,0.05,Information Science,0.4350833333333333,1,1,12000
+Empirical,iid,0.05,Information Technology,0.44716666666666666,1,1,12000
+Empirical,iid,0.05,International Affairs,0.39908333333333335,1,1,12000
+Empirical,iid,0.05,Linguistics,0.403,1,1,12000
+Empirical,iid,0.05,Management,0.44783333333333336,1,1,12000
+Empirical,iid,0.05,Management Information Systems,0.44233333333333336,1,1,12000
+Empirical,iid,0.05,Marine Sciences,0.42441666666666666,1,1,12000
+Empirical,iid,0.05,Marketing,0.45558333333333334,1,1,12000
+Empirical,iid,0.05,Materials Engineering,0.4091666666666667,1,1,12000
+Empirical,iid,0.05,Mathematics,0.43141666666666667,1,1,12000
+Empirical,iid,0.05,Mechanical Engineering,0.41641666666666666,1,1,12000
+Empirical,iid,0.05,Microbiology,0.45275,1,1,12000
+Empirical,iid,0.05,Molecular Biology,0.4365,1,1,12000
+Empirical,iid,0.05,Music,0.41925,1,1,12000
+Empirical,iid,0.05,Natural Resources,0.44508333333333333,1,1,12000
+Empirical,iid,0.05,Near and Middle Eastern Languages and Cultures,0.40116666666666667,1,1,12000
+Empirical,iid,0.05,Neuroscience,0.4508333333333333,1,1,12000
+Empirical,iid,0.05,Nursing,0.4598333333333333,1,1,12000
+Empirical,iid,0.05,Nutrition Sciences,0.44308333333333333,1,1,12000
+Empirical,iid,0.05,Operations Research,0.417,1,1,12000
+Empirical,iid,0.05,Pathology,0.4595,1,1,12000
+Empirical,iid,0.05,Pharmaceutical Sciences,0.43166666666666664,1,1,12000
+Empirical,iid,0.05,Pharmacology,0.45466666666666666,1,1,12000
+Empirical,iid,0.05,Pharmacy,0.428,1,1,12000
+Empirical,iid,0.05,Philosophy,0.42891666666666667,1,1,12000
+Empirical,iid,0.05,Physics,0.4265,1,1,12000
+Empirical,iid,0.05,Physiology,0.4544166666666667,1,1,12000
+Empirical,iid,0.05,Plant Pathology,0.414,1,1,12000
+Empirical,iid,0.05,Plant Sciences,0.42883333333333334,1,1,12000
+Empirical,iid,0.05,Political Science,0.41933333333333334,1,1,12000
+Empirical,iid,0.05,Psychology,0.4474166666666667,1,1,12000
+Empirical,iid,0.05,Public Health,0.39908333333333335,1,1,12000
+Empirical,iid,0.05,Religious Studies,0.3879166666666667,1,1,12000
+Empirical,iid,0.05,Slavic Languages and Literatures,0.36966666666666664,1,1,12000
+Empirical,iid,0.05,Social Work,0.4335,1,1,12000
+Empirical,iid,0.05,Sociology,0.42916666666666664,1,1,12000
+Empirical,iid,0.05,Soil Science,0.44066666666666665,1,1,12000
+Empirical,iid,0.05,Spanish Language and Literature,0.4305,1,1,12000
+Empirical,iid,0.05,Special Education,0.43816666666666665,1,1,12000
+Empirical,iid,0.05,Speech and Hearing Sciences,0.4400833333333333,1,1,12000
+Empirical,iid,0.05,Statistics,0.44125,1,1,12000
+Empirical,iid,0.05,Systems Engineering,0.42291666666666666,1,1,12000
+Empirical,iid,0.05,"Theatre Literature, History and Criticism",0.4245,1,1,12000
+Empirical,iid,0.05,Theological Studies,0.4334166666666667,1,1,12000
+Empirical,iid,0.05,Urban and Regional Planning,0.41233333333333333,1,1,12000
+Empirical,iid,0.05,Veterinary Medical Sciences,0.42925,1,1,12000
+Empirical,iid,0.1,Accounting,0.03908333333333333,1,1,12000
+Empirical,iid,0.1,Aerospace Engineering,0.09358333333333334,1,1,12000
+Empirical,iid,0.1,Agricultural Economics,0.11541666666666667,1,1,12000
+Empirical,iid,0.1,Agricultural Engineering,0.0645,1,1,12000
+Empirical,iid,0.1,Agronomy,0.125,1,1,12000
+Empirical,iid,0.1,Anatomy,0.0215,1,1,12000
+Empirical,iid,0.1,Animal Sciences,0.10075,1,1,12000
+Empirical,iid,0.1,Anthropology,0.078,1,1,12000
+Empirical,iid,0.1,Architecture,0.09816666666666667,1,1,12000
+Empirical,iid,0.1,Art History and Criticism,0.12925,1,1,12000
+Empirical,iid,0.1,Asian Languages,0.16966666666666666,1,1,12000
+Empirical,iid,0.1,Asian Studies,0.18216666666666667,1,1,12000
+Empirical,iid,0.1,Astronomy,0.08691666666666667,1,1,12000
+Empirical,iid,0.1,Atmospheric Sciences and Meteorology,0.088,1,1,12000
+Empirical,iid,0.1,Biochemistry,0.04108333333333333,1,1,12000
+Empirical,iid,0.1,Biological Sciences,0.03158333333333333,1,1,12000
+Empirical,iid,0.1,Biomedical Engineering,0.04641666666666667,1,1,12000
+Empirical,iid,0.1,Biophysics,0.043833333333333335,1,1,12000
+Empirical,iid,0.1,Biostatistics,0.09591666666666666,1,1,12000
+Empirical,iid,0.1,Business Administration,0.06875,1,1,12000
+Empirical,iid,0.1,Cell Biology,0.036833333333333336,1,1,12000
+Empirical,iid,0.1,Chemical Engineering,0.07816666666666666,1,1,12000
+Empirical,iid,0.1,Chemistry,0.0655,1,1,12000
+Empirical,iid,0.1,Civil Engineering,0.0775,1,1,12000
+Empirical,iid,0.1,Classics and Classical Languages,0.11491666666666667,1,1,12000
+Empirical,iid,0.1,Communication Disorders and Sciences,0.05616666666666666,1,1,12000
+Empirical,iid,0.1,Comparative Literature,0.13091666666666665,1,1,12000
+Empirical,iid,0.1,Computer Engineering,0.06041666666666667,1,1,12000
+Empirical,iid,0.1,Computer Science,0.06325,1,1,12000
+Empirical,iid,0.1,Counselor Education,0.03025,1,1,12000
+Empirical,iid,0.1,Criminal Justice and Criminology,0.056416666666666664,1,1,12000
+Empirical,iid,0.1,Curriculum and Instruction,0.044833333333333336,1,1,12000
+Empirical,iid,0.1,Ecology,0.07,1,1,12000
+Empirical,iid,0.1,Economics,0.07641666666666666,1,1,12000
+Empirical,iid,0.1,Education,0.042416666666666665,1,1,12000
+Empirical,iid,0.1,Education Administration,0.034916666666666665,1,1,12000
+Empirical,iid,0.1,Educational Psychology,0.0405,1,1,12000
+Empirical,iid,0.1,Electrical Engineering,0.06875,1,1,12000
+Empirical,iid,0.1,English Language and Literature,0.051083333333333335,1,1,12000
+Empirical,iid,0.1,Entomology,0.09816666666666667,1,1,12000
+Empirical,iid,0.1,Environmental Engineering,0.08041666666666666,1,1,12000
+Empirical,iid,0.1,Environmental Health Sciences,0.05358333333333333,1,1,12000
+Empirical,iid,0.1,Environmental Sciences,0.04425,1,1,12000
+Empirical,iid,0.1,Epidemiology,0.11433333333333333,1,1,12000
+Empirical,iid,0.1,Evolutionary Biology,0.0845,1,1,12000
+Empirical,iid,0.1,"Exercise Science, Kinesiology, Rehab, Health",0.028,1,1,12000
+Empirical,iid,0.1,Finance,0.04683333333333333,1,1,12000
+Empirical,iid,0.1,Food Science,0.08308333333333333,1,1,12000
+Empirical,iid,0.1,Forestry and Forest Resources,0.08983333333333333,1,1,12000
+Empirical,iid,0.1,French Language and Literature,0.12433333333333334,1,1,12000
+Empirical,iid,0.1,Gender Studies,0.08233333333333333,1,1,12000
+Empirical,iid,0.1,Genetics,0.06075,1,1,12000
+Empirical,iid,0.1,Geography,0.0585,1,1,12000
+Empirical,iid,0.1,Geology,0.06425,1,1,12000
+Empirical,iid,0.1,Germanic Languages and Literatures,0.12208333333333334,1,1,12000
+Empirical,iid,0.1,"Health, Physical Education, Recreation",0.05658333333333333,1,1,12000
+Empirical,iid,0.1,History,0.10033333333333333,1,1,12000
+Empirical,iid,0.1,Horticulture,0.13075,1,1,12000
+Empirical,iid,0.1,Human Development and Family Sciences,0.04625,1,1,12000
+Empirical,iid,0.1,Immunology,0.027333333333333334,1,1,12000
+Empirical,iid,0.1,Industrial Engineering,0.0885,1,1,12000
+Empirical,iid,0.1,Information Science,0.05241666666666667,1,1,12000
+Empirical,iid,0.1,Information Technology,0.035916666666666666,1,1,12000
+Empirical,iid,0.1,International Affairs,0.09541666666666666,1,1,12000
+Empirical,iid,0.1,Linguistics,0.10758333333333334,1,1,12000
+Empirical,iid,0.1,Management,0.04625,1,1,12000
+Empirical,iid,0.1,Management Information Systems,0.048,1,1,12000
+Empirical,iid,0.1,Marine Sciences,0.08183333333333333,1,1,12000
+Empirical,iid,0.1,Marketing,0.03858333333333333,1,1,12000
+Empirical,iid,0.1,Materials Engineering,0.08433333333333333,1,1,12000
+Empirical,iid,0.1,Mathematics,0.06491666666666666,1,1,12000
+Empirical,iid,0.1,Mechanical Engineering,0.083,1,1,12000
+Empirical,iid,0.1,Microbiology,0.027166666666666665,1,1,12000
+Empirical,iid,0.1,Molecular Biology,0.04075,1,1,12000
+Empirical,iid,0.1,Music,0.08683333333333333,1,1,12000
+Empirical,iid,0.1,Natural Resources,0.06191666666666667,1,1,12000
+Empirical,iid,0.1,Near and Middle Eastern Languages and Cultures,0.15358333333333332,1,1,12000
+Empirical,iid,0.1,Neuroscience,0.031083333333333334,1,1,12000
+Empirical,iid,0.1,Nursing,0.0235,1,1,12000
+Empirical,iid,0.1,Nutrition Sciences,0.04325,1,1,12000
+Empirical,iid,0.1,Operations Research,0.077,1,1,12000
+Empirical,iid,0.1,Pathology,0.018,1,1,12000
+Empirical,iid,0.1,Pharmaceutical Sciences,0.04133333333333333,1,1,12000
+Empirical,iid,0.1,Pharmacology,0.02033333333333333,1,1,12000
+Empirical,iid,0.1,Pharmacy,0.06175,1,1,12000
+Empirical,iid,0.1,Philosophy,0.07666666666666666,1,1,12000
+Empirical,iid,0.1,Physics,0.08341666666666667,1,1,12000
+Empirical,iid,0.1,Physiology,0.0235,1,1,12000
+Empirical,iid,0.1,Plant Pathology,0.11358333333333333,1,1,12000
+Empirical,iid,0.1,Plant Sciences,0.09,1,1,12000
+Empirical,iid,0.1,Political Science,0.07483333333333334,1,1,12000
+Empirical,iid,0.1,Psychology,0.02275,1,1,12000
+Empirical,iid,0.1,Public Health,0.06583333333333333,1,1,12000
+Empirical,iid,0.1,Religious Studies,0.11458333333333333,1,1,12000
+Empirical,iid,0.1,Slavic Languages and Literatures,0.15983333333333333,1,1,12000
+Empirical,iid,0.1,Social Work,0.059166666666666666,1,1,12000
+Empirical,iid,0.1,Sociology,0.06658333333333333,1,1,12000
+Empirical,iid,0.1,Soil Science,0.09416666666666666,1,1,12000
+Empirical,iid,0.1,Spanish Language and Literature,0.088,1,1,12000
+Empirical,iid,0.1,Special Education,0.04933333333333333,1,1,12000
+Empirical,iid,0.1,Speech and Hearing Sciences,0.0655,1,1,12000
+Empirical,iid,0.1,Statistics,0.05566666666666667,1,1,12000
+Empirical,iid,0.1,Systems Engineering,0.07625,1,1,12000
+Empirical,iid,0.1,"Theatre Literature, History and Criticism",0.078,1,1,12000
+Empirical,iid,0.1,Theological Studies,0.08833333333333333,1,1,12000
+Empirical,iid,0.1,Urban and Regional Planning,0.08933333333333333,1,1,12000
+Empirical,iid,0.1,Veterinary Medical Sciences,0.10216666666666667,1,1,12000
+Empirical,iid,0.15,Accounting,0.0011666666666666668,0,1,12000
+Empirical,iid,0.15,Aerospace Engineering,0.013333333333333334,1,1,12000
+Empirical,iid,0.15,Agricultural Economics,0.02125,1,1,12000
+Empirical,iid,0.15,Agricultural Engineering,0.0035833333333333333,0,1,12000
+Empirical,iid,0.15,Agronomy,0.023666666666666666,1,1,12000
+Empirical,iid,0.15,Anatomy,8.333333333333333e-05,0,1,12000
+Empirical,iid,0.15,Animal Sciences,0.014666666666666666,1,1,12000
+Empirical,iid,0.15,Anthropology,0.008083333333333333,0,1,12000
+Empirical,iid,0.15,Architecture,0.014166666666666666,1,1,12000
+Empirical,iid,0.15,Art History and Criticism,0.028416666666666666,1,1,12000
+Empirical,iid,0.15,Asian Languages,0.048916666666666664,1,1,12000
+Empirical,iid,0.15,Asian Studies,0.058083333333333334,1,1,12000
+Empirical,iid,0.15,Astronomy,0.00975,1,1,12000
+Empirical,iid,0.15,Atmospheric Sciences and Meteorology,0.011166666666666667,1,1,12000
+Empirical,iid,0.15,Biochemistry,0.001,0,1,12000
+Empirical,iid,0.15,Biological Sciences,0.0005,0,1,12000
+Empirical,iid,0.15,Biomedical Engineering,0.001,0,1,12000
+Empirical,iid,0.15,Biophysics,0.00125,0,1,12000
+Empirical,iid,0.15,Biostatistics,0.014416666666666666,1,1,12000
+Empirical,iid,0.15,Business Administration,0.0045,0,1,12000
+Empirical,iid,0.15,Cell Biology,0.00075,0,1,12000
+Empirical,iid,0.15,Chemical Engineering,0.006833333333333334,0,1,12000
+Empirical,iid,0.15,Chemistry,0.005833333333333334,0,1,12000
+Empirical,iid,0.15,Civil Engineering,0.00725,0,1,12000
+Empirical,iid,0.15,Classics and Classical Languages,0.021166666666666667,1,1,12000
+Empirical,iid,0.15,Communication Disorders and Sciences,0.0035,0,1,12000
+Empirical,iid,0.15,Comparative Literature,0.03075,1,1,12000
+Empirical,iid,0.15,Computer Engineering,0.00375,0,1,12000
+Empirical,iid,0.15,Computer Science,0.004833333333333334,0,1,12000
+Empirical,iid,0.15,Counselor Education,0.0003333333333333333,0,1,12000
+Empirical,iid,0.15,Criminal Justice and Criminology,0.0036666666666666666,0,1,12000
+Empirical,iid,0.15,Curriculum and Instruction,0.0011666666666666668,0,1,12000
+Empirical,iid,0.15,Ecology,0.005916666666666666,0,1,12000
+Empirical,iid,0.15,Economics,0.00675,0,1,12000
+Empirical,iid,0.15,Education,0.0008333333333333334,0,1,12000
+Empirical,iid,0.15,Education Administration,0.0006666666666666666,0,1,12000
+Empirical,iid,0.15,Educational Psychology,0.0009166666666666666,0,1,12000
+Empirical,iid,0.15,Electrical Engineering,0.006333333333333333,0,1,12000
+Empirical,iid,0.15,English Language and Literature,0.0026666666666666666,0,1,12000
+Empirical,iid,0.15,Entomology,0.014166666666666666,1,1,12000
+Empirical,iid,0.15,Environmental Engineering,0.008416666666666666,1,1,12000
+Empirical,iid,0.15,Environmental Health Sciences,0.0028333333333333335,0,1,12000
+Empirical,iid,0.15,Environmental Sciences,0.0016666666666666668,0,1,12000
+Empirical,iid,0.15,Epidemiology,0.019166666666666665,1,1,12000
+Empirical,iid,0.15,Evolutionary Biology,0.011916666666666667,1,1,12000
+Empirical,iid,0.15,"Exercise Science, Kinesiology, Rehab, Health",0.0005,0,1,12000
+Empirical,iid,0.15,Finance,0.0014166666666666668,0,1,12000
+Empirical,iid,0.15,Food Science,0.0085,1,1,12000
+Empirical,iid,0.15,Forestry and Forest Resources,0.011833333333333333,1,1,12000
+Empirical,iid,0.15,French Language and Literature,0.028416666666666666,1,1,12000
+Empirical,iid,0.15,Gender Studies,0.00975,1,1,12000
+Empirical,iid,0.15,Genetics,0.003833333333333333,0,1,12000
+Empirical,iid,0.15,Geography,0.003416666666666667,0,1,12000
+Empirical,iid,0.15,Geology,0.004083333333333333,0,1,12000
+Empirical,iid,0.15,Germanic Languages and Literatures,0.027333333333333334,1,1,12000
+Empirical,iid,0.15,"Health, Physical Education, Recreation",0.0025833333333333333,0,1,12000
+Empirical,iid,0.15,History,0.01675,1,1,12000
+Empirical,iid,0.15,Horticulture,0.0265,1,1,12000
+Empirical,iid,0.15,Human Development and Family Sciences,0.0015833333333333333,0,1,12000
+Empirical,iid,0.15,Immunology,0.0004166666666666667,0,1,12000
+Empirical,iid,0.15,Industrial Engineering,0.01075,1,1,12000
+Empirical,iid,0.15,Information Science,0.0020833333333333333,0,1,12000
+Empirical,iid,0.15,Information Technology,0.0004166666666666667,0,1,12000
+Empirical,iid,0.15,International Affairs,0.013416666666666667,1,1,12000
+Empirical,iid,0.15,Linguistics,0.01925,1,1,12000
+Empirical,iid,0.15,Management,0.0009166666666666666,0,1,12000
+Empirical,iid,0.15,Management Information Systems,0.00125,0,1,12000
+Empirical,iid,0.15,Marine Sciences,0.009083333333333334,1,1,12000
+Empirical,iid,0.15,Marketing,0.0006666666666666666,0,1,12000
+Empirical,iid,0.15,Materials Engineering,0.012,1,1,12000
+Empirical,iid,0.15,Mathematics,0.005083333333333333,0,1,12000
+Empirical,iid,0.15,Mechanical Engineering,0.009916666666666667,1,1,12000
+Empirical,iid,0.15,Microbiology,0.00025,0,1,12000
+Empirical,iid,0.15,Molecular Biology,0.0013333333333333333,0,1,12000
+Empirical,iid,0.15,Music,0.008916666666666666,1,1,12000
+Empirical,iid,0.15,Natural Resources,0.0036666666666666666,0,1,12000
+Empirical,iid,0.15,Near and Middle Eastern Languages and Cultures,0.06183333333333333,1,1,12000
+Empirical,iid,0.15,Neuroscience,0.0003333333333333333,0,1,12000
+Empirical,iid,0.15,Nursing,0.00016666666666666666,0,1,12000
+Empirical,iid,0.15,Nutrition Sciences,0.0015,0,1,12000
+Empirical,iid,0.15,Operations Research,0.007166666666666667,0,1,12000
+Empirical,iid,0.15,Pathology,8.333333333333333e-05,0,1,12000
+Empirical,iid,0.15,Pharmaceutical Sciences,0.0011666666666666668,0,1,12000
+Empirical,iid,0.15,Pharmacology,8.333333333333333e-05,0,1,12000
+Empirical,iid,0.15,Pharmacy,0.004083333333333333,0,1,12000
+Empirical,iid,0.15,Philosophy,0.00725,0,1,12000
+Empirical,iid,0.15,Physics,0.008916666666666666,1,1,12000
+Empirical,iid,0.15,Physiology,0.00025,0,1,12000
+Empirical,iid,0.15,Plant Pathology,0.02275,1,1,12000
+Empirical,iid,0.15,Plant Sciences,0.010083333333333333,1,1,12000
+Empirical,iid,0.15,Political Science,0.007166666666666667,0,1,12000
+Empirical,iid,0.15,Psychology,0.0,0,1,12000
+Empirical,iid,0.15,Public Health,0.006,0,1,12000
+Empirical,iid,0.15,Religious Studies,0.020833333333333332,1,1,12000
+Empirical,iid,0.15,Slavic Languages and Literatures,0.044083333333333335,1,1,12000
+Empirical,iid,0.15,Social Work,0.003,0,1,12000
+Empirical,iid,0.15,Sociology,0.004916666666666666,0,1,12000
+Empirical,iid,0.15,Soil Science,0.011666666666666667,1,1,12000
+Empirical,iid,0.15,Spanish Language and Literature,0.010666666666666666,1,1,12000
+Empirical,iid,0.15,Special Education,0.0013333333333333333,0,1,12000
+Empirical,iid,0.15,Speech and Hearing Sciences,0.003416666666666667,0,1,12000
+Empirical,iid,0.15,Statistics,0.003,0,1,12000
+Empirical,iid,0.15,Systems Engineering,0.007,0,1,12000
+Empirical,iid,0.15,"Theatre Literature, History and Criticism",0.007166666666666667,0,1,12000
+Empirical,iid,0.15,Theological Studies,0.009333333333333334,1,1,12000
+Empirical,iid,0.15,Urban and Regional Planning,0.01175,1,1,12000
+Empirical,iid,0.15,Veterinary Medical Sciences,0.014083333333333333,1,1,12000
+E,iid,0.05,Accounting,0.4496140624999999,160,160,12000
+E,iid,0.05,Aerospace Engineering,0.4430739583333331,160,160,12000
+E,iid,0.05,Agricultural Economics,0.44747187499999974,160,160,12000
+E,iid,0.05,Agricultural Engineering,0.44282083333333333,160,160,12000
+E,iid,0.05,Agronomy,0.44153489583333333,160,160,12000
+E,iid,0.05,Anatomy,0.4552166666666665,160,160,12000
+E,iid,0.05,Animal Sciences,0.4432395833333331,160,160,12000
+E,iid,0.05,Anthropology,0.44395260416666665,160,160,12000
+E,iid,0.05,Architecture,0.4351385416666667,160,160,12000
+E,iid,0.05,Art History and Criticism,0.44004322916666655,160,160,12000
+E,iid,0.05,Asian Languages,0.4120588541666666,160,160,12000
+E,iid,0.05,Asian Studies,0.41116770833333316,160,160,12000
+E,iid,0.05,Astronomy,0.4390338541666665,160,160,12000
+E,iid,0.05,Atmospheric Sciences and Meteorology,0.43880729166666654,160,160,12000
+E,iid,0.05,Biochemistry,0.4452911458333335,160,160,12000
+E,iid,0.05,Biological Sciences,0.4472229166666667,160,160,12000
+E,iid,0.05,Biomedical Engineering,0.44313072916666635,160,160,12000
+E,iid,0.05,Biophysics,0.43623072916666644,160,160,12000
+E,iid,0.05,Biostatistics,0.4330557291666667,160,160,12000
+E,iid,0.05,Business Administration,0.43154375,160,160,12000
+E,iid,0.05,Cell Biology,0.4331953125000001,160,160,12000
+E,iid,0.05,Chemical Engineering,0.44224114583333335,160,160,12000
+E,iid,0.05,Chemistry,0.4427994791666669,160,160,12000
+E,iid,0.05,Civil Engineering,0.4445114583333331,160,160,12000
+E,iid,0.05,Classics and Classical Languages,0.43844739583333353,160,160,12000
+E,iid,0.05,Communication Disorders and Sciences,0.45248906249999965,160,160,12000
+E,iid,0.05,Comparative Literature,0.43187864583333324,160,160,12000
+E,iid,0.05,Computer Engineering,0.4439307291666664,160,160,12000
+E,iid,0.05,Computer Science,0.4381973958333333,160,160,12000
+E,iid,0.05,Counselor Education,0.45006458333333327,160,160,12000
+E,iid,0.05,Criminal Justice and Criminology,0.44783697916666654,160,160,12000
+E,iid,0.05,Curriculum and Instruction,0.4488281249999998,160,160,12000
+E,iid,0.05,Ecology,0.43955520833333334,160,160,12000
+E,iid,0.05,Economics,0.4388114583333332,160,160,12000
+E,iid,0.05,Education,0.44396093750000043,160,160,12000
+E,iid,0.05,Education Administration,0.4469541666666668,160,160,12000
+E,iid,0.05,Educational Psychology,0.44176302083333346,160,160,12000
+E,iid,0.05,Electrical Engineering,0.4412963541666664,160,160,12000
+E,iid,0.05,English Language and Literature,0.44790729166666676,160,160,12000
+E,iid,0.05,Entomology,0.43950989583333333,160,160,12000
+E,iid,0.05,Environmental Engineering,0.44220208333333344,160,160,12000
+E,iid,0.05,Environmental Health Sciences,0.43980520833333336,160,160,12000
+E,iid,0.05,Environmental Sciences,0.44483697916666654,160,160,12000
+E,iid,0.05,Epidemiology,0.43066718749999994,160,160,12000
+E,iid,0.05,Evolutionary Biology,0.4262510416666666,160,160,12000
+E,iid,0.05,"Exercise Science, Kinesiology, Rehab, Health",0.4466651041666667,160,160,12000
+E,iid,0.05,Finance,0.44700781250000005,160,160,12000
+E,iid,0.05,Food Science,0.4465005208333334,160,160,12000
+E,iid,0.05,Forestry and Forest Resources,0.44232291666666673,160,160,12000
+E,iid,0.05,French Language and Literature,0.4384895833333335,160,160,12000
+E,iid,0.05,Gender Studies,0.43876927083333317,160,160,12000
+E,iid,0.05,Genetics,0.4267885416666667,160,160,12000
+E,iid,0.05,Geography,0.4461187500000001,160,160,12000
+E,iid,0.05,Geology,0.44416406250000023,160,160,12000
+E,iid,0.05,Germanic Languages and Literatures,0.43440468749999994,160,160,12000
+E,iid,0.05,"Health, Physical Education, Recreation",0.4448911458333332,160,160,12000
+E,iid,0.05,History,0.44189427083333366,160,160,12000
+E,iid,0.05,Horticulture,0.4517270833333334,160,160,12000
+E,iid,0.05,Human Development and Family Sciences,0.44565624999999975,160,160,12000
+E,iid,0.05,Immunology,0.43693333333333334,160,160,12000
+E,iid,0.05,Industrial Engineering,0.44796562500000026,160,160,12000
+E,iid,0.05,Information Science,0.4422854166666668,160,160,12000
+E,iid,0.05,Information Technology,0.44780052083333344,160,160,12000
+E,iid,0.05,International Affairs,0.43516666666666676,160,160,12000
+E,iid,0.05,Linguistics,0.43122760416666683,160,160,12000
+E,iid,0.05,Management,0.4438890625000001,160,160,12000
+E,iid,0.05,Management Information Systems,0.44662083333333313,160,160,12000
+E,iid,0.05,Marine Sciences,0.447784375,160,160,12000
+E,iid,0.05,Marketing,0.45306197916666663,160,160,12000
+E,iid,0.05,Materials Engineering,0.443057291666667,160,160,12000
+E,iid,0.05,Mathematics,0.4447343750000002,160,160,12000
+E,iid,0.05,Mechanical Engineering,0.4459359375000001,160,160,12000
+E,iid,0.05,Microbiology,0.4443718750000002,160,160,12000
+E,iid,0.05,Molecular Biology,0.4361307291666665,160,160,12000
+E,iid,0.05,Music,0.44860937499999987,160,160,12000
+E,iid,0.05,Natural Resources,0.4457744791666666,160,160,12000
+E,iid,0.05,Near and Middle Eastern Languages and Cultures,0.42294583333333324,160,160,12000
+E,iid,0.05,Neuroscience,0.43635781249999994,160,160,12000
+E,iid,0.05,Nursing,0.45500729166666637,160,160,12000
+E,iid,0.05,Nutrition Sciences,0.4444270833333331,160,160,12000
+E,iid,0.05,Operations Research,0.43497395833333313,160,160,12000
+E,iid,0.05,Pathology,0.43352812499999993,160,160,12000
+E,iid,0.05,Pharmaceutical Sciences,0.44619166666666643,160,160,12000
+E,iid,0.05,Pharmacology,0.4447744791666664,160,160,12000
+E,iid,0.05,Pharmacy,0.44507343750000006,160,160,12000
+E,iid,0.05,Philosophy,0.4414838541666666,160,160,12000
+E,iid,0.05,Physics,0.4394026041666663,160,160,12000
+E,iid,0.05,Physiology,0.44521718749999983,160,160,12000
+E,iid,0.05,Plant Pathology,0.44604427083333337,160,160,12000
+E,iid,0.05,Plant Sciences,0.4466666666666666,160,160,12000
+E,iid,0.05,Political Science,0.4392640625000002,160,160,12000
+E,iid,0.05,Psychology,0.44841927083333316,160,160,12000
+E,iid,0.05,Public Health,0.43349270833333337,160,160,12000
+E,iid,0.05,Religious Studies,0.44475260416666673,160,160,12000
+E,iid,0.05,Slavic Languages and Literatures,0.44148645833333333,160,160,12000
+E,iid,0.05,Social Work,0.4467291666666665,160,160,12000
+E,iid,0.05,Sociology,0.44650833333333334,160,160,12000
+E,iid,0.05,Soil Science,0.4532302083333334,160,160,12000
+E,iid,0.05,Spanish Language and Literature,0.4419171874999998,160,160,12000
+E,iid,0.05,Special Education,0.44907395833333325,160,160,12000
+E,iid,0.05,Speech and Hearing Sciences,0.45163281250000004,160,160,12000
+E,iid,0.05,Statistics,0.4459749999999999,160,160,12000
+E,iid,0.05,Systems Engineering,0.4417130208333334,160,160,12000
+E,iid,0.05,"Theatre Literature, History and Criticism",0.4363036458333333,160,160,12000
+E,iid,0.05,Theological Studies,0.44003333333333294,160,160,12000
+E,iid,0.05,Urban and Regional Planning,0.44401041666666663,160,160,12000
+E,iid,0.05,Veterinary Medical Sciences,0.44536510416666675,160,160,12000
+E,iid,0.1,Accounting,0.023757291666666666,160,160,12000
+E,iid,0.1,Aerospace Engineering,0.04168437500000001,160,160,12000
+E,iid,0.1,Agricultural Economics,0.04041666666666665,160,160,12000
+E,iid,0.1,Agricultural Engineering,0.04703281249999998,160,160,12000
+E,iid,0.1,Agronomy,0.050347916666666694,160,160,12000
+E,iid,0.1,Anatomy,0.02775572916666666,160,160,12000
+E,iid,0.1,Animal Sciences,0.03592604166666667,160,160,12000
+E,iid,0.1,Anthropology,0.03716302083333335,160,160,12000
+E,iid,0.1,Architecture,0.046164583333333335,160,160,12000
+E,iid,0.1,Art History and Criticism,0.05305052083333332,160,160,12000
+E,iid,0.1,Asian Languages,0.08166822916666668,160,160,12000
+E,iid,0.1,Asian Studies,0.08770104166666669,160,160,12000
+E,iid,0.1,Astronomy,0.04425833333333336,160,160,12000
+E,iid,0.1,Atmospheric Sciences and Meteorology,0.04927864583333334,160,160,12000
+E,iid,0.1,Biochemistry,0.032869270833333325,160,160,12000
+E,iid,0.1,Biological Sciences,0.025565625,160,160,12000
+E,iid,0.1,Biomedical Engineering,0.0391765625,160,160,12000
+E,iid,0.1,Biophysics,0.037835416666666656,160,160,12000
+E,iid,0.1,Biostatistics,0.05081302083333335,160,160,12000
+E,iid,0.1,Business Administration,0.053238020833333344,160,160,12000
+E,iid,0.1,Cell Biology,0.04584843750000002,160,160,12000
+E,iid,0.1,Chemical Engineering,0.03841093750000002,160,160,12000
+E,iid,0.1,Chemistry,0.03539374999999999,160,160,12000
+E,iid,0.1,Civil Engineering,0.03427968749999999,160,160,12000
+E,iid,0.1,Classics and Classical Languages,0.03981562499999998,160,160,12000
+E,iid,0.1,Communication Disorders and Sciences,0.0286296875,160,160,12000
+E,iid,0.1,Comparative Literature,0.05957812499999998,160,160,12000
+E,iid,0.1,Computer Engineering,0.03732447916666669,160,160,12000
+E,iid,0.1,Computer Science,0.04067343749999997,160,160,12000
+E,iid,0.1,Counselor Education,0.022155729166666673,160,160,12000
+E,iid,0.1,Criminal Justice and Criminology,0.020963541666666665,160,160,12000
+E,iid,0.1,Curriculum and Instruction,0.024681770833333314,160,160,12000
+E,iid,0.1,Ecology,0.054207812499999994,160,160,12000
+E,iid,0.1,Economics,0.039239583333333314,160,160,12000
+E,iid,0.1,Education,0.03489062499999999,160,160,12000
+E,iid,0.1,Education Administration,0.021946874999999984,160,160,12000
+E,iid,0.1,Educational Psychology,0.032185416666666675,160,160,12000
+E,iid,0.1,Electrical Engineering,0.040777083333333325,160,160,12000
+E,iid,0.1,English Language and Literature,0.029056250000000023,160,160,12000
+E,iid,0.1,Entomology,0.040969270833333356,160,160,12000
+E,iid,0.1,Environmental Engineering,0.03973333333333337,160,160,12000
+E,iid,0.1,Environmental Health Sciences,0.03936458333333333,160,160,12000
+E,iid,0.1,Environmental Sciences,0.03487239583333334,160,160,12000
+E,iid,0.1,Epidemiology,0.05283802083333332,160,160,12000
+E,iid,0.1,Evolutionary Biology,0.07040989583333336,160,160,12000
+E,iid,0.1,"Exercise Science, Kinesiology, Rehab, Health",0.0239515625,160,160,12000
+E,iid,0.1,Finance,0.027064062499999996,160,160,12000
+E,iid,0.1,Food Science,0.037473958333333335,160,160,12000
+E,iid,0.1,Forestry and Forest Resources,0.03429114583333332,160,160,12000
+E,iid,0.1,French Language and Literature,0.056467187500000016,160,160,12000
+E,iid,0.1,Gender Studies,0.054810937499999955,160,160,12000
+E,iid,0.1,Genetics,0.059628125,160,160,12000
+E,iid,0.1,Geography,0.029262500000000007,160,160,12000
+E,iid,0.1,Geology,0.03599843750000001,160,160,12000
+E,iid,0.1,Germanic Languages and Literatures,0.06390208333333333,160,160,12000
+E,iid,0.1,"Health, Physical Education, Recreation",0.02201250000000001,160,160,12000
+E,iid,0.1,History,0.03632968749999999,160,160,12000
+E,iid,0.1,Horticulture,0.0529109375,160,160,12000
+E,iid,0.1,Human Development and Family Sciences,0.03317500000000001,160,160,12000
+E,iid,0.1,Immunology,0.03428177083333333,160,160,12000
+E,iid,0.1,Industrial Engineering,0.034115625,160,160,12000
+E,iid,0.1,Information Science,0.04034687500000001,160,160,12000
+E,iid,0.1,Information Technology,0.029481249999999994,160,160,12000
+E,iid,0.1,International Affairs,0.047278645833333334,160,160,12000
+E,iid,0.1,Linguistics,0.0590140625,160,160,12000
+E,iid,0.1,Management,0.03534531249999997,160,160,12000
+E,iid,0.1,Management Information Systems,0.030359895833333338,160,160,12000
+E,iid,0.1,Marine Sciences,0.04216197916666666,160,160,12000
+E,iid,0.1,Marketing,0.024901041666666655,160,160,12000
+E,iid,0.1,Materials Engineering,0.04307031250000001,160,160,12000
+E,iid,0.1,Mathematics,0.03400312500000001,160,160,12000
+E,iid,0.1,Mechanical Engineering,0.036130208333333316,160,160,12000
+E,iid,0.1,Microbiology,0.03153385416666667,160,160,12000
+E,iid,0.1,Molecular Biology,0.03666666666666667,160,160,12000
+E,iid,0.1,Music,0.02988385416666665,160,160,12000
+E,iid,0.1,Natural Resources,0.03542291666666668,160,160,12000
+E,iid,0.1,Near and Middle Eastern Languages and Cultures,0.09362135416666671,160,160,12000
+E,iid,0.1,Neuroscience,0.04391718749999999,160,160,12000
+E,iid,0.1,Nursing,0.017903645833333343,160,160,12000
+E,iid,0.1,Nutrition Sciences,0.031739583333333335,160,160,12000
+E,iid,0.1,Operations Research,0.050055208333333344,160,160,12000
+E,iid,0.1,Pathology,0.04297291666666667,160,160,12000
+E,iid,0.1,Pharmaceutical Sciences,0.025228125000000018,160,160,12000
+E,iid,0.1,Pharmacology,0.028795833333333333,160,160,12000
+E,iid,0.1,Pharmacy,0.02831354166666667,160,160,12000
+E,iid,0.1,Philosophy,0.036103125,160,160,12000
+E,iid,0.1,Physics,0.04218437499999999,160,160,12000
+E,iid,0.1,Physiology,0.032984375000000024,160,160,12000
+E,iid,0.1,Plant Pathology,0.04385937500000002,160,160,12000
+E,iid,0.1,Plant Sciences,0.035246354166666646,160,160,12000
+E,iid,0.1,Political Science,0.03837343750000001,160,160,12000
+E,iid,0.1,Psychology,0.025362500000000003,160,160,12000
+E,iid,0.1,Public Health,0.04490364583333333,160,160,12000
+E,iid,0.1,Religious Studies,0.03573229166666666,160,160,12000
+E,iid,0.1,Slavic Languages and Literatures,0.06901718750000005,160,160,12000
+E,iid,0.1,Social Work,0.02846458333333333,160,160,12000
+E,iid,0.1,Sociology,0.03358645833333333,160,160,12000
+E,iid,0.1,Soil Science,0.037188020833333335,160,160,12000
+E,iid,0.1,Spanish Language and Literature,0.048861458333333344,160,160,12000
+E,iid,0.1,Special Education,0.025152083333333335,160,160,12000
+E,iid,0.1,Speech and Hearing Sciences,0.03210052083333335,160,160,12000
+E,iid,0.1,Statistics,0.032471875,160,160,12000
+E,iid,0.1,Systems Engineering,0.03732656249999999,160,160,12000
+E,iid,0.1,"Theatre Literature, History and Criticism",0.04029374999999999,160,160,12000
+E,iid,0.1,Theological Studies,0.04489218750000001,160,160,12000
+E,iid,0.1,Urban and Regional Planning,0.04555520833333334,160,160,12000
+E,iid,0.1,Veterinary Medical Sciences,0.04309583333333333,160,160,12000
+E,iid,0.15,Accounting,0.0002510416666666669,0,160,12000
+E,iid,0.15,Aerospace Engineering,0.0011276041666666674,0,160,12000
+E,iid,0.15,Agricultural Economics,0.0009697916666666674,0,160,12000
+E,iid,0.15,Agricultural Engineering,0.0016619791666666675,0,160,12000
+E,iid,0.15,Agronomy,0.0018625000000000009,0,160,12000
+E,iid,0.15,Anatomy,0.00034739583333333356,0,160,12000
+E,iid,0.15,Animal Sciences,0.0006531250000000003,0,160,12000
+E,iid,0.15,Anthropology,0.000791145833333334,0,160,12000
+E,iid,0.15,Architecture,0.0018072916666666671,0,160,12000
+E,iid,0.15,Art History and Criticism,0.002468749999999998,0,160,12000
+E,iid,0.15,Asian Languages,0.009254687500000002,104,160,12000
+E,iid,0.15,Asian Studies,0.011015104166666663,146,160,12000
+E,iid,0.15,Astronomy,0.0013973958333333347,0,160,12000
+E,iid,0.15,Atmospheric Sciences and Meteorology,0.0022588541666666664,0,160,12000
+E,iid,0.15,Biochemistry,0.0005208333333333338,0,160,12000
+E,iid,0.15,Biological Sciences,0.00028281250000000013,0,160,12000
+E,iid,0.15,Biomedical Engineering,0.0007953125,0,160,12000
+E,iid,0.15,Biophysics,0.0007869791666666673,0,160,12000
+E,iid,0.15,Biostatistics,0.0023250000000000002,0,160,12000
+E,iid,0.15,Business Administration,0.0027197916666666664,0,160,12000
+E,iid,0.15,Cell Biology,0.001789583333333334,0,160,12000
+E,iid,0.15,Chemical Engineering,0.0008651041666666673,0,160,12000
+E,iid,0.15,Chemistry,0.0006760416666666671,0,160,12000
+E,iid,0.15,Civil Engineering,0.0005744791666666668,0,160,12000
+E,iid,0.15,Classics and Classical Languages,0.000968229166666667,0,160,12000
+E,iid,0.15,Communication Disorders and Sciences,0.00039791666666666697,0,160,12000
+E,iid,0.15,Comparative Literature,0.003926562499999998,0,160,12000
+E,iid,0.15,Computer Engineering,0.0007671875000000003,0,160,12000
+E,iid,0.15,Computer Science,0.0011171875000000006,0,160,12000
+E,iid,0.15,Counselor Education,0.00019791666666666682,0,160,12000
+E,iid,0.15,Criminal Justice and Criminology,0.00018385416666666664,0,160,12000
+E,iid,0.15,Curriculum and Instruction,0.0002619791666666667,0,160,12000
+E,iid,0.15,Ecology,0.002756249999999999,0,160,12000
+E,iid,0.15,Economics,0.0009557291666666676,0,160,12000
+E,iid,0.15,Education,0.0004901041666666671,0,160,12000
+E,iid,0.15,Education Administration,0.00017656250000000012,0,160,12000
+E,iid,0.15,Educational Psychology,0.0006208333333333339,0,160,12000
+E,iid,0.15,Electrical Engineering,0.001073437500000001,0,160,12000
+E,iid,0.15,English Language and Literature,0.0003546875000000001,0,160,12000
+E,iid,0.15,Entomology,0.0010317708333333342,0,160,12000
+E,iid,0.15,Environmental Engineering,0.0009406250000000007,0,160,12000
+E,iid,0.15,Environmental Health Sciences,0.0009744791666666671,0,160,12000
+E,iid,0.15,Environmental Sciences,0.000624479166666667,0,160,12000
+E,iid,0.15,Epidemiology,0.002481250000000001,0,160,12000
+E,iid,0.15,Evolutionary Biology,0.00609375,15,160,12000
+E,iid,0.15,"Exercise Science, Kinesiology, Rehab, Health",0.00023593750000000012,0,160,12000
+E,iid,0.15,Finance,0.0003276041666666668,0,160,12000
+E,iid,0.15,Food Science,0.0006859375000000008,0,160,12000
+E,iid,0.15,Forestry and Forest Resources,0.0006536458333333336,0,160,12000
+E,iid,0.15,French Language and Literature,0.003377604166666666,0,160,12000
+E,iid,0.15,Gender Studies,0.0031614583333333343,0,160,12000
+E,iid,0.15,Genetics,0.00350625,0,160,12000
+E,iid,0.15,Geography,0.00036093750000000026,0,160,12000
+E,iid,0.15,Geology,0.0007020833333333335,0,160,12000
+E,iid,0.15,Germanic Languages and Literatures,0.004869791666666664,2,160,12000
+E,iid,0.15,"Health, Physical Education, Recreation",0.00016875000000000006,0,160,12000
+E,iid,0.15,History,0.0007838541666666679,0,160,12000
+E,iid,0.15,Horticulture,0.002401041666666667,0,160,12000
+E,iid,0.15,Human Development and Family Sciences,0.0005833333333333335,0,160,12000
+E,iid,0.15,Immunology,0.0005979166666666666,0,160,12000
+E,iid,0.15,Industrial Engineering,0.0006041666666666671,0,160,12000
+E,iid,0.15,Information Science,0.000904166666666667,0,160,12000
+E,iid,0.15,Information Technology,0.00035833333333333355,0,160,12000
+E,iid,0.15,International Affairs,0.0019614583333333337,0,160,12000
+E,iid,0.15,Linguistics,0.0038984374999999983,0,160,12000
+E,iid,0.15,Management,0.0006250000000000002,0,160,12000
+E,iid,0.15,Management Information Systems,0.00044791666666666667,0,160,12000
+E,iid,0.15,Marine Sciences,0.001200000000000001,0,160,12000
+E,iid,0.15,Marketing,0.00029062500000000003,0,160,12000
+E,iid,0.15,Materials Engineering,0.0010822916666666674,0,160,12000
+E,iid,0.15,Mathematics,0.0005656250000000004,0,160,12000
+E,iid,0.15,Mechanical Engineering,0.0006750000000000006,0,160,12000
+E,iid,0.15,Microbiology,0.000374479166666667,0,160,12000
+E,iid,0.15,Molecular Biology,0.0007807291666666672,0,160,12000
+E,iid,0.15,Music,0.0003765625000000001,0,160,12000
+E,iid,0.15,Natural Resources,0.0006453125000000003,0,160,12000
+E,iid,0.15,Near and Middle Eastern Languages and Cultures,0.012476041666666663,155,160,12000
+E,iid,0.15,Neuroscience,0.0014010416666666672,0,160,12000
+E,iid,0.15,Nursing,9.791666666666668e-05,0,160,12000
+E,iid,0.15,Nutrition Sciences,0.0004661458333333337,0,160,12000
+E,iid,0.15,Operations Research,0.0021088541666666677,0,160,12000
+E,iid,0.15,Pathology,0.0014359375000000014,0,160,12000
+E,iid,0.15,Pharmaceutical Sciences,0.00018072916666666668,0,160,12000
+E,iid,0.15,Pharmacology,0.0002890625000000001,0,160,12000
+E,iid,0.15,Pharmacy,0.0003052083333333335,0,160,12000
+E,iid,0.15,Philosophy,0.0007880208333333339,0,160,12000
+E,iid,0.15,Physics,0.001215625000000001,0,160,12000
+E,iid,0.15,Physiology,0.0004593750000000007,0,160,12000
+E,iid,0.15,Plant Pathology,0.0012223958333333344,0,160,12000
+E,iid,0.15,Plant Sciences,0.0005838541666666669,0,160,12000
+E,iid,0.15,Political Science,0.0008739583333333337,0,160,12000
+E,iid,0.15,Psychology,0.00023229166666666683,0,160,12000
+E,iid,0.15,Public Health,0.0017250000000000008,0,160,12000
+E,iid,0.15,Religious Studies,0.0008682291666666665,0,160,12000
+E,iid,0.15,Slavic Languages and Literatures,0.005214583333333333,1,160,12000
+E,iid,0.15,Social Work,0.0003593750000000002,0,160,12000
+E,iid,0.15,Sociology,0.0005973958333333336,0,160,12000
+E,iid,0.15,Soil Science,0.0007145833333333342,0,160,12000
+E,iid,0.15,Spanish Language and Literature,0.0019187500000000016,0,160,12000
+E,iid,0.15,Special Education,0.00017760416666666678,0,160,12000
+E,iid,0.15,Speech and Hearing Sciences,0.00043020833333333333,0,160,12000
+E,iid,0.15,Statistics,0.0004817708333333335,0,160,12000
+E,iid,0.15,Systems Engineering,0.000825,0,160,12000
+E,iid,0.15,"Theatre Literature, History and Criticism",0.0011119791666666674,0,160,12000
+E,iid,0.15,Theological Studies,0.0015791666666666673,0,160,12000
+E,iid,0.15,Urban and Regional Planning,0.001433854166666668,0,160,12000
+E,iid,0.15,Veterinary Medical Sciences,0.001239062500000001,0,160,12000
+ER,iid,0.05,Accounting,0.4436562500000002,160,160,12000
+ER,iid,0.05,Aerospace Engineering,0.4369192708333333,160,160,12000
+ER,iid,0.05,Agricultural Economics,0.44243645833333334,160,160,12000
+ER,iid,0.05,Agricultural Engineering,0.4441625,160,160,12000
+ER,iid,0.05,Agronomy,0.43322552083333327,160,160,12000
+ER,iid,0.05,Anatomy,0.4572249999999999,160,160,12000
+ER,iid,0.05,Animal Sciences,0.43447916666666686,160,160,12000
+ER,iid,0.05,Anthropology,0.4419276041666668,160,160,12000
+ER,iid,0.05,Architecture,0.4343770833333333,160,160,12000
+ER,iid,0.05,Art History and Criticism,0.42716458333333335,160,160,12000
+ER,iid,0.05,Asian Languages,0.4056776041666663,160,160,12000
+ER,iid,0.05,Asian Studies,0.4045723958333335,160,160,12000
+ER,iid,0.05,Astronomy,0.4241562499999998,160,160,12000
+ER,iid,0.05,Atmospheric Sciences and Meteorology,0.42465104166666673,160,160,12000
+ER,iid,0.05,Biochemistry,0.4396791666666666,160,160,12000
+ER,iid,0.05,Biological Sciences,0.443189583333333,160,160,12000
+ER,iid,0.05,Biomedical Engineering,0.44593802083333334,160,160,12000
+ER,iid,0.05,Biophysics,0.43043854166666656,160,160,12000
+ER,iid,0.05,Biostatistics,0.43759687499999983,160,160,12000
+ER,iid,0.05,Business Administration,0.43743177083333346,160,160,12000
+ER,iid,0.05,Cell Biology,0.43021614583333345,160,160,12000
+ER,iid,0.05,Chemical Engineering,0.43871197916666665,160,160,12000
+ER,iid,0.05,Chemistry,0.43290208333333335,160,160,12000
+ER,iid,0.05,Civil Engineering,0.43934062500000026,160,160,12000
+ER,iid,0.05,Classics and Classical Languages,0.42966614583333335,160,160,12000
+ER,iid,0.05,Communication Disorders and Sciences,0.44746250000000004,160,160,12000
+ER,iid,0.05,Comparative Literature,0.4163041666666666,160,160,12000
+ER,iid,0.05,Computer Engineering,0.44018854166666666,160,160,12000
+ER,iid,0.05,Computer Science,0.4345151041666669,160,160,12000
+ER,iid,0.05,Counselor Education,0.44771093750000013,160,160,12000
+ER,iid,0.05,Criminal Justice and Criminology,0.4458343750000001,160,160,12000
+ER,iid,0.05,Curriculum and Instruction,0.44380729166666677,160,160,12000
+ER,iid,0.05,Ecology,0.4320645833333335,160,160,12000
+ER,iid,0.05,Economics,0.4274479166666668,160,160,12000
+ER,iid,0.05,Education,0.44321927083333357,160,160,12000
+ER,iid,0.05,Education Administration,0.4419619791666666,160,160,12000
+ER,iid,0.05,Educational Psychology,0.4373635416666669,160,160,12000
+ER,iid,0.05,Electrical Engineering,0.4351906249999999,160,160,12000
+ER,iid,0.05,English Language and Literature,0.44502760416666653,160,160,12000
+ER,iid,0.05,Entomology,0.4383994791666666,160,160,12000
+ER,iid,0.05,Environmental Engineering,0.43587968749999995,160,160,12000
+ER,iid,0.05,Environmental Health Sciences,0.4433109375,160,160,12000
+ER,iid,0.05,Environmental Sciences,0.4420213541666668,160,160,12000
+ER,iid,0.05,Epidemiology,0.4301546875000001,160,160,12000
+ER,iid,0.05,Evolutionary Biology,0.41720312500000034,160,160,12000
+ER,iid,0.05,"Exercise Science, Kinesiology, Rehab, Health",0.44669322916666665,160,160,12000
+ER,iid,0.05,Finance,0.44711510416666667,160,160,12000
+ER,iid,0.05,Food Science,0.44301562499999986,160,160,12000
+ER,iid,0.05,Forestry and Forest Resources,0.4398812500000001,160,160,12000
+ER,iid,0.05,French Language and Literature,0.434284375,160,160,12000
+ER,iid,0.05,Gender Studies,0.4252432291666667,160,160,12000
+ER,iid,0.05,Genetics,0.4195447916666665,160,160,12000
+ER,iid,0.05,Geography,0.4439932291666664,160,160,12000
+ER,iid,0.05,Geology,0.4239041666666668,160,160,12000
+ER,iid,0.05,Germanic Languages and Literatures,0.42872083333333333,160,160,12000
+ER,iid,0.05,"Health, Physical Education, Recreation",0.4432927083333332,160,160,12000
+ER,iid,0.05,History,0.4336791666666667,160,160,12000
+ER,iid,0.05,Horticulture,0.44379895833333327,160,160,12000
+ER,iid,0.05,Human Development and Family Sciences,0.4462505208333333,160,160,12000
+ER,iid,0.05,Immunology,0.44123593749999984,160,160,12000
+ER,iid,0.05,Industrial Engineering,0.4414500000000001,160,160,12000
+ER,iid,0.05,Information Science,0.4404869791666668,160,160,12000
+ER,iid,0.05,Information Technology,0.4456406249999999,160,160,12000
+ER,iid,0.05,International Affairs,0.41562552083333315,160,160,12000
+ER,iid,0.05,Linguistics,0.40526927083333364,160,160,12000
+ER,iid,0.05,Management,0.446063541666667,160,160,12000
+ER,iid,0.05,Management Information Systems,0.4444927083333332,160,160,12000
+ER,iid,0.05,Marine Sciences,0.4323869791666666,160,160,12000
+ER,iid,0.05,Marketing,0.44947500000000007,160,160,12000
+ER,iid,0.05,Materials Engineering,0.43520520833333337,160,160,12000
+ER,iid,0.05,Mathematics,0.4416562499999997,160,160,12000
+ER,iid,0.05,Mechanical Engineering,0.43940729166666614,160,160,12000
+ER,iid,0.05,Microbiology,0.4469718749999999,160,160,12000
+ER,iid,0.05,Molecular Biology,0.4305161458333333,160,160,12000
+ER,iid,0.05,Music,0.44183489583333363,160,160,12000
+ER,iid,0.05,Natural Resources,0.4475380208333334,160,160,12000
+ER,iid,0.05,Near and Middle Eastern Languages and Cultures,0.4192781250000002,160,160,12000
+ER,iid,0.05,Neuroscience,0.437125,160,160,12000
+ER,iid,0.05,Nursing,0.45963125000000027,160,160,12000
+ER,iid,0.05,Nutrition Sciences,0.4438854166666669,160,160,12000
+ER,iid,0.05,Operations Research,0.43663593749999974,160,160,12000
+ER,iid,0.05,Pathology,0.4479963541666664,160,160,12000
+ER,iid,0.05,Pharmaceutical Sciences,0.43684739583333315,160,160,12000
+ER,iid,0.05,Pharmacology,0.44638020833333336,160,160,12000
+ER,iid,0.05,Pharmacy,0.44109479166666654,160,160,12000
+ER,iid,0.05,Philosophy,0.4379026041666666,160,160,12000
+ER,iid,0.05,Physics,0.4297479166666666,160,160,12000
+ER,iid,0.05,Physiology,0.4458666666666667,160,160,12000
+ER,iid,0.05,Plant Pathology,0.44177291666666674,160,160,12000
+ER,iid,0.05,Plant Sciences,0.44353333333333333,160,160,12000
+ER,iid,0.05,Political Science,0.43324583333333344,160,160,12000
+ER,iid,0.05,Psychology,0.4495791666666665,160,160,12000
+ER,iid,0.05,Public Health,0.4361546875,160,160,12000
+ER,iid,0.05,Religious Studies,0.4276427083333334,160,160,12000
+ER,iid,0.05,Slavic Languages and Literatures,0.4160994791666666,160,160,12000
+ER,iid,0.05,Social Work,0.4431859374999999,160,160,12000
+ER,iid,0.05,Sociology,0.4413781249999998,160,160,12000
+ER,iid,0.05,Soil Science,0.4494651041666667,160,160,12000
+ER,iid,0.05,Spanish Language and Literature,0.4398276041666665,160,160,12000
+ER,iid,0.05,Special Education,0.44659635416666665,160,160,12000
+ER,iid,0.05,Speech and Hearing Sciences,0.4418838541666667,160,160,12000
+ER,iid,0.05,Statistics,0.44487135416666684,160,160,12000
+ER,iid,0.05,Systems Engineering,0.4401208333333333,160,160,12000
+ER,iid,0.05,"Theatre Literature, History and Criticism",0.4329265624999999,160,160,12000
+ER,iid,0.05,Theological Studies,0.43264166666666687,160,160,12000
+ER,iid,0.05,Urban and Regional Planning,0.4364619791666665,160,160,12000
+ER,iid,0.05,Veterinary Medical Sciences,0.4377354166666665,160,160,12000
+ER,iid,0.1,Accounting,0.031032812499999996,160,160,12000
+ER,iid,0.1,Aerospace Engineering,0.046955208333333345,160,160,12000
+ER,iid,0.1,Agricultural Economics,0.05419479166666665,160,160,12000
+ER,iid,0.1,Agricultural Engineering,0.045171354166666663,160,160,12000
+ER,iid,0.1,Agronomy,0.06757447916666667,160,160,12000
+ER,iid,0.1,Anatomy,0.026951562500000005,160,160,12000
+ER,iid,0.1,Animal Sciences,0.05075468749999999,160,160,12000
+ER,iid,0.1,Anthropology,0.04410312500000002,160,160,12000
+ER,iid,0.1,Architecture,0.04949479166666668,160,160,12000
+ER,iid,0.1,Art History and Criticism,0.07081041666666668,160,160,12000
+ER,iid,0.1,Asian Languages,0.09809635416666665,160,160,12000
+ER,iid,0.1,Asian Studies,0.105353125,160,160,12000
+ER,iid,0.1,Astronomy,0.062131250000000006,160,160,12000
+ER,iid,0.1,Atmospheric Sciences and Meteorology,0.06157447916666668,160,160,12000
+ER,iid,0.1,Biochemistry,0.03822656250000002,160,160,12000
+ER,iid,0.1,Biological Sciences,0.028676562500000002,160,160,12000
+ER,iid,0.1,Biomedical Engineering,0.03642187499999999,160,160,12000
+ER,iid,0.1,Biophysics,0.04155520833333332,160,160,12000
+ER,iid,0.1,Biostatistics,0.04831562500000001,160,160,12000
+ER,iid,0.1,Business Administration,0.05066093750000002,160,160,12000
+ER,iid,0.1,Cell Biology,0.046717708333333316,160,160,12000
+ER,iid,0.1,Chemical Engineering,0.04349479166666665,160,160,12000
+ER,iid,0.1,Chemistry,0.04638697916666664,160,160,12000
+ER,iid,0.1,Civil Engineering,0.039356250000000016,160,160,12000
+ER,iid,0.1,Classics and Classical Languages,0.05545364583333333,160,160,12000
+ER,iid,0.1,Communication Disorders and Sciences,0.035788541666666646,160,160,12000
+ER,iid,0.1,Comparative Literature,0.07939114583333336,160,160,12000
+ER,iid,0.1,Computer Engineering,0.04081770833333333,160,160,12000
+ER,iid,0.1,Computer Science,0.04378645833333332,160,160,12000
+ER,iid,0.1,Counselor Education,0.02664791666666668,160,160,12000
+ER,iid,0.1,Criminal Justice and Criminology,0.022384895833333335,160,160,12000
+ER,iid,0.1,Curriculum and Instruction,0.02997135416666667,160,160,12000
+ER,iid,0.1,Ecology,0.05940104166666669,160,160,12000
+ER,iid,0.1,Economics,0.05580156250000001,160,160,12000
+ER,iid,0.1,Education,0.03485208333333333,160,160,12000
+ER,iid,0.1,Education Administration,0.025337499999999995,160,160,12000
+ER,iid,0.1,Educational Psychology,0.037477083333333314,160,160,12000
+ER,iid,0.1,Electrical Engineering,0.04601302083333337,160,160,12000
+ER,iid,0.1,English Language and Literature,0.034511458333333335,160,160,12000
+ER,iid,0.1,Entomology,0.04486979166666668,160,160,12000
+ER,iid,0.1,Environmental Engineering,0.04412812500000001,160,160,12000
+ER,iid,0.1,Environmental Health Sciences,0.03376927083333333,160,160,12000
+ER,iid,0.1,Environmental Sciences,0.03639947916666667,160,160,12000
+ER,iid,0.1,Epidemiology,0.05316614583333333,160,160,12000
+ER,iid,0.1,Evolutionary Biology,0.07508645833333331,160,160,12000
+ER,iid,0.1,"Exercise Science, Kinesiology, Rehab, Health",0.021302083333333326,160,160,12000
+ER,iid,0.1,Finance,0.029754166666666654,160,160,12000
+ER,iid,0.1,Food Science,0.043195312499999985,160,160,12000
+ER,iid,0.1,Forestry and Forest Resources,0.03960989583333334,160,160,12000
+ER,iid,0.1,French Language and Literature,0.06937916666666664,160,160,12000
+ER,iid,0.1,Gender Studies,0.06649791666666666,160,160,12000
+ER,iid,0.1,Genetics,0.062703125,160,160,12000
+ER,iid,0.1,Geography,0.032334895833333335,160,160,12000
+ER,iid,0.1,Geology,0.05205677083333332,160,160,12000
+ER,iid,0.1,Germanic Languages and Literatures,0.07278906249999995,160,160,12000
+ER,iid,0.1,"Health, Physical Education, Recreation",0.025441145833333324,160,160,12000
+ER,iid,0.1,History,0.05397760416666666,160,160,12000
+ER,iid,0.1,Horticulture,0.06572864583333335,160,160,12000
+ER,iid,0.1,Human Development and Family Sciences,0.032034375,160,160,12000
+ER,iid,0.1,Immunology,0.030694270833333353,160,160,12000
+ER,iid,0.1,Industrial Engineering,0.03905416666666665,160,160,12000
+ER,iid,0.1,Information Science,0.04268125000000001,160,160,12000
+ER,iid,0.1,Information Technology,0.032247916666666654,160,160,12000
+ER,iid,0.1,International Affairs,0.06790052083333328,160,160,12000
+ER,iid,0.1,Linguistics,0.0827484375,160,160,12000
+ER,iid,0.1,Management,0.03614270833333332,160,160,12000
+ER,iid,0.1,Management Information Systems,0.03380729166666668,160,160,12000
+ER,iid,0.1,Marine Sciences,0.05615052083333334,160,160,12000
+ER,iid,0.1,Marketing,0.02935989583333335,160,160,12000
+ER,iid,0.1,Materials Engineering,0.05059322916666668,160,160,12000
+ER,iid,0.1,Mathematics,0.040320833333333354,160,160,12000
+ER,iid,0.1,Mechanical Engineering,0.04361302083333334,160,160,12000
+ER,iid,0.1,Microbiology,0.028073437500000013,160,160,12000
+ER,iid,0.1,Molecular Biology,0.040521354166666655,160,160,12000
+ER,iid,0.1,Music,0.03860989583333334,160,160,12000
+ER,iid,0.1,Natural Resources,0.035879166666666684,160,160,12000
+ER,iid,0.1,Near and Middle Eastern Languages and Cultures,0.10882083333333334,160,160,12000
+ER,iid,0.1,Neuroscience,0.0424625,160,160,12000
+ER,iid,0.1,Nursing,0.013704687499999993,160,160,12000
+ER,iid,0.1,Nutrition Sciences,0.03201666666666668,160,160,12000
+ER,iid,0.1,Operations Research,0.049105208333333344,160,160,12000
+ER,iid,0.1,Pathology,0.030425,160,160,12000
+ER,iid,0.1,Pharmaceutical Sciences,0.027659895833333337,160,160,12000
+ER,iid,0.1,Pharmacology,0.025422916666666674,160,160,12000
+ER,iid,0.1,Pharmacy,0.031026562500000004,160,160,12000
+ER,iid,0.1,Philosophy,0.050346875,160,160,12000
+ER,iid,0.1,Physics,0.05634739583333335,160,160,12000
+ER,iid,0.1,Physiology,0.029906250000000002,160,160,12000
+ER,iid,0.1,Plant Pathology,0.052156770833333345,160,160,12000
+ER,iid,0.1,Plant Sciences,0.03960052083333333,160,160,12000
+ER,iid,0.1,Political Science,0.04874583333333334,160,160,12000
+ER,iid,0.1,Psychology,0.025477604166666685,160,160,12000
+ER,iid,0.1,Public Health,0.04075208333333333,160,160,12000
+ER,iid,0.1,Religious Studies,0.054499479166666684,160,160,12000
+ER,iid,0.1,Slavic Languages and Literatures,0.09852552083333332,160,160,12000
+ER,iid,0.1,Social Work,0.028135937499999993,160,160,12000
+ER,iid,0.1,Sociology,0.043723437499999976,160,160,12000
+ER,iid,0.1,Soil Science,0.04353385416666666,160,160,12000
+ER,iid,0.1,Spanish Language and Literature,0.055243229166666664,160,160,12000
+ER,iid,0.1,Special Education,0.030345312499999992,160,160,12000
+ER,iid,0.1,Speech and Hearing Sciences,0.041904687499999996,160,160,12000
+ER,iid,0.1,Statistics,0.035611979166666655,160,160,12000
+ER,iid,0.1,Systems Engineering,0.03874114583333333,160,160,12000
+ER,iid,0.1,"Theatre Literature, History and Criticism",0.04863437500000002,160,160,12000
+ER,iid,0.1,Theological Studies,0.055949999999999986,160,160,12000
+ER,iid,0.1,Urban and Regional Planning,0.054350520833333325,160,160,12000
+ER,iid,0.1,Veterinary Medical Sciences,0.05100625000000001,160,160,12000
+ER,iid,0.15,Accounting,0.0005208333333333339,0,160,12000
+ER,iid,0.15,Aerospace Engineering,0.0016770833333333342,0,160,12000
+ER,iid,0.15,Agricultural Economics,0.0022296875,0,160,12000
+ER,iid,0.15,Agricultural Engineering,0.0013322916666666678,0,160,12000
+ER,iid,0.15,Agronomy,0.004876041666666669,0,160,12000
+ER,iid,0.15,Anatomy,0.000368229166666667,0,160,12000
+ER,iid,0.15,Animal Sciences,0.0023859374999999987,0,160,12000
+ER,iid,0.15,Anthropology,0.0014020833333333348,0,160,12000
+ER,iid,0.15,Architecture,0.002279166666666667,0,160,12000
+ER,iid,0.15,Art History and Criticism,0.005971354166666667,3,160,12000
+ER,iid,0.15,Asian Languages,0.016198437500000013,160,160,12000
+ER,iid,0.15,Asian Studies,0.01991927083333333,160,160,12000
+ER,iid,0.15,Astronomy,0.005133333333333332,0,160,12000
+ER,iid,0.15,Atmospheric Sciences and Meteorology,0.004572916666666671,0,160,12000
+ER,iid,0.15,Biochemistry,0.0009317708333333343,0,160,12000
+ER,iid,0.15,Biological Sciences,0.00028229166666666664,0,160,12000
+ER,iid,0.15,Biomedical Engineering,0.0006036458333333339,0,160,12000
+ER,iid,0.15,Biophysics,0.0011697916666666669,0,160,12000
+ER,iid,0.15,Biostatistics,0.0020458333333333344,0,160,12000
+ER,iid,0.15,Business Administration,0.0019447916666666665,0,160,12000
+ER,iid,0.15,Cell Biology,0.0021229166666666675,0,160,12000
+ER,iid,0.15,Chemical Engineering,0.001480208333333334,0,160,12000
+ER,iid,0.15,Chemistry,0.0015927083333333331,0,160,12000
+ER,iid,0.15,Civil Engineering,0.0009380208333333343,0,160,12000
+ER,iid,0.15,Classics and Classical Languages,0.003017708333333333,0,160,12000
+ER,iid,0.15,Communication Disorders and Sciences,0.0006098958333333335,0,160,12000
+ER,iid,0.15,Comparative Literature,0.00912552083333333,108,160,12000
+ER,iid,0.15,Computer Engineering,0.001061458333333334,0,160,12000
+ER,iid,0.15,Computer Science,0.0015385416666666677,0,160,12000
+ER,iid,0.15,Counselor Education,0.00040677083333333353,0,160,12000
+ER,iid,0.15,Criminal Justice and Criminology,0.0003036458333333336,0,160,12000
+ER,iid,0.15,Curriculum and Instruction,0.00030833333333333353,0,160,12000
+ER,iid,0.15,Ecology,0.0036453124999999997,0,160,12000
+ER,iid,0.15,Economics,0.002759895833333334,0,160,12000
+ER,iid,0.15,Education,0.0004130208333333334,0,160,12000
+ER,iid,0.15,Education Administration,0.00023489583333333357,0,160,12000
+ER,iid,0.15,Educational Psychology,0.0008572916666666671,0,160,12000
+ER,iid,0.15,Electrical Engineering,0.0014541666666666674,0,160,12000
+ER,iid,0.15,English Language and Literature,0.0009197916666666672,0,160,12000
+ER,iid,0.15,Entomology,0.0015791666666666675,0,160,12000
+ER,iid,0.15,Environmental Engineering,0.0014067708333333339,0,160,12000
+ER,iid,0.15,Environmental Health Sciences,0.0005510416666666669,0,160,12000
+ER,iid,0.15,Environmental Sciences,0.0006067708333333335,0,160,12000
+ER,iid,0.15,Epidemiology,0.0026229166666666666,0,160,12000
+ER,iid,0.15,Evolutionary Biology,0.007866145833333327,61,160,12000
+ER,iid,0.15,"Exercise Science, Kinesiology, Rehab, Health",9.010416666666656e-05,0,160,12000
+ER,iid,0.15,Finance,0.0003302083333333335,0,160,12000
+ER,iid,0.15,Food Science,0.0011421875,0,160,12000
+ER,iid,0.15,Forestry and Forest Resources,0.001036458333333335,0,160,12000
+ER,iid,0.15,French Language and Literature,0.0064177083333333326,2,160,12000
+ER,iid,0.15,Gender Studies,0.006451041666666666,24,160,12000
+ER,iid,0.15,Genetics,0.004378645833333334,1,160,12000
+ER,iid,0.15,Geography,0.000582291666666667,0,160,12000
+ER,iid,0.15,Geology,0.002807291666666666,0,160,12000
+ER,iid,0.15,Germanic Languages and Literatures,0.007495833333333336,39,160,12000
+ER,iid,0.15,"Health, Physical Education, Recreation",0.00026979166666666704,0,160,12000
+ER,iid,0.15,History,0.002606770833333332,0,160,12000
+ER,iid,0.15,Horticulture,0.004532812499999998,0,160,12000
+ER,iid,0.15,Human Development and Family Sciences,0.0004911458333333335,0,160,12000
+ER,iid,0.15,Immunology,0.00036145833333333353,0,160,12000
+ER,iid,0.15,Industrial Engineering,0.0010468750000000005,0,160,12000
+ER,iid,0.15,Information Science,0.0011875000000000008,0,160,12000
+ER,iid,0.15,Information Technology,0.0005526041666666668,0,160,12000
+ER,iid,0.15,International Affairs,0.00565104166666667,0,160,12000
+ER,iid,0.15,Linguistics,0.010244270833333322,155,160,12000
+ER,iid,0.15,Management,0.000667708333333334,0,160,12000
+ER,iid,0.15,Management Information Systems,0.0005765625000000004,0,160,12000
+ER,iid,0.15,Marine Sciences,0.003075000000000001,0,160,12000
+ER,iid,0.15,Marketing,0.000374479166666667,0,160,12000
+ER,iid,0.15,Materials Engineering,0.0020437500000000013,0,160,12000
+ER,iid,0.15,Mathematics,0.001208854166666668,0,160,12000
+ER,iid,0.15,Mechanical Engineering,0.0011500000000000013,0,160,12000
+ER,iid,0.15,Microbiology,0.0001906250000000001,0,160,12000
+ER,iid,0.15,Molecular Biology,0.0013333333333333337,0,160,12000
+ER,iid,0.15,Music,0.0011192708333333339,0,160,12000
+ER,iid,0.15,Natural Resources,0.0006994791666666675,0,160,12000
+ER,iid,0.15,Near and Middle Eastern Languages and Cultures,0.019306250000000004,160,160,12000
+ER,iid,0.15,Neuroscience,0.0013468750000000004,0,160,12000
+ER,iid,0.15,Nursing,1.8229166666666658e-05,0,160,12000
+ER,iid,0.15,Nutrition Sciences,0.000444791666666667,0,160,12000
+ER,iid,0.15,Operations Research,0.0018213541666666662,0,160,12000
+ER,iid,0.15,Pathology,0.00040364583333333366,0,160,12000
+ER,iid,0.15,Pharmaceutical Sciences,0.0003411458333333337,0,160,12000
+ER,iid,0.15,Pharmacology,0.00014843750000000019,0,160,12000
+ER,iid,0.15,Pharmacy,0.00044010416666666693,0,160,12000
+ER,iid,0.15,Philosophy,0.0023223958333333317,0,160,12000
+ER,iid,0.15,Physics,0.0037119791666666664,0,160,12000
+ER,iid,0.15,Physiology,0.00026302083333333353,0,160,12000
+ER,iid,0.15,Plant Pathology,0.0021135416666666676,0,160,12000
+ER,iid,0.15,Plant Sciences,0.0008296875000000003,0,160,12000
+ER,iid,0.15,Political Science,0.0017911458333333332,0,160,12000
+ER,iid,0.15,Psychology,0.00022187500000000012,0,160,12000
+ER,iid,0.15,Public Health,0.0014348958333333345,0,160,12000
+ER,iid,0.15,Religious Studies,0.002598958333333335,0,160,12000
+ER,iid,0.15,Slavic Languages and Literatures,0.014101562499999998,159,160,12000
+ER,iid,0.15,Social Work,0.00043958333333333366,0,160,12000
+ER,iid,0.15,Sociology,0.0013416666666666664,0,160,12000
+ER,iid,0.15,Soil Science,0.0015760416666666679,0,160,12000
+ER,iid,0.15,Spanish Language and Literature,0.0030697916666666664,0,160,12000
+ER,iid,0.15,Special Education,0.00023281250000000022,0,160,12000
+ER,iid,0.15,Speech and Hearing Sciences,0.0008744791666666672,0,160,12000
+ER,iid,0.15,Statistics,0.0006703125000000007,0,160,12000
+ER,iid,0.15,Systems Engineering,0.0009505208333333341,0,160,12000
+ER,iid,0.15,"Theatre Literature, History and Criticism",0.0018770833333333335,0,160,12000
+ER,iid,0.15,Theological Studies,0.002998958333333333,0,160,12000
+ER,iid,0.15,Urban and Regional Planning,0.0028666666666666667,0,160,12000
+ER,iid,0.15,Veterinary Medical Sciences,0.0024510416666666673,0,160,12000
+Empirical,fixed,0.05,Accounting,0.44566666666666666,1,1,12000
+Empirical,fixed,0.05,Aerospace Engineering,0.41333333333333333,1,1,12000
+Empirical,fixed,0.05,Agricultural Economics,0.427,1,1,12000
+Empirical,fixed,0.05,Agricultural Engineering,0.43516666666666665,1,1,12000
+Empirical,fixed,0.05,Agronomy,0.44325,1,1,12000
+Empirical,fixed,0.05,Anatomy,0.456,1,1,12000
+Empirical,fixed,0.05,Animal Sciences,0.42441666666666666,1,1,12000
+Empirical,fixed,0.05,Anthropology,0.4180833333333333,1,1,12000
+Empirical,fixed,0.05,Architecture,0.41775,1,1,12000
+Empirical,fixed,0.05,Art History and Criticism,0.3864166666666667,1,1,12000
+Empirical,fixed,0.05,Asian Languages,0.39475,1,1,12000
+Empirical,fixed,0.05,Asian Studies,0.38266666666666665,1,1,12000
+Empirical,fixed,0.05,Astronomy,0.41741666666666666,1,1,12000
+Empirical,fixed,0.05,Atmospheric Sciences and Meteorology,0.404,1,1,12000
+Empirical,fixed,0.05,Biochemistry,0.43875,1,1,12000
+Empirical,fixed,0.05,Biological Sciences,0.4395,1,1,12000
+Empirical,fixed,0.05,Biomedical Engineering,0.44233333333333336,1,1,12000
+Empirical,fixed,0.05,Biophysics,0.4285,1,1,12000
+Empirical,fixed,0.05,Biostatistics,0.39566666666666667,1,1,12000
+Empirical,fixed,0.05,Business Administration,0.426,1,1,12000
+Empirical,fixed,0.05,Cell Biology,0.44033333333333335,1,1,12000
+Empirical,fixed,0.05,Chemical Engineering,0.41491666666666666,1,1,12000
+Empirical,fixed,0.05,Chemistry,0.41341666666666665,1,1,12000
+Empirical,fixed,0.05,Civil Engineering,0.41483333333333333,1,1,12000
+Empirical,fixed,0.05,Classics and Classical Languages,0.39925,1,1,12000
+Empirical,fixed,0.05,Communication Disorders and Sciences,0.4365833333333333,1,1,12000
+Empirical,fixed,0.05,Comparative Literature,0.37283333333333335,1,1,12000
+Empirical,fixed,0.05,Computer Engineering,0.42441666666666666,1,1,12000
+Empirical,fixed,0.05,Computer Science,0.41641666666666666,1,1,12000
+Empirical,fixed,0.05,Counselor Education,0.4474166666666667,1,1,12000
+Empirical,fixed,0.05,Criminal Justice and Criminology,0.4121666666666667,1,1,12000
+Empirical,fixed,0.05,Curriculum and Instruction,0.43325,1,1,12000
+Empirical,fixed,0.05,Ecology,0.4374166666666667,1,1,12000
+Empirical,fixed,0.05,Economics,0.42783333333333334,1,1,12000
+Empirical,fixed,0.05,Education,0.4339166666666667,1,1,12000
+Empirical,fixed,0.05,Education Administration,0.43083333333333335,1,1,12000
+Empirical,fixed,0.05,Educational Psychology,0.435,1,1,12000
+Empirical,fixed,0.05,Electrical Engineering,0.40758333333333335,1,1,12000
+Empirical,fixed,0.05,English Language and Literature,0.44475,1,1,12000
+Empirical,fixed,0.05,Entomology,0.42816666666666664,1,1,12000
+Empirical,fixed,0.05,Environmental Engineering,0.41333333333333333,1,1,12000
+Empirical,fixed,0.05,Environmental Health Sciences,0.40991666666666665,1,1,12000
+Empirical,fixed,0.05,Environmental Sciences,0.44316666666666665,1,1,12000
+Empirical,fixed,0.05,Epidemiology,0.3700833333333333,1,1,12000
+Empirical,fixed,0.05,Evolutionary Biology,0.4245,1,1,12000
+Empirical,fixed,0.05,"Exercise Science, Kinesiology, Rehab, Health",0.4395833333333333,1,1,12000
+Empirical,fixed,0.05,Finance,0.44433333333333336,1,1,12000
+Empirical,fixed,0.05,Food Science,0.43683333333333335,1,1,12000
+Empirical,fixed,0.05,Forestry and Forest Resources,0.40758333333333335,1,1,12000
+Empirical,fixed,0.05,French Language and Literature,0.40775,1,1,12000
+Empirical,fixed,0.05,Gender Studies,0.41475,1,1,12000
+Empirical,fixed,0.05,Genetics,0.42075,1,1,12000
+Empirical,fixed,0.05,Geography,0.4380833333333333,1,1,12000
+Empirical,fixed,0.05,Geology,0.42925,1,1,12000
+Empirical,fixed,0.05,Germanic Languages and Literatures,0.4086666666666667,1,1,12000
+Empirical,fixed,0.05,"Health, Physical Education, Recreation",0.42675,1,1,12000
+Empirical,fixed,0.05,History,0.4225833333333333,1,1,12000
+Empirical,fixed,0.05,Horticulture,0.43191666666666667,1,1,12000
+Empirical,fixed,0.05,Human Development and Family Sciences,0.4360833333333333,1,1,12000
+Empirical,fixed,0.05,Immunology,0.438,1,1,12000
+Empirical,fixed,0.05,Industrial Engineering,0.41933333333333334,1,1,12000
+Empirical,fixed,0.05,Information Science,0.4354166666666667,1,1,12000
+Empirical,fixed,0.05,Information Technology,0.43916666666666665,1,1,12000
+Empirical,fixed,0.05,International Affairs,0.39666666666666667,1,1,12000
+Empirical,fixed,0.05,Linguistics,0.40475,1,1,12000
+Empirical,fixed,0.05,Management,0.44383333333333336,1,1,12000
+Empirical,fixed,0.05,Management Information Systems,0.44133333333333336,1,1,12000
+Empirical,fixed,0.05,Marine Sciences,0.41983333333333334,1,1,12000
+Empirical,fixed,0.05,Marketing,0.44616666666666666,1,1,12000
+Empirical,fixed,0.05,Materials Engineering,0.40675,1,1,12000
+Empirical,fixed,0.05,Mathematics,0.42575,1,1,12000
+Empirical,fixed,0.05,Mechanical Engineering,0.414,1,1,12000
+Empirical,fixed,0.05,Microbiology,0.4455,1,1,12000
+Empirical,fixed,0.05,Molecular Biology,0.4350833333333333,1,1,12000
+Empirical,fixed,0.05,Music,0.41583333333333333,1,1,12000
+Empirical,fixed,0.05,Natural Resources,0.43883333333333335,1,1,12000
+Empirical,fixed,0.05,Near and Middle Eastern Languages and Cultures,0.40275,1,1,12000
+Empirical,fixed,0.05,Neuroscience,0.4474166666666667,1,1,12000
+Empirical,fixed,0.05,Nursing,0.44766666666666666,1,1,12000
+Empirical,fixed,0.05,Nutrition Sciences,0.4399166666666667,1,1,12000
+Empirical,fixed,0.05,Operations Research,0.41841666666666666,1,1,12000
+Empirical,fixed,0.05,Pathology,0.4603333333333333,1,1,12000
+Empirical,fixed,0.05,Pharmaceutical Sciences,0.4225833333333333,1,1,12000
+Empirical,fixed,0.05,Pharmacology,0.4538333333333333,1,1,12000
+Empirical,fixed,0.05,Pharmacy,0.4125,1,1,12000
+Empirical,fixed,0.05,Philosophy,0.42583333333333334,1,1,12000
+Empirical,fixed,0.05,Physics,0.4195833333333333,1,1,12000
+Empirical,fixed,0.05,Physiology,0.45075,1,1,12000
+Empirical,fixed,0.05,Plant Pathology,0.4075,1,1,12000
+Empirical,fixed,0.05,Plant Sciences,0.4285833333333333,1,1,12000
+Empirical,fixed,0.05,Political Science,0.4185833333333333,1,1,12000
+Empirical,fixed,0.05,Psychology,0.44566666666666666,1,1,12000
+Empirical,fixed,0.05,Public Health,0.3904166666666667,1,1,12000
+Empirical,fixed,0.05,Religious Studies,0.3814166666666667,1,1,12000
+Empirical,fixed,0.05,Slavic Languages and Literatures,0.3715,1,1,12000
+Empirical,fixed,0.05,Social Work,0.42733333333333334,1,1,12000
+Empirical,fixed,0.05,Sociology,0.42675,1,1,12000
+Empirical,fixed,0.05,Soil Science,0.44125,1,1,12000
+Empirical,fixed,0.05,Spanish Language and Literature,0.43566666666666665,1,1,12000
+Empirical,fixed,0.05,Special Education,0.44033333333333335,1,1,12000
+Empirical,fixed,0.05,Speech and Hearing Sciences,0.43383333333333335,1,1,12000
+Empirical,fixed,0.05,Statistics,0.44025,1,1,12000
+Empirical,fixed,0.05,Systems Engineering,0.4241666666666667,1,1,12000
+Empirical,fixed,0.05,"Theatre Literature, History and Criticism",0.4195833333333333,1,1,12000
+Empirical,fixed,0.05,Theological Studies,0.43191666666666667,1,1,12000
+Empirical,fixed,0.05,Urban and Regional Planning,0.4115,1,1,12000
+Empirical,fixed,0.05,Veterinary Medical Sciences,0.42841666666666667,1,1,12000
+Empirical,fixed,0.1,Accounting,0.03166666666666667,1,1,12000
+Empirical,fixed,0.1,Aerospace Engineering,0.08808333333333333,1,1,12000
+Empirical,fixed,0.1,Agricultural Economics,0.11033333333333334,1,1,12000
+Empirical,fixed,0.1,Agricultural Engineering,0.05775,1,1,12000
+Empirical,fixed,0.1,Agronomy,0.1165,1,1,12000
+Empirical,fixed,0.1,Anatomy,0.014416666666666666,1,1,12000
+Empirical,fixed,0.1,Animal Sciences,0.09733333333333333,1,1,12000
+Empirical,fixed,0.1,Anthropology,0.0745,1,1,12000
+Empirical,fixed,0.1,Architecture,0.09491666666666666,1,1,12000
+Empirical,fixed,0.1,Art History and Criticism,0.12891666666666668,1,1,12000
+Empirical,fixed,0.1,Asian Languages,0.16958333333333334,1,1,12000
+Empirical,fixed,0.1,Asian Studies,0.18333333333333332,1,1,12000
+Empirical,fixed,0.1,Astronomy,0.08333333333333333,1,1,12000
+Empirical,fixed,0.1,Atmospheric Sciences and Meteorology,0.08575,1,1,12000
+Empirical,fixed,0.1,Biochemistry,0.035583333333333335,1,1,12000
+Empirical,fixed,0.1,Biological Sciences,0.02375,1,1,12000
+Empirical,fixed,0.1,Biomedical Engineering,0.03858333333333333,1,1,12000
+Empirical,fixed,0.1,Biophysics,0.04133333333333333,1,1,12000
+Empirical,fixed,0.1,Biostatistics,0.09025,1,1,12000
+Empirical,fixed,0.1,Business Administration,0.06091666666666667,1,1,12000
+Empirical,fixed,0.1,Cell Biology,0.033916666666666664,1,1,12000
+Empirical,fixed,0.1,Chemical Engineering,0.07191666666666667,1,1,12000
+Empirical,fixed,0.1,Chemistry,0.06291666666666666,1,1,12000
+Empirical,fixed,0.1,Civil Engineering,0.07475,1,1,12000
+Empirical,fixed,0.1,Classics and Classical Languages,0.11183333333333334,1,1,12000
+Empirical,fixed,0.1,Communication Disorders and Sciences,0.0495,1,1,12000
+Empirical,fixed,0.1,Comparative Literature,0.13375,1,1,12000
+Empirical,fixed,0.1,Computer Engineering,0.06,1,1,12000
+Empirical,fixed,0.1,Computer Science,0.06116666666666667,1,1,12000
+Empirical,fixed,0.1,Counselor Education,0.024916666666666667,1,1,12000
+Empirical,fixed,0.1,Criminal Justice and Criminology,0.051,1,1,12000
+Empirical,fixed,0.1,Curriculum and Instruction,0.036833333333333336,1,1,12000
+Empirical,fixed,0.1,Ecology,0.062,1,1,12000
+Empirical,fixed,0.1,Economics,0.07216666666666667,1,1,12000
+Empirical,fixed,0.1,Education,0.034333333333333334,1,1,12000
+Empirical,fixed,0.1,Education Administration,0.0285,1,1,12000
+Empirical,fixed,0.1,Educational Psychology,0.032916666666666664,1,1,12000
+Empirical,fixed,0.1,Electrical Engineering,0.07008333333333333,1,1,12000
+Empirical,fixed,0.1,English Language and Literature,0.04325,1,1,12000
+Empirical,fixed,0.1,Entomology,0.09366666666666666,1,1,12000
+Empirical,fixed,0.1,Environmental Engineering,0.07708333333333334,1,1,12000
+Empirical,fixed,0.1,Environmental Health Sciences,0.04841666666666666,1,1,12000
+Empirical,fixed,0.1,Environmental Sciences,0.0365,1,1,12000
+Empirical,fixed,0.1,Epidemiology,0.11458333333333333,1,1,12000
+Empirical,fixed,0.1,Evolutionary Biology,0.08358333333333333,1,1,12000
+Empirical,fixed,0.1,"Exercise Science, Kinesiology, Rehab, Health",0.022833333333333334,1,1,12000
+Empirical,fixed,0.1,Finance,0.035916666666666666,1,1,12000
+Empirical,fixed,0.1,Food Science,0.07733333333333334,1,1,12000
+Empirical,fixed,0.1,Forestry and Forest Resources,0.08516666666666667,1,1,12000
+Empirical,fixed,0.1,French Language and Literature,0.12041666666666667,1,1,12000
+Empirical,fixed,0.1,Gender Studies,0.081,1,1,12000
+Empirical,fixed,0.1,Genetics,0.058583333333333334,1,1,12000
+Empirical,fixed,0.1,Geography,0.05175,1,1,12000
+Empirical,fixed,0.1,Geology,0.057,1,1,12000
+Empirical,fixed,0.1,Germanic Languages and Literatures,0.12316666666666666,1,1,12000
+Empirical,fixed,0.1,"Health, Physical Education, Recreation",0.051,1,1,12000
+Empirical,fixed,0.1,History,0.09833333333333333,1,1,12000
+Empirical,fixed,0.1,Horticulture,0.12108333333333333,1,1,12000
+Empirical,fixed,0.1,Human Development and Family Sciences,0.03816666666666667,1,1,12000
+Empirical,fixed,0.1,Immunology,0.021083333333333332,1,1,12000
+Empirical,fixed,0.1,Industrial Engineering,0.07991666666666666,1,1,12000
+Empirical,fixed,0.1,Information Science,0.0475,1,1,12000
+Empirical,fixed,0.1,Information Technology,0.02825,1,1,12000
+Empirical,fixed,0.1,International Affairs,0.09666666666666666,1,1,12000
+Empirical,fixed,0.1,Linguistics,0.1085,1,1,12000
+Empirical,fixed,0.1,Management,0.037083333333333336,1,1,12000
+Empirical,fixed,0.1,Management Information Systems,0.042,1,1,12000
+Empirical,fixed,0.1,Marine Sciences,0.07591666666666666,1,1,12000
+Empirical,fixed,0.1,Marketing,0.029,1,1,12000
+Empirical,fixed,0.1,Materials Engineering,0.08258333333333333,1,1,12000
+Empirical,fixed,0.1,Mathematics,0.05658333333333333,1,1,12000
+Empirical,fixed,0.1,Mechanical Engineering,0.07683333333333334,1,1,12000
+Empirical,fixed,0.1,Microbiology,0.019416666666666665,1,1,12000
+Empirical,fixed,0.1,Molecular Biology,0.03725,1,1,12000
+Empirical,fixed,0.1,Music,0.08008333333333334,1,1,12000
+Empirical,fixed,0.1,Natural Resources,0.05541666666666667,1,1,12000
+Empirical,fixed,0.1,Near and Middle Eastern Languages and Cultures,0.15683333333333332,1,1,12000
+Empirical,fixed,0.1,Neuroscience,0.0245,1,1,12000
+Empirical,fixed,0.1,Nursing,0.016416666666666666,1,1,12000
+Empirical,fixed,0.1,Nutrition Sciences,0.036083333333333335,1,1,12000
+Empirical,fixed,0.1,Operations Research,0.07141666666666667,1,1,12000
+Empirical,fixed,0.1,Pathology,0.01175,1,1,12000
+Empirical,fixed,0.1,Pharmaceutical Sciences,0.034666666666666665,1,1,12000
+Empirical,fixed,0.1,Pharmacology,0.013416666666666667,1,1,12000
+Empirical,fixed,0.1,Pharmacy,0.05266666666666667,1,1,12000
+Empirical,fixed,0.1,Philosophy,0.06608333333333333,1,1,12000
+Empirical,fixed,0.1,Physics,0.0785,1,1,12000
+Empirical,fixed,0.1,Physiology,0.017,1,1,12000
+Empirical,fixed,0.1,Plant Pathology,0.11383333333333333,1,1,12000
+Empirical,fixed,0.1,Plant Sciences,0.0845,1,1,12000
+Empirical,fixed,0.1,Political Science,0.0715,1,1,12000
+Empirical,fixed,0.1,Psychology,0.017,1,1,12000
+Empirical,fixed,0.1,Public Health,0.06725,1,1,12000
+Empirical,fixed,0.1,Religious Studies,0.1115,1,1,12000
+Empirical,fixed,0.1,Slavic Languages and Literatures,0.16108333333333333,1,1,12000
+Empirical,fixed,0.1,Social Work,0.04958333333333333,1,1,12000
+Empirical,fixed,0.1,Sociology,0.058666666666666666,1,1,12000
+Empirical,fixed,0.1,Soil Science,0.08733333333333333,1,1,12000
+Empirical,fixed,0.1,Spanish Language and Literature,0.08466666666666667,1,1,12000
+Empirical,fixed,0.1,Special Education,0.0425,1,1,12000
+Empirical,fixed,0.1,Speech and Hearing Sciences,0.057416666666666664,1,1,12000
+Empirical,fixed,0.1,Statistics,0.04833333333333333,1,1,12000
+Empirical,fixed,0.1,Systems Engineering,0.06716666666666667,1,1,12000
+Empirical,fixed,0.1,"Theatre Literature, History and Criticism",0.07425,1,1,12000
+Empirical,fixed,0.1,Theological Studies,0.08075,1,1,12000
+Empirical,fixed,0.1,Urban and Regional Planning,0.08883333333333333,1,1,12000
+Empirical,fixed,0.1,Veterinary Medical Sciences,0.09191666666666666,1,1,12000
+Empirical,fixed,0.15,Accounting,0.0005833333333333334,0,1,12000
+Empirical,fixed,0.15,Aerospace Engineering,0.010583333333333333,1,1,12000
+Empirical,fixed,0.15,Agricultural Economics,0.0165,1,1,12000
+Empirical,fixed,0.15,Agricultural Engineering,0.0028333333333333335,0,1,12000
+Empirical,fixed,0.15,Agronomy,0.02075,1,1,12000
+Empirical,fixed,0.15,Anatomy,0.0,0,1,12000
+Empirical,fixed,0.15,Animal Sciences,0.0135,1,1,12000
+Empirical,fixed,0.15,Anthropology,0.005833333333333334,0,1,12000
+Empirical,fixed,0.15,Architecture,0.011416666666666667,1,1,12000
+Empirical,fixed,0.15,Art History and Criticism,0.027333333333333334,1,1,12000
+Empirical,fixed,0.15,Asian Languages,0.049,1,1,12000
+Empirical,fixed,0.15,Asian Studies,0.05658333333333333,1,1,12000
+Empirical,fixed,0.15,Astronomy,0.008333333333333333,1,1,12000
+Empirical,fixed,0.15,Atmospheric Sciences and Meteorology,0.010166666666666666,1,1,12000
+Empirical,fixed,0.15,Biochemistry,0.001,0,1,12000
+Empirical,fixed,0.15,Biological Sciences,0.0005,0,1,12000
+Empirical,fixed,0.15,Biomedical Engineering,0.0008333333333333334,0,1,12000
+Empirical,fixed,0.15,Biophysics,0.00125,0,1,12000
+Empirical,fixed,0.15,Biostatistics,0.013083333333333334,1,1,12000
+Empirical,fixed,0.15,Business Administration,0.0030833333333333333,0,1,12000
+Empirical,fixed,0.15,Cell Biology,0.0006666666666666666,0,1,12000
+Empirical,fixed,0.15,Chemical Engineering,0.007166666666666667,0,1,12000
+Empirical,fixed,0.15,Chemistry,0.0045,0,1,12000
+Empirical,fixed,0.15,Civil Engineering,0.0069166666666666664,0,1,12000
+Empirical,fixed,0.15,Classics and Classical Languages,0.019583333333333335,1,1,12000
+Empirical,fixed,0.15,Communication Disorders and Sciences,0.0015,0,1,12000
+Empirical,fixed,0.15,Comparative Literature,0.03,1,1,12000
+Empirical,fixed,0.15,Computer Engineering,0.00325,0,1,12000
+Empirical,fixed,0.15,Computer Science,0.003833333333333333,0,1,12000
+Empirical,fixed,0.15,Counselor Education,0.0003333333333333333,0,1,12000
+Empirical,fixed,0.15,Criminal Justice and Criminology,0.0025833333333333333,0,1,12000
+Empirical,fixed,0.15,Curriculum and Instruction,0.0006666666666666666,0,1,12000
+Empirical,fixed,0.15,Ecology,0.00425,0,1,12000
+Empirical,fixed,0.15,Economics,0.005583333333333333,0,1,12000
+Empirical,fixed,0.15,Education,0.0009166666666666666,0,1,12000
+Empirical,fixed,0.15,Education Administration,0.0004166666666666667,0,1,12000
+Empirical,fixed,0.15,Educational Psychology,0.0005833333333333334,0,1,12000
+Empirical,fixed,0.15,Electrical Engineering,0.005916666666666666,0,1,12000
+Empirical,fixed,0.15,English Language and Literature,0.0009166666666666666,0,1,12000
+Empirical,fixed,0.15,Entomology,0.01275,1,1,12000
+Empirical,fixed,0.15,Environmental Engineering,0.00825,0,1,12000
+Empirical,fixed,0.15,Environmental Health Sciences,0.0021666666666666666,0,1,12000
+Empirical,fixed,0.15,Environmental Sciences,0.0005833333333333334,0,1,12000
+Empirical,fixed,0.15,Epidemiology,0.017166666666666667,1,1,12000
+Empirical,fixed,0.15,Evolutionary Biology,0.0085,1,1,12000
+Empirical,fixed,0.15,"Exercise Science, Kinesiology, Rehab, Health",0.0003333333333333333,0,1,12000
+Empirical,fixed,0.15,Finance,0.00075,0,1,12000
+Empirical,fixed,0.15,Food Science,0.00675,0,1,12000
+Empirical,fixed,0.15,Forestry and Forest Resources,0.01025,1,1,12000
+Empirical,fixed,0.15,French Language and Literature,0.025166666666666667,1,1,12000
+Empirical,fixed,0.15,Gender Studies,0.010833333333333334,1,1,12000
+Empirical,fixed,0.15,Genetics,0.0033333333333333335,0,1,12000
+Empirical,fixed,0.15,Geography,0.0025,0,1,12000
+Empirical,fixed,0.15,Geology,0.003,0,1,12000
+Empirical,fixed,0.15,Germanic Languages and Literatures,0.0265,1,1,12000
+Empirical,fixed,0.15,"Health, Physical Education, Recreation",0.0015833333333333333,0,1,12000
+Empirical,fixed,0.15,History,0.012833333333333334,1,1,12000
+Empirical,fixed,0.15,Horticulture,0.024833333333333332,1,1,12000
+Empirical,fixed,0.15,Human Development and Family Sciences,0.0009166666666666666,0,1,12000
+Empirical,fixed,0.15,Immunology,0.0003333333333333333,0,1,12000
+Empirical,fixed,0.15,Industrial Engineering,0.009166666666666667,1,1,12000
+Empirical,fixed,0.15,Information Science,0.00125,0,1,12000
+Empirical,fixed,0.15,Information Technology,0.0003333333333333333,0,1,12000
+Empirical,fixed,0.15,International Affairs,0.012333333333333333,1,1,12000
+Empirical,fixed,0.15,Linguistics,0.01875,1,1,12000
+Empirical,fixed,0.15,Management,0.0008333333333333334,0,1,12000
+Empirical,fixed,0.15,Management Information Systems,0.00075,0,1,12000
+Empirical,fixed,0.15,Marine Sciences,0.007583333333333333,0,1,12000
+Empirical,fixed,0.15,Marketing,0.0003333333333333333,0,1,12000
+Empirical,fixed,0.15,Materials Engineering,0.011333333333333334,1,1,12000
+Empirical,fixed,0.15,Mathematics,0.0033333333333333335,0,1,12000
+Empirical,fixed,0.15,Mechanical Engineering,0.0069166666666666664,0,1,12000
+Empirical,fixed,0.15,Microbiology,0.00016666666666666666,0,1,12000
+Empirical,fixed,0.15,Molecular Biology,0.001,0,1,12000
+Empirical,fixed,0.15,Music,0.00775,0,1,12000
+Empirical,fixed,0.15,Natural Resources,0.0026666666666666666,0,1,12000
+Empirical,fixed,0.15,Near and Middle Eastern Languages and Cultures,0.0605,1,1,12000
+Empirical,fixed,0.15,Neuroscience,0.00025,0,1,12000
+Empirical,fixed,0.15,Nursing,0.00016666666666666666,0,1,12000
+Empirical,fixed,0.15,Nutrition Sciences,0.0004166666666666667,0,1,12000
+Empirical,fixed,0.15,Operations Research,0.004833333333333334,0,1,12000
+Empirical,fixed,0.15,Pathology,0.0,0,1,12000
+Empirical,fixed,0.15,Pharmaceutical Sciences,0.0010833333333333333,0,1,12000
+Empirical,fixed,0.15,Pharmacology,0.0,0,1,12000
+Empirical,fixed,0.15,Pharmacy,0.0025,0,1,12000
+Empirical,fixed,0.15,Philosophy,0.004833333333333334,0,1,12000
+Empirical,fixed,0.15,Physics,0.0065,0,1,12000
+Empirical,fixed,0.15,Physiology,0.0,0,1,12000
+Empirical,fixed,0.15,Plant Pathology,0.017583333333333333,1,1,12000
+Empirical,fixed,0.15,Plant Sciences,0.008333333333333333,1,1,12000
+Empirical,fixed,0.15,Political Science,0.005833333333333334,0,1,12000
+Empirical,fixed,0.15,Psychology,0.0,0,1,12000
+Empirical,fixed,0.15,Public Health,0.004333333333333333,0,1,12000
+Empirical,fixed,0.15,Religious Studies,0.0185,1,1,12000
+Empirical,fixed,0.15,Slavic Languages and Literatures,0.04491666666666667,1,1,12000
+Empirical,fixed,0.15,Social Work,0.0023333333333333335,0,1,12000
+Empirical,fixed,0.15,Sociology,0.0035,0,1,12000
+Empirical,fixed,0.15,Soil Science,0.009416666666666667,1,1,12000
+Empirical,fixed,0.15,Spanish Language and Literature,0.00775,0,1,12000
+Empirical,fixed,0.15,Special Education,0.001,0,1,12000
+Empirical,fixed,0.15,Speech and Hearing Sciences,0.0015833333333333333,0,1,12000
+Empirical,fixed,0.15,Statistics,0.0018333333333333333,0,1,12000
+Empirical,fixed,0.15,Systems Engineering,0.00525,0,1,12000
+Empirical,fixed,0.15,"Theatre Literature, History and Criticism",0.00475,0,1,12000
+Empirical,fixed,0.15,Theological Studies,0.008583333333333333,1,1,12000
+Empirical,fixed,0.15,Urban and Regional Planning,0.010583333333333333,1,1,12000
+Empirical,fixed,0.15,Veterinary Medical Sciences,0.012166666666666666,1,1,12000
+E,fixed,0.05,Accounting,0.4451546874999998,160,160,12000
+E,fixed,0.05,Aerospace Engineering,0.4408218749999998,160,160,12000
+E,fixed,0.05,Agricultural Economics,0.4423541666666669,160,160,12000
+E,fixed,0.05,Agricultural Engineering,0.44247552083333347,160,160,12000
+E,fixed,0.05,Agronomy,0.4375729166666666,160,160,12000
+E,fixed,0.05,Anatomy,0.45358541666666674,160,160,12000
+E,fixed,0.05,Animal Sciences,0.4383671875000002,160,160,12000
+E,fixed,0.05,Anthropology,0.4415333333333334,160,160,12000
+E,fixed,0.05,Architecture,0.4330895833333332,160,160,12000
+E,fixed,0.05,Art History and Criticism,0.4384052083333333,160,160,12000
+E,fixed,0.05,Asian Languages,0.41303906249999994,160,160,12000
+E,fixed,0.05,Asian Studies,0.4108526041666666,160,160,12000
+E,fixed,0.05,Astronomy,0.4381479166666666,160,160,12000
+E,fixed,0.05,Atmospheric Sciences and Meteorology,0.4361869791666667,160,160,12000
+E,fixed,0.05,Biochemistry,0.4432682291666664,160,160,12000
+E,fixed,0.05,Biological Sciences,0.4436750000000004,160,160,12000
+E,fixed,0.05,Biomedical Engineering,0.44344583333333326,160,160,12000
+E,fixed,0.05,Biophysics,0.43487447916666655,160,160,12000
+E,fixed,0.05,Biostatistics,0.43218020833333337,160,160,12000
+E,fixed,0.05,Business Administration,0.42963489583333336,160,160,12000
+E,fixed,0.05,Cell Biology,0.4328125000000001,160,160,12000
+E,fixed,0.05,Chemical Engineering,0.4399796874999998,160,160,12000
+E,fixed,0.05,Chemistry,0.4410744791666665,160,160,12000
+E,fixed,0.05,Civil Engineering,0.44247604166666693,160,160,12000
+E,fixed,0.05,Classics and Classical Languages,0.43496145833333344,160,160,12000
+E,fixed,0.05,Communication Disorders and Sciences,0.4481156249999998,160,160,12000
+E,fixed,0.05,Comparative Literature,0.42984010416666685,160,160,12000
+E,fixed,0.05,Computer Engineering,0.44373802083333347,160,160,12000
+E,fixed,0.05,Computer Science,0.4361916666666665,160,160,12000
+E,fixed,0.05,Counselor Education,0.44548385416666647,160,160,12000
+E,fixed,0.05,Criminal Justice and Criminology,0.4443265624999997,160,160,12000
+E,fixed,0.05,Curriculum and Instruction,0.4446406249999998,160,160,12000
+E,fixed,0.05,Ecology,0.4378635416666666,160,160,12000
+E,fixed,0.05,Economics,0.4365093750000001,160,160,12000
+E,fixed,0.05,Education,0.44012083333333313,160,160,12000
+E,fixed,0.05,Education Administration,0.44245624999999994,160,160,12000
+E,fixed,0.05,Educational Psychology,0.4377703125,160,160,12000
+E,fixed,0.05,Electrical Engineering,0.4400114583333334,160,160,12000
+E,fixed,0.05,English Language and Literature,0.44417343749999993,160,160,12000
+E,fixed,0.05,Entomology,0.43720260416666656,160,160,12000
+E,fixed,0.05,Environmental Engineering,0.44090364583333325,160,160,12000
+E,fixed,0.05,Environmental Health Sciences,0.4355979166666667,160,160,12000
+E,fixed,0.05,Environmental Sciences,0.44434739583333316,160,160,12000
+E,fixed,0.05,Epidemiology,0.4291765625,160,160,12000
+E,fixed,0.05,Evolutionary Biology,0.4257343750000001,160,160,12000
+E,fixed,0.05,"Exercise Science, Kinesiology, Rehab, Health",0.4440250000000002,160,160,12000
+E,fixed,0.05,Finance,0.4437546875000001,160,160,12000
+E,fixed,0.05,Food Science,0.4436255208333333,160,160,12000
+E,fixed,0.05,Forestry and Forest Resources,0.43692604166666654,160,160,12000
+E,fixed,0.05,French Language and Literature,0.4379546875000003,160,160,12000
+E,fixed,0.05,Gender Studies,0.4383947916666665,160,160,12000
+E,fixed,0.05,Genetics,0.4234520833333333,160,160,12000
+E,fixed,0.05,Geography,0.44290729166666676,160,160,12000
+E,fixed,0.05,Geology,0.44102291666666665,160,160,12000
+E,fixed,0.05,Germanic Languages and Literatures,0.4352328124999998,160,160,12000
+E,fixed,0.05,"Health, Physical Education, Recreation",0.4396901041666668,160,160,12000
+E,fixed,0.05,History,0.43943697916666674,160,160,12000
+E,fixed,0.05,Horticulture,0.4485718750000001,160,160,12000
+E,fixed,0.05,Human Development and Family Sciences,0.44132552083333343,160,160,12000
+E,fixed,0.05,Immunology,0.43600625,160,160,12000
+E,fixed,0.05,Industrial Engineering,0.4442947916666665,160,160,12000
+E,fixed,0.05,Information Science,0.44141145833333323,160,160,12000
+E,fixed,0.05,Information Technology,0.44439374999999987,160,160,12000
+E,fixed,0.05,International Affairs,0.4330374999999999,160,160,12000
+E,fixed,0.05,Linguistics,0.4297822916666668,160,160,12000
+E,fixed,0.05,Management,0.4402588541666665,160,160,12000
+E,fixed,0.05,Management Information Systems,0.4441953124999998,160,160,12000
+E,fixed,0.05,Marine Sciences,0.4444114583333333,160,160,12000
+E,fixed,0.05,Marketing,0.44859427083333314,160,160,12000
+E,fixed,0.05,Materials Engineering,0.4410713541666668,160,160,12000
+E,fixed,0.05,Mathematics,0.4421135416666666,160,160,12000
+E,fixed,0.05,Mechanical Engineering,0.44367760416666685,160,160,12000
+E,fixed,0.05,Microbiology,0.44270520833333327,160,160,12000
+E,fixed,0.05,Molecular Biology,0.43247083333333325,160,160,12000
+E,fixed,0.05,Music,0.4437817708333334,160,160,12000
+E,fixed,0.05,Natural Resources,0.4408760416666667,160,160,12000
+E,fixed,0.05,Near and Middle Eastern Languages and Cultures,0.42262760416666645,160,160,12000
+E,fixed,0.05,Neuroscience,0.4353088541666665,160,160,12000
+E,fixed,0.05,Nursing,0.4492630208333333,160,160,12000
+E,fixed,0.05,Nutrition Sciences,0.4406031249999998,160,160,12000
+E,fixed,0.05,Operations Research,0.4322739583333333,160,160,12000
+E,fixed,0.05,Pathology,0.4332864583333337,160,160,12000
+E,fixed,0.05,Pharmaceutical Sciences,0.4457791666666665,160,160,12000
+E,fixed,0.05,Pharmacology,0.4438260416666668,160,160,12000
+E,fixed,0.05,Pharmacy,0.44343281250000005,160,160,12000
+E,fixed,0.05,Philosophy,0.43900989583333316,160,160,12000
+E,fixed,0.05,Physics,0.4377260416666665,160,160,12000
+E,fixed,0.05,Physiology,0.44450208333333324,160,160,12000
+E,fixed,0.05,Plant Pathology,0.441864583333333,160,160,12000
+E,fixed,0.05,Plant Sciences,0.444175,160,160,12000
+E,fixed,0.05,Political Science,0.4369630208333331,160,160,12000
+E,fixed,0.05,Psychology,0.4440609375000003,160,160,12000
+E,fixed,0.05,Public Health,0.4313416666666668,160,160,12000
+E,fixed,0.05,Religious Studies,0.4434609374999998,160,160,12000
+E,fixed,0.05,Slavic Languages and Literatures,0.44215208333333356,160,160,12000
+E,fixed,0.05,Social Work,0.4431895833333333,160,160,12000
+E,fixed,0.05,Sociology,0.44363020833333333,160,160,12000
+E,fixed,0.05,Soil Science,0.44985833333333336,160,160,12000
+E,fixed,0.05,Spanish Language and Literature,0.44181145833333346,160,160,12000
+E,fixed,0.05,Special Education,0.4472260416666666,160,160,12000
+E,fixed,0.05,Speech and Hearing Sciences,0.4460119791666665,160,160,12000
+E,fixed,0.05,Statistics,0.44393802083333345,160,160,12000
+E,fixed,0.05,Systems Engineering,0.4389557291666665,160,160,12000
+E,fixed,0.05,"Theatre Literature, History and Criticism",0.43409531249999994,160,160,12000
+E,fixed,0.05,Theological Studies,0.4366979166666666,160,160,12000
+E,fixed,0.05,Urban and Regional Planning,0.4424369791666665,160,160,12000
+E,fixed,0.05,Veterinary Medical Sciences,0.44122291666666663,160,160,12000
+E,fixed,0.1,Accounting,0.01632812500000001,160,160,12000
+E,fixed,0.1,Aerospace Engineering,0.033826562499999976,160,160,12000
+E,fixed,0.1,Agricultural Economics,0.03254843750000002,160,160,12000
+E,fixed,0.1,Agricultural Engineering,0.041165625,160,160,12000
+E,fixed,0.1,Agronomy,0.044842187500000005,160,160,12000
+E,fixed,0.1,Anatomy,0.020007812499999996,160,160,12000
+E,fixed,0.1,Animal Sciences,0.02861666666666667,160,160,12000
+E,fixed,0.1,Anthropology,0.02989270833333335,160,160,12000
+E,fixed,0.1,Architecture,0.04104166666666665,160,160,12000
+E,fixed,0.1,Art History and Criticism,0.04723750000000001,160,160,12000
+E,fixed,0.1,Asian Languages,0.07861875000000003,160,160,12000
+E,fixed,0.1,Asian Studies,0.08502499999999996,160,160,12000
+E,fixed,0.1,Astronomy,0.037163541666666675,160,160,12000
+E,fixed,0.1,Atmospheric Sciences and Meteorology,0.04442812499999999,160,160,12000
+E,fixed,0.1,Biochemistry,0.02599999999999999,160,160,12000
+E,fixed,0.1,Biological Sciences,0.018359895833333334,160,160,12000
+E,fixed,0.1,Biomedical Engineering,0.03125989583333335,160,160,12000
+E,fixed,0.1,Biophysics,0.03176927083333331,160,160,12000
+E,fixed,0.1,Biostatistics,0.04695364583333333,160,160,12000
+E,fixed,0.1,Business Administration,0.047357812500000006,160,160,12000
+E,fixed,0.1,Cell Biology,0.040639583333333326,160,160,12000
+E,fixed,0.1,Chemical Engineering,0.03082708333333333,160,160,12000
+E,fixed,0.1,Chemistry,0.02801927083333334,160,160,12000
+E,fixed,0.1,Civil Engineering,0.02708906250000001,160,160,12000
+E,fixed,0.1,Classics and Classical Languages,0.03214427083333333,160,160,12000
+E,fixed,0.1,Communication Disorders and Sciences,0.02086875,160,160,12000
+E,fixed,0.1,Comparative Literature,0.054006249999999964,160,160,12000
+E,fixed,0.1,Computer Engineering,0.02928958333333334,160,160,12000
+E,fixed,0.1,Computer Science,0.03424895833333335,160,160,12000
+E,fixed,0.1,Counselor Education,0.015201562499999998,160,160,12000
+E,fixed,0.1,Criminal Justice and Criminology,0.013886979166666666,160,160,12000
+E,fixed,0.1,Curriculum and Instruction,0.017141145833333322,160,160,12000
+E,fixed,0.1,Ecology,0.0487359375,160,160,12000
+E,fixed,0.1,Economics,0.03258854166666665,160,160,12000
+E,fixed,0.1,Education,0.027515104166666665,160,160,12000
+E,fixed,0.1,Education Administration,0.01459270833333334,160,160,12000
+E,fixed,0.1,Educational Psychology,0.024363541666666676,160,160,12000
+E,fixed,0.1,Electrical Engineering,0.03295885416666667,160,160,12000
+E,fixed,0.1,English Language and Literature,0.02112968749999999,160,160,12000
+E,fixed,0.1,Entomology,0.0331744791666667,160,160,12000
+E,fixed,0.1,Environmental Engineering,0.032931770833333325,160,160,12000
+E,fixed,0.1,Environmental Health Sciences,0.0326734375,160,160,12000
+E,fixed,0.1,Environmental Sciences,0.027006770833333343,160,160,12000
+E,fixed,0.1,Epidemiology,0.04872864583333334,160,160,12000
+E,fixed,0.1,Evolutionary Biology,0.06638541666666668,160,160,12000
+E,fixed,0.1,"Exercise Science, Kinesiology, Rehab, Health",0.016297395833333336,160,160,12000
+E,fixed,0.1,Finance,0.01952395833333332,160,160,12000
+E,fixed,0.1,Food Science,0.030633333333333353,160,160,12000
+E,fixed,0.1,Forestry and Forest Resources,0.02725885416666665,160,160,12000
+E,fixed,0.1,French Language and Literature,0.0510375,160,160,12000
+E,fixed,0.1,Gender Studies,0.04875156249999997,160,160,12000
+E,fixed,0.1,Genetics,0.05606770833333332,160,160,12000
+E,fixed,0.1,Geography,0.02117604166666666,160,160,12000
+E,fixed,0.1,Geology,0.029273437499999992,160,160,12000
+E,fixed,0.1,Germanic Languages and Literatures,0.05906875,160,160,12000
+E,fixed,0.1,"Health, Physical Education, Recreation",0.015109895833333341,160,160,12000
+E,fixed,0.1,History,0.029148437500000013,160,160,12000
+E,fixed,0.1,Horticulture,0.04668489583333331,160,160,12000
+E,fixed,0.1,Human Development and Family Sciences,0.025323437499999983,160,160,12000
+E,fixed,0.1,Immunology,0.027746875000000004,160,160,12000
+E,fixed,0.1,Industrial Engineering,0.027229166666666655,160,160,12000
+E,fixed,0.1,Information Science,0.03236510416666666,160,160,12000
+E,fixed,0.1,Information Technology,0.02162291666666665,160,160,12000
+E,fixed,0.1,International Affairs,0.04176770833333332,160,160,12000
+E,fixed,0.1,Linguistics,0.054340104166666646,160,160,12000
+E,fixed,0.1,Management,0.02802708333333333,160,160,12000
+E,fixed,0.1,Management Information Systems,0.023616666666666664,160,160,12000
+E,fixed,0.1,Marine Sciences,0.03475052083333334,160,160,12000
+E,fixed,0.1,Marketing,0.017318749999999997,160,160,12000
+E,fixed,0.1,Materials Engineering,0.03571874999999997,160,160,12000
+E,fixed,0.1,Mathematics,0.026458333333333327,160,160,12000
+E,fixed,0.1,Mechanical Engineering,0.028427083333333325,160,160,12000
+E,fixed,0.1,Microbiology,0.02461510416666666,160,160,12000
+E,fixed,0.1,Molecular Biology,0.03017760416666667,160,160,12000
+E,fixed,0.1,Music,0.021954687499999993,160,160,12000
+E,fixed,0.1,Natural Resources,0.027543229166666676,160,160,12000
+E,fixed,0.1,Near and Middle Eastern Languages and Cultures,0.0914973958333333,160,160,12000
+E,fixed,0.1,Neuroscience,0.039105729166666665,160,160,12000
+E,fixed,0.1,Nursing,0.0110890625,160,160,12000
+E,fixed,0.1,Nutrition Sciences,0.024157812500000007,160,160,12000
+E,fixed,0.1,Operations Research,0.04371875,160,160,12000
+E,fixed,0.1,Pathology,0.03840312500000003,160,160,12000
+E,fixed,0.1,Pharmaceutical Sciences,0.01894375,160,160,12000
+E,fixed,0.1,Pharmacology,0.021103124999999983,160,160,12000
+E,fixed,0.1,Pharmacy,0.021429166666666676,160,160,12000
+E,fixed,0.1,Philosophy,0.02961406249999999,160,160,12000
+E,fixed,0.1,Physics,0.03541145833333333,160,160,12000
+E,fixed,0.1,Physiology,0.025529166666666676,160,160,12000
+E,fixed,0.1,Plant Pathology,0.036460416666666676,160,160,12000
+E,fixed,0.1,Plant Sciences,0.028307291666666668,160,160,12000
+E,fixed,0.1,Political Science,0.03204166666666667,160,160,12000
+E,fixed,0.1,Psychology,0.017335937500000002,160,160,12000
+E,fixed,0.1,Public Health,0.04015885416666666,160,160,12000
+E,fixed,0.1,Religious Studies,0.027750000000000007,160,160,12000
+E,fixed,0.1,Slavic Languages and Literatures,0.06398697916666665,160,160,12000
+E,fixed,0.1,Social Work,0.020856249999999993,160,160,12000
+E,fixed,0.1,Sociology,0.025819791666666665,160,160,12000
+E,fixed,0.1,Soil Science,0.030264062500000005,160,160,12000
+E,fixed,0.1,Spanish Language and Literature,0.04205729166666668,160,160,12000
+E,fixed,0.1,Special Education,0.017416666666666678,160,160,12000
+E,fixed,0.1,Speech and Hearing Sciences,0.02390104166666667,160,160,12000
+E,fixed,0.1,Statistics,0.024798958333333326,160,160,12000
+E,fixed,0.1,Systems Engineering,0.030789062499999992,160,160,12000
+E,fixed,0.1,"Theatre Literature, History and Criticism",0.03303906250000001,160,160,12000
+E,fixed,0.1,Theological Studies,0.04015104166666665,160,160,12000
+E,fixed,0.1,Urban and Regional Planning,0.03913645833333333,160,160,12000
+E,fixed,0.1,Veterinary Medical Sciences,0.03601718749999998,160,160,12000
+E,fixed,0.15,Accounting,2.6041666666666655e-05,0,160,12000
+E,fixed,0.15,Aerospace Engineering,0.0006661458333333336,0,160,12000
+E,fixed,0.15,Agricultural Economics,0.00044739583333333366,0,160,12000
+E,fixed,0.15,Agricultural Engineering,0.001108333333333334,0,160,12000
+E,fixed,0.15,Agronomy,0.0010453125000000002,0,160,12000
+E,fixed,0.15,Anatomy,0.0001583333333333335,0,160,12000
+E,fixed,0.15,Animal Sciences,0.00027343750000000024,0,160,12000
+E,fixed,0.15,Anthropology,0.0005223958333333336,0,160,12000
+E,fixed,0.15,Architecture,0.001230208333333334,0,160,12000
+E,fixed,0.15,Art History and Criticism,0.0018067708333333332,0,160,12000
+E,fixed,0.15,Asian Languages,0.007440104166666668,44,160,12000
+E,fixed,0.15,Asian Studies,0.009317708333333336,102,160,12000
+E,fixed,0.15,Astronomy,0.001005208333333334,0,160,12000
+E,fixed,0.15,Atmospheric Sciences and Meteorology,0.001449479166666668,0,160,12000
+E,fixed,0.15,Biochemistry,0.0003432291666666667,0,160,12000
+E,fixed,0.15,Biological Sciences,7.604166666666661e-05,0,160,12000
+E,fixed,0.15,Biomedical Engineering,0.0005927083333333333,0,160,12000
+E,fixed,0.15,Biophysics,0.0006005208333333337,0,160,12000
+E,fixed,0.15,Biostatistics,0.0016677083333333346,0,160,12000
+E,fixed,0.15,Business Administration,0.0021510416666666666,0,160,12000
+E,fixed,0.15,Cell Biology,0.0012953125000000002,0,160,12000
+E,fixed,0.15,Chemical Engineering,0.00047031250000000035,0,160,12000
+E,fixed,0.15,Chemistry,0.00038958333333333374,0,160,12000
+E,fixed,0.15,Civil Engineering,0.0002645833333333333,0,160,12000
+E,fixed,0.15,Classics and Classical Languages,0.000661458333333334,0,160,12000
+E,fixed,0.15,Communication Disorders and Sciences,9.270833333333336e-05,0,160,12000
+E,fixed,0.15,Comparative Literature,0.002653645833333334,0,160,12000
+E,fixed,0.15,Computer Engineering,0.0003817708333333337,0,160,12000
+E,fixed,0.15,Computer Science,0.0008390625000000004,0,160,12000
+E,fixed,0.15,Counselor Education,8.072916666666661e-05,0,160,12000
+E,fixed,0.15,Criminal Justice and Criminology,6.250000000000001e-06,0,160,12000
+E,fixed,0.15,Curriculum and Instruction,2.8645833333333333e-05,0,160,12000
+E,fixed,0.15,Ecology,0.0020812499999999993,0,160,12000
+E,fixed,0.15,Economics,0.0007432291666666671,0,160,12000
+E,fixed,0.15,Education,0.00040468750000000037,0,160,12000
+E,fixed,0.15,Education Administration,9.895833333333334e-06,0,160,12000
+E,fixed,0.15,Educational Psychology,0.00015208333333333347,0,160,12000
+E,fixed,0.15,Electrical Engineering,0.0006614583333333337,0,160,12000
+E,fixed,0.15,English Language and Literature,0.0001291666666666667,0,160,12000
+E,fixed,0.15,Entomology,0.0004098958333333336,0,160,12000
+E,fixed,0.15,Environmental Engineering,0.0006536458333333341,0,160,12000
+E,fixed,0.15,Environmental Health Sciences,0.0006239583333333337,0,160,12000
+E,fixed,0.15,Environmental Sciences,0.00036770833333333355,0,160,12000
+E,fixed,0.15,Epidemiology,0.0016072916666666672,0,160,12000
+E,fixed,0.15,Evolutionary Biology,0.004598437500000002,1,160,12000
+E,fixed,0.15,"Exercise Science, Kinesiology, Rehab, Health",3.8541666666666705e-05,0,160,12000
+E,fixed,0.15,Finance,0.00011822916666666676,0,160,12000
+E,fixed,0.15,Food Science,0.00032083333333333345,0,160,12000
+E,fixed,0.15,Forestry and Forest Resources,0.00018593750000000015,0,160,12000
+E,fixed,0.15,French Language and Literature,0.002345833333333334,0,160,12000
+E,fixed,0.15,Gender Studies,0.0021067708333333325,0,160,12000
+E,fixed,0.15,Genetics,0.0026989583333333323,0,160,12000
+E,fixed,0.15,Geography,5.572916666666671e-05,0,160,12000
+E,fixed,0.15,Geology,0.0003817708333333336,0,160,12000
+E,fixed,0.15,Germanic Languages and Literatures,0.0034911458333333326,1,160,12000
+E,fixed,0.15,"Health, Physical Education, Recreation",1.1458333333333332e-05,0,160,12000
+E,fixed,0.15,History,0.0005078125000000002,0,160,12000
+E,fixed,0.15,Horticulture,0.0011932291666666675,0,160,12000
+E,fixed,0.15,Human Development and Family Sciences,0.00024739583333333357,0,160,12000
+E,fixed,0.15,Immunology,0.0005182291666666666,0,160,12000
+E,fixed,0.15,Industrial Engineering,0.0002703125000000002,0,160,12000
+E,fixed,0.15,Information Science,0.0005458333333333333,0,160,12000
+E,fixed,0.15,Information Technology,5.520833333333339e-05,0,160,12000
+E,fixed,0.15,International Affairs,0.0012552083333333345,0,160,12000
+E,fixed,0.15,Linguistics,0.003,0,160,12000
+E,fixed,0.15,Management,0.00031666666666666703,0,160,12000
+E,fixed,0.15,Management Information Systems,0.00015000000000000026,0,160,12000
+E,fixed,0.15,Marine Sciences,0.0008963541666666675,0,160,12000
+E,fixed,0.15,Marketing,4.0625000000000046e-05,0,160,12000
+E,fixed,0.15,Materials Engineering,0.0007718750000000004,0,160,12000
+E,fixed,0.15,Mathematics,0.0003010416666666668,0,160,12000
+E,fixed,0.15,Mechanical Engineering,0.0003302083333333337,0,160,12000
+E,fixed,0.15,Microbiology,0.0002562500000000001,0,160,12000
+E,fixed,0.15,Molecular Biology,0.0006937500000000002,0,160,12000
+E,fixed,0.15,Music,0.00017656250000000002,0,160,12000
+E,fixed,0.15,Natural Resources,0.0002083333333333335,0,160,12000
+E,fixed,0.15,Near and Middle Eastern Languages and Cultures,0.010703645833333329,118,160,12000
+E,fixed,0.15,Neuroscience,0.0010828125000000007,0,160,12000
+E,fixed,0.15,Nursing,0.0,0,160,12000
+E,fixed,0.15,Nutrition Sciences,0.00015312500000000008,0,160,12000
+E,fixed,0.15,Operations Research,0.0013906250000000017,0,160,12000
+E,fixed,0.15,Pathology,0.001110416666666667,0,160,12000
+E,fixed,0.15,Pharmaceutical Sciences,4.6354166666666745e-05,0,160,12000
+E,fixed,0.15,Pharmacology,0.00015989583333333345,0,160,12000
+E,fixed,0.15,Pharmacy,8.125e-05,0,160,12000
+E,fixed,0.15,Philosophy,0.0004635416666666669,0,160,12000
+E,fixed,0.15,Physics,0.0009130208333333337,0,160,12000
+E,fixed,0.15,Physiology,0.0003083333333333338,0,160,12000
+E,fixed,0.15,Plant Pathology,0.0005151041666666674,0,160,12000
+E,fixed,0.15,Plant Sciences,0.0002119791666666668,0,160,12000
+E,fixed,0.15,Political Science,0.0006406250000000001,0,160,12000
+E,fixed,0.15,Psychology,8.645833333333322e-05,0,160,12000
+E,fixed,0.15,Public Health,0.0010609375000000007,0,160,12000
+E,fixed,0.15,Religious Studies,0.0005005208333333333,0,160,12000
+E,fixed,0.15,Slavic Languages and Literatures,0.003834895833333335,0,160,12000
+E,fixed,0.15,Social Work,0.00014218750000000006,0,160,12000
+E,fixed,0.15,Sociology,0.00030416666666666694,0,160,12000
+E,fixed,0.15,Soil Science,0.0002947916666666667,0,160,12000
+E,fixed,0.15,Spanish Language and Literature,0.0013317708333333343,0,160,12000
+E,fixed,0.15,Special Education,4.947916666666669e-05,0,160,12000
+E,fixed,0.15,Speech and Hearing Sciences,0.00013020833333333344,0,160,12000
+E,fixed,0.15,Statistics,0.00021406250000000011,0,160,12000
+E,fixed,0.15,Systems Engineering,0.00036822916666666677,0,160,12000
+E,fixed,0.15,"Theatre Literature, History and Criticism",0.0006104166666666674,0,160,12000
+E,fixed,0.15,Theological Studies,0.001027604166666667,0,160,12000
+E,fixed,0.15,Urban and Regional Planning,0.0010453125,0,160,12000
+E,fixed,0.15,Veterinary Medical Sciences,0.0005255208333333338,0,160,12000
+ER,fixed,0.05,Accounting,0.43723229166666666,160,160,12000
+ER,fixed,0.05,Aerospace Engineering,0.43597552083333335,160,160,12000
+ER,fixed,0.05,Agricultural Economics,0.4383583333333335,160,160,12000
+ER,fixed,0.05,Agricultural Engineering,0.4435749999999999,160,160,12000
+ER,fixed,0.05,Agronomy,0.42972135416666657,160,160,12000
+ER,fixed,0.05,Anatomy,0.4527604166666663,160,160,12000
+ER,fixed,0.05,Animal Sciences,0.42980052083333325,160,160,12000
+ER,fixed,0.05,Anthropology,0.43911250000000024,160,160,12000
+ER,fixed,0.05,Architecture,0.4323734374999999,160,160,12000
+ER,fixed,0.05,Art History and Criticism,0.4241932291666668,160,160,12000
+ER,fixed,0.05,Asian Languages,0.41049687499999976,160,160,12000
+ER,fixed,0.05,Asian Studies,0.4094692708333332,160,160,12000
+ER,fixed,0.05,Astronomy,0.4224562499999999,160,160,12000
+ER,fixed,0.05,Atmospheric Sciences and Meteorology,0.41865104166666667,160,160,12000
+ER,fixed,0.05,Biochemistry,0.43783385416666654,160,160,12000
+ER,fixed,0.05,Biological Sciences,0.43944947916666643,160,160,12000
+ER,fixed,0.05,Biomedical Engineering,0.4440833333333334,160,160,12000
+ER,fixed,0.05,Biophysics,0.4291145833333333,160,160,12000
+ER,fixed,0.05,Biostatistics,0.43542395833333325,160,160,12000
+ER,fixed,0.05,Business Administration,0.4383947916666667,160,160,12000
+ER,fixed,0.05,Cell Biology,0.42816614583333357,160,160,12000
+ER,fixed,0.05,Chemical Engineering,0.43612552083333317,160,160,12000
+ER,fixed,0.05,Chemistry,0.43113697916666666,160,160,12000
+ER,fixed,0.05,Civil Engineering,0.4367359375000001,160,160,12000
+ER,fixed,0.05,Classics and Classical Languages,0.4262697916666666,160,160,12000
+ER,fixed,0.05,Communication Disorders and Sciences,0.44302239583333314,160,160,12000
+ER,fixed,0.05,Comparative Literature,0.41422968750000005,160,160,12000
+ER,fixed,0.05,Computer Engineering,0.44053072916666663,160,160,12000
+ER,fixed,0.05,Computer Science,0.4330541666666667,160,160,12000
+ER,fixed,0.05,Counselor Education,0.44277083333333345,160,160,12000
+ER,fixed,0.05,Criminal Justice and Criminology,0.44260156250000016,160,160,12000
+ER,fixed,0.05,Curriculum and Instruction,0.43992447916666666,160,160,12000
+ER,fixed,0.05,Ecology,0.4313552083333332,160,160,12000
+ER,fixed,0.05,Economics,0.4226348958333335,160,160,12000
+ER,fixed,0.05,Education,0.44103749999999986,160,160,12000
+ER,fixed,0.05,Education Administration,0.4381041666666666,160,160,12000
+ER,fixed,0.05,Educational Psychology,0.4345489583333332,160,160,12000
+ER,fixed,0.05,Electrical Engineering,0.43328177083333347,160,160,12000
+ER,fixed,0.05,English Language and Literature,0.44517604166666674,160,160,12000
+ER,fixed,0.05,Entomology,0.43791875000000013,160,160,12000
+ER,fixed,0.05,Environmental Engineering,0.43453906250000013,160,160,12000
+ER,fixed,0.05,Environmental Health Sciences,0.43471406250000005,160,160,12000
+ER,fixed,0.05,Environmental Sciences,0.4429333333333334,160,160,12000
+ER,fixed,0.05,Epidemiology,0.4250338541666667,160,160,12000
+ER,fixed,0.05,Evolutionary Biology,0.41668593749999977,160,160,12000
+ER,fixed,0.05,"Exercise Science, Kinesiology, Rehab, Health",0.44390937499999994,160,160,12000
+ER,fixed,0.05,Finance,0.4436630208333332,160,160,12000
+ER,fixed,0.05,Food Science,0.4395140624999999,160,160,12000
+ER,fixed,0.05,Forestry and Forest Resources,0.4342833333333336,160,160,12000
+ER,fixed,0.05,French Language and Literature,0.4344364583333332,160,160,12000
+ER,fixed,0.05,Gender Studies,0.42603072916666684,160,160,12000
+ER,fixed,0.05,Genetics,0.4151010416666665,160,160,12000
+ER,fixed,0.05,Geography,0.43954218749999996,160,160,12000
+ER,fixed,0.05,Geology,0.421465625,160,160,12000
+ER,fixed,0.05,Germanic Languages and Literatures,0.43030000000000007,160,160,12000
+ER,fixed,0.05,"Health, Physical Education, Recreation",0.4372588541666668,160,160,12000
+ER,fixed,0.05,History,0.4321572916666665,160,160,12000
+ER,fixed,0.05,Horticulture,0.4422744791666665,160,160,12000
+ER,fixed,0.05,Human Development and Family Sciences,0.44269583333333334,160,160,12000
+ER,fixed,0.05,Immunology,0.43770364583333354,160,160,12000
+ER,fixed,0.05,Industrial Engineering,0.44083541666666637,160,160,12000
+ER,fixed,0.05,Information Science,0.44320625000000025,160,160,12000
+ER,fixed,0.05,Information Technology,0.44017395833333356,160,160,12000
+ER,fixed,0.05,International Affairs,0.41404218750000005,160,160,12000
+ER,fixed,0.05,Linguistics,0.40285937500000013,160,160,12000
+ER,fixed,0.05,Management,0.44130625000000007,160,160,12000
+ER,fixed,0.05,Management Information Systems,0.44132291666666656,160,160,12000
+ER,fixed,0.05,Marine Sciences,0.4285958333333334,160,160,12000
+ER,fixed,0.05,Marketing,0.44462291666666653,160,160,12000
+ER,fixed,0.05,Materials Engineering,0.4341697916666667,160,160,12000
+ER,fixed,0.05,Mathematics,0.4398432291666666,160,160,12000
+ER,fixed,0.05,Mechanical Engineering,0.43941041666666647,160,160,12000
+ER,fixed,0.05,Microbiology,0.4445182291666662,160,160,12000
+ER,fixed,0.05,Molecular Biology,0.4261385416666667,160,160,12000
+ER,fixed,0.05,Music,0.4393145833333333,160,160,12000
+ER,fixed,0.05,Natural Resources,0.4439145833333333,160,160,12000
+ER,fixed,0.05,Near and Middle Eastern Languages and Cultures,0.42069375000000003,160,160,12000
+ER,fixed,0.05,Neuroscience,0.43726406250000016,160,160,12000
+ER,fixed,0.05,Nursing,0.4512526041666664,160,160,12000
+ER,fixed,0.05,Nutrition Sciences,0.4395875,160,160,12000
+ER,fixed,0.05,Operations Research,0.43691770833333327,160,160,12000
+ER,fixed,0.05,Pathology,0.44390312499999984,160,160,12000
+ER,fixed,0.05,Pharmaceutical Sciences,0.4367718749999999,160,160,12000
+ER,fixed,0.05,Pharmacology,0.4454697916666669,160,160,12000
+ER,fixed,0.05,Pharmacy,0.4365885416666667,160,160,12000
+ER,fixed,0.05,Philosophy,0.4343671874999999,160,160,12000
+ER,fixed,0.05,Physics,0.42860833333333337,160,160,12000
+ER,fixed,0.05,Physiology,0.4458151041666666,160,160,12000
+ER,fixed,0.05,Plant Pathology,0.44005468750000026,160,160,12000
+ER,fixed,0.05,Plant Sciences,0.44084166666666685,160,160,12000
+ER,fixed,0.05,Political Science,0.43195260416666653,160,160,12000
+ER,fixed,0.05,Psychology,0.4449354166666667,160,160,12000
+ER,fixed,0.05,Public Health,0.4338645833333331,160,160,12000
+ER,fixed,0.05,Religious Studies,0.42712499999999987,160,160,12000
+ER,fixed,0.05,Slavic Languages and Literatures,0.41722968750000006,160,160,12000
+ER,fixed,0.05,Social Work,0.43981822916666663,160,160,12000
+ER,fixed,0.05,Sociology,0.4396958333333334,160,160,12000
+ER,fixed,0.05,Soil Science,0.4460828125000001,160,160,12000
+ER,fixed,0.05,Spanish Language and Literature,0.44184999999999997,160,160,12000
+ER,fixed,0.05,Special Education,0.44611718749999996,160,160,12000
+ER,fixed,0.05,Speech and Hearing Sciences,0.43543281249999977,160,160,12000
+ER,fixed,0.05,Statistics,0.4436968749999998,160,160,12000
+ER,fixed,0.05,Systems Engineering,0.439397395833333,160,160,12000
+ER,fixed,0.05,"Theatre Literature, History and Criticism",0.42978072916666676,160,160,12000
+ER,fixed,0.05,Theological Studies,0.42920468750000024,160,160,12000
+ER,fixed,0.05,Urban and Regional Planning,0.4364927083333332,160,160,12000
+ER,fixed,0.05,Veterinary Medical Sciences,0.4331885416666667,160,160,12000
+ER,fixed,0.1,Accounting,0.023411979166666673,160,160,12000
+ER,fixed,0.1,Aerospace Engineering,0.0390203125,160,160,12000
+ER,fixed,0.1,Agricultural Economics,0.04656562499999999,160,160,12000
+ER,fixed,0.1,Agricultural Engineering,0.03895625,160,160,12000
+ER,fixed,0.1,Agronomy,0.0625697916666667,160,160,12000
+ER,fixed,0.1,Anatomy,0.01898385416666667,160,160,12000
+ER,fixed,0.1,Animal Sciences,0.04399947916666668,160,160,12000
+ER,fixed,0.1,Anthropology,0.03697343749999998,160,160,12000
+ER,fixed,0.1,Architecture,0.04461979166666667,160,160,12000
+ER,fixed,0.1,Art History and Criticism,0.06857604166666667,160,160,12000
+ER,fixed,0.1,Asian Languages,0.09686822916666663,160,160,12000
+ER,fixed,0.1,Asian Studies,0.10362499999999997,160,160,12000
+ER,fixed,0.1,Astronomy,0.060572916666666664,160,160,12000
+ER,fixed,0.1,Atmospheric Sciences and Meteorology,0.05915624999999999,160,160,12000
+ER,fixed,0.1,Biochemistry,0.03231927083333336,160,160,12000
+ER,fixed,0.1,Biological Sciences,0.02150416666666668,160,160,12000
+ER,fixed,0.1,Biomedical Engineering,0.02879843749999998,160,160,12000
+ER,fixed,0.1,Biophysics,0.03695677083333333,160,160,12000
+ER,fixed,0.1,Biostatistics,0.043618750000000005,160,160,12000
+ER,fixed,0.1,Business Administration,0.044130729166666646,160,160,12000
+ER,fixed,0.1,Cell Biology,0.04300625000000001,160,160,12000
+ER,fixed,0.1,Chemical Engineering,0.03790208333333335,160,160,12000
+ER,fixed,0.1,Chemistry,0.04050572916666666,160,160,12000
+ER,fixed,0.1,Civil Engineering,0.03086979166666669,160,160,12000
+ER,fixed,0.1,Classics and Classical Languages,0.050686979166666646,160,160,12000
+ER,fixed,0.1,Communication Disorders and Sciences,0.02752135416666666,160,160,12000
+ER,fixed,0.1,Comparative Literature,0.07872916666666674,160,160,12000
+ER,fixed,0.1,Computer Engineering,0.03172500000000002,160,160,12000
+ER,fixed,0.1,Computer Science,0.03805989583333333,160,160,12000
+ER,fixed,0.1,Counselor Education,0.020041666666666673,160,160,12000
+ER,fixed,0.1,Criminal Justice and Criminology,0.015176562500000004,160,160,12000
+ER,fixed,0.1,Curriculum and Instruction,0.021843750000000002,160,160,12000
+ER,fixed,0.1,Ecology,0.05304270833333337,160,160,12000
+ER,fixed,0.1,Economics,0.05137239583333335,160,160,12000
+ER,fixed,0.1,Education,0.025507812499999994,160,160,12000
+ER,fixed,0.1,Education Administration,0.016964062499999998,160,160,12000
+ER,fixed,0.1,Educational Psychology,0.028510416666666684,160,160,12000
+ER,fixed,0.1,Electrical Engineering,0.03842135416666666,160,160,12000
+ER,fixed,0.1,English Language and Literature,0.027345312500000014,160,160,12000
+ER,fixed,0.1,Entomology,0.037254687500000036,160,160,12000
+ER,fixed,0.1,Environmental Engineering,0.03749218749999999,160,160,12000
+ER,fixed,0.1,Environmental Health Sciences,0.026009374999999994,160,160,12000
+ER,fixed,0.1,Environmental Sciences,0.02851406250000002,160,160,12000
+ER,fixed,0.1,Epidemiology,0.04932916666666666,160,160,12000
+ER,fixed,0.1,Evolutionary Biology,0.07083124999999998,160,160,12000
+ER,fixed,0.1,"Exercise Science, Kinesiology, Rehab, Health",0.013692187499999998,160,160,12000
+ER,fixed,0.1,Finance,0.02131614583333334,160,160,12000
+ER,fixed,0.1,Food Science,0.036429166666666686,160,160,12000
+ER,fixed,0.1,Forestry and Forest Resources,0.03409687500000001,160,160,12000
+ER,fixed,0.1,French Language and Literature,0.06642395833333337,160,160,12000
+ER,fixed,0.1,Gender Studies,0.0628,160,160,12000
+ER,fixed,0.1,Genetics,0.059986979166666635,160,160,12000
+ER,fixed,0.1,Geography,0.024679166666666662,160,160,12000
+ER,fixed,0.1,Geology,0.04875468749999999,160,160,12000
+ER,fixed,0.1,Germanic Languages and Literatures,0.07046875000000001,160,160,12000
+ER,fixed,0.1,"Health, Physical Education, Recreation",0.01894739583333333,160,160,12000
+ER,fixed,0.1,History,0.048995833333333336,160,160,12000
+ER,fixed,0.1,Horticulture,0.06028072916666664,160,160,12000
+ER,fixed,0.1,Human Development and Family Sciences,0.024247916666666647,160,160,12000
+ER,fixed,0.1,Immunology,0.023697395833333336,160,160,12000
+ER,fixed,0.1,Industrial Engineering,0.032114062500000005,160,160,12000
+ER,fixed,0.1,Information Science,0.03398489583333332,160,160,12000
+ER,fixed,0.1,Information Technology,0.025089062500000002,160,160,12000
+ER,fixed,0.1,International Affairs,0.06570520833333332,160,160,12000
+ER,fixed,0.1,Linguistics,0.08224374999999998,160,160,12000
+ER,fixed,0.1,Management,0.02897864583333335,160,160,12000
+ER,fixed,0.1,Management Information Systems,0.02747031250000001,160,160,12000
+ER,fixed,0.1,Marine Sciences,0.05073802083333336,160,160,12000
+ER,fixed,0.1,Marketing,0.021420312500000004,160,160,12000
+ER,fixed,0.1,Materials Engineering,0.044741666666666666,160,160,12000
+ER,fixed,0.1,Mathematics,0.03442708333333334,160,160,12000
+ER,fixed,0.1,Mechanical Engineering,0.03494635416666665,160,160,12000
+ER,fixed,0.1,Microbiology,0.020768229166666673,160,160,12000
+ER,fixed,0.1,Molecular Biology,0.036186458333333324,160,160,12000
+ER,fixed,0.1,Music,0.031191145833333316,160,160,12000
+ER,fixed,0.1,Natural Resources,0.029288541666666678,160,160,12000
+ER,fixed,0.1,Near and Middle Eastern Languages and Cultures,0.1057973958333333,160,160,12000
+ER,fixed,0.1,Neuroscience,0.03747656250000001,160,160,12000
+ER,fixed,0.1,Nursing,0.007047916666666668,3,160,12000
+ER,fixed,0.1,Nutrition Sciences,0.02430572916666667,160,160,12000
+ER,fixed,0.1,Operations Research,0.04207916666666663,160,160,12000
+ER,fixed,0.1,Pathology,0.022922916666666675,160,160,12000
+ER,fixed,0.1,Pharmaceutical Sciences,0.023210937499999994,160,160,12000
+ER,fixed,0.1,Pharmacology,0.01834322916666667,160,160,12000
+ER,fixed,0.1,Pharmacy,0.02500677083333333,160,160,12000
+ER,fixed,0.1,Philosophy,0.04611354166666663,160,160,12000
+ER,fixed,0.1,Physics,0.05378177083333334,160,160,12000
+ER,fixed,0.1,Physiology,0.022800000000000008,160,160,12000
+ER,fixed,0.1,Plant Pathology,0.04431354166666664,160,160,12000
+ER,fixed,0.1,Plant Sciences,0.031889062499999996,160,160,12000
+ER,fixed,0.1,Political Science,0.04336145833333333,160,160,12000
+ER,fixed,0.1,Psychology,0.017348437499999994,160,160,12000
+ER,fixed,0.1,Public Health,0.03446718750000001,160,160,12000
+ER,fixed,0.1,Religious Studies,0.04921510416666665,160,160,12000
+ER,fixed,0.1,Slavic Languages and Literatures,0.09696302083333333,160,160,12000
+ER,fixed,0.1,Social Work,0.020727604166666656,160,160,12000
+ER,fixed,0.1,Sociology,0.033415104166666675,160,160,12000
+ER,fixed,0.1,Soil Science,0.03704739583333332,160,160,12000
+ER,fixed,0.1,Spanish Language and Literature,0.05120416666666666,160,160,12000
+ER,fixed,0.1,Special Education,0.0228734375,160,160,12000
+ER,fixed,0.1,Speech and Hearing Sciences,0.03274479166666666,160,160,12000
+ER,fixed,0.1,Statistics,0.028255208333333344,160,160,12000
+ER,fixed,0.1,Systems Engineering,0.03197395833333333,160,160,12000
+ER,fixed,0.1,"Theatre Literature, History and Criticism",0.0407234375,160,160,12000
+ER,fixed,0.1,Theological Studies,0.05043072916666669,160,160,12000
+ER,fixed,0.1,Urban and Regional Planning,0.050092708333333326,160,160,12000
+ER,fixed,0.1,Veterinary Medical Sciences,0.04267864583333334,160,160,12000
+ER,fixed,0.15,Accounting,0.00015052083333333345,0,160,12000
+ER,fixed,0.15,Aerospace Engineering,0.001265104166666667,0,160,12000
+ER,fixed,0.15,Agricultural Economics,0.0014770833333333346,0,160,12000
+ER,fixed,0.15,Agricultural Engineering,0.0006906250000000004,0,160,12000
+ER,fixed,0.15,Agronomy,0.0035999999999999977,0,160,12000
+ER,fixed,0.15,Anatomy,0.00013385416666666675,0,160,12000
+ER,fixed,0.15,Animal Sciences,0.0016625000000000008,0,160,12000
+ER,fixed,0.15,Anthropology,0.0010015625000000005,0,160,12000
+ER,fixed,0.15,Architecture,0.0015005208333333346,0,160,12000
+ER,fixed,0.15,Art History and Criticism,0.004314583333333335,0,160,12000
+ER,fixed,0.15,Asian Languages,0.013727604166666671,159,160,12000
+ER,fixed,0.15,Asian Studies,0.017744791666666662,160,160,12000
+ER,fixed,0.15,Astronomy,0.003346875,0,160,12000
+ER,fixed,0.15,Atmospheric Sciences and Meteorology,0.003576562499999998,0,160,12000
+ER,fixed,0.15,Biochemistry,0.0007104166666666671,0,160,12000
+ER,fixed,0.15,Biological Sciences,0.00017916666666666672,0,160,12000
+ER,fixed,0.15,Biomedical Engineering,0.00040312500000000027,0,160,12000
+ER,fixed,0.15,Biophysics,0.0010145833333333333,0,160,12000
+ER,fixed,0.15,Biostatistics,0.001411979166666668,0,160,12000
+ER,fixed,0.15,Business Administration,0.0017177083333333345,0,160,12000
+ER,fixed,0.15,Cell Biology,0.0013390625000000004,0,160,12000
+ER,fixed,0.15,Chemical Engineering,0.001016666666666667,0,160,12000
+ER,fixed,0.15,Chemistry,0.001464062500000001,0,160,12000
+ER,fixed,0.15,Civil Engineering,0.0005958333333333338,0,160,12000
+ER,fixed,0.15,Classics and Classical Languages,0.0019213541666666673,0,160,12000
+ER,fixed,0.15,Communication Disorders and Sciences,0.00034062500000000005,0,160,12000
+ER,fixed,0.15,Comparative Literature,0.006832291666666668,30,160,12000
+ER,fixed,0.15,Computer Engineering,0.0006578125000000002,0,160,12000
+ER,fixed,0.15,Computer Science,0.0011416666666666676,0,160,12000
+ER,fixed,0.15,Counselor Education,0.00017552083333333333,0,160,12000
+ER,fixed,0.15,Criminal Justice and Criminology,7.8125e-06,0,160,12000
+ER,fixed,0.15,Curriculum and Instruction,0.00013333333333333342,0,160,12000
+ER,fixed,0.15,Ecology,0.0029723958333333312,0,160,12000
+ER,fixed,0.15,Economics,0.0022395833333333334,0,160,12000
+ER,fixed,0.15,Education,0.00020156250000000014,0,160,12000
+ER,fixed,0.15,Education Administration,4.427083333333338e-05,0,160,12000
+ER,fixed,0.15,Educational Psychology,0.00040208333333333356,0,160,12000
+ER,fixed,0.15,Electrical Engineering,0.0013265625000000007,0,160,12000
+ER,fixed,0.15,English Language and Literature,0.00042239583333333365,0,160,12000
+ER,fixed,0.15,Entomology,0.0006901041666666669,0,160,12000
+ER,fixed,0.15,Environmental Engineering,0.0012078125000000001,0,160,12000
+ER,fixed,0.15,Environmental Health Sciences,0.00036927083333333365,0,160,12000
+ER,fixed,0.15,Environmental Sciences,0.0004661458333333335,0,160,12000
+ER,fixed,0.15,Epidemiology,0.0019588541666666665,0,160,12000
+ER,fixed,0.15,Evolutionary Biology,0.006590104166666668,24,160,12000
+ER,fixed,0.15,"Exercise Science, Kinesiology, Rehab, Health",5.208333333333334e-07,0,160,12000
+ER,fixed,0.15,Finance,0.00011927083333333336,0,160,12000
+ER,fixed,0.15,Food Science,0.0006223958333333333,0,160,12000
+ER,fixed,0.15,Forestry and Forest Resources,0.0006322916666666669,0,160,12000
+ER,fixed,0.15,French Language and Literature,0.0039911458333333335,0,160,12000
+ER,fixed,0.15,Gender Studies,0.004876041666666667,7,160,12000
+ER,fixed,0.15,Genetics,0.0035302083333333322,1,160,12000
+ER,fixed,0.15,Geography,0.0001536458333333334,0,160,12000
+ER,fixed,0.15,Geology,0.002139583333333333,0,160,12000
+ER,fixed,0.15,Germanic Languages and Literatures,0.005145833333333334,4,160,12000
+ER,fixed,0.15,"Health, Physical Education, Recreation",5.208333333333338e-05,0,160,12000
+ER,fixed,0.15,History,0.0017578125000000011,0,160,12000
+ER,fixed,0.15,Horticulture,0.0029244791666666672,0,160,12000
+ER,fixed,0.15,Human Development and Family Sciences,0.00021562500000000002,0,160,12000
+ER,fixed,0.15,Immunology,0.0003645833333333334,0,160,12000
+ER,fixed,0.15,Industrial Engineering,0.00047968750000000024,0,160,12000
+ER,fixed,0.15,Information Science,0.0006250000000000008,0,160,12000
+ER,fixed,0.15,Information Technology,9.583333333333334e-05,0,160,12000
+ER,fixed,0.15,International Affairs,0.0037348958333333314,0,160,12000
+ER,fixed,0.15,Linguistics,0.008585937499999998,83,160,12000
+ER,fixed,0.15,Management,0.00032395833333333365,0,160,12000
+ER,fixed,0.15,Management Information Systems,0.00020312500000000018,0,160,12000
+ER,fixed,0.15,Marine Sciences,0.002353125,0,160,12000
+ER,fixed,0.15,Marketing,6.718750000000004e-05,0,160,12000
+ER,fixed,0.15,Materials Engineering,0.001528645833333335,0,160,12000
+ER,fixed,0.15,Mathematics,0.0008098958333333337,0,160,12000
+ER,fixed,0.15,Mechanical Engineering,0.000873958333333334,0,160,12000
+ER,fixed,0.15,Microbiology,0.0001536458333333334,0,160,12000
+ER,fixed,0.15,Molecular Biology,0.0010604166666666672,0,160,12000
+ER,fixed,0.15,Music,0.0005890625000000004,0,160,12000
+ER,fixed,0.15,Natural Resources,0.00019635416666666673,0,160,12000
+ER,fixed,0.15,Near and Middle Eastern Languages and Cultures,0.017276041666666665,160,160,12000
+ER,fixed,0.15,Neuroscience,0.0010057291666666665,0,160,12000
+ER,fixed,0.15,Nursing,0.0,0,160,12000
+ER,fixed,0.15,Nutrition Sciences,0.00012708333333333338,0,160,12000
+ER,fixed,0.15,Operations Research,0.0011218750000000011,0,160,12000
+ER,fixed,0.15,Pathology,0.0002682291666666668,0,160,12000
+ER,fixed,0.15,Pharmaceutical Sciences,0.00022708333333333334,0,160,12000
+ER,fixed,0.15,Pharmacology,8.958333333333333e-05,0,160,12000
+ER,fixed,0.15,Pharmacy,0.00029322916666666684,0,160,12000
+ER,fixed,0.15,Philosophy,0.001654166666666667,0,160,12000
+ER,fixed,0.15,Physics,0.002100000000000001,0,160,12000
+ER,fixed,0.15,Physiology,0.00016927083333333347,0,160,12000
+ER,fixed,0.15,Plant Pathology,0.0011916666666666677,0,160,12000
+ER,fixed,0.15,Plant Sciences,0.00039375000000000044,0,160,12000
+ER,fixed,0.15,Political Science,0.0015468750000000007,0,160,12000
+ER,fixed,0.15,Psychology,6.458333333333332e-05,0,160,12000
+ER,fixed,0.15,Public Health,0.0008531250000000009,0,160,12000
+ER,fixed,0.15,Religious Studies,0.002224479166666665,0,160,12000
+ER,fixed,0.15,Slavic Languages and Literatures,0.012902604166666656,159,160,12000
+ER,fixed,0.15,Social Work,8.85416666666666e-05,0,160,12000
+ER,fixed,0.15,Sociology,0.0007671875000000003,0,160,12000
+ER,fixed,0.15,Soil Science,0.0006708333333333336,0,160,12000
+ER,fixed,0.15,Spanish Language and Literature,0.0019078124999999994,0,160,12000
+ER,fixed,0.15,Special Education,0.00020416666666666673,0,160,12000
+ER,fixed,0.15,Speech and Hearing Sciences,0.0006229166666666672,0,160,12000
+ER,fixed,0.15,Statistics,0.00027395833333333336,0,160,12000
+ER,fixed,0.15,Systems Engineering,0.0003838541666666668,0,160,12000
+ER,fixed,0.15,"Theatre Literature, History and Criticism",0.0012661458333333342,0,160,12000
+ER,fixed,0.15,Theological Studies,0.002029166666666666,0,160,12000
+ER,fixed,0.15,Urban and Regional Planning,0.0019927083333333333,0,160,12000
+ER,fixed,0.15,Veterinary Medical Sciences,0.0013536458333333339,0,160,12000
+Empirical,regional,0.05,Accounting,0.3094166666666667,1,1,12000
+Empirical,regional,0.05,Aerospace Engineering,0.33441666666666664,1,1,12000
+Empirical,regional,0.05,Agricultural Economics,0.33625,1,1,12000
+Empirical,regional,0.05,Agricultural Engineering,0.32725,1,1,12000
+Empirical,regional,0.05,Agronomy,0.35691666666666666,1,1,12000
+Empirical,regional,0.05,Anatomy,0.2975,1,1,12000
+Empirical,regional,0.05,Animal Sciences,0.3314166666666667,1,1,12000
+Empirical,regional,0.05,Anthropology,0.31783333333333336,1,1,12000
+Empirical,regional,0.05,Architecture,0.34075,1,1,12000
+Empirical,regional,0.05,Art History and Criticism,0.32375,1,1,12000
+Empirical,regional,0.05,Asian Languages,0.314,1,1,12000
+Empirical,regional,0.05,Asian Studies,0.3040833333333333,1,1,12000
+Empirical,regional,0.05,Astronomy,0.32875,1,1,12000
+Empirical,regional,0.05,Atmospheric Sciences and Meteorology,0.32566666666666666,1,1,12000
+Empirical,regional,0.05,Biochemistry,0.31,1,1,12000
+Empirical,regional,0.05,Biological Sciences,0.30933333333333335,1,1,12000
+Empirical,regional,0.05,Biomedical Engineering,0.3080833333333333,1,1,12000
+Empirical,regional,0.05,Biophysics,0.30591666666666667,1,1,12000
+Empirical,regional,0.05,Biostatistics,0.31383333333333335,1,1,12000
+Empirical,regional,0.05,Business Administration,0.31875,1,1,12000
+Empirical,regional,0.05,Cell Biology,0.3075833333333333,1,1,12000
+Empirical,regional,0.05,Chemical Engineering,0.33158333333333334,1,1,12000
+Empirical,regional,0.05,Chemistry,0.31483333333333335,1,1,12000
+Empirical,regional,0.05,Civil Engineering,0.3304166666666667,1,1,12000
+Empirical,regional,0.05,Classics and Classical Languages,0.3245,1,1,12000
+Empirical,regional,0.05,Communication Disorders and Sciences,0.32558333333333334,1,1,12000
+Empirical,regional,0.05,Comparative Literature,0.29933333333333334,1,1,12000
+Empirical,regional,0.05,Computer Engineering,0.318,1,1,12000
+Empirical,regional,0.05,Computer Science,0.31583333333333335,1,1,12000
+Empirical,regional,0.05,Counselor Education,0.30241666666666667,1,1,12000
+Empirical,regional,0.05,Criminal Justice and Criminology,0.31325,1,1,12000
+Empirical,regional,0.05,Curriculum and Instruction,0.30883333333333335,1,1,12000
+Empirical,regional,0.05,Ecology,0.3363333333333333,1,1,12000
+Empirical,regional,0.05,Economics,0.32966666666666666,1,1,12000
+Empirical,regional,0.05,Education,0.3094166666666667,1,1,12000
+Empirical,regional,0.05,Education Administration,0.30425,1,1,12000
+Empirical,regional,0.05,Educational Psychology,0.3080833333333333,1,1,12000
+Empirical,regional,0.05,Electrical Engineering,0.31908333333333333,1,1,12000
+Empirical,regional,0.05,English Language and Literature,0.3084166666666667,1,1,12000
+Empirical,regional,0.05,Entomology,0.3335,1,1,12000
+Empirical,regional,0.05,Environmental Engineering,0.3284166666666667,1,1,12000
+Empirical,regional,0.05,Environmental Health Sciences,0.31466666666666665,1,1,12000
+Empirical,regional,0.05,Environmental Sciences,0.32016666666666665,1,1,12000
+Empirical,regional,0.05,Epidemiology,0.30241666666666667,1,1,12000
+Empirical,regional,0.05,Evolutionary Biology,0.334,1,1,12000
+Empirical,regional,0.05,"Exercise Science, Kinesiology, Rehab, Health",0.30283333333333334,1,1,12000
+Empirical,regional,0.05,Finance,0.3105833333333333,1,1,12000
+Empirical,regional,0.05,Food Science,0.33708333333333335,1,1,12000
+Empirical,regional,0.05,Forestry and Forest Resources,0.3328333333333333,1,1,12000
+Empirical,regional,0.05,French Language and Literature,0.32608333333333334,1,1,12000
+Empirical,regional,0.05,Gender Studies,0.3134166666666667,1,1,12000
+Empirical,regional,0.05,Genetics,0.31666666666666665,1,1,12000
+Empirical,regional,0.05,Geography,0.32558333333333334,1,1,12000
+Empirical,regional,0.05,Geology,0.3268333333333333,1,1,12000
+Empirical,regional,0.05,Germanic Languages and Literatures,0.33716666666666667,1,1,12000
+Empirical,regional,0.05,"Health, Physical Education, Recreation",0.32016666666666665,1,1,12000
+Empirical,regional,0.05,History,0.3338333333333333,1,1,12000
+Empirical,regional,0.05,Horticulture,0.34791666666666665,1,1,12000
+Empirical,regional,0.05,Human Development and Family Sciences,0.3135,1,1,12000
+Empirical,regional,0.05,Immunology,0.3035833333333333,1,1,12000
+Empirical,regional,0.05,Industrial Engineering,0.324,1,1,12000
+Empirical,regional,0.05,Information Science,0.30475,1,1,12000
+Empirical,regional,0.05,Information Technology,0.3016666666666667,1,1,12000
+Empirical,regional,0.05,International Affairs,0.31,1,1,12000
+Empirical,regional,0.05,Linguistics,0.313,1,1,12000
+Empirical,regional,0.05,Management,0.30983333333333335,1,1,12000
+Empirical,regional,0.05,Management Information Systems,0.3085,1,1,12000
+Empirical,regional,0.05,Marine Sciences,0.31758333333333333,1,1,12000
+Empirical,regional,0.05,Marketing,0.3114166666666667,1,1,12000
+Empirical,regional,0.05,Materials Engineering,0.31375,1,1,12000
+Empirical,regional,0.05,Mathematics,0.32083333333333336,1,1,12000
+Empirical,regional,0.05,Mechanical Engineering,0.32825,1,1,12000
+Empirical,regional,0.05,Microbiology,0.30541666666666667,1,1,12000
+Empirical,regional,0.05,Molecular Biology,0.30783333333333335,1,1,12000
+Empirical,regional,0.05,Music,0.32508333333333334,1,1,12000
+Empirical,regional,0.05,Natural Resources,0.3319166666666667,1,1,12000
+Empirical,regional,0.05,Near and Middle Eastern Languages and Cultures,0.33316666666666667,1,1,12000
+Empirical,regional,0.05,Neuroscience,0.30383333333333334,1,1,12000
+Empirical,regional,0.05,Nursing,0.3005833333333333,1,1,12000
+Empirical,regional,0.05,Nutrition Sciences,0.30791666666666667,1,1,12000
+Empirical,regional,0.05,Operations Research,0.31575,1,1,12000
+Empirical,regional,0.05,Pathology,0.29783333333333334,1,1,12000
+Empirical,regional,0.05,Pharmaceutical Sciences,0.31275,1,1,12000
+Empirical,regional,0.05,Pharmacology,0.292,1,1,12000
+Empirical,regional,0.05,Pharmacy,0.3189166666666667,1,1,12000
+Empirical,regional,0.05,Philosophy,0.31825,1,1,12000
+Empirical,regional,0.05,Physics,0.3314166666666667,1,1,12000
+Empirical,regional,0.05,Physiology,0.29775,1,1,12000
+Empirical,regional,0.05,Plant Pathology,0.32416666666666666,1,1,12000
+Empirical,regional,0.05,Plant Sciences,0.33741666666666664,1,1,12000
+Empirical,regional,0.05,Political Science,0.31725,1,1,12000
+Empirical,regional,0.05,Psychology,0.29291666666666666,1,1,12000
+Empirical,regional,0.05,Public Health,0.29733333333333334,1,1,12000
+Empirical,regional,0.05,Religious Studies,0.297,1,1,12000
+Empirical,regional,0.05,Slavic Languages and Literatures,0.30875,1,1,12000
+Empirical,regional,0.05,Social Work,0.32283333333333336,1,1,12000
+Empirical,regional,0.05,Sociology,0.31933333333333336,1,1,12000
+Empirical,regional,0.05,Soil Science,0.34825,1,1,12000
+Empirical,regional,0.05,Spanish Language and Literature,0.33216666666666667,1,1,12000
+Empirical,regional,0.05,Special Education,0.3140833333333333,1,1,12000
+Empirical,regional,0.05,Speech and Hearing Sciences,0.32808333333333334,1,1,12000
+Empirical,regional,0.05,Statistics,0.32083333333333336,1,1,12000
+Empirical,regional,0.05,Systems Engineering,0.3209166666666667,1,1,12000
+Empirical,regional,0.05,"Theatre Literature, History and Criticism",0.33666666666666667,1,1,12000
+Empirical,regional,0.05,Theological Studies,0.3294166666666667,1,1,12000
+Empirical,regional,0.05,Urban and Regional Planning,0.31583333333333335,1,1,12000
+Empirical,regional,0.05,Veterinary Medical Sciences,0.34041666666666665,1,1,12000
+Empirical,regional,0.1,Accounting,0.096,1,1,12000
+Empirical,regional,0.1,Aerospace Engineering,0.12658333333333333,1,1,12000
+Empirical,regional,0.1,Agricultural Economics,0.14625,1,1,12000
+Empirical,regional,0.1,Agricultural Engineering,0.125,1,1,12000
+Empirical,regional,0.1,Agronomy,0.13925,1,1,12000
+Empirical,regional,0.1,Anatomy,0.0955,1,1,12000
+Empirical,regional,0.1,Animal Sciences,0.12341666666666666,1,1,12000
+Empirical,regional,0.1,Anthropology,0.13108333333333333,1,1,12000
+Empirical,regional,0.1,Architecture,0.13708333333333333,1,1,12000
+Empirical,regional,0.1,Art History and Criticism,0.13383333333333333,1,1,12000
+Empirical,regional,0.1,Asian Languages,0.16116666666666668,1,1,12000
+Empirical,regional,0.1,Asian Studies,0.17416666666666666,1,1,12000
+Empirical,regional,0.1,Astronomy,0.11525,1,1,12000
+Empirical,regional,0.1,Atmospheric Sciences and Meteorology,0.12608333333333333,1,1,12000
+Empirical,regional,0.1,Biochemistry,0.10975,1,1,12000
+Empirical,regional,0.1,Biological Sciences,0.111,1,1,12000
+Empirical,regional,0.1,Biomedical Engineering,0.10891666666666666,1,1,12000
+Empirical,regional,0.1,Biophysics,0.10575,1,1,12000
+Empirical,regional,0.1,Biostatistics,0.12783333333333333,1,1,12000
+Empirical,regional,0.1,Business Administration,0.11716666666666667,1,1,12000
+Empirical,regional,0.1,Cell Biology,0.10441666666666667,1,1,12000
+Empirical,regional,0.1,Chemical Engineering,0.12466666666666666,1,1,12000
+Empirical,regional,0.1,Chemistry,0.11533333333333333,1,1,12000
+Empirical,regional,0.1,Civil Engineering,0.125,1,1,12000
+Empirical,regional,0.1,Classics and Classical Languages,0.13133333333333333,1,1,12000
+Empirical,regional,0.1,Communication Disorders and Sciences,0.11325,1,1,12000
+Empirical,regional,0.1,Comparative Literature,0.14375,1,1,12000
+Empirical,regional,0.1,Computer Engineering,0.11408333333333333,1,1,12000
+Empirical,regional,0.1,Computer Science,0.115,1,1,12000
+Empirical,regional,0.1,Counselor Education,0.09133333333333334,1,1,12000
+Empirical,regional,0.1,Criminal Justice and Criminology,0.10716666666666666,1,1,12000
+Empirical,regional,0.1,Curriculum and Instruction,0.103,1,1,12000
+Empirical,regional,0.1,Ecology,0.12275,1,1,12000
+Empirical,regional,0.1,Economics,0.1175,1,1,12000
+Empirical,regional,0.1,Education,0.09941666666666667,1,1,12000
+Empirical,regional,0.1,Education Administration,0.10025,1,1,12000
+Empirical,regional,0.1,Educational Psychology,0.10883333333333334,1,1,12000
+Empirical,regional,0.1,Electrical Engineering,0.11866666666666667,1,1,12000
+Empirical,regional,0.1,English Language and Literature,0.11091666666666666,1,1,12000
+Empirical,regional,0.1,Entomology,0.12966666666666668,1,1,12000
+Empirical,regional,0.1,Environmental Engineering,0.12433333333333334,1,1,12000
+Empirical,regional,0.1,Environmental Health Sciences,0.11191666666666666,1,1,12000
+Empirical,regional,0.1,Environmental Sciences,0.11425,1,1,12000
+Empirical,regional,0.1,Epidemiology,0.13616666666666666,1,1,12000
+Empirical,regional,0.1,Evolutionary Biology,0.12658333333333333,1,1,12000
+Empirical,regional,0.1,"Exercise Science, Kinesiology, Rehab, Health",0.09891666666666667,1,1,12000
+Empirical,regional,0.1,Finance,0.112,1,1,12000
+Empirical,regional,0.1,Food Science,0.11975,1,1,12000
+Empirical,regional,0.1,Forestry and Forest Resources,0.11883333333333333,1,1,12000
+Empirical,regional,0.1,French Language and Literature,0.13716666666666666,1,1,12000
+Empirical,regional,0.1,Gender Studies,0.11416666666666667,1,1,12000
+Empirical,regional,0.1,Genetics,0.10966666666666666,1,1,12000
+Empirical,regional,0.1,Geography,0.1155,1,1,12000
+Empirical,regional,0.1,Geology,0.12233333333333334,1,1,12000
+Empirical,regional,0.1,Germanic Languages and Literatures,0.13525,1,1,12000
+Empirical,regional,0.1,"Health, Physical Education, Recreation",0.10016666666666667,1,1,12000
+Empirical,regional,0.1,History,0.12933333333333333,1,1,12000
+Empirical,regional,0.1,Horticulture,0.14583333333333334,1,1,12000
+Empirical,regional,0.1,Human Development and Family Sciences,0.11158333333333334,1,1,12000
+Empirical,regional,0.1,Immunology,0.11041666666666666,1,1,12000
+Empirical,regional,0.1,Industrial Engineering,0.12325,1,1,12000
+Empirical,regional,0.1,Information Science,0.10191666666666667,1,1,12000
+Empirical,regional,0.1,Information Technology,0.09983333333333333,1,1,12000
+Empirical,regional,0.1,International Affairs,0.12266666666666666,1,1,12000
+Empirical,regional,0.1,Linguistics,0.12366666666666666,1,1,12000
+Empirical,regional,0.1,Management,0.11533333333333333,1,1,12000
+Empirical,regional,0.1,Management Information Systems,0.09991666666666667,1,1,12000
+Empirical,regional,0.1,Marine Sciences,0.11075,1,1,12000
+Empirical,regional,0.1,Marketing,0.0965,1,1,12000
+Empirical,regional,0.1,Materials Engineering,0.12166666666666667,1,1,12000
+Empirical,regional,0.1,Mathematics,0.11575,1,1,12000
+Empirical,regional,0.1,Mechanical Engineering,0.12041666666666667,1,1,12000
+Empirical,regional,0.1,Microbiology,0.11166666666666666,1,1,12000
+Empirical,regional,0.1,Molecular Biology,0.11066666666666666,1,1,12000
+Empirical,regional,0.1,Music,0.125,1,1,12000
+Empirical,regional,0.1,Natural Resources,0.13658333333333333,1,1,12000
+Empirical,regional,0.1,Near and Middle Eastern Languages and Cultures,0.15708333333333332,1,1,12000
+Empirical,regional,0.1,Neuroscience,0.09983333333333333,1,1,12000
+Empirical,regional,0.1,Nursing,0.09725,1,1,12000
+Empirical,regional,0.1,Nutrition Sciences,0.10841666666666666,1,1,12000
+Empirical,regional,0.1,Operations Research,0.122,1,1,12000
+Empirical,regional,0.1,Pathology,0.1065,1,1,12000
+Empirical,regional,0.1,Pharmaceutical Sciences,0.108,1,1,12000
+Empirical,regional,0.1,Pharmacology,0.098,1,1,12000
+Empirical,regional,0.1,Pharmacy,0.1145,1,1,12000
+Empirical,regional,0.1,Philosophy,0.1085,1,1,12000
+Empirical,regional,0.1,Physics,0.1115,1,1,12000
+Empirical,regional,0.1,Physiology,0.10383333333333333,1,1,12000
+Empirical,regional,0.1,Plant Pathology,0.1375,1,1,12000
+Empirical,regional,0.1,Plant Sciences,0.12925,1,1,12000
+Empirical,regional,0.1,Political Science,0.11766666666666667,1,1,12000
+Empirical,regional,0.1,Psychology,0.10458333333333333,1,1,12000
+Empirical,regional,0.1,Public Health,0.10991666666666666,1,1,12000
+Empirical,regional,0.1,Religious Studies,0.13608333333333333,1,1,12000
+Empirical,regional,0.1,Slavic Languages and Literatures,0.15458333333333332,1,1,12000
+Empirical,regional,0.1,Social Work,0.112,1,1,12000
+Empirical,regional,0.1,Sociology,0.113,1,1,12000
+Empirical,regional,0.1,Soil Science,0.13633333333333333,1,1,12000
+Empirical,regional,0.1,Spanish Language and Literature,0.13033333333333333,1,1,12000
+Empirical,regional,0.1,Special Education,0.10416666666666667,1,1,12000
+Empirical,regional,0.1,Speech and Hearing Sciences,0.1115,1,1,12000
+Empirical,regional,0.1,Statistics,0.11483333333333333,1,1,12000
+Empirical,regional,0.1,Systems Engineering,0.1165,1,1,12000
+Empirical,regional,0.1,"Theatre Literature, History and Criticism",0.11833333333333333,1,1,12000
+Empirical,regional,0.1,Theological Studies,0.13083333333333333,1,1,12000
+Empirical,regional,0.1,Urban and Regional Planning,0.12516666666666668,1,1,12000
+Empirical,regional,0.1,Veterinary Medical Sciences,0.13466666666666666,1,1,12000
+Empirical,regional,0.15,Accounting,0.06691666666666667,1,1,12000
+Empirical,regional,0.15,Aerospace Engineering,0.07666666666666666,1,1,12000
+Empirical,regional,0.15,Agricultural Economics,0.07858333333333334,1,1,12000
+Empirical,regional,0.15,Agricultural Engineering,0.07508333333333334,1,1,12000
+Empirical,regional,0.15,Agronomy,0.07291666666666667,1,1,12000
+Empirical,regional,0.15,Anatomy,0.06325,1,1,12000
+Empirical,regional,0.15,Animal Sciences,0.074,1,1,12000
+Empirical,regional,0.15,Anthropology,0.06666666666666667,1,1,12000
+Empirical,regional,0.15,Architecture,0.073,1,1,12000
+Empirical,regional,0.15,Art History and Criticism,0.0805,1,1,12000
+Empirical,regional,0.15,Asian Languages,0.08866666666666667,1,1,12000
+Empirical,regional,0.15,Asian Studies,0.08733333333333333,1,1,12000
+Empirical,regional,0.15,Astronomy,0.0705,1,1,12000
+Empirical,regional,0.15,Atmospheric Sciences and Meteorology,0.06608333333333333,1,1,12000
+Empirical,regional,0.15,Biochemistry,0.06816666666666667,1,1,12000
+Empirical,regional,0.15,Biological Sciences,0.0735,1,1,12000
+Empirical,regional,0.15,Biomedical Engineering,0.07183333333333333,1,1,12000
+Empirical,regional,0.15,Biophysics,0.0705,1,1,12000
+Empirical,regional,0.15,Biostatistics,0.07308333333333333,1,1,12000
+Empirical,regional,0.15,Business Administration,0.06808333333333333,1,1,12000
+Empirical,regional,0.15,Cell Biology,0.07358333333333333,1,1,12000
+Empirical,regional,0.15,Chemical Engineering,0.06441666666666666,1,1,12000
+Empirical,regional,0.15,Chemistry,0.06975,1,1,12000
+Empirical,regional,0.15,Civil Engineering,0.07275,1,1,12000
+Empirical,regional,0.15,Classics and Classical Languages,0.079,1,1,12000
+Empirical,regional,0.15,Communication Disorders and Sciences,0.06016666666666667,1,1,12000
+Empirical,regional,0.15,Comparative Literature,0.08133333333333333,1,1,12000
+Empirical,regional,0.15,Computer Engineering,0.0725,1,1,12000
+Empirical,regional,0.15,Computer Science,0.07566666666666666,1,1,12000
+Empirical,regional,0.15,Counselor Education,0.052333333333333336,1,1,12000
+Empirical,regional,0.15,Criminal Justice and Criminology,0.06466666666666666,1,1,12000
+Empirical,regional,0.15,Curriculum and Instruction,0.06116666666666667,1,1,12000
+Empirical,regional,0.15,Ecology,0.06975,1,1,12000
+Empirical,regional,0.15,Economics,0.07516666666666667,1,1,12000
+Empirical,regional,0.15,Education,0.065,1,1,12000
+Empirical,regional,0.15,Education Administration,0.06625,1,1,12000
+Empirical,regional,0.15,Educational Psychology,0.0605,1,1,12000
+Empirical,regional,0.15,Electrical Engineering,0.07458333333333333,1,1,12000
+Empirical,regional,0.15,English Language and Literature,0.067,1,1,12000
+Empirical,regional,0.15,Entomology,0.07208333333333333,1,1,12000
+Empirical,regional,0.15,Environmental Engineering,0.07383333333333333,1,1,12000
+Empirical,regional,0.15,Environmental Health Sciences,0.06108333333333334,1,1,12000
+Empirical,regional,0.15,Environmental Sciences,0.06983333333333333,1,1,12000
+Empirical,regional,0.15,Epidemiology,0.06808333333333333,1,1,12000
+Empirical,regional,0.15,Evolutionary Biology,0.07833333333333334,1,1,12000
+Empirical,regional,0.15,"Exercise Science, Kinesiology, Rehab, Health",0.06191666666666667,1,1,12000
+Empirical,regional,0.15,Finance,0.06183333333333333,1,1,12000
+Empirical,regional,0.15,Food Science,0.06091666666666667,1,1,12000
+Empirical,regional,0.15,Forestry and Forest Resources,0.06325,1,1,12000
+Empirical,regional,0.15,French Language and Literature,0.07991666666666666,1,1,12000
+Empirical,regional,0.15,Gender Studies,0.06025,1,1,12000
+Empirical,regional,0.15,Genetics,0.07466666666666667,1,1,12000
+Empirical,regional,0.15,Geography,0.07641666666666666,1,1,12000
+Empirical,regional,0.15,Geology,0.06158333333333333,1,1,12000
+Empirical,regional,0.15,Germanic Languages and Literatures,0.08125,1,1,12000
+Empirical,regional,0.15,"Health, Physical Education, Recreation",0.06241666666666667,1,1,12000
+Empirical,regional,0.15,History,0.07683333333333334,1,1,12000
+Empirical,regional,0.15,Horticulture,0.06816666666666667,1,1,12000
+Empirical,regional,0.15,Human Development and Family Sciences,0.06141666666666667,1,1,12000
+Empirical,regional,0.15,Immunology,0.07266666666666667,1,1,12000
+Empirical,regional,0.15,Industrial Engineering,0.06441666666666666,1,1,12000
+Empirical,regional,0.15,Information Science,0.07025,1,1,12000
+Empirical,regional,0.15,Information Technology,0.07216666666666667,1,1,12000
+Empirical,regional,0.15,International Affairs,0.07166666666666667,1,1,12000
+Empirical,regional,0.15,Linguistics,0.07708333333333334,1,1,12000
+Empirical,regional,0.15,Management,0.06475,1,1,12000
+Empirical,regional,0.15,Management Information Systems,0.07191666666666667,1,1,12000
+Empirical,regional,0.15,Marine Sciences,0.06466666666666666,1,1,12000
+Empirical,regional,0.15,Marketing,0.06966666666666667,1,1,12000
+Empirical,regional,0.15,Materials Engineering,0.075,1,1,12000
+Empirical,regional,0.15,Mathematics,0.06816666666666667,1,1,12000
+Empirical,regional,0.15,Mechanical Engineering,0.07641666666666666,1,1,12000
+Empirical,regional,0.15,Microbiology,0.07125,1,1,12000
+Empirical,regional,0.15,Molecular Biology,0.07491666666666667,1,1,12000
+Empirical,regional,0.15,Music,0.05591666666666667,1,1,12000
+Empirical,regional,0.15,Natural Resources,0.07075,1,1,12000
+Empirical,regional,0.15,Near and Middle Eastern Languages and Cultures,0.09758333333333333,1,1,12000
+Empirical,regional,0.15,Neuroscience,0.06833333333333333,1,1,12000
+Empirical,regional,0.15,Nursing,0.062,1,1,12000
+Empirical,regional,0.15,Nutrition Sciences,0.06125,1,1,12000
+Empirical,regional,0.15,Operations Research,0.07166666666666667,1,1,12000
+Empirical,regional,0.15,Pathology,0.057583333333333334,1,1,12000
+Empirical,regional,0.15,Pharmaceutical Sciences,0.07283333333333333,1,1,12000
+Empirical,regional,0.15,Pharmacology,0.06966666666666667,1,1,12000
+Empirical,regional,0.15,Pharmacy,0.06591666666666667,1,1,12000
+Empirical,regional,0.15,Philosophy,0.06708333333333333,1,1,12000
+Empirical,regional,0.15,Physics,0.07133333333333333,1,1,12000
+Empirical,regional,0.15,Physiology,0.07016666666666667,1,1,12000
+Empirical,regional,0.15,Plant Pathology,0.07483333333333334,1,1,12000
+Empirical,regional,0.15,Plant Sciences,0.074,1,1,12000
+Empirical,regional,0.15,Political Science,0.07483333333333334,1,1,12000
+Empirical,regional,0.15,Psychology,0.06966666666666667,1,1,12000
+Empirical,regional,0.15,Public Health,0.0755,1,1,12000
+Empirical,regional,0.15,Religious Studies,0.08358333333333333,1,1,12000
+Empirical,regional,0.15,Slavic Languages and Literatures,0.08825,1,1,12000
+Empirical,regional,0.15,Social Work,0.06258333333333334,1,1,12000
+Empirical,regional,0.15,Sociology,0.06333333333333334,1,1,12000
+Empirical,regional,0.15,Soil Science,0.06475,1,1,12000
+Empirical,regional,0.15,Spanish Language and Literature,0.066,1,1,12000
+Empirical,regional,0.15,Special Education,0.05341666666666667,1,1,12000
+Empirical,regional,0.15,Speech and Hearing Sciences,0.05358333333333333,1,1,12000
+Empirical,regional,0.15,Statistics,0.07191666666666667,1,1,12000
+Empirical,regional,0.15,Systems Engineering,0.06508333333333334,1,1,12000
+Empirical,regional,0.15,"Theatre Literature, History and Criticism",0.06416666666666666,1,1,12000
+Empirical,regional,0.15,Theological Studies,0.08133333333333333,1,1,12000
+Empirical,regional,0.15,Urban and Regional Planning,0.0695,1,1,12000
+Empirical,regional,0.15,Veterinary Medical Sciences,0.07116666666666667,1,1,12000
+E,regional,0.05,Accounting,0.2960906250000001,160,160,12000
+E,regional,0.05,Aerospace Engineering,0.3081385416666666,160,160,12000
+E,regional,0.05,Agricultural Economics,0.31188750000000004,160,160,12000
+E,regional,0.05,Agricultural Engineering,0.31373385416666644,160,160,12000
+E,regional,0.05,Agronomy,0.3135119791666668,160,160,12000
+E,regional,0.05,Anatomy,0.2992609375,160,160,12000
+E,regional,0.05,Animal Sciences,0.3066421875000001,160,160,12000
+E,regional,0.05,Anthropology,0.3056781249999999,160,160,12000
+E,regional,0.05,Architecture,0.31072083333333333,160,160,12000
+E,regional,0.05,Art History and Criticism,0.3145302083333334,160,160,12000
+E,regional,0.05,Asian Languages,0.31412135416666664,160,160,12000
+E,regional,0.05,Asian Studies,0.31645885416666675,160,160,12000
+E,regional,0.05,Astronomy,0.3083833333333332,160,160,12000
+E,regional,0.05,Atmospheric Sciences and Meteorology,0.3169416666666668,160,160,12000
+E,regional,0.05,Biochemistry,0.3021848958333334,160,160,12000
+E,regional,0.05,Biological Sciences,0.2969026041666668,160,160,12000
+E,regional,0.05,Biomedical Engineering,0.30347812500000015,160,160,12000
+E,regional,0.05,Biophysics,0.3023276041666666,160,160,12000
+E,regional,0.05,Biostatistics,0.30901927083333336,160,160,12000
+E,regional,0.05,Business Administration,0.31532239583333344,160,160,12000
+E,regional,0.05,Cell Biology,0.3081760416666665,160,160,12000
+E,regional,0.05,Chemical Engineering,0.3065651041666664,160,160,12000
+E,regional,0.05,Chemistry,0.3031416666666668,160,160,12000
+E,regional,0.05,Civil Engineering,0.30491197916666646,160,160,12000
+E,regional,0.05,Classics and Classical Languages,0.30426770833333333,160,160,12000
+E,regional,0.05,Communication Disorders and Sciences,0.3028140625,160,160,12000
+E,regional,0.05,Comparative Literature,0.31905,160,160,12000
+E,regional,0.05,Computer Engineering,0.3047687499999999,160,160,12000
+E,regional,0.05,Computer Science,0.3055671875,160,160,12000
+E,regional,0.05,Counselor Education,0.2960442708333333,160,160,12000
+E,regional,0.05,Criminal Justice and Criminology,0.29136093750000003,160,160,12000
+E,regional,0.05,Curriculum and Instruction,0.29668281250000006,160,160,12000
+E,regional,0.05,Ecology,0.3202760416666667,160,160,12000
+E,regional,0.05,Economics,0.3054546874999999,160,160,12000
+E,regional,0.05,Education,0.30433854166666663,160,160,12000
+E,regional,0.05,Education Administration,0.2937453124999999,160,160,12000
+E,regional,0.05,Educational Psychology,0.3018562499999998,160,160,12000
+E,regional,0.05,Electrical Engineering,0.30701458333333354,160,160,12000
+E,regional,0.05,English Language and Literature,0.29893854166666667,160,160,12000
+E,regional,0.05,Entomology,0.30899218749999996,160,160,12000
+E,regional,0.05,Environmental Engineering,0.3083083333333334,160,160,12000
+E,regional,0.05,Environmental Health Sciences,0.30871406250000005,160,160,12000
+E,regional,0.05,Environmental Sciences,0.30557083333333324,160,160,12000
+E,regional,0.05,Epidemiology,0.3099854166666668,160,160,12000
+E,regional,0.05,Evolutionary Biology,0.32068906249999996,160,160,12000
+E,regional,0.05,"Exercise Science, Kinesiology, Rehab, Health",0.2936635416666667,160,160,12000
+E,regional,0.05,Finance,0.2966916666666667,160,160,12000
+E,regional,0.05,Food Science,0.3079375000000001,160,160,12000
+E,regional,0.05,Forestry and Forest Resources,0.30776770833333345,160,160,12000
+E,regional,0.05,French Language and Literature,0.3184843750000002,160,160,12000
+E,regional,0.05,Gender Studies,0.31493749999999976,160,160,12000
+E,regional,0.05,Genetics,0.31076562499999993,160,160,12000
+E,regional,0.05,Geography,0.30051145833333337,160,160,12000
+E,regional,0.05,Geology,0.3062369791666667,160,160,12000
+E,regional,0.05,Germanic Languages and Literatures,0.32180885416666666,160,160,12000
+E,regional,0.05,"Health, Physical Education, Recreation",0.29397291666666653,160,160,12000
+E,regional,0.05,History,0.30302708333333334,160,160,12000
+E,regional,0.05,Horticulture,0.3228291666666668,160,160,12000
+E,regional,0.05,Human Development and Family Sciences,0.30495208333333335,160,160,12000
+E,regional,0.05,Immunology,0.30336458333333316,160,160,12000
+E,regional,0.05,Industrial Engineering,0.3034874999999998,160,160,12000
+E,regional,0.05,Information Science,0.3030510416666665,160,160,12000
+E,regional,0.05,Information Technology,0.2993489583333336,160,160,12000
+E,regional,0.05,International Affairs,0.3071942708333335,160,160,12000
+E,regional,0.05,Linguistics,0.3173979166666665,160,160,12000
+E,regional,0.05,Management,0.30215208333333327,160,160,12000
+E,regional,0.05,Management Information Systems,0.2983552083333333,160,160,12000
+E,regional,0.05,Marine Sciences,0.3076125000000001,160,160,12000
+E,regional,0.05,Marketing,0.29645937499999986,160,160,12000
+E,regional,0.05,Materials Engineering,0.31016875000000005,160,160,12000
+E,regional,0.05,Mathematics,0.30264635416666674,160,160,12000
+E,regional,0.05,Mechanical Engineering,0.30520677083333336,160,160,12000
+E,regional,0.05,Microbiology,0.2997203125,160,160,12000
+E,regional,0.05,Molecular Biology,0.3016119791666666,160,160,12000
+E,regional,0.05,Music,0.3005447916666667,160,160,12000
+E,regional,0.05,Natural Resources,0.3076369791666665,160,160,12000
+E,regional,0.05,Near and Middle Eastern Languages and Cultures,0.32610833333333333,160,160,12000
+E,regional,0.05,Neuroscience,0.3100822916666667,160,160,12000
+E,regional,0.05,Nursing,0.28742239583333334,160,160,12000
+E,regional,0.05,Nutrition Sciences,0.29973437500000016,160,160,12000
+E,regional,0.05,Operations Research,0.31014791666666663,160,160,12000
+E,regional,0.05,Pathology,0.30689583333333326,160,160,12000
+E,regional,0.05,Pharmaceutical Sciences,0.2980989583333332,160,160,12000
+E,regional,0.05,Pharmacology,0.2958109375000001,160,160,12000
+E,regional,0.05,Pharmacy,0.2999869791666666,160,160,12000
+E,regional,0.05,Philosophy,0.30205104166666674,160,160,12000
+E,regional,0.05,Physics,0.3080526041666666,160,160,12000
+E,regional,0.05,Physiology,0.3014776041666667,160,160,12000
+E,regional,0.05,Plant Pathology,0.3138781250000001,160,160,12000
+E,regional,0.05,Plant Sciences,0.3086432291666668,160,160,12000
+E,regional,0.05,Political Science,0.3042411458333332,160,160,12000
+E,regional,0.05,Psychology,0.2963083333333333,160,160,12000
+E,regional,0.05,Public Health,0.3064427083333334,160,160,12000
+E,regional,0.05,Religious Studies,0.30169583333333333,160,160,12000
+E,regional,0.05,Slavic Languages and Literatures,0.32580625000000013,160,160,12000
+E,regional,0.05,Social Work,0.29614791666666673,160,160,12000
+E,regional,0.05,Sociology,0.3032421875000002,160,160,12000
+E,regional,0.05,Soil Science,0.31464010416666666,160,160,12000
+E,regional,0.05,Spanish Language and Literature,0.31350833333333306,160,160,12000
+E,regional,0.05,Special Education,0.297334375,160,160,12000
+E,regional,0.05,Speech and Hearing Sciences,0.3043562500000001,160,160,12000
+E,regional,0.05,Statistics,0.3037244791666665,160,160,12000
+E,regional,0.05,Systems Engineering,0.30304062499999984,160,160,12000
+E,regional,0.05,"Theatre Literature, History and Criticism",0.30626927083333333,160,160,12000
+E,regional,0.05,Theological Studies,0.30595625000000015,160,160,12000
+E,regional,0.05,Urban and Regional Planning,0.3100692708333336,160,160,12000
+E,regional,0.05,Veterinary Medical Sciences,0.31249166666666656,160,160,12000
+E,regional,0.1,Accounting,0.10739375000000002,160,160,12000
+E,regional,0.1,Aerospace Engineering,0.10910052083333337,160,160,12000
+E,regional,0.1,Agricultural Economics,0.11162968750000002,160,160,12000
+E,regional,0.1,Agricultural Engineering,0.11142708333333333,160,160,12000
+E,regional,0.1,Agronomy,0.11423593750000005,160,160,12000
+E,regional,0.1,Anatomy,0.10133802083333329,160,160,12000
+E,regional,0.1,Animal Sciences,0.11398541666666664,160,160,12000
+E,regional,0.1,Anthropology,0.11000416666666668,160,160,12000
+E,regional,0.1,Architecture,0.1197223958333333,160,160,12000
+E,regional,0.1,Art History and Criticism,0.11044791666666665,160,160,12000
+E,regional,0.1,Asian Languages,0.11509999999999994,160,160,12000
+E,regional,0.1,Asian Studies,0.11420833333333333,160,160,12000
+E,regional,0.1,Astronomy,0.11055468749999997,160,160,12000
+E,regional,0.1,Atmospheric Sciences and Meteorology,0.11441614583333337,160,160,12000
+E,regional,0.1,Biochemistry,0.1111739583333333,160,160,12000
+E,regional,0.1,Biological Sciences,0.10968229166666661,160,160,12000
+E,regional,0.1,Biomedical Engineering,0.1036848958333334,160,160,12000
+E,regional,0.1,Biophysics,0.10498593750000004,160,160,12000
+E,regional,0.1,Biostatistics,0.10560312499999998,160,160,12000
+E,regional,0.1,Business Administration,0.10756718749999994,160,160,12000
+E,regional,0.1,Cell Biology,0.1074317708333334,160,160,12000
+E,regional,0.1,Chemical Engineering,0.10896406249999999,160,160,12000
+E,regional,0.1,Chemistry,0.10826406250000001,160,160,12000
+E,regional,0.1,Civil Engineering,0.10958229166666664,160,160,12000
+E,regional,0.1,Classics and Classical Languages,0.10862812499999996,160,160,12000
+E,regional,0.1,Communication Disorders and Sciences,0.10834270833333337,160,160,12000
+E,regional,0.1,Comparative Literature,0.10937187500000001,160,160,12000
+E,regional,0.1,Computer Engineering,0.10900208333333332,160,160,12000
+E,regional,0.1,Computer Science,0.10816510416666665,160,160,12000
+E,regional,0.1,Counselor Education,0.10016406250000001,160,160,12000
+E,regional,0.1,Criminal Justice and Criminology,0.10246770833333334,160,160,12000
+E,regional,0.1,Curriculum and Instruction,0.1040171875,160,160,12000
+E,regional,0.1,Ecology,0.11478802083333332,160,160,12000
+E,regional,0.1,Economics,0.10762812499999996,160,160,12000
+E,regional,0.1,Education,0.10394583333333333,160,160,12000
+E,regional,0.1,Education Administration,0.10275625000000004,160,160,12000
+E,regional,0.1,Educational Psychology,0.1058859375,160,160,12000
+E,regional,0.1,Electrical Engineering,0.10938906250000005,160,160,12000
+E,regional,0.1,English Language and Literature,0.10894375000000005,160,160,12000
+E,regional,0.1,Entomology,0.10780729166666672,160,160,12000
+E,regional,0.1,Environmental Engineering,0.10816822916666664,160,160,12000
+E,regional,0.1,Environmental Health Sciences,0.10577760416666668,160,160,12000
+E,regional,0.1,Environmental Sciences,0.11153958333333336,160,160,12000
+E,regional,0.1,Epidemiology,0.1060604166666667,160,160,12000
+E,regional,0.1,Evolutionary Biology,0.11673177083333337,160,160,12000
+E,regional,0.1,"Exercise Science, Kinesiology, Rehab, Health",0.10528541666666666,160,160,12000
+E,regional,0.1,Finance,0.10883177083333331,160,160,12000
+E,regional,0.1,Food Science,0.10616510416666662,160,160,12000
+E,regional,0.1,Forestry and Forest Resources,0.09959687499999995,160,160,12000
+E,regional,0.1,French Language and Literature,0.11408750000000001,160,160,12000
+E,regional,0.1,Gender Studies,0.11029010416666667,160,160,12000
+E,regional,0.1,Genetics,0.10955677083333329,160,160,12000
+E,regional,0.1,Geography,0.10692656250000002,160,160,12000
+E,regional,0.1,Geology,0.1131442708333333,160,160,12000
+E,regional,0.1,Germanic Languages and Literatures,0.1137682291666667,160,160,12000
+E,regional,0.1,"Health, Physical Education, Recreation",0.10609791666666675,160,160,12000
+E,regional,0.1,History,0.10845104166666661,160,160,12000
+E,regional,0.1,Horticulture,0.1124328125,160,160,12000
+E,regional,0.1,Human Development and Family Sciences,0.1076963541666666,160,160,12000
+E,regional,0.1,Immunology,0.1083369791666667,160,160,12000
+E,regional,0.1,Industrial Engineering,0.10777343750000001,160,160,12000
+E,regional,0.1,Information Science,0.10572968749999997,160,160,12000
+E,regional,0.1,Information Technology,0.10439375000000004,160,160,12000
+E,regional,0.1,International Affairs,0.10292968749999995,160,160,12000
+E,regional,0.1,Linguistics,0.11302760416666661,160,160,12000
+E,regional,0.1,Management,0.10804479166666667,160,160,12000
+E,regional,0.1,Management Information Systems,0.10908177083333333,160,160,12000
+E,regional,0.1,Marine Sciences,0.1047416666666667,160,160,12000
+E,regional,0.1,Marketing,0.10809166666666663,160,160,12000
+E,regional,0.1,Materials Engineering,0.10813229166666663,160,160,12000
+E,regional,0.1,Mathematics,0.10958645833333336,160,160,12000
+E,regional,0.1,Mechanical Engineering,0.10896354166666669,160,160,12000
+E,regional,0.1,Microbiology,0.10958697916666674,160,160,12000
+E,regional,0.1,Molecular Biology,0.11221510416666665,160,160,12000
+E,regional,0.1,Music,0.110603125,160,160,12000
+E,regional,0.1,Natural Resources,0.11372864583333328,160,160,12000
+E,regional,0.1,Near and Middle Eastern Languages and Cultures,0.12116979166666668,160,160,12000
+E,regional,0.1,Neuroscience,0.10521562500000001,160,160,12000
+E,regional,0.1,Nursing,0.1052166666666667,160,160,12000
+E,regional,0.1,Nutrition Sciences,0.10859166666666668,160,160,12000
+E,regional,0.1,Operations Research,0.10637499999999996,160,160,12000
+E,regional,0.1,Pathology,0.10540052083333329,160,160,12000
+E,regional,0.1,Pharmaceutical Sciences,0.10485104166666667,160,160,12000
+E,regional,0.1,Pharmacology,0.10664427083333336,160,160,12000
+E,regional,0.1,Pharmacy,0.10389947916666668,160,160,12000
+E,regional,0.1,Philosophy,0.10917187499999999,160,160,12000
+E,regional,0.1,Physics,0.1082692708333334,160,160,12000
+E,regional,0.1,Physiology,0.10541302083333329,160,160,12000
+E,regional,0.1,Plant Pathology,0.10827708333333326,160,160,12000
+E,regional,0.1,Plant Sciences,0.11771458333333329,160,160,12000
+E,regional,0.1,Political Science,0.10849270833333328,160,160,12000
+E,regional,0.1,Psychology,0.10602916666666665,160,160,12000
+E,regional,0.1,Public Health,0.10257708333333337,160,160,12000
+E,regional,0.1,Religious Studies,0.10262864583333335,160,160,12000
+E,regional,0.1,Slavic Languages and Literatures,0.1149041666666667,160,160,12000
+E,regional,0.1,Social Work,0.10644687499999997,160,160,12000
+E,regional,0.1,Sociology,0.10854166666666662,160,160,12000
+E,regional,0.1,Soil Science,0.10710260416666662,160,160,12000
+E,regional,0.1,Spanish Language and Literature,0.11556354166666671,160,160,12000
+E,regional,0.1,Special Education,0.10317552083333328,160,160,12000
+E,regional,0.1,Speech and Hearing Sciences,0.10038906249999999,160,160,12000
+E,regional,0.1,Statistics,0.11010729166666669,160,160,12000
+E,regional,0.1,Systems Engineering,0.10754114583333327,160,160,12000
+E,regional,0.1,"Theatre Literature, History and Criticism",0.11191614583333324,160,160,12000
+E,regional,0.1,Theological Studies,0.11211458333333331,160,160,12000
+E,regional,0.1,Urban and Regional Planning,0.11138020833333336,160,160,12000
+E,regional,0.1,Veterinary Medical Sciences,0.11351822916666662,160,160,12000
+E,regional,0.15,Accounting,0.0673630208333333,160,160,12000
+E,regional,0.15,Aerospace Engineering,0.07176354166666662,160,160,12000
+E,regional,0.15,Agricultural Economics,0.06864322916666665,160,160,12000
+E,regional,0.15,Agricultural Engineering,0.06921145833333334,160,160,12000
+E,regional,0.15,Agronomy,0.06729375000000001,160,160,12000
+E,regional,0.15,Anatomy,0.0630609375,160,160,12000
+E,regional,0.15,Animal Sciences,0.06771250000000001,160,160,12000
+E,regional,0.15,Anthropology,0.07338749999999998,160,160,12000
+E,regional,0.15,Architecture,0.07188229166666667,160,160,12000
+E,regional,0.15,Art History and Criticism,0.07335364583333333,160,160,12000
+E,regional,0.15,Asian Languages,0.07114791666666666,160,160,12000
+E,regional,0.15,Asian Studies,0.07182499999999996,160,160,12000
+E,regional,0.15,Astronomy,0.0702046875,160,160,12000
+E,regional,0.15,Atmospheric Sciences and Meteorology,0.06829999999999994,160,160,12000
+E,regional,0.15,Biochemistry,0.07265833333333331,160,160,12000
+E,regional,0.15,Biological Sciences,0.0714708333333333,160,160,12000
+E,regional,0.15,Biomedical Engineering,0.07219791666666663,160,160,12000
+E,regional,0.15,Biophysics,0.07017812500000001,160,160,12000
+E,regional,0.15,Biostatistics,0.07771770833333333,160,160,12000
+E,regional,0.15,Business Administration,0.07358802083333335,160,160,12000
+E,regional,0.15,Cell Biology,0.07299427083333333,160,160,12000
+E,regional,0.15,Chemical Engineering,0.07243541666666664,160,160,12000
+E,regional,0.15,Chemistry,0.07259583333333332,160,160,12000
+E,regional,0.15,Civil Engineering,0.07199791666666666,160,160,12000
+E,regional,0.15,Classics and Classical Languages,0.07130416666666667,160,160,12000
+E,regional,0.15,Communication Disorders and Sciences,0.06685104166666662,160,160,12000
+E,regional,0.15,Comparative Literature,0.07511302083333334,160,160,12000
+E,regional,0.15,Computer Engineering,0.07170260416666673,160,160,12000
+E,regional,0.15,Computer Science,0.07393958333333334,160,160,12000
+E,regional,0.15,Counselor Education,0.06422812500000002,160,160,12000
+E,regional,0.15,Criminal Justice and Criminology,0.06544010416666667,160,160,12000
+E,regional,0.15,Curriculum and Instruction,0.06616875000000005,160,160,12000
+E,regional,0.15,Ecology,0.07094270833333328,160,160,12000
+E,regional,0.15,Economics,0.07513437500000002,160,160,12000
+E,regional,0.15,Education,0.07159895833333331,160,160,12000
+E,regional,0.15,Education Administration,0.07080572916666666,160,160,12000
+E,regional,0.15,Educational Psychology,0.07020729166666666,160,160,12000
+E,regional,0.15,Electrical Engineering,0.07292864583333336,160,160,12000
+E,regional,0.15,English Language and Literature,0.06996093750000001,160,160,12000
+E,regional,0.15,Entomology,0.06746145833333339,160,160,12000
+E,regional,0.15,Environmental Engineering,0.072021875,160,160,12000
+E,regional,0.15,Environmental Health Sciences,0.07050260416666665,160,160,12000
+E,regional,0.15,Environmental Sciences,0.07419270833333337,160,160,12000
+E,regional,0.15,Epidemiology,0.0774322916666667,160,160,12000
+E,regional,0.15,Evolutionary Biology,0.07215937499999998,160,160,12000
+E,regional,0.15,"Exercise Science, Kinesiology, Rehab, Health",0.06992760416666668,160,160,12000
+E,regional,0.15,Finance,0.0675651041666666,160,160,12000
+E,regional,0.15,Food Science,0.0653213541666667,160,160,12000
+E,regional,0.15,Forestry and Forest Resources,0.06572604166666664,160,160,12000
+E,regional,0.15,French Language and Literature,0.06826354166666662,160,160,12000
+E,regional,0.15,Gender Studies,0.06710885416666668,160,160,12000
+E,regional,0.15,Genetics,0.07794843750000005,160,160,12000
+E,regional,0.15,Geography,0.06949947916666671,160,160,12000
+E,regional,0.15,Geology,0.07299375,160,160,12000
+E,regional,0.15,Germanic Languages and Literatures,0.07244270833333336,160,160,12000
+E,regional,0.15,"Health, Physical Education, Recreation",0.06237291666666665,160,160,12000
+E,regional,0.15,History,0.073615625,160,160,12000
+E,regional,0.15,Horticulture,0.06696822916666667,160,160,12000
+E,regional,0.15,Human Development and Family Sciences,0.06694791666666669,160,160,12000
+E,regional,0.15,Immunology,0.07323958333333332,160,160,12000
+E,regional,0.15,Industrial Engineering,0.06959114583333337,160,160,12000
+E,regional,0.15,Information Science,0.07076927083333331,160,160,12000
+E,regional,0.15,Information Technology,0.0679234375,160,160,12000
+E,regional,0.15,International Affairs,0.07858333333333334,160,160,12000
+E,regional,0.15,Linguistics,0.07022187500000004,160,160,12000
+E,regional,0.15,Management,0.07333749999999999,160,160,12000
+E,regional,0.15,Management Information Systems,0.06897812500000003,160,160,12000
+E,regional,0.15,Marine Sciences,0.07315312500000003,160,160,12000
+E,regional,0.15,Marketing,0.06549270833333329,160,160,12000
+E,regional,0.15,Materials Engineering,0.072375,160,160,12000
+E,regional,0.15,Mathematics,0.07266874999999995,160,160,12000
+E,regional,0.15,Mechanical Engineering,0.07214687500000001,160,160,12000
+E,regional,0.15,Microbiology,0.07262968750000001,160,160,12000
+E,regional,0.15,Molecular Biology,0.07577187500000004,160,160,12000
+E,regional,0.15,Music,0.07146250000000001,160,160,12000
+E,regional,0.15,Natural Resources,0.07212499999999998,160,160,12000
+E,regional,0.15,Near and Middle Eastern Languages and Cultures,0.07408177083333337,160,160,12000
+E,regional,0.15,Neuroscience,0.07749947916666669,160,160,12000
+E,regional,0.15,Nursing,0.06790312500000002,160,160,12000
+E,regional,0.15,Nutrition Sciences,0.06650052083333333,160,160,12000
+E,regional,0.15,Operations Research,0.07226822916666664,160,160,12000
+E,regional,0.15,Pathology,0.07327395833333337,160,160,12000
+E,regional,0.15,Pharmaceutical Sciences,0.07022500000000001,160,160,12000
+E,regional,0.15,Pharmacology,0.07077395833333333,160,160,12000
+E,regional,0.15,Pharmacy,0.06962708333333331,160,160,12000
+E,regional,0.15,Philosophy,0.07248802083333332,160,160,12000
+E,regional,0.15,Physics,0.073159375,160,160,12000
+E,regional,0.15,Physiology,0.07097604166666668,160,160,12000
+E,regional,0.15,Plant Pathology,0.06791041666666667,160,160,12000
+E,regional,0.15,Plant Sciences,0.07300989583333334,160,160,12000
+E,regional,0.15,Political Science,0.07551666666666661,160,160,12000
+E,regional,0.15,Psychology,0.07120624999999994,160,160,12000
+E,regional,0.15,Public Health,0.0788838541666667,160,160,12000
+E,regional,0.15,Religious Studies,0.0737791666666667,160,160,12000
+E,regional,0.15,Slavic Languages and Literatures,0.07609583333333332,160,160,12000
+E,regional,0.15,Social Work,0.06870468750000001,160,160,12000
+E,regional,0.15,Sociology,0.07212500000000002,160,160,12000
+E,regional,0.15,Soil Science,0.0647328125,160,160,12000
+E,regional,0.15,Spanish Language and Literature,0.06767656250000001,160,160,12000
+E,regional,0.15,Special Education,0.0607869791666667,160,160,12000
+E,regional,0.15,Speech and Hearing Sciences,0.06697812499999999,160,160,12000
+E,regional,0.15,Statistics,0.07166666666666666,160,160,12000
+E,regional,0.15,Systems Engineering,0.06923750000000004,160,160,12000
+E,regional,0.15,"Theatre Literature, History and Criticism",0.07148697916666664,160,160,12000
+E,regional,0.15,Theological Studies,0.0763177083333333,160,160,12000
+E,regional,0.15,Urban and Regional Planning,0.07130833333333333,160,160,12000
+E,regional,0.15,Veterinary Medical Sciences,0.07172083333333336,160,160,12000
+ER,regional,0.05,Accounting,0.29881510416666646,160,160,12000
+ER,regional,0.05,Aerospace Engineering,0.31098020833333323,160,160,12000
+ER,regional,0.05,Agricultural Economics,0.3138510416666668,160,160,12000
+ER,regional,0.05,Agricultural Engineering,0.31525885416666677,160,160,12000
+ER,regional,0.05,Agronomy,0.3132828125,160,160,12000
+ER,regional,0.05,Anatomy,0.2994385416666666,160,160,12000
+ER,regional,0.05,Animal Sciences,0.3115140625000001,160,160,12000
+ER,regional,0.05,Anthropology,0.30752239583333346,160,160,12000
+ER,regional,0.05,Architecture,0.31629270833333334,160,160,12000
+ER,regional,0.05,Art History and Criticism,0.31376093749999995,160,160,12000
+ER,regional,0.05,Asian Languages,0.2979604166666667,160,160,12000
+ER,regional,0.05,Asian Studies,0.29576041666666664,160,160,12000
+ER,regional,0.05,Astronomy,0.31256927083333313,160,160,12000
+ER,regional,0.05,Atmospheric Sciences and Meteorology,0.3222010416666665,160,160,12000
+ER,regional,0.05,Biochemistry,0.3071401041666664,160,160,12000
+ER,regional,0.05,Biological Sciences,0.29958906249999995,160,160,12000
+ER,regional,0.05,Biomedical Engineering,0.3036598958333331,160,160,12000
+ER,regional,0.05,Biophysics,0.3038546874999999,160,160,12000
+ER,regional,0.05,Biostatistics,0.3088505208333333,160,160,12000
+ER,regional,0.05,Business Administration,0.30973645833333324,160,160,12000
+ER,regional,0.05,Cell Biology,0.30878645833333346,160,160,12000
+ER,regional,0.05,Chemical Engineering,0.31044635416666655,160,160,12000
+ER,regional,0.05,Chemistry,0.30789635416666666,160,160,12000
+ER,regional,0.05,Civil Engineering,0.30837708333333325,160,160,12000
+ER,regional,0.05,Classics and Classical Languages,0.30852291666666687,160,160,12000
+ER,regional,0.05,Communication Disorders and Sciences,0.3060515625000001,160,160,12000
+ER,regional,0.05,Comparative Literature,0.31392708333333347,160,160,12000
+ER,regional,0.05,Computer Engineering,0.30562291666666663,160,160,12000
+ER,regional,0.05,Computer Science,0.30730364583333347,160,160,12000
+ER,regional,0.05,Counselor Education,0.2969369791666667,160,160,12000
+ER,regional,0.05,Criminal Justice and Criminology,0.29244010416666666,160,160,12000
+ER,regional,0.05,Curriculum and Instruction,0.29895885416666657,160,160,12000
+ER,regional,0.05,Ecology,0.31591510416666674,160,160,12000
+ER,regional,0.05,Economics,0.3083161458333333,160,160,12000
+ER,regional,0.05,Education,0.30398854166666667,160,160,12000
+ER,regional,0.05,Education Administration,0.2972630208333333,160,160,12000
+ER,regional,0.05,Educational Psychology,0.3067505208333333,160,160,12000
+ER,regional,0.05,Electrical Engineering,0.30715624999999985,160,160,12000
+ER,regional,0.05,English Language and Literature,0.2997692708333331,160,160,12000
+ER,regional,0.05,Entomology,0.30527291666666645,160,160,12000
+ER,regional,0.05,Environmental Engineering,0.31033750000000004,160,160,12000
+ER,regional,0.05,Environmental Health Sciences,0.3098005208333333,160,160,12000
+ER,regional,0.05,Environmental Sciences,0.30638749999999987,160,160,12000
+ER,regional,0.05,Epidemiology,0.3100416666666669,160,160,12000
+ER,regional,0.05,Evolutionary Biology,0.3112927083333335,160,160,12000
+ER,regional,0.05,"Exercise Science, Kinesiology, Rehab, Health",0.2959182291666667,160,160,12000
+ER,regional,0.05,Finance,0.29497500000000015,160,160,12000
+ER,regional,0.05,Food Science,0.31178958333333345,160,160,12000
+ER,regional,0.05,Forestry and Forest Resources,0.3152979166666666,160,160,12000
+ER,regional,0.05,French Language and Literature,0.3172791666666665,160,160,12000
+ER,regional,0.05,Gender Studies,0.3119869791666668,160,160,12000
+ER,regional,0.05,Genetics,0.3122125000000001,160,160,12000
+ER,regional,0.05,Geography,0.30364218750000005,160,160,12000
+ER,regional,0.05,Geology,0.312071875,160,160,12000
+ER,regional,0.05,Germanic Languages and Literatures,0.32066249999999996,160,160,12000
+ER,regional,0.05,"Health, Physical Education, Recreation",0.29824427083333327,160,160,12000
+ER,regional,0.05,History,0.30530208333333325,160,160,12000
+ER,regional,0.05,Horticulture,0.31879218750000005,160,160,12000
+ER,regional,0.05,Human Development and Family Sciences,0.3041208333333332,160,160,12000
+ER,regional,0.05,Immunology,0.3022661458333332,160,160,12000
+ER,regional,0.05,Industrial Engineering,0.3013510416666665,160,160,12000
+ER,regional,0.05,Information Science,0.3010848958333333,160,160,12000
+ER,regional,0.05,Information Technology,0.29841770833333336,160,160,12000
+ER,regional,0.05,International Affairs,0.2999739583333333,160,160,12000
+ER,regional,0.05,Linguistics,0.3066489583333333,160,160,12000
+ER,regional,0.05,Management,0.30021145833333335,160,160,12000
+ER,regional,0.05,Management Information Systems,0.2989734375,160,160,12000
+ER,regional,0.05,Marine Sciences,0.3088229166666668,160,160,12000
+ER,regional,0.05,Marketing,0.29894166666666655,160,160,12000
+ER,regional,0.05,Materials Engineering,0.31462812500000004,160,160,12000
+ER,regional,0.05,Mathematics,0.3085354166666666,160,160,12000
+ER,regional,0.05,Mechanical Engineering,0.30711406250000023,160,160,12000
+ER,regional,0.05,Microbiology,0.3009708333333333,160,160,12000
+ER,regional,0.05,Molecular Biology,0.30441875000000007,160,160,12000
+ER,regional,0.05,Music,0.30373489583333335,160,160,12000
+ER,regional,0.05,Natural Resources,0.3096130208333334,160,160,12000
+ER,regional,0.05,Near and Middle Eastern Languages and Cultures,0.3228067708333333,160,160,12000
+ER,regional,0.05,Neuroscience,0.31378020833333337,160,160,12000
+ER,regional,0.05,Nursing,0.28969583333333343,160,160,12000
+ER,regional,0.05,Nutrition Sciences,0.29969687500000003,160,160,12000
+ER,regional,0.05,Operations Research,0.30440833333333334,160,160,12000
+ER,regional,0.05,Pathology,0.30753906249999996,160,160,12000
+ER,regional,0.05,Pharmaceutical Sciences,0.3000979166666664,160,160,12000
+ER,regional,0.05,Pharmacology,0.2961333333333333,160,160,12000
+ER,regional,0.05,Pharmacy,0.3016427083333332,160,160,12000
+ER,regional,0.05,Philosophy,0.3083609375,160,160,12000
+ER,regional,0.05,Physics,0.31464270833333313,160,160,12000
+ER,regional,0.05,Physiology,0.30095104166666664,160,160,12000
+ER,regional,0.05,Plant Pathology,0.3048067708333334,160,160,12000
+ER,regional,0.05,Plant Sciences,0.3085182291666668,160,160,12000
+ER,regional,0.05,Political Science,0.30582135416666667,160,160,12000
+ER,regional,0.05,Psychology,0.2965046874999999,160,160,12000
+ER,regional,0.05,Public Health,0.30387552083333325,160,160,12000
+ER,regional,0.05,Religious Studies,0.29063802083333323,160,160,12000
+ER,regional,0.05,Slavic Languages and Literatures,0.3163322916666666,160,160,12000
+ER,regional,0.05,Social Work,0.2988619791666668,160,160,12000
+ER,regional,0.05,Sociology,0.30444218749999996,160,160,12000
+ER,regional,0.05,Soil Science,0.31563072916666657,160,160,12000
+ER,regional,0.05,Spanish Language and Literature,0.31455625,160,160,12000
+ER,regional,0.05,Special Education,0.3007296875000002,160,160,12000
+ER,regional,0.05,Speech and Hearing Sciences,0.30884218750000014,160,160,12000
+ER,regional,0.05,Statistics,0.30339843749999995,160,160,12000
+ER,regional,0.05,Systems Engineering,0.30089218749999996,160,160,12000
+ER,regional,0.05,"Theatre Literature, History and Criticism",0.3140104166666666,160,160,12000
+ER,regional,0.05,Theological Studies,0.30610208333333333,160,160,12000
+ER,regional,0.05,Urban and Regional Planning,0.3070171875000002,160,160,12000
+ER,regional,0.05,Veterinary Medical Sciences,0.31311041666666684,160,160,12000
+ER,regional,0.1,Accounting,0.09352916666666666,160,160,12000
+ER,regional,0.1,Aerospace Engineering,0.10764114583333335,160,160,12000
+ER,regional,0.1,Agricultural Economics,0.11365625000000001,160,160,12000
+ER,regional,0.1,Agricultural Engineering,0.11829114583333337,160,160,12000
+ER,regional,0.1,Agronomy,0.114390625,160,160,12000
+ER,regional,0.1,Anatomy,0.09730624999999998,160,160,12000
+ER,regional,0.1,Animal Sciences,0.10022812500000004,160,160,12000
+ER,regional,0.1,Anthropology,0.11398802083333329,160,160,12000
+ER,regional,0.1,Architecture,0.11537343749999998,160,160,12000
+ER,regional,0.1,Art History and Criticism,0.10228645833333334,160,160,12000
+ER,regional,0.1,Asian Languages,0.1097046875,160,160,12000
+ER,regional,0.1,Asian Studies,0.11404583333333337,160,160,12000
+ER,regional,0.1,Astronomy,0.10434114583333336,160,160,12000
+ER,regional,0.1,Atmospheric Sciences and Meteorology,0.1176968749999999,160,160,12000
+ER,regional,0.1,Biochemistry,0.10904010416666662,160,160,12000
+ER,regional,0.1,Biological Sciences,0.11050312500000001,160,160,12000
+ER,regional,0.1,Biomedical Engineering,0.10583593750000006,160,160,12000
+ER,regional,0.1,Biophysics,0.10441822916666663,160,160,12000
+ER,regional,0.1,Biostatistics,0.10570781250000008,160,160,12000
+ER,regional,0.1,Business Administration,0.10924166666666668,160,160,12000
+ER,regional,0.1,Cell Biology,0.10779010416666672,160,160,12000
+ER,regional,0.1,Chemical Engineering,0.1125234375,160,160,12000
+ER,regional,0.1,Chemistry,0.10869322916666661,160,160,12000
+ER,regional,0.1,Civil Engineering,0.10955729166666664,160,160,12000
+ER,regional,0.1,Classics and Classical Languages,0.10195364583333329,160,160,12000
+ER,regional,0.1,Communication Disorders and Sciences,0.10737656250000002,160,160,12000
+ER,regional,0.1,Comparative Literature,0.10511510416666667,160,160,12000
+ER,regional,0.1,Computer Engineering,0.10733333333333331,160,160,12000
+ER,regional,0.1,Computer Science,0.10834218749999998,160,160,12000
+ER,regional,0.1,Counselor Education,0.09036249999999998,160,160,12000
+ER,regional,0.1,Criminal Justice and Criminology,0.09436406249999993,160,160,12000
+ER,regional,0.1,Curriculum and Instruction,0.09914062500000002,160,160,12000
+ER,regional,0.1,Ecology,0.1190411458333334,160,160,12000
+ER,regional,0.1,Economics,0.1084630208333333,160,160,12000
+ER,regional,0.1,Education,0.0987317708333333,160,160,12000
+ER,regional,0.1,Education Administration,0.09860729166666664,160,160,12000
+ER,regional,0.1,Educational Psychology,0.10814114583333337,160,160,12000
+ER,regional,0.1,Electrical Engineering,0.110659375,160,160,12000
+ER,regional,0.1,English Language and Literature,0.1042921875,160,160,12000
+ER,regional,0.1,Entomology,0.10371302083333336,160,160,12000
+ER,regional,0.1,Environmental Engineering,0.11238229166666662,160,160,12000
+ER,regional,0.1,Environmental Health Sciences,0.1060984375,160,160,12000
+ER,regional,0.1,Environmental Sciences,0.11337812500000007,160,160,12000
+ER,regional,0.1,Epidemiology,0.10468697916666665,160,160,12000
+ER,regional,0.1,Evolutionary Biology,0.11932291666666664,160,160,12000
+ER,regional,0.1,"Exercise Science, Kinesiology, Rehab, Health",0.09696145833333328,160,160,12000
+ER,regional,0.1,Finance,0.1058265625,160,160,12000
+ER,regional,0.1,Food Science,0.10369843749999999,160,160,12000
+ER,regional,0.1,Forestry and Forest Resources,0.09807187499999999,160,160,12000
+ER,regional,0.1,French Language and Literature,0.1052697916666667,160,160,12000
+ER,regional,0.1,Gender Studies,0.10643072916666671,160,160,12000
+ER,regional,0.1,Genetics,0.11074999999999999,160,160,12000
+ER,regional,0.1,Geography,0.10711874999999996,160,160,12000
+ER,regional,0.1,Geology,0.12195885416666659,160,160,12000
+ER,regional,0.1,Germanic Languages and Literatures,0.10727968750000008,160,160,12000
+ER,regional,0.1,"Health, Physical Education, Recreation",0.08942135416666666,160,160,12000
+ER,regional,0.1,History,0.10239322916666664,160,160,12000
+ER,regional,0.1,Horticulture,0.10972499999999999,160,160,12000
+ER,regional,0.1,Human Development and Family Sciences,0.107553125,160,160,12000
+ER,regional,0.1,Immunology,0.11104427083333328,160,160,12000
+ER,regional,0.1,Industrial Engineering,0.10050937499999997,160,160,12000
+ER,regional,0.1,Information Science,0.09824531250000003,160,160,12000
+ER,regional,0.1,Information Technology,0.09804583333333336,160,160,12000
+ER,regional,0.1,International Affairs,0.10656406250000001,160,160,12000
+ER,regional,0.1,Linguistics,0.11026302083333324,160,160,12000
+ER,regional,0.1,Management,0.11316406250000004,160,160,12000
+ER,regional,0.1,Management Information Systems,0.09576250000000001,160,160,12000
+ER,regional,0.1,Marine Sciences,0.09742083333333335,160,160,12000
+ER,regional,0.1,Marketing,0.09309010416666672,160,160,12000
+ER,regional,0.1,Materials Engineering,0.10470624999999996,160,160,12000
+ER,regional,0.1,Mathematics,0.10667656250000002,160,160,12000
+ER,regional,0.1,Mechanical Engineering,0.10579270833333336,160,160,12000
+ER,regional,0.1,Microbiology,0.11136197916666672,160,160,12000
+ER,regional,0.1,Molecular Biology,0.11182447916666664,160,160,12000
+ER,regional,0.1,Music,0.10746562500000001,160,160,12000
+ER,regional,0.1,Natural Resources,0.12695,160,160,12000
+ER,regional,0.1,Near and Middle Eastern Languages and Cultures,0.11762499999999995,160,160,12000
+ER,regional,0.1,Neuroscience,0.10388281250000002,160,160,12000
+ER,regional,0.1,Nursing,0.09490677083333339,160,160,12000
+ER,regional,0.1,Nutrition Sciences,0.10499895833333336,160,160,12000
+ER,regional,0.1,Operations Research,0.11225833333333331,160,160,12000
+ER,regional,0.1,Pathology,0.10924999999999999,160,160,12000
+ER,regional,0.1,Pharmaceutical Sciences,0.10408125000000001,160,160,12000
+ER,regional,0.1,Pharmacology,0.09947239583333332,160,160,12000
+ER,regional,0.1,Pharmacy,0.10163906250000002,160,160,12000
+ER,regional,0.1,Philosophy,0.09715572916666668,160,160,12000
+ER,regional,0.1,Physics,0.10052395833333332,160,160,12000
+ER,regional,0.1,Physiology,0.10527395833333335,160,160,12000
+ER,regional,0.1,Plant Pathology,0.10201874999999998,160,160,12000
+ER,regional,0.1,Plant Sciences,0.10744531249999997,160,160,12000
+ER,regional,0.1,Political Science,0.10614739583333337,160,160,12000
+ER,regional,0.1,Psychology,0.10487500000000005,160,160,12000
+ER,regional,0.1,Public Health,0.09942135416666663,160,160,12000
+ER,regional,0.1,Religious Studies,0.10038125,160,160,12000
+ER,regional,0.1,Slavic Languages and Literatures,0.11260052083333327,160,160,12000
+ER,regional,0.1,Social Work,0.10239270833333328,160,160,12000
+ER,regional,0.1,Sociology,0.10493333333333335,160,160,12000
+ER,regional,0.1,Soil Science,0.11341145833333335,160,160,12000
+ER,regional,0.1,Spanish Language and Literature,0.11627864583333332,160,160,12000
+ER,regional,0.1,Special Education,0.09712291666666664,160,160,12000
+ER,regional,0.1,Speech and Hearing Sciences,0.10559375000000004,160,160,12000
+ER,regional,0.1,Statistics,0.10991145833333335,160,160,12000
+ER,regional,0.1,Systems Engineering,0.10165572916666668,160,160,12000
+ER,regional,0.1,"Theatre Literature, History and Criticism",0.10977864583333337,160,160,12000
+ER,regional,0.1,Theological Studies,0.11568750000000001,160,160,12000
+ER,regional,0.1,Urban and Regional Planning,0.10674583333333335,160,160,12000
+ER,regional,0.1,Veterinary Medical Sciences,0.10998854166666663,160,160,12000
+ER,regional,0.15,Accounting,0.06626770833333331,160,160,12000
+ER,regional,0.15,Aerospace Engineering,0.07188385416666668,160,160,12000
+ER,regional,0.15,Agricultural Economics,0.07370364583333336,160,160,12000
+ER,regional,0.15,Agricultural Engineering,0.07369687500000008,160,160,12000
+ER,regional,0.15,Agronomy,0.06377395833333337,160,160,12000
+ER,regional,0.15,Anatomy,0.06315520833333338,160,160,12000
+ER,regional,0.15,Animal Sciences,0.07021458333333333,160,160,12000
+ER,regional,0.15,Anthropology,0.06517395833333332,160,160,12000
+ER,regional,0.15,Architecture,0.06966666666666671,160,160,12000
+ER,regional,0.15,Art History and Criticism,0.06988072916666664,160,160,12000
+ER,regional,0.15,Asian Languages,0.07279166666666664,160,160,12000
+ER,regional,0.15,Asian Studies,0.06989166666666666,160,160,12000
+ER,regional,0.15,Astronomy,0.06997916666666666,160,160,12000
+ER,regional,0.15,Atmospheric Sciences and Meteorology,0.06383437500000003,160,160,12000
+ER,regional,0.15,Biochemistry,0.06881979166666669,160,160,12000
+ER,regional,0.15,Biological Sciences,0.07304635416666665,160,160,12000
+ER,regional,0.15,Biomedical Engineering,0.07124635416666662,160,160,12000
+ER,regional,0.15,Biophysics,0.07095364583333327,160,160,12000
+ER,regional,0.15,Biostatistics,0.07160208333333333,160,160,12000
+ER,regional,0.15,Business Administration,0.067759375,160,160,12000
+ER,regional,0.15,Cell Biology,0.07314062499999999,160,160,12000
+ER,regional,0.15,Chemical Engineering,0.0621953125,160,160,12000
+ER,regional,0.15,Chemistry,0.06912760416666666,160,160,12000
+ER,regional,0.15,Civil Engineering,0.072090625,160,160,12000
+ER,regional,0.15,Classics and Classical Languages,0.07043124999999995,160,160,12000
+ER,regional,0.15,Communication Disorders and Sciences,0.05899895833333335,160,160,12000
+ER,regional,0.15,Comparative Literature,0.0707505208333333,160,160,12000
+ER,regional,0.15,Computer Engineering,0.07123645833333328,160,160,12000
+ER,regional,0.15,Computer Science,0.07514791666666668,160,160,12000
+ER,regional,0.15,Counselor Education,0.05281093749999999,160,160,12000
+ER,regional,0.15,Criminal Justice and Criminology,0.06332031250000002,160,160,12000
+ER,regional,0.15,Curriculum and Instruction,0.060754166666666665,160,160,12000
+ER,regional,0.15,Ecology,0.06914791666666664,160,160,12000
+ER,regional,0.15,Economics,0.07438958333333329,160,160,12000
+ER,regional,0.15,Education,0.06525312499999994,160,160,12000
+ER,regional,0.15,Education Administration,0.06580572916666669,160,160,12000
+ER,regional,0.15,Educational Psychology,0.06088333333333331,160,160,12000
+ER,regional,0.15,Electrical Engineering,0.07239322916666663,160,160,12000
+ER,regional,0.15,English Language and Literature,0.0674791666666667,160,160,12000
+ER,regional,0.15,Entomology,0.06866458333333333,160,160,12000
+ER,regional,0.15,Environmental Engineering,0.07180833333333334,160,160,12000
+ER,regional,0.15,Environmental Health Sciences,0.06029791666666664,160,160,12000
+ER,regional,0.15,Environmental Sciences,0.0693984375,160,160,12000
+ER,regional,0.15,Epidemiology,0.06650677083333331,160,160,12000
+ER,regional,0.15,Evolutionary Biology,0.07712656249999995,160,160,12000
+ER,regional,0.15,"Exercise Science, Kinesiology, Rehab, Health",0.06137031249999993,160,160,12000
+ER,regional,0.15,Finance,0.061646354166666674,160,160,12000
+ER,regional,0.15,Food Science,0.06124531249999996,160,160,12000
+ER,regional,0.15,Forestry and Forest Resources,0.057981770833333356,160,160,12000
+ER,regional,0.15,French Language and Literature,0.07186979166666665,160,160,12000
+ER,regional,0.15,Gender Studies,0.05790052083333332,160,160,12000
+ER,regional,0.15,Genetics,0.07451979166666664,160,160,12000
+ER,regional,0.15,Geography,0.07486302083333342,160,160,12000
+ER,regional,0.15,Geology,0.06155364583333332,160,160,12000
+ER,regional,0.15,Germanic Languages and Literatures,0.07171874999999996,160,160,12000
+ER,regional,0.15,"Health, Physical Education, Recreation",0.06349218749999999,160,160,12000
+ER,regional,0.15,History,0.07174010416666668,160,160,12000
+ER,regional,0.15,Horticulture,0.06206197916666665,160,160,12000
+ER,regional,0.15,Human Development and Family Sciences,0.06110677083333331,160,160,12000
+ER,regional,0.15,Immunology,0.07272916666666669,160,160,12000
+ER,regional,0.15,Industrial Engineering,0.0610515625,160,160,12000
+ER,regional,0.15,Information Science,0.0696348958333334,160,160,12000
+ER,regional,0.15,Information Technology,0.07174635416666665,160,160,12000
+ER,regional,0.15,International Affairs,0.07129947916666661,160,160,12000
+ER,regional,0.15,Linguistics,0.07280208333333335,160,160,12000
+ER,regional,0.15,Management,0.06424687500000001,160,160,12000
+ER,regional,0.15,Management Information Systems,0.07136302083333326,160,160,12000
+ER,regional,0.15,Marine Sciences,0.06299947916666666,160,160,12000
+ER,regional,0.15,Marketing,0.0694953125,160,160,12000
+ER,regional,0.15,Materials Engineering,0.0726083333333333,160,160,12000
+ER,regional,0.15,Mathematics,0.06730520833333331,160,160,12000
+ER,regional,0.15,Mechanical Engineering,0.07253333333333334,160,160,12000
+ER,regional,0.15,Microbiology,0.07063854166666665,160,160,12000
+ER,regional,0.15,Molecular Biology,0.0750197916666667,160,160,12000
+ER,regional,0.15,Music,0.054027604166666646,160,160,12000
+ER,regional,0.15,Natural Resources,0.06879218750000003,160,160,12000
+ER,regional,0.15,Near and Middle Eastern Languages and Cultures,0.07384010416666666,160,160,12000
+ER,regional,0.15,Neuroscience,0.06797395833333335,160,160,12000
+ER,regional,0.15,Nursing,0.06176093749999998,160,160,12000
+ER,regional,0.15,Nutrition Sciences,0.060371354166666655,160,160,12000
+ER,regional,0.15,Operations Research,0.07007708333333333,160,160,12000
+ER,regional,0.15,Pathology,0.05867916666666669,160,160,12000
+ER,regional,0.15,Pharmaceutical Sciences,0.07258906249999994,160,160,12000
+ER,regional,0.15,Pharmacology,0.06958072916666665,160,160,12000
+ER,regional,0.15,Pharmacy,0.06567656250000001,160,160,12000
+ER,regional,0.15,Philosophy,0.06640260416666667,160,160,12000
+ER,regional,0.15,Physics,0.06994791666666672,160,160,12000
+ER,regional,0.15,Physiology,0.07052031249999993,160,160,12000
+ER,regional,0.15,Plant Pathology,0.07014687500000003,160,160,12000
+ER,regional,0.15,Plant Sciences,0.07588385416666664,160,160,12000
+ER,regional,0.15,Political Science,0.07483645833333337,160,160,12000
+ER,regional,0.15,Psychology,0.06904270833333337,160,160,12000
+ER,regional,0.15,Public Health,0.07462552083333339,160,160,12000
+ER,regional,0.15,Religious Studies,0.08009791666666669,160,160,12000
+ER,regional,0.15,Slavic Languages and Literatures,0.07218124999999996,160,160,12000
+ER,regional,0.15,Social Work,0.06103281249999994,160,160,12000
+ER,regional,0.15,Sociology,0.06126093749999998,160,160,12000
+ER,regional,0.15,Soil Science,0.06165208333333329,160,160,12000
+ER,regional,0.15,Spanish Language and Literature,0.06114166666666665,160,160,12000
+ER,regional,0.15,Special Education,0.05273593750000003,160,160,12000
+ER,regional,0.15,Speech and Hearing Sciences,0.05093541666666669,160,160,12000
+ER,regional,0.15,Statistics,0.07083229166666666,160,160,12000
+ER,regional,0.15,Systems Engineering,0.06429479166666666,160,160,12000
+ER,regional,0.15,"Theatre Literature, History and Criticism",0.06080312499999997,160,160,12000
+ER,regional,0.15,Theological Studies,0.0781510416666667,160,160,12000
+ER,regional,0.15,Urban and Regional Planning,0.0667609375,160,160,12000
+ER,regional,0.15,Veterinary Medical Sciences,0.06788072916666668,160,160,12000

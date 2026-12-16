@@ -1,0 +1,95 @@
+% Optional Discussion blocks, paths relative to manuscript/
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{../h_figures/output/empirical/field_coexposure.pdf}
+    \caption{\textbf{Which fields reach high exposure together?}
+    Each dot represents one of 107 fields. Color indicates academic domain
+    (Multi. indicates two domains), and larger dots indicate more memberships.
+    The numbered sectors follow the same discovery tree in all panels.
+    Each example names one field in the sector.
+    In 12,000 shared draws, each doctoral source is independently disturbed
+    with probability \(0.05\). A field reaches high exposure when disturbed
+    sources account for at least \(10\%\) of its memberships.
+    Line width is proportional to the probability of both fields reaching
+    this threshold in excess of the product of their marginal probabilities.
+    A link requires at least four percentage points of excess and a mutual
+    top-three ranking by excess. Each panel applies this rule separately.
+    The employer-conditioned (E) and regionally conditioned (ER) panels
+    average excess probabilities across 160 networks each before ranking.
+    Links describe shared dependence on doctoral sources.}
+    \label{fig:field-coexposure}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{../h_figures/output/empirical/dependency_exposure.pdf}
+    \caption{\textbf{Shared doctoral sources and exposure to the same disturbance.}
+    Each row follows one field across panels. On the discovery employers of the
+    first size-balanced split, I subtract the regionally conditioned (ER)
+    expected doctoral-source shares from each field's shares, normalize each
+    deviation vector to unit length and apply Ward clustering with Euclidean
+    distance. The six groups illustrate one cut of the tree. The categorical
+    strip records academic domain, with Multi. denoting two domains.
+    On disjoint employers, each numbered column shows the mean cosine
+    similarity of the field's deviation vector to members of that discovery
+    group, excluding itself. The last three columns show exposure in the full
+    network and mean exposure across 160 employer-conditioned (E) and 160 ER
+    networks under one common draw of independent source disturbances
+    (probability \(0.05\)). Among the highest \(5\%\) of 12,000 draws by system
+    exposure, this draw was closest to the stratum median empirical interdomain
+    RMS disparity. All networks have \(12.38\%\) system exposure.}
+    \label{fig:dependency-exposure}
+\end{figure}
+
+% Optional appendix blocks
+\begin{figure}[p]
+    \centering
+    \includegraphics[width=.86\linewidth]{../h_figures/output/empirical/field_coexposure_key.pdf}
+    \caption{\textbf{Field key for joint exposure.} Numbers identify fields clockwise
+    from the top in discovery-tree order. Links require mutual top-three excess
+    co-exposure of at least four percentage points at the \(10\%\) threshold
+    under independent disturbances. E and ER average associations within
+    networks over 160 draws from each null.}
+    \label{fig:field-coexposure-key}
+\end{figure}
+
+\begin{figure}[p]
+    \centering
+    \includegraphics[width=\linewidth]{../h_figures/output/empirical/domain_coexposure.pdf}
+    \caption{\textbf{Mean excess co-exposure by academic domain.}
+    Lines show the mean excess probability of two fields both reaching
+    \(10\%\) exposure under independent source disturbances, relative to the
+    product of their individual probabilities. Means give equal weight to
+    distinct unordered pairs of the 99 single-domain fields. Loops compare
+    fields in the same domain. Width is proportional to the mean, with values
+    below two percentage points omitted. E and ER average within-network
+    excess probabilities over 160 networks each.}
+    \label{fig:domain-coexposure}
+\end{figure}
+
+\begin{figure}[p]
+    \centering
+    \includegraphics[width=.90\linewidth]{../h_figures/output/empirical/dependency_exposure_atlas.pdf}
+    \caption{\textbf{Nine shared disturbance realizations in discovery-tree order.}
+    Numbered columns give held-out mean cosine similarities to groups learned
+    from regional deviations. For each scenario (independent, fixed count,
+    geographically correlated), the three columns show draws from the
+    10th--20th, 45th--55th and 95th--100th percentile bands of system exposure.
+    Each draw is nearest the median empirical interdomain RMS disparity in its
+    band. The empirical network and both null ensembles use identical draws.
+    E and ER give mean exposure across 160 networks per null.}
+    \label{fig:dependency-exposure-atlas}
+\end{figure}
+
+\begin{figure}[p]
+    \centering
+    \includegraphics[width=\linewidth]{../h_figures/output/empirical/dependency_exposure_frequency.pdf}
+    \caption{\textbf{Frequency of reaching \(10\%\) exposure.}
+    Rows follow the discovery hierarchy, with held-out similarity to each of
+    six groups at left. The right panels give the fraction of 12,000 independent
+    (IID), fixed-count (Fix) or geographically correlated (Geo) disturbance
+    draws for which each field reaches the threshold. For E and ER the
+    fraction is computed separately within each network and then averaged
+    over 160 networks.}
+    \label{fig:dependency-exposure-frequency}
+\end{figure}
