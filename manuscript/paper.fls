@@ -326,6 +326,7 @@ INPUT /usr/local/texlive/2026/texmf-dist/fonts/vf/adobe/times/ptmbc8t.vf
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmb8r.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmb8r.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/vf/adobe/times/ptmb8t.vf
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmri8t.tfm
 INPUT ../h_figures/output/schematics/17_placement_aggregation.pdf
 INPUT ../h_figures/output/schematics/17_placement_aggregation.pdf
 INPUT ../h_figures/output/schematics/17_placement_aggregation.pdf
@@ -335,6 +336,8 @@ INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmrc8t.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/vf/adobe/times/ptmrc8t.vf
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmr8r.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmr8r.tfm
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/vf/adobe/times/ptmri8t.vf
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmri8r.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx10.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx7.tfm
 INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx5.tfm
@@ -387,9 +390,6 @@ INPUT ../h_figures/output/empirical/mcfo_diagonal_gap.pdf
 INPUT ../h_figures/output/empirical/mcfo_diagonal_gap.pdf
 INPUT ../h_figures/output/empirical/mcfo_diagonal_gap.pdf
 INPUT ../h_figures/output/empirical/mcfo_diagonal_gap.pdf
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmri8t.tfm
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/vf/adobe/times/ptmri8t.vf
-INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/times/ptmri8r.tfm
 INPUT ../h_figures/output/empirical/intradomain_overlap_residual.pdf
 INPUT ../h_figures/output/empirical/intradomain_overlap_residual.pdf
 INPUT ../h_figures/output/empirical/intradomain_overlap_residual.pdf
