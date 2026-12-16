@@ -1,4 +1,4 @@
-\begin{thebibliography}{15}
+\begin{thebibliography}{18}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -87,6 +87,27 @@ Mari Myllym{\"a}ki, Tom{\'a}{\v s} Mrkvi{\v c}ka, Pavel Grabarnik, Henri Seijo, 
 Peter~H. Westfall and S.~Stanley Young.
 \newblock \emph{Resampling-{{Based Multiple Testing}}: {{Examples}} and {{Methods}} for p-{{Value Adjustment}} \textbar{} {{Wiley}}}.
 \newblock Wiley, 1993.
+
+\bibitem[Oyetunde et~al.(2020)Oyetunde, {Badu-Apraku}, Ariyo, and Alake]{oyetundeEfficienciesHeteroticGrouping2020}
+Oyeboade~Adebiyi Oyetunde, Baffour {Badu-Apraku}, Omolayo~Johnson Ariyo, and Christopher~Olusanya Alake.
+\newblock Efficiencies of {{Heterotic Grouping Methods}} for {{Classifying Early Maturing Maize Inbred Lines}}.
+\newblock \emph{Agronomy}, 10\penalty0 (8):\penalty0 1198, August 2020.
+\newblock ISSN 2073-4395.
+\newblock \doi{10.3390/agronomy10081198}.
+
+\bibitem[Fuentes~Valenzuela et~al.(2025)Fuentes~Valenzuela, Francois, and Skotheim]{fuentesvalenzuelaProductNeutralityFunction2025}
+Lucas Fuentes~Valenzuela, Paul Francois, and Jan~M Skotheim.
+\newblock The {{Product}} neutrality function defining genetic interactions emerges from mechanistic models of cell growth.
+\newblock \emph{eLife}, 14:\penalty0 RP105265, September 2025.
+\newblock ISSN 2050-084X.
+\newblock \doi{10.7554/eLife.105265}.
+
+\bibitem[Pillinger et~al.(2024)Pillinger, Steele, Leckie, and Jenkins]{pillingerDynamicSocialRelations2024}
+Rebecca Pillinger, Fiona Steele, George Leckie, and Jennifer Jenkins.
+\newblock A dynamic social relations model for clustered longitudinal dyadic data with continuous or ordinal responses.
+\newblock \emph{Journal of the Royal Statistical Society Series A: Statistics in Society}, 187\penalty0 (2):\penalty0 338--357, April 2024.
+\newblock ISSN 0964-1998.
+\newblock \doi{10.1093/jrsssa/qnad115}.
 
 \bibitem[Rhoades(1993)]{rhoadesHerfindahlHirschmanIndex1993}
 Stephen~A. Rhoades.

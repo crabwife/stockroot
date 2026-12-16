@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex paper"] 1797444905.12282 "paper.aux" "paper.bbl" "paper" 1797444906.64335 0
-  "./PoCS.bib" 1797272646.42227 21463 efef49e381883377ddb646f65744d4ae ""
+["bibtex paper"] 1797446535.21096 "paper.aux" "paper.bbl" "paper" 1797446536.70696 0
+  "./PoCS.bib" 1797445445.18279 28043 6dc3559671e784da94f1d085e0749001 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/natbib/unsrtnat.bst" 1233624470 24550 a41a6405f4de768c43e871d9fbce2bc8 ""
-  "paper.aux" 1797444906.31043 62803 dc7057189cf0c798247ee3cce5c0940d "pdflatex"
+  "paper.aux" 1797446536.38828 63780 3c221df29beb1de61b57a41212e4d6cd "pdflatex"
   (generated)
   "paper.bbl"
   "paper.blg"
   (rewritten before read)
-["pdflatex"] 1797444905.24878 "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" "paper.pdf" "paper" 1797444906.64363 0
+["pdflatex"] 1797446535.35073 "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" "paper.pdf" "paper" 1797446536.70723 0
   "../h_figures/output/empirical/disturbance_resolution.pdf" 1797438565.90148 101974 070c4f7a13023d627622da89084c88ca ""
   "../h_figures/output/empirical/domain_coexposure.pdf" 1797441345.47315 24438 1628ec1a8627532ce47977fa2c00ed4f ""
   "../h_figures/output/empirical/domain_residual_matrix.pdf" 1797373823.71299 260492 80a6f1b19a8872fa057178f05fda9f5f ""
@@ -23,7 +23,7 @@
   "../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf" 1797350944.10718 25955 5d27284da6465ff3722b4d07fd5bfc29 ""
   "../h_figures/output/schematics/21_source_disturbance_exposure.pdf" 1797350944.49012 74500 35d0050fc81d72294887548181e4653e ""
   "../j_report/output/results.tex" 1797362560.24153 104 9b91e54e89d4ed23b6dae7f87e8d88cd ""
-  "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" 1797444903.50063 132279 d3e14c2a2d1cf3d1743f7847f59dd86b ""
+  "/Users/slmagid/Desktop/pocs-doctoral-origins/manuscript/paper.tex" 1797446533.60083 133337 a0ad152e3289114af0e41d12e53a0c8f ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -236,10 +236,10 @@
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1774209607 3636776 dc5fa9b6b1453b9d196cd42edf876004 ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
   "arxiv.sty" 1704180992 7642 824ef14f3548279d54b419cf5e0f3098 ""
-  "paper.aux" 1797444906.31043 62803 dc7057189cf0c798247ee3cce5c0940d "pdflatex"
-  "paper.bbl" 1797444905.24548 4929 a6ed7f047f62289113c2e65c8040115c "bibtex paper"
-  "paper.out" 1797444906.31767 8417 0c7e9a3d7c5b2ee843e4566332f3a817 "pdflatex"
-  "paper.tex" 1797444903.50063 132279 d3e14c2a2d1cf3d1743f7847f59dd86b ""
+  "paper.aux" 1797446536.38828 63780 3c221df29beb1de61b57a41212e4d6cd "pdflatex"
+  "paper.bbl" 1797446535.34704 6353 d9619943099b5010af737cac0e7b2fe0 "bibtex paper"
+  "paper.out" 1797446536.39179 8417 0c7e9a3d7c5b2ee843e4566332f3a817 "pdflatex"
+  "paper.tex" 1797446533.60083 133337 a0ad152e3289114af0e41d12e53a0c8f ""
   (generated)
   "paper.aux"
   "paper.log"
