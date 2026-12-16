@@ -1051,9 +1051,27 @@ The aggregate distribution of supply is insufficient to characterize the organiz
 
 
 
+\begin{figure}[htbp]
+    \includegraphics[width=\linewidth]{../h_figures/output/empirical/domain_coexposure.pdf}
+    \caption{\textbf{Disciplinary organization of simultaneous high exposure.}
+    For each pair of distinct fields, I calculate the probability that both experience at least 10\% exposure under IID disturbances, less the product of their marginal exceedance probabilities. Edge widths are proportional to the mean of this excess co-exposure across field pairs belonging to the indicated domains. Loops represent intradomain means. Only associations averaging at least 2~pp are displayed. Calculations include the 99 single-domain fields and 12,000 shared disturbance realizations with $r=0.05$. Under $\empnull$ and $\regnull$, I calculate excess co-exposure separately within each of 160 randomized networks before averaging across networks.}    
+    \label{fig:domain-exposure}
+\end{figure}
 
 
 
+\begin{figure}[htbp]
+    \includegraphics[width = \linewidth]{../h_figures/output/empirical/disturbance_resolution.pdf}
+    \caption{\textbf{Recovery of exposure structure under increasing geographic dependence of disturbances.} Each doctoral source is disturbed with marginal probability $r=0.05$, with within-region disturbance correlation $\gamma$. \textbf{(A)} Relative underestimation of the mean pairwise interdomain exposure-disparity variance under $\empnull$ and $\regnull$, calculated analytically as $100(1-V_0/V_{\mathrm{emp}})$. \textbf{(B--C)} Signed prediction error in the probability that all eight domains simultaneously experience exposure of at least $\ell$, calculated as the null probability less the empirical probability. Positive values indicate overestimation. Both heatmaps share a zero-centered inverse hyperbolic sine color scale with scale parameter 0.25~pp. Circles indicate the parameter combinations investigated in Section~\ref{subsec:compartment-simul-disturb}. Each value of $\gamma$ uses 48,000 paired disturbance realizations and the same 160 randomized networks per null.}
+    \label{fig:disturbance-resolution}  
+\end{figure}
+
+
+\begin{figure}[htbp]
+    \includegraphics[width = \linewidth]{../h_figures/output/empirical/matched_exposure_regional.pdf}
+    \caption{\textbf{Interdomain exposure disparity under identical system-wide exposure.} Each panel shows the joint density of system-wide exposure and the realized RMS difference in exposure across the 28 distinct domain pairs under geographically correlated disturbances ($r=0.05$, $\gamma=0.35$). I apply the same 12,000 disturbance realizations to the empirical network and to each of 160 randomized networks under $\empnull$ and $\regnull$, yielding identical marginal distributions of system-wide exposure across panels. Null densities pool all 1,920,000 network--disturbance combinations per ensemble. Orange lines connect median disparities within 24 equal-frequency bins of system-wide exposure. All panels share a common density scale and Gaussian smoothing bandwidths of 0.25~pp horizontally and 0.10~pp vertically.}
+    \label{fig:matched-exposure-regional}     
+    \end{figure}
 
 \section*{Acknowledgments}
 The author expresses her gratitude for the input of Dr.\ Sam Zhang, William H. W. Thompson, Jeremy Elliot, and Jack D'Iorio, who variously provided editing, methodological insight, and sanity checks essential to this paper.
