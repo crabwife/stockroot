@@ -1,2 +1,520 @@
 macro,source,column,filters,raw,formatted,decimals,percent
+Fields,i_report/output/empirical/key_results.csv,estimate,"{""quantity"": ""fields""}",107.0,107,0,False
+FieldMemberships,i_report/output/empirical/key_results.csv,estimate,"{""quantity"": ""field_memberships""}",278949.0,278949,0,False
+Employers,i_report/output/empirical/key_results.csv,estimate,"{""quantity"": ""employers""}",361.0,361,0,False
+Origins,i_report/output/empirical/key_results.csv,estimate,"{""quantity"": ""origins""}",930.0,930,0,False
+WithinPairs,i_report/output/empirical/key_results.csv,estimate,"{""quantity"": ""within_pairs""}",699.0,699,0,False
+BetweenPairs,i_report/output/empirical/key_results.csv,estimate,"{""quantity"": ""between_pairs""}",4152.0,4152,0,False
+EmployerMeanOverlapErrorRounded,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMeanOverlapAbsoluteError""}",0.0015587651341981285,0.002,3,False
+AbsolutePairErrorReduction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""AbsolutePairErrorReduction""}",25.7926994360703,25.8,1,False
+ObservedMeanOverlap,d_null_models/output/empirical/null_summary.csv,observed,"{""model"": ""Employer margins"", ""measure"": ""All pairs""}",0.01161171591833765,1.1612,4,True
+ObservedDiagonal,d_null_models/output/empirical/null_summary.csv,observed,"{""model"": ""Employer margins"", ""measure"": ""Average field concentration""}",0.021302298389693036,2.1302,4,True
+EmployerMeanOverlapExpected,d_null_models/output/empirical/null_summary.csv,expected,"{""model"": ""Employer margins"", ""measure"": ""All pairs""}",0.01159612826699567,1.1596,4,True
+EmployerDiagonalExpected,d_null_models/output/empirical/null_summary.csv,expected,"{""model"": ""Employer margins"", ""measure"": ""Average field concentration""}",0.013257945248516704,1.3258,4,True
+RegionalMeanOverlapExpected,d_null_models/output/empirical/null_summary.csv,expected,"{""model"": ""Employer × source region"", ""measure"": ""All pairs""}",0.011516088769819098,1.1516,4,True
+RegionalDiagonalExpected,d_null_models/output/empirical/null_summary.csv,expected,"{""model"": ""Employer × source region"", ""measure"": ""Average field concentration""}",0.014520290849523103,1.4520,4,True
+ObservedMeanOverlapFraction,d_null_models/output/empirical/null_summary.csv,observed,"{""model"": ""Employer margins"", ""measure"": ""All pairs""}",0.01161171591833765,0.0116117,7,False
+UniformMeanOverlapExpected,d_null_models/output/empirical/null_summary.csv,expected,"{""model"": ""Uniform labels"", ""measure"": ""All pairs""}",0.001075268817204305,0.1075,4,True
+NationalMeanOverlapExpected,d_null_models/output/empirical/null_summary.csv,expected,"{""model"": ""National margins"", ""measure"": ""All pairs""}",0.011377509684133444,1.1378,4,True
+NationalMeanOverlapNullLo,d_null_models/output/empirical/null_summary.csv,null_lo,"{""model"": ""National margins"", ""measure"": ""All pairs""}",0.011327239699371673,1.1327,4,True
+NationalMeanOverlapNullHi,d_null_models/output/empirical/null_summary.csv,null_hi,"{""model"": ""National margins"", ""measure"": ""All pairs""}",0.01142808978754256,1.1428,4,True
+NationalMeanOverlapPReference,d_null_models/output/empirical/null_summary.csv,p_reference,"{""model"": ""National margins"", ""measure"": ""All pairs""}",0.0005,0.0005,4,False
+NationalToEmployerMeanErrorReduction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""NationalToEmployerMeanErrorReduction""}",93.3444763351642,93.3,1,False
+EmployerMeanOverlapNullLo,d_null_models/output/empirical/null_summary.csv,null_lo,"{""model"": ""Employer margins"", ""measure"": ""All pairs""}",0.011550841726027343,1.1551,4,True
+EmployerMeanOverlapNullHi,d_null_models/output/empirical/null_summary.csv,null_hi,"{""model"": ""Employer margins"", ""measure"": ""All pairs""}",0.011645956100237942,1.1646,4,True
+EmployerMeanOverlapPReference,d_null_models/output/empirical/null_summary.csv,p_reference,"{""model"": ""Employer margins"", ""measure"": ""All pairs""}",0.5035,0.5035,4,False
+RmsPairErrorReduction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RmsPairErrorReduction""}",22.23871427995716,22.2,1,False
+EmployerUnrecoveredDomainGap,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerUnrecoveredDomainGap""}",89.42998763562112,89.4,1,False
+RegionalDomainGapResidual,d_null_models/output/empirical/null_summary.csv,residual,"{""model"": ""Employer × source region"", ""measure"": ""Within minus between""}",0.0024504284383635977,0.2450,4,True
+DomainGapErrorReduction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""DomainGapErrorReduction""}",20.269329679226633,20.3,1,False
+MeanOverlapErrorFactor,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""MeanOverlapErrorFactor""}",6.134801608052758,6.13,2,False
+EmployerDomainGapError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerDomainGapError""}",-0.30733824618618,-0.3073,4,False
+EmployerMeanOverlapResidual,d_null_models/output/empirical/null_summary.csv,residual,"{""model"": ""Employer margins"", ""measure"": ""All pairs""}",1.5587651341981285e-05,0.0016,4,True
+RegionalMeanOverlapResidual,d_null_models/output/empirical/null_summary.csv,residual,"{""model"": ""Employer × source region"", ""measure"": ""All pairs""}",9.562714851855253e-05,0.0096,4,True
+MeanOverlapErrorReduction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""MeanOverlapErrorReduction""}",-513.4801608052758,-513.5,1,False
+EmployerAbsolutePairError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerAbsolutePairError""}",0.25831281318924426,0.2583,4,False
+RegionalAbsolutePairError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalAbsolutePairError""}",0.1916869656784847,0.1917,4,False
+EmployerRmsPairError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerRmsPairError""}",0.3784135578332827,0.3784,4,False
+RegionalRmsPairError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalRmsPairError""}",0.2942592479101185,0.2943,4,False
+EmployerMeanOverlapError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMeanOverlapError""}",-0.0015587651341981285,-0.0016,4,False
+ObservedWithinOverlap,d_null_models/output/empirical/null_summary.csv,observed,"{""model"": ""Employer margins"", ""measure"": ""Within domains""}",0.014571680715560267,1.4572,4,True
+EmployerWithinOverlapExpected,d_null_models/output/empirical/null_summary.csv,expected,"{""model"": ""Employer margins"", ""measure"": ""Within domains""}",0.011867817474890687,1.1868,4,True
+EmployerWithinOverlapError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerWithinOverlapError""}",-0.27038632406695,-0.2704,4,False
+ObservedBetweenOverlap,d_null_models/output/empirical/null_summary.csv,observed,"{""model"": ""Employer margins"", ""measure"": ""Between domains""}",0.011135045484898947,1.1135,4,True
+EmployerBetweenOverlapExpected,d_null_models/output/empirical/null_summary.csv,expected,"{""model"": ""Employer margins"", ""measure"": ""Between domains""}",0.011504564706091243,1.1505,4,True
+EmployerBetweenOverlapError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerBetweenOverlapError""}",0.03695192211922,0.0370,4,False
+ObservedDomainGap,d_null_models/output/empirical/null_summary.csv,observed,"{""model"": ""Employer margins"", ""measure"": ""Within minus between""}",0.0034366352306613177,0.3437,4,True
+EmployerDomainGapExpected,d_null_models/output/empirical/null_summary.csv,expected,"{""model"": ""Employer margins"", ""measure"": ""Within minus between""}",0.00036325276879944457,0.0363,4,True
+RegionalMeanOverlapError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMeanOverlapError""}",-0.009562714851855251,-0.0096,4,False
+RegionalWithinOverlapExpected,d_null_models/output/empirical/null_summary.csv,expected,"{""model"": ""Employer × source region"", ""measure"": ""Within domains""}",0.012326269632617745,1.2326,4,True
+RegionalWithinOverlapError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalWithinOverlapError""}",-0.22454110829425003,-0.2245,4,False
+WithinOverlapErrorReduction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""WithinOverlapErrorReduction""}",16.955449182166582,17.0,1,False
+RegionalBetweenOverlapExpected,d_null_models/output/empirical/null_summary.csv,expected,"{""model"": ""Employer × source region"", ""measure"": ""Between domains""}",0.011340062840320023,1.1340,4,True
+RegionalBetweenOverlapError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalBetweenOverlapError""}",0.0205017355421,0.0205,4,False
+BetweenOverlapErrorReduction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""BetweenOverlapErrorReduction""}",44.51781026179332,44.5,1,False
+RegionalDomainGapExpected,d_null_models/output/empirical/null_summary.csv,expected,"{""model"": ""Employer × source region"", ""measure"": ""Within minus between""}",0.00098620679229772,0.0986,4,True
+RegionalDomainGapError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalDomainGapError""}",-0.24504284383635003,-0.2450,4,False
+EmployerPairsAll,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerPairsAll""}",5671.0,5671,0,False
+EmployerMedianRankAll,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMedianRankAll""}",0.8873233940472637,0.8873,4,False
+RegionalMedianRankAll,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMedianRankAll""}",0.85220813381866,0.8522,4,False
+EmployerPairsWithin,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerPairsWithin""}",699.0,699,0,False
+EmployerMedianRankWithin,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMedianRankWithin""}",0.9361876536095948,0.9362,4,False
+RegionalMedianRankWithin,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMedianRankWithin""}",0.9118459151925709,0.9118,4,False
+EmployerPairsBetween,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerPairsBetween""}",4152.0,4152,0,False
+EmployerMedianRankBetween,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMedianRankBetween""}",0.8832806826541364,0.8833,4,False
+RegionalMedianRankBetween,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMedianRankBetween""}",0.8432758044816515,0.8433,4,False
+EmployerPairsBetweenCutoff,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerPairsBetweenCutoff""}",4141.0,4141,0,False
+EmployerMedianRankBetweenCutoff,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMedianRankBetweenCutoff""}",0.8825453601524842,0.8825,4,False
+RegionalMedianRankBetweenCutoff,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMedianRankBetweenCutoff""}",0.8423148344267802,0.8423,4,False
+EmployerPairsAdjusted,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerPairsAdjusted""}",5671.0,5671,0,False
+EmployerMedianRankAdjusted,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMedianRankAdjusted""}",0.8922452121916449,0.8922,4,False
+RegionalMedianRankAdjusted,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMedianRankAdjusted""}",0.8691640405305419,0.8692,4,False
+EmployerPairsAdjustedBetweenCutoff,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerPairsAdjustedBetweenCutoff""}",4141.0,4141,0,False
+EmployerMedianRankAdjustedBetweenCutoff,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMedianRankAdjustedBetweenCutoff""}",0.8854983143162911,0.8855,4,False
+RegionalMedianRankAdjustedBetweenCutoff,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMedianRankAdjustedBetweenCutoff""}",0.8529518887551313,0.8530,4,False
+EmployerMinRankAll,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMinRankAll""}",0.86752338642909,0.8675,4,False
+EmployerMaxRankAll,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMaxRankAll""}",0.9155096287144276,0.9155,4,False
+RegionalMinRankAll,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMinRankAll""}",0.8286662117475309,0.8287,4,False
+RegionalMaxRankAll,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMaxRankAll""}",0.8768336566721142,0.8768,4,False
+EmployerMinRankWithin,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMinRankWithin""}",0.9152688859648044,0.9153,4,False
+EmployerMaxRankWithin,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMaxRankWithin""}",0.9587457551487212,0.9587,4,False
+RegionalMinRankWithin,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMinRankWithin""}",0.8723755883060825,0.8724,4,False
+RegionalMaxRankWithin,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMaxRankWithin""}",0.9404287980548786,0.9404,4,False
+EmployerMinRankBetween,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMinRankBetween""}",0.8640849858750965,0.8641,4,False
+EmployerMaxRankBetween,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMaxRankBetween""}",0.9115970764809376,0.9116,4,False
+RegionalMinRankBetween,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMinRankBetween""}",0.8145192824915763,0.8145,4,False
+RegionalMaxRankBetween,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMaxRankBetween""}",0.874245944489865,0.8742,4,False
+EmployerMinRankBetweenCutoff,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMinRankBetweenCutoff""}",0.8632123986416244,0.8632,4,False
+EmployerMaxRankBetweenCutoff,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMaxRankBetweenCutoff""}",0.9110093585129664,0.9110,4,False
+RegionalMinRankBetweenCutoff,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMinRankBetweenCutoff""}",0.8133033242462566,0.8133,4,False
+RegionalMaxRankBetweenCutoff,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMaxRankBetweenCutoff""}",0.8734816270675241,0.8735,4,False
+EmployerMinRankAdjusted,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMinRankAdjusted""}",0.8711673138804693,0.8712,4,False
+EmployerMaxRankAdjusted,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMaxRankAdjusted""}",0.9115735786105212,0.9116,4,False
+RegionalMinRankAdjusted,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMinRankAdjusted""}",0.851871701910451,0.8519,4,False
+RegionalMaxRankAdjusted,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMaxRankAdjusted""}",0.8899560647114765,0.8900,4,False
+EmployerMinRankAdjustedBetweenCutoff,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMinRankAdjustedBetweenCutoff""}",0.858472490839585,0.8585,4,False
+EmployerMaxRankAdjustedBetweenCutoff,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMaxRankAdjustedBetweenCutoff""}",0.9049216770502906,0.9049,4,False
+RegionalMinRankAdjustedBetweenCutoff,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMinRankAdjustedBetweenCutoff""}",0.831424044771303,0.8314,4,False
+RegionalMaxRankAdjustedBetweenCutoff,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMaxRankAdjustedBetweenCutoff""}",0.8764675159547969,0.8765,4,False
+AdjustedRankAgreement,e_structure/output/empirical/adjusted_rank_comparison.csv,spearman,{},0.9387605136096023,0.9388,4,False
+EmployerSplitCount,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerSplitCount""}",48.0,48,0,False
+EmployerMedianRankAdjustedBetweenCutoffRounded,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMedianRankAdjustedBetweenCutoff""}",0.8854983143162911,0.89,2,False
+RegionalMedianRankAdjustedBetweenCutoffRounded,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMedianRankAdjustedBetweenCutoff""}",0.8529518887551313,0.85,2,False
+ObservedSingleSourceRms,f_perturbations/output/empirical/single_source_spread.csv,rms_pair_gap,"{""model"": ""Observed""}",0.0025461577426134727,0.2546,4,True
+EmployerSingleSourceRms,f_perturbations/output/empirical/single_source_spread.csv,rms_pair_gap,"{""model"": ""Employer margins""}",0.0006939523570670524,0.0694,4,True
+RegionalSingleSourceRms,f_perturbations/output/empirical/single_source_spread.csv,rms_pair_gap,"{""model"": ""Employer × source region""}",0.0012533856858785296,0.1253,4,True
+EmployerSingleSourceRmsRatio,f_perturbations/output/empirical/single_source_spread.csv,observed_over_reference_rms,"{""model"": ""Employer margins""}",3.6690670716569853,3.6691,4,False
+RegionalSingleSourceRmsRatio,f_perturbations/output/empirical/single_source_spread.csv,observed_over_reference_rms,"{""model"": ""Employer × source region""}",2.031423983295937,2.0314,4,False
+BerkeleySystemExposure,f_perturbations/output/empirical/single_source_focal_spread.csv,system_exposure,"{""domain"": ""Medicine and Health"", ""model"": ""Observed""}",0.03263320535294983,3.2633,4,True
+BerkeleyNaturalSciencesRms,f_perturbations/output/empirical/single_source_focal_spread.csv,rms_pair_gap,"{""domain"": ""Natural Sciences"", ""model"": ""Observed""}",0.014514143219671543,1.45,2,True
 BerkeleyMedicineRms,f_perturbations/output/empirical/single_source_focal_spread.csv,rms_pair_gap,"{""domain"": ""Medicine and Health"", ""model"": ""Observed""}",0.02440431901690603,2.44,2,True
+BerkeleyEducationRms,f_perturbations/output/empirical/single_source_focal_spread.csv,rms_pair_gap,"{""domain"": ""Education"", ""model"": ""Observed""}",0.02356551047533935,2.36,2,True
+BerkeleySocialSciencesRms,f_perturbations/output/empirical/single_source_focal_spread.csv,rms_pair_gap,"{""domain"": ""Social Sciences"", ""model"": ""Observed""}",0.014991451879122325,1.50,2,True
+BerkeleyEducationExposure,f_perturbations/output/empirical/single_source_example.csv,observed,"{""domain"": ""Education"", ""model"": ""Employer margins""}",0.013712263629326553,1.37,2,True
+BerkeleyMedicineandHealthExposure,f_perturbations/output/empirical/single_source_example.csv,observed,"{""domain"": ""Medicine and Health"", ""model"": ""Employer margins""}",0.012759135628952917,1.28,2,True
+BerkeleySocialSciencesExposure,f_perturbations/output/empirical/single_source_example.csv,observed,"{""domain"": ""Social Sciences"", ""model"": ""Employer margins""}",0.0375776180841415,3.76,2,True
+IidVarianceObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidVarianceObserved""}",2.863829578807,2.864,3,False
+IidVarianceEmployer,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidVarianceEmployer""}",2.1251246222867177,2.125,3,False
+IidVarianceRegional,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidVarianceRegional""}",6.946724681031156,6.947,3,False
+FixedVarianceObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedVarianceObserved""}",2.8376902948650002,2.838,3,False
+FixedVarianceEmployer,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedVarianceEmployer""}",2.105727785154994,2.106,3,False
+FixedVarianceRegional,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedVarianceRegional""}",6.883319229029053,6.883,3,False
+GeographicVarianceObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicVarianceObserved""}",4.087537695694,4.088,3,False
+GeographicVarianceEmployer,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicVarianceEmployer""}",3.921320377170832,3.921,3,False
+GeographicVarianceRegional,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicVarianceRegional""}",2.675506328076,2.676,3,False
+IidTenMeanObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenMeanObserved""}",0.3433333333333333,0.3433,4,False
+IidTenMeanEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenMeanEmployerExpected""}",0.2507536458333333,0.2508,4,False
+IidTenMeanEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenMeanEmployerError""}",-0.0925796875,-0.0926,4,False
+IidTenMeanRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenMeanRegionalExpected""}",0.2690598958333333,0.2691,4,False
+IidTenMeanRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenMeanRegionalError""}",-0.0742734374999999,-0.0743,4,False
+IidTenHalfObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenHalfObserved""}",3.60833333333333,3.6083,4,False
+IidTenHalfEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenHalfEmployerExpected""}",3.27067708333333,3.2707,4,False
+IidTenHalfEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenHalfEmployerError""}",-0.33765625,-0.3377,4,False
+IidTenHalfRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenHalfRegionalExpected""}",3.5590625,3.5591,4,False
+IidTenHalfRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenHalfRegionalError""}",-0.04927083333333,-0.0493,4,False
+IidTenAllObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenAllObserved""}",0.43333333333333,0.4333,4,False
+IidTenAllEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenAllEmployerExpected""}",1.6206249999999998,1.6206,4,False
+IidTenAllEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenAllEmployerError""}",1.18729166666666,1.1873,4,False
+IidTenAllRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenAllRegionalExpected""}",1.10708333333333,1.1071,4,False
+IidTenAllRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenAllRegionalError""}",0.6737500000000001,0.6738,4,False
+FixedTenMeanObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenMeanObserved""}",0.2971666666666667,0.2972,4,False
+FixedTenMeanEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenMeanEmployerExpected""}",0.1906067708333333,0.1906,4,False
+FixedTenMeanEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenMeanEmployerError""}",-0.1065598958333333,-0.1066,4,False
+FixedTenMeanRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenMeanRegionalExpected""}",0.2124854166666666,0.2125,4,False
+FixedTenMeanRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenMeanRegionalError""}",-0.08468125,-0.0847,4,False
+FixedTenHalfObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenHalfObserved""}",2.78333333333333,2.7833,4,False
+FixedTenHalfEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenHalfEmployerExpected""}",2.54661458333333,2.5466,4,False
+FixedTenHalfEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenHalfEmployerError""}",-0.23671874999999,-0.2367,4,False
+FixedTenHalfRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenHalfRegionalExpected""}",2.78875,2.7888,4,False
+FixedTenHalfRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenHalfRegionalError""}",0.005416666666666417,0.0054,4,False
+FixedTenAllObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenAllObserved""}",0.18333333333333,0.1833,4,False
+FixedTenAllEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenAllEmployerExpected""}",1.03739583333333,1.0374,4,False
+FixedTenAllEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenAllEmployerError""}",0.8540625,0.8541,4,False
+FixedTenAllRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenAllRegionalExpected""}",0.6246875,0.6247,4,False
+FixedTenAllRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenAllRegionalError""}",0.44135416666666005,0.4414,4,False
+GeographicTenMeanObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenMeanObserved""}",0.8786666666666667,0.8787,4,False
+GeographicTenMeanEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenMeanEmployerExpected""}",0.8611234374999999,0.8611,4,False
+GeographicTenMeanEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenMeanEmployerError""}",-0.0175432291666668,-0.0175,4,False
+GeographicTenMeanRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenMeanRegionalExpected""}",0.8480223958333333,0.8480,4,False
+GeographicTenMeanRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenMeanRegionalError""}",-0.0306442708333334,-0.0306,4,False
+GeographicTenHalfObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenHalfObserved""}",10.966666666666661,10.9667,4,False
+GeographicTenHalfEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenHalfEmployerExpected""}",10.83885416666666,10.8389,4,False
+GeographicTenHalfEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenHalfEmployerError""}",-0.1278125,-0.1278,4,False
+GeographicTenHalfRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenHalfRegionalExpected""}",10.84244791666666,10.8424,4,False
+GeographicTenHalfRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenHalfRegionalError""}",-0.12421874999999001,-0.1242,4,False
+GeographicTenAllObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenAllObserved""}",7.8916666666666595,7.8917,4,False
+GeographicTenAllEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenAllEmployerExpected""}",9.425,9.4250,4,False
+GeographicTenAllEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenAllEmployerError""}",1.5333333333333299,1.5333,4,False
+GeographicTenAllRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenAllRegionalExpected""}",8.04333333333333,8.0433,4,False
+GeographicTenAllRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenAllRegionalError""}",0.15166666666666,0.1517,4,False
+IidTenAllErrorReduction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenAllErrorReduction""}",43.25320231619549,43.3,1,False
+IidTenAllEmployerSe,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenAllEmployerSe""}",0.09416980115161,0.0942,4,False
+IidTenAllRegionalSe,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidTenAllRegionalSe""}",0.07301018453473,0.0730,4,False
+FixedTenAllErrorReduction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenAllErrorReduction""}",48.322966215392896,48.3,1,False
+FixedTenAllEmployerSe,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenAllEmployerSe""}",0.07932302657198,0.0793,4,False
+FixedTenAllRegionalSe,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedTenAllRegionalSe""}",0.05899855248901,0.0590,4,False
+GeographicTenAllErrorReduction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenAllErrorReduction""}",90.10869565217432,90.1,1,False
+GeographicTenAllEmployerSe,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenAllEmployerSe""}",0.10844314260531,0.1084,4,False
+GeographicTenAllRegionalSe,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicTenAllRegionalSe""}",0.053200117950810005,0.0532,4,False
+GeographicFifteenAllErrorReduction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFifteenAllErrorReduction""}",98.82784507763212,98.8,1,False
+GeographicFifteenAllEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFifteenAllEmployerError""}",3.05260416666666,3.0526,4,False
+GeographicFifteenAllRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFifteenAllRegionalError""}",0.03578124999999,0.0358,4,False
+GeographicFifteenAllEmployerSe,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFifteenAllEmployerSe""}",0.15518761071289,0.1552,4,False
+GeographicFifteenAllRegionalSe,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFifteenAllRegionalSe""}",0.04369292891997,0.0437,4,False
+IidFiveHalfObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFiveHalfObserved""}",46.31666666666666,46.3167,4,False
+IidFiveHalfEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFiveHalfEmployerExpected""}",45.19317708333333,45.1932,4,False
+IidFiveHalfEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFiveHalfEmployerError""}",-1.12348958333333,-1.1235,4,False
+IidFiveHalfRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFiveHalfRegionalExpected""}",45.47421875,45.4742,4,False
+IidFiveHalfRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFiveHalfRegionalError""}",-0.84244791666666,-0.8424,4,False
+IidFiveAllObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFiveAllObserved""}",21.05,21.0500,4,False
+IidFiveAllEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFiveAllEmployerExpected""}",37.47760416666666,37.4776,4,False
+IidFiveAllEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFiveAllEmployerError""}",16.427604166666658,16.4276,4,False
+IidFiveAllRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFiveAllRegionalExpected""}",32.08098958333333,32.0810,4,False
+IidFiveAllRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFiveAllRegionalError""}",11.03098958333333,11.0310,4,False
+FixedFiveHalfObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFiveHalfObserved""}",45.70833333333333,45.7083,4,False
+FixedFiveHalfEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFiveHalfEmployerExpected""}",44.73671875,44.7367,4,False
+FixedFiveHalfEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFiveHalfEmployerError""}",-0.9716145833333301,-0.9716,4,False
+FixedFiveHalfRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFiveHalfRegionalExpected""}",44.93427083333333,44.9343,4,False
+FixedFiveHalfRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFiveHalfRegionalError""}",-0.7740625,-0.7741,4,False
+FixedFiveAllObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFiveAllObserved""}",19.36666666666666,19.3667,4,False
+FixedFiveAllEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFiveAllEmployerExpected""}",37.16583333333333,37.1658,4,False
+FixedFiveAllEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFiveAllEmployerError""}",17.79916666666666,17.7992,4,False
+FixedFiveAllRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFiveAllRegionalExpected""}",31.583125000000003,31.5831,4,False
+FixedFiveAllRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFiveAllRegionalError""}",12.21645833333333,12.2165,4,False
+GeographicFiveHalfObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFiveHalfObserved""}",31.18333333333333,31.1833,4,False
+GeographicFiveHalfEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFiveHalfEmployerExpected""}",30.403593750000002,30.4036,4,False
+GeographicFiveHalfEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFiveHalfEmployerError""}",-0.77973958333333,-0.7797,4,False
+GeographicFiveHalfRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFiveHalfRegionalExpected""}",30.80520833333333,30.8052,4,False
+GeographicFiveHalfRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFiveHalfRegionalError""}",-0.378125,-0.3781,4,False
+GeographicFiveAllObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFiveAllObserved""}",17.775,17.7750,4,False
+GeographicFiveAllEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFiveAllEmployerExpected""}",25.69072916666666,25.6907,4,False
+GeographicFiveAllEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFiveAllEmployerError""}",7.91572916666666,7.9157,4,False
+GeographicFiveAllRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFiveAllRegionalExpected""}",22.34421874999999,22.3442,4,False
+GeographicFiveAllRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFiveAllRegionalError""}",4.5692187499999894,4.5692,4,False
+IidFifteenHalfObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFifteenHalfObserved""}",0.05833333333333,0.0583,4,False
+IidFifteenHalfEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFifteenHalfEmployerExpected""}",0.05,0.0500,4,False
+IidFifteenHalfEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFifteenHalfEmployerError""}",-0.008333333333333326,-0.0083,4,False
+IidFifteenHalfRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFifteenHalfRegionalExpected""}",0.06302083333333,0.0630,4,False
+IidFifteenHalfRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFifteenHalfRegionalError""}",0.004687499999999994,0.0047,4,False
+IidFifteenAllObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFifteenAllObserved""}",0.0,0.0000,4,False
+IidFifteenAllEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFifteenAllEmployerExpected""}",0.018593750000000003,0.0186,4,False
+IidFifteenAllEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFifteenAllEmployerError""}",0.018593750000000003,0.0186,4,False
+IidFifteenAllRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFifteenAllRegionalExpected""}",0.0,0.0000,4,False
+IidFifteenAllRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFifteenAllRegionalError""}",-0.0,-0.0000,4,False
+FixedFifteenHalfObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFifteenHalfObserved""}",0.04166666666666,0.0417,4,False
+FixedFifteenHalfEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFifteenHalfEmployerExpected""}",0.02895833333333,0.0290,4,False
+FixedFifteenHalfEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFifteenHalfEmployerError""}",-0.012708333333330001,-0.0127,4,False
+FixedFifteenHalfRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFifteenHalfRegionalExpected""}",0.03875,0.0388,4,False
+FixedFifteenHalfRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFifteenHalfRegionalError""}",-0.0029166666666666707,-0.0029,4,False
+FixedFifteenAllObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFifteenAllObserved""}",0.0,0.0000,4,False
+FixedFifteenAllEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFifteenAllEmployerExpected""}",0.0,0.0000,4,False
+FixedFifteenAllEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFifteenAllEmployerError""}",-0.0,-0.0000,4,False
+FixedFifteenAllRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFifteenAllRegionalExpected""}",0.0,0.0000,4,False
+FixedFifteenAllRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFifteenAllRegionalError""}",-0.0,-0.0000,4,False
+GeographicFifteenHalfObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFifteenHalfObserved""}",7.36666666666666,7.3667,4,False
+GeographicFifteenHalfEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFifteenHalfEmployerExpected""}",7.27494791666666,7.2749,4,False
+GeographicFifteenHalfEmployerError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFifteenHalfEmployerError""}",-0.09171875,-0.0917,4,False
+GeographicFifteenHalfRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFifteenHalfRegionalExpected""}",7.32473958333333,7.3247,4,False
+GeographicFifteenHalfRegionalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFifteenHalfRegionalError""}",-0.04192708333333,-0.0419,4,False
+GeographicFifteenAllObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFifteenAllObserved""}",3.43333333333333,3.4333,4,False
+GeographicFifteenAllEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFifteenAllEmployerExpected""}",6.4859374999999995,6.4859,4,False
+GeographicFifteenAllRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFifteenAllRegionalExpected""}",3.46911458333333,3.4691,4,False
+IidFiveMeanObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFiveMeanObserved""}",3.5235,3.5235,4,False
+IidFiveMeanEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFiveMeanEmployerExpected""}",3.565092708333333,3.5651,4,False
+IidFiveMeanRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFiveMeanRegionalExpected""}",3.546592708333333,3.5466,4,False
+FixedFiveMeanObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFiveMeanObserved""}",3.493916666666667,3.4939,4,False
+FixedFiveMeanEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFiveMeanEmployerExpected""}",3.539627083333333,3.5396,4,False
+FixedFiveMeanRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFiveMeanRegionalExpected""}",3.5255713541666664,3.5256,4,False
+GeographicFiveMeanObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFiveMeanObserved""}",2.47575,2.4758,4,False
+GeographicFiveMeanEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFiveMeanEmployerExpected""}",2.405466145833333,2.4055,4,False
+GeographicFiveMeanRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFiveMeanRegionalExpected""}",2.4159125,2.4159,4,False
+IidFifteenMeanObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFifteenMeanObserved""}",0.0165833333333333,0.0166,4,False
+IidFifteenMeanEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFifteenMeanEmployerExpected""}",0.0037885416666666,0.0038,4,False
+IidFifteenMeanRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidFifteenMeanRegionalExpected""}",0.0054979166666666,0.0055,4,False
+FixedFifteenMeanObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFifteenMeanObserved""}",0.0115833333333333,0.0116,4,False
+FixedFifteenMeanEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFifteenMeanEmployerExpected""}",0.0020364583333333,0.0020,4,False
+FixedFifteenMeanRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""FixedFifteenMeanRegionalExpected""}",0.0035526041666666,0.0036,4,False
+GeographicFifteenMeanObserved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFifteenMeanObserved""}",0.542,0.5420,4,False
+GeographicFifteenMeanEmployerExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFifteenMeanEmployerExpected""}",0.5744494791666667,0.5744,4,False
+GeographicFifteenMeanRegionalExpected,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicFifteenMeanRegionalExpected""}",0.5396036458333333,0.5396,4,False
+RegionalShockMatchedObservedSystemExposure,f_perturbations/output/empirical/matched_quantiles.csv,system_pct,"{""scenario"": ""Region correlated"", ""model"": ""Empirical"", ""bin"": ""22""}",17.19167302983697,17.2,1,False
+RegionalShockMatchedObservedDisparity,f_perturbations/output/empirical/matched_quantiles.csv,median_pp,"{""scenario"": ""Region correlated"", ""model"": ""Empirical"", ""bin"": ""22""}",4.730439183896856,4.73,2,False
+RegionalShockMatchedEmployerDisparity,f_perturbations/output/empirical/matched_quantiles.csv,median_pp,"{""scenario"": ""Region correlated"", ""model"": ""E"", ""bin"": ""22""}",1.6181032895507423,1.62,2,False
+RegionalShockMatchedRegionalDisparity,f_perturbations/output/empirical/matched_quantiles.csv,median_pp,"{""scenario"": ""Region correlated"", ""model"": ""ER"", ""bin"": ""22""}",4.676857803638937,4.68,2,False
+RegionalVarianceShortfallIndependent,f_perturbations/output/empirical/resolution_variance.csv,underestimate_pct,"{""model"": ""ER"", ""gamma"": ""0.0""}",75.74323300367267,76,0,False
+RegionalVarianceShortfallIntermediate,f_perturbations/output/empirical/resolution_variance.csv,underestimate_pct,"{""model"": ""ER"", ""gamma"": ""0.35""}",34.54479133257758,35,0,False
+EmployerDomainGapResidual,d_null_models/output/empirical/null_summary.csv,residual,"{""model"": ""Employer margins"", ""measure"": ""Within minus between""}",0.003073382461861873,0.3073,4,True
+EmployerMinEmployerOmission,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMinEmployerOmission""}",0.3043760162018,0.3044,4,False
+RegionalMinEmployerOmission,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMinEmployerOmission""}",0.24307207501946,0.2431,4,False
+EmployerMaxEmployerOmission,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMaxEmployerOmission""}",0.31222075196463,0.3122,4,False
+RegionalMaxEmployerOmission,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMaxEmployerOmission""}",0.24841942221533,0.2484,4,False
+EmployerMinEmployerOmissionChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMinEmployerOmissionChange""}",-0.9638338284085668,-0.96,2,False
+RegionalMinEmployerOmissionChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMinEmployerOmissionChange""}",-0.8042547931765731,-0.80,2,False
+EmployerMaxEmployerOmissionChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerMaxEmployerOmissionChange""}",1.5886424286719825,1.59,2,False
+RegionalMaxEmployerOmissionChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalMaxEmployerOmissionChange""}",1.3779542899995834,1.38,2,False
+EmployerBootstrapResidualGapLo,e_structure/output/empirical/employer_bootstrap_intervals.csv,lo,"{""measure"": ""residual_gap""}",0.0028793238496521226,0.2879,4,True
+RegionalBootstrapResidualGapLo,e_structure/output/empirical/regional_employer_bootstrap_intervals.csv,lo,"{""measure"": ""residual_gap""}",0.002299640741609253,0.2300,4,True
+EmployerBootstrapResidualGapHi,e_structure/output/empirical/employer_bootstrap_intervals.csv,hi,"{""measure"": ""residual_gap""}",0.00338821039709238,0.3388,4,True
+RegionalBootstrapResidualGapHi,e_structure/output/empirical/regional_employer_bootstrap_intervals.csv,hi,"{""measure"": ""residual_gap""}",0.002683211893143496,0.2683,4,True
+EmployerFiveEmployersResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Exclude five largest employers"", ""model"": ""Employer margins""}",0.003085405606826195,0.3085,4,True
+RegionalFiveEmployersResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""Exclude five largest employers"", ""model"": ""Employer × source region""}",0.0024459534640983577,0.2446,4,True
+EmployerDomesticObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""Domestic named origins"", ""model"": ""Employer margins""}",0.003436635230661317,0.3437,4,True
+EmployerDomesticExpectedGap,e_structure/output/empirical/sensitivity.csv,expected_gap,"{""sample"": ""Domestic named origins"", ""model"": ""Employer margins""}",0.0003632527687994474,0.0363,4,True
+EmployerDomesticResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Domestic named origins"", ""model"": ""Employer margins""}",0.0030733824618618746,0.3073,4,True
+RegionalDomesticExpectedGap,e_structure/output/empirical/regional_sensitivity.csv,expected_gap,"{""sample"": ""Domestic named origins"", ""model"": ""Employer × source region""}",0.0009862067922977204,0.0986,4,True
+RegionalDomesticResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""Domestic named origins"", ""model"": ""Employer × source region""}",0.0024504284383635986,0.2450,4,True
+EmployerInternationalObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""Named international included"", ""model"": ""Employer margins""}",0.002664608966972631,0.2665,4,True
+EmployerInternationalExpectedGap,e_structure/output/empirical/sensitivity.csv,expected_gap,"{""sample"": ""Named international included"", ""model"": ""Employer margins""}",0.00024950427012375084,0.0250,4,True
+EmployerInternationalResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Named international included"", ""model"": ""Employer margins""}",0.002415104696848879,0.2415,4,True
+RegionalInternationalExpectedGap,e_structure/output/empirical/regional_sensitivity.csv,expected_gap,"{""sample"": ""Named international included"", ""model"": ""Employer × source region""}",0.0006222961040874882,0.0622,4,True
+RegionalInternationalResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""Named international included"", ""model"": ""Employer × source region""}",0.002042312862885142,0.2042,4,True
+EmployerAllOriginsObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""All reported origin IDs"", ""model"": ""Employer margins""}",0.0026130022721893662,0.2613,4,True
+EmployerAllOriginsExpectedGap,e_structure/output/empirical/sensitivity.csv,expected_gap,"{""sample"": ""All reported origin IDs"", ""model"": ""Employer margins""}",0.00024076544824716377,0.0241,4,True
+EmployerAllOriginsResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""All reported origin IDs"", ""model"": ""Employer margins""}",0.0023722368239422,0.2372,4,True
+RegionalAllOriginsExpectedGap,e_structure/output/empirical/regional_sensitivity.csv,expected_gap,"{""sample"": ""All reported origin IDs"", ""model"": ""Employer × source region""}",0.0006017624821609193,0.0602,4,True
+RegionalAllOriginsResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""All reported origin IDs"", ""model"": ""Employer × source region""}",0.0020112397900284447,0.2011,4,True
+EmployerEmployerOriginsObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""US employers as origins"", ""model"": ""Employer margins""}",0.003539312338296947,0.3539,4,True
+EmployerEmployerOriginsExpectedGap,e_structure/output/empirical/sensitivity.csv,expected_gap,"{""sample"": ""US employers as origins"", ""model"": ""Employer margins""}",0.000382051220884274,0.0382,4,True
+EmployerEmployerOriginsResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""US employers as origins"", ""model"": ""Employer margins""}",0.003157261117412674,0.3157,4,True
+RegionalEmployerOriginsExpectedGap,e_structure/output/empirical/regional_sensitivity.csv,expected_gap,"{""sample"": ""US employers as origins"", ""model"": ""Employer × source region""}",0.0010356785257031199,0.1036,4,True
+RegionalEmployerOriginsResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""US employers as origins"", ""model"": ""Employer × source region""}",0.0025036338125938276,0.2504,4,True
+EmployerSelfHireObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""Exclude self-hires"", ""model"": ""Employer margins""}",0.0034962386794321187,0.3496,4,True
+EmployerSelfHireExpectedGap,e_structure/output/empirical/sensitivity.csv,expected_gap,"{""sample"": ""Exclude self-hires"", ""model"": ""Employer margins""}",0.0003493433317260444,0.0349,4,True
+EmployerSelfHireResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Exclude self-hires"", ""model"": ""Employer margins""}",0.003146895347706074,0.3147,4,True
+RegionalSelfHireExpectedGap,e_structure/output/empirical/regional_sensitivity.csv,expected_gap,"{""sample"": ""Exclude self-hires"", ""model"": ""Employer × source region""}",0.0009660910619270335,0.0966,4,True
+RegionalSelfHireResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""Exclude self-hires"", ""model"": ""Employer × source region""}",0.002530147617505086,0.2530,4,True
+EmployerGeographicSupportObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""Geographic common support"", ""model"": ""Employer margins""}",0.003549028029161131,0.3549,4,True
+EmployerGeographicSupportExpectedGap,e_structure/output/empirical/sensitivity.csv,expected_gap,"{""sample"": ""Geographic common support"", ""model"": ""Employer margins""}",0.00038574896373469447,0.0386,4,True
+EmployerGeographicSupportResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Geographic common support"", ""model"": ""Employer margins""}",0.003163279065426436,0.3163,4,True
+RegionalGeographicSupportExpectedGap,e_structure/output/empirical/regional_sensitivity.csv,expected_gap,"{""sample"": ""Geographic common support"", ""model"": ""Employer × source region""}",0.0010422345862679868,0.1042,4,True
+RegionalGeographicSupportResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""Geographic common support"", ""model"": ""Employer × source region""}",0.0025067934428931464,0.2507,4,True
+EmployerFiveHundredObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""At least 500 memberships per field"", ""model"": ""Employer margins""}",0.002726619666452686,0.2727,4,True
+EmployerFiveHundredExpectedGap,e_structure/output/empirical/sensitivity.csv,expected_gap,"{""sample"": ""At least 500 memberships per field"", ""model"": ""Employer margins""}",0.00025560390165359735,0.0256,4,True
+EmployerFiveHundredResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""At least 500 memberships per field"", ""model"": ""Employer margins""}",0.002471015764799092,0.2471,4,True
+RegionalFiveHundredExpectedGap,e_structure/output/empirical/regional_sensitivity.csv,expected_gap,"{""sample"": ""At least 500 memberships per field"", ""model"": ""Employer × source region""}",0.0007363815099286821,0.0736,4,True
+RegionalFiveHundredResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""At least 500 memberships per field"", ""model"": ""Employer × source region""}",0.0019902381565240048,0.1990,4,True
+EmployerThousandObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""At least 1,000 memberships per field"", ""model"": ""Employer margins""}",0.0016989779857698867,0.1699,4,True
+EmployerThousandExpectedGap,e_structure/output/empirical/sensitivity.csv,expected_gap,"{""sample"": ""At least 1,000 memberships per field"", ""model"": ""Employer margins""}",0.00014562370900608225,0.0146,4,True
+EmployerThousandResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""At least 1,000 memberships per field"", ""model"": ""Employer margins""}",0.0015533542767638053,0.1553,4,True
+RegionalThousandExpectedGap,e_structure/output/empirical/regional_sensitivity.csv,expected_gap,"{""sample"": ""At least 1,000 memberships per field"", ""model"": ""Employer × source region""}",0.00045734225004331365,0.0457,4,True
+RegionalThousandResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""At least 1,000 memberships per field"", ""model"": ""Employer × source region""}",0.001241635735726574,0.1242,4,True
+EmployerFiveEmployersObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""Exclude five largest employers"", ""model"": ""Employer margins""}",0.0035050734637264228,0.3505,4,True
+EmployerFiveEmployersExpectedGap,e_structure/output/empirical/sensitivity.csv,expected_gap,"{""sample"": ""Exclude five largest employers"", ""model"": ""Employer margins""}",0.00041966785690023163,0.0420,4,True
+RegionalFiveEmployersExpectedGap,e_structure/output/empirical/regional_sensitivity.csv,expected_gap,"{""sample"": ""Exclude five largest employers"", ""model"": ""Employer × source region""}",0.0010591199996280703,0.1059,4,True
+EmployerMergeSystemsObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""Merge IPEDS systems at source end"", ""model"": ""Employer margins""}",0.004159782565778168,0.4160,4,True
+EmployerMergeSystemsExpectedGap,e_structure/output/empirical/sensitivity.csv,expected_gap,"{""sample"": ""Merge IPEDS systems at source end"", ""model"": ""Employer margins""}",0.0005339714444989874,0.0534,4,True
+EmployerMergeSystemsResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Merge IPEDS systems at source end"", ""model"": ""Employer margins""}",0.003625811121279176,0.3626,4,True
+EmployerMergeAliasesObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""Merge reviewed IPEDS campus aliases"", ""model"": ""Employer margins""}",0.0034366886586838456,0.3437,4,True
+EmployerMergeAliasesExpectedGap,e_structure/output/empirical/sensitivity.csv,expected_gap,"{""sample"": ""Merge reviewed IPEDS campus aliases"", ""model"": ""Employer margins""}",0.00036326522052811637,0.0363,4,True
+EmployerMergeAliasesResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Merge reviewed IPEDS campus aliases"", ""model"": ""Employer margins""}",0.0030734234381557275,0.3073,4,True
+EmployerMergeCaliforniaObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""Merge reviewed UC campuses at source end"", ""model"": ""Employer margins""}",0.003998678154709319,0.3999,4,True
+EmployerMergeCaliforniaExpectedGap,e_structure/output/empirical/sensitivity.csv,expected_gap,"{""sample"": ""Merge reviewed UC campuses at source end"", ""model"": ""Employer margins""}",0.0005073129091542842,0.0507,4,True
+EmployerMergeCaliforniaResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Merge reviewed UC campuses at source end"", ""model"": ""Employer margins""}",0.0034913652455550335,0.3491,4,True
+EmployerSelfHireSensitivityChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerSelfHireSensitivityChange""}",2.3919211733793633,2.4,1,False
+RegionalSelfHireSensitivityChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalSelfHireSensitivityChange""}",3.253275137254774,3.3,1,False
+EmployerTopTwentyResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Exclude top 20 sources"", ""model"": ""Employer margins""}",0.003507100251935012,0.3507,4,True
+RegionalTopTwentyResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""Exclude top 20 sources"", ""model"": ""Employer × source region""}",0.003055423209422292,0.3055,4,True
+EmployerTopTwentySensitivityChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerTopTwentySensitivityChange""}",14.112066931313905,14.1,1,False
+RegionalTopTwentySensitivityChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalTopTwentySensitivityChange""}",24.68934662963431,24.7,1,False
+EmployerWithoutHumanitiesResidualGap,e_structure/output/empirical/leave_domain_out.csv,residual_gap,"{""domain_omitted"": ""Humanities""}",0.0012885692978064597,0.1289,4,True
+RegionalWithoutHumanitiesResidualGap,e_structure/output/empirical/regional_leave_domain_out.csv,residual_gap,"{""domain_omitted"": ""Humanities""}",0.0010709308951644117,0.1071,4,True
+EmployerHumanitiesSensitivityChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerHumanitiesSensitivityChange""}",-58.07325271760002,-58.1,1,False
+RegionalHumanitiesSensitivityChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalHumanitiesSensitivityChange""}",-56.2961775011225,-56.3,1,False
+EmployerFiveHundredSensitivityChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerFiveHundredSensitivityChange""}",-19.599470763488934,-19.6,1,False
+RegionalFiveHundredSensitivityChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalFiveHundredSensitivityChange""}",-18.779992699841287,-18.8,1,False
+EmployerThousandSensitivityChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerThousandSensitivityChange""}",-49.45782713216871,-49.5,1,False
+RegionalThousandSensitivityChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalThousandSensitivityChange""}",-49.32985120937803,-49.3,1,False
+EmployerAnyLabelTaxonomyGap,e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv,gap,"{""sample"": ""All fields with any shared taxonomy tag"", ""measure"": ""Employer residual""}",0.002701847049111723,0.2702,4,True
+RegionalAnyLabelTaxonomyGap,e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv,gap,"{""sample"": ""All fields with any shared taxonomy tag"", ""measure"": ""Regional residual""}",0.0021733731974115235,0.2173,4,True
+EmployerAnyLabelSensitivityChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerAnyLabelSensitivityChange""}",-12.088811508510744,-12.1,1,False
+RegionalAnyLabelSensitivityChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalAnyLabelSensitivityChange""}",-11.30639999987224,-11.3,1,False
+EmployerCutoffTaxonomyGap,e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv,gap,"{""sample"": ""Edge coincidence ceiling ≤ 0.5"", ""measure"": ""Employer residual""}",0.0026422984487929953,0.2642,4,True
+RegionalCutoffTaxonomyGap,e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv,gap,"{""sample"": ""Edge coincidence ceiling ≤ 0.5"", ""measure"": ""Regional residual""}",0.002101967732115834,0.2102,4,True
+EmployerCutoffSensitivityChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerCutoffSensitivityChange""}",-14.026370567877745,-14.0,1,False
+RegionalCutoffSensitivityChange,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalCutoffSensitivityChange""}",-14.220399208246903,-14.2,1,False
+SingleDomainTaxonomyWithinPairs,e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv,within_pairs,"{""sample"": ""Single-domain primary"", ""measure"": ""Observed""}",699,699,0,False
+SingleDomainTaxonomyBetweenPairs,e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv,between_pairs,"{""sample"": ""Single-domain primary"", ""measure"": ""Observed""}",4152,4152,0,False
+SingleDomainObservedTaxonomyGap,e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv,gap,"{""sample"": ""Single-domain primary"", ""measure"": ""Observed""}",0.003436635230661317,0.3437,4,True
+SingleDomainEmployerresidualTaxonomyGap,e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv,gap,"{""sample"": ""Single-domain primary"", ""measure"": ""Employer residual""}",0.0030733824618618764,0.3073,4,True
+SingleDomainRegionalresidualTaxonomyGap,e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv,gap,"{""sample"": ""Single-domain primary"", ""measure"": ""Regional residual""}",0.0024504284383635977,0.2450,4,True
+AnyLabelTaxonomyWithinPairs,e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv,within_pairs,"{""sample"": ""All fields with any shared taxonomy tag"", ""measure"": ""Observed""}",905,905,0,False
+AnyLabelTaxonomyBetweenPairs,e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv,between_pairs,"{""sample"": ""All fields with any shared taxonomy tag"", ""measure"": ""Observed""}",4766,4766,0,False
+AnyLabelObservedTaxonomyGap,e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv,gap,"{""sample"": ""All fields with any shared taxonomy tag"", ""measure"": ""Observed""}",0.0030776780197441424,0.3078,4,True
+CutoffTaxonomyWithinPairs,e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv,within_pairs,"{""sample"": ""Edge coincidence ceiling ≤ 0.5"", ""measure"": ""Observed""}",662,662,0,False
+CutoffTaxonomyBetweenPairs,e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv,between_pairs,"{""sample"": ""Edge coincidence ceiling ≤ 0.5"", ""measure"": ""Observed""}",4141,4141,0,False
+CutoffObservedTaxonomyGap,e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv,gap,"{""sample"": ""Edge coincidence ceiling ≤ 0.5"", ""measure"": ""Observed""}",0.0029287158898521903,0.2929,4,True
+EmployerWithoutAppliedSciencesObservedGap,e_structure/output/empirical/leave_domain_out.csv,observed_gap,"{""domain_omitted"": ""Applied Sciences""}",0.003481359662565995,0.3481,4,True
+EmployerWithoutAppliedSciencesExpectedGap,e_structure/output/empirical/leave_domain_out.csv,expected_gap,"{""domain_omitted"": ""Applied Sciences""}",0.0003607914278219975,0.0361,4,True
+EmployerWithoutAppliedSciencesResidualGap,e_structure/output/empirical/leave_domain_out.csv,residual_gap,"{""domain_omitted"": ""Applied Sciences""}",0.0031205682347439983,0.3121,4,True
+RegionalWithoutAppliedSciencesExpectedGap,e_structure/output/empirical/regional_leave_domain_out.csv,expected_gap,"{""domain_omitted"": ""Applied Sciences""}",0.0009556727881311865,0.0956,4,True
+RegionalWithoutAppliedSciencesResidualGap,e_structure/output/empirical/regional_leave_domain_out.csv,residual_gap,"{""domain_omitted"": ""Applied Sciences""}",0.0025256868744348076,0.2526,4,True
+EmployerWithoutEducationObservedGap,e_structure/output/empirical/leave_domain_out.csv,observed_gap,"{""domain_omitted"": ""Education""}",0.003234422146198984,0.3234,4,True
+EmployerWithoutEducationExpectedGap,e_structure/output/empirical/leave_domain_out.csv,expected_gap,"{""domain_omitted"": ""Education""}",0.00023394292404908812,0.0234,4,True
+EmployerWithoutEducationResidualGap,e_structure/output/empirical/leave_domain_out.csv,residual_gap,"{""domain_omitted"": ""Education""}",0.0030004792221499,0.3000,4,True
+RegionalWithoutEducationExpectedGap,e_structure/output/empirical/regional_leave_domain_out.csv,expected_gap,"{""domain_omitted"": ""Education""}",0.0008173345763898329,0.0817,4,True
+RegionalWithoutEducationResidualGap,e_structure/output/empirical/regional_leave_domain_out.csv,residual_gap,"{""domain_omitted"": ""Education""}",0.002417087569809152,0.2417,4,True
+EmployerWithoutEngineeringObservedGap,e_structure/output/empirical/leave_domain_out.csv,observed_gap,"{""domain_omitted"": ""Engineering""}",0.0033322041123055764,0.3332,4,True
+EmployerWithoutEngineeringExpectedGap,e_structure/output/empirical/leave_domain_out.csv,expected_gap,"{""domain_omitted"": ""Engineering""}",0.0004226063794115116,0.0423,4,True
+EmployerWithoutEngineeringResidualGap,e_structure/output/empirical/leave_domain_out.csv,residual_gap,"{""domain_omitted"": ""Engineering""}",0.0029095977328940648,0.2910,4,True
+RegionalWithoutEngineeringExpectedGap,e_structure/output/empirical/regional_leave_domain_out.csv,expected_gap,"{""domain_omitted"": ""Engineering""}",0.0011085359113950852,0.1109,4,True
+RegionalWithoutEngineeringResidualGap,e_structure/output/empirical/regional_leave_domain_out.csv,residual_gap,"{""domain_omitted"": ""Engineering""}",0.00222366820091049,0.2224,4,True
+EmployerWithoutHumanitiesObservedGap,e_structure/output/empirical/leave_domain_out.csv,observed_gap,"{""domain_omitted"": ""Humanities""}",0.0014631905120176553,0.1463,4,True
+EmployerWithoutHumanitiesExpectedGap,e_structure/output/empirical/leave_domain_out.csv,expected_gap,"{""domain_omitted"": ""Humanities""}",0.00017462121421119373,0.0175,4,True
+RegionalWithoutHumanitiesExpectedGap,e_structure/output/empirical/regional_leave_domain_out.csv,expected_gap,"{""domain_omitted"": ""Humanities""}",0.0003922596168532428,0.0392,4,True
+EmployerWithoutMathematicsandComputingObservedGap,e_structure/output/empirical/leave_domain_out.csv,observed_gap,"{""domain_omitted"": ""Mathematics and Computing""}",0.003522524447407081,0.3523,4,True
+EmployerWithoutMathematicsandComputingExpectedGap,e_structure/output/empirical/leave_domain_out.csv,expected_gap,"{""domain_omitted"": ""Mathematics and Computing""}",0.00037361979749854675,0.0374,4,True
+EmployerWithoutMathematicsandComputingResidualGap,e_structure/output/empirical/leave_domain_out.csv,residual_gap,"{""domain_omitted"": ""Mathematics and Computing""}",0.0031489046499085364,0.3149,4,True
+RegionalWithoutMathematicsandComputingExpectedGap,e_structure/output/empirical/regional_leave_domain_out.csv,expected_gap,"{""domain_omitted"": ""Mathematics and Computing""}",0.0010375923044055099,0.1038,4,True
+RegionalWithoutMathematicsandComputingResidualGap,e_structure/output/empirical/regional_leave_domain_out.csv,residual_gap,"{""domain_omitted"": ""Mathematics and Computing""}",0.0024849321430015737,0.2485,4,True
+EmployerWithoutMedicineandHealthObservedGap,e_structure/output/empirical/leave_domain_out.csv,observed_gap,"{""domain_omitted"": ""Medicine and Health""}",0.0041266646382404504,0.4127,4,True
+EmployerWithoutMedicineandHealthExpectedGap,e_structure/output/empirical/leave_domain_out.csv,expected_gap,"{""domain_omitted"": ""Medicine and Health""}",0.0005795597833615912,0.0580,4,True
+EmployerWithoutMedicineandHealthResidualGap,e_structure/output/empirical/leave_domain_out.csv,residual_gap,"{""domain_omitted"": ""Medicine and Health""}",0.0035471048548788623,0.3547,4,True
+RegionalWithoutMedicineandHealthExpectedGap,e_structure/output/empirical/regional_leave_domain_out.csv,expected_gap,"{""domain_omitted"": ""Medicine and Health""}",0.0013035434965621012,0.1304,4,True
+RegionalWithoutMedicineandHealthResidualGap,e_structure/output/empirical/regional_leave_domain_out.csv,residual_gap,"{""domain_omitted"": ""Medicine and Health""}",0.0028231211416783527,0.2823,4,True
+EmployerWithoutNaturalSciencesObservedGap,e_structure/output/empirical/leave_domain_out.csv,observed_gap,"{""domain_omitted"": ""Natural Sciences""}",0.004712850114739259,0.4713,4,True
+EmployerWithoutNaturalSciencesExpectedGap,e_structure/output/empirical/leave_domain_out.csv,expected_gap,"{""domain_omitted"": ""Natural Sciences""}",0.000549678622694812,0.0550,4,True
+EmployerWithoutNaturalSciencesResidualGap,e_structure/output/empirical/leave_domain_out.csv,residual_gap,"{""domain_omitted"": ""Natural Sciences""}",0.004163171492044446,0.4163,4,True
+RegionalWithoutNaturalSciencesExpectedGap,e_structure/output/empirical/regional_leave_domain_out.csv,expected_gap,"{""domain_omitted"": ""Natural Sciences""}",0.001351200774954795,0.1351,4,True
+RegionalWithoutNaturalSciencesResidualGap,e_structure/output/empirical/regional_leave_domain_out.csv,residual_gap,"{""domain_omitted"": ""Natural Sciences""}",0.003361649339784464,0.3362,4,True
+EmployerWithoutSocialSciencesObservedGap,e_structure/output/empirical/leave_domain_out.csv,observed_gap,"{""domain_omitted"": ""Social Sciences""}",0.0037408968160336648,0.3741,4,True
+EmployerWithoutSocialSciencesExpectedGap,e_structure/output/empirical/leave_domain_out.csv,expected_gap,"{""domain_omitted"": ""Social Sciences""}",0.0003756849241795344,0.0376,4,True
+EmployerWithoutSocialSciencesResidualGap,e_structure/output/empirical/leave_domain_out.csv,residual_gap,"{""domain_omitted"": ""Social Sciences""}",0.0033652118918541278,0.3365,4,True
+RegionalWithoutSocialSciencesExpectedGap,e_structure/output/empirical/regional_leave_domain_out.csv,expected_gap,"{""domain_omitted"": ""Social Sciences""}",0.0010934529143050587,0.1093,4,True
+RegionalWithoutSocialSciencesResidualGap,e_structure/output/empirical/regional_leave_domain_out.csv,residual_gap,"{""domain_omitted"": ""Social Sciences""}",0.002647443901728603,0.2647,4,True
+EmployerBootstrapObservedGapObserved,e_structure/output/empirical/employer_bootstrap_intervals.csv,observed,"{""measure"": ""observed_gap""}",0.003436635230661317,0.3437,4,True
+EmployerBootstrapObservedGapLo,e_structure/output/empirical/employer_bootstrap_intervals.csv,lo,"{""measure"": ""observed_gap""}",0.0031704315028263097,0.3170,4,True
+EmployerBootstrapObservedGapHi,e_structure/output/empirical/employer_bootstrap_intervals.csv,hi,"{""measure"": ""observed_gap""}",0.003871692987607283,0.3872,4,True
+EmployerBootstrapExpectedGapObserved,e_structure/output/empirical/employer_bootstrap_intervals.csv,observed,"{""measure"": ""expected_gap""}",0.0003632527687994422,0.0363,4,True
+EmployerBootstrapExpectedGapLo,e_structure/output/empirical/employer_bootstrap_intervals.csv,lo,"{""measure"": ""expected_gap""}",0.0002485891837283784,0.0249,4,True
+EmployerBootstrapExpectedGapHi,e_structure/output/empirical/employer_bootstrap_intervals.csv,hi,"{""measure"": ""expected_gap""}",0.0005569500075854305,0.0557,4,True
+EmployerBootstrapResidualGapObserved,e_structure/output/empirical/employer_bootstrap_intervals.csv,observed,"{""measure"": ""residual_gap""}",0.0030733824618618764,0.3073,4,True
+EmployerBootstrapResidualAllPairsObserved,e_structure/output/empirical/employer_bootstrap_intervals.csv,observed,"{""measure"": ""residual_all_pairs""}",1.5587651342030704e-05,0.0016,4,True
+EmployerBootstrapResidualAllPairsLo,e_structure/output/empirical/employer_bootstrap_intervals.csv,lo,"{""measure"": ""residual_all_pairs""}",-0.00013886968483137207,-0.0139,4,True
+EmployerBootstrapResidualAllPairsHi,e_structure/output/empirical/employer_bootstrap_intervals.csv,hi,"{""measure"": ""residual_all_pairs""}",0.0001484456834485811,0.0148,4,True
+RegionalBootstrapObservedGapObserved,e_structure/output/empirical/regional_employer_bootstrap_intervals.csv,observed,"{""measure"": ""observed_gap""}",0.003436635230661317,0.3437,4,True
+RegionalBootstrapObservedGapLo,e_structure/output/empirical/regional_employer_bootstrap_intervals.csv,lo,"{""measure"": ""observed_gap""}",0.003170431502826311,0.3170,4,True
+RegionalBootstrapObservedGapHi,e_structure/output/empirical/regional_employer_bootstrap_intervals.csv,hi,"{""measure"": ""observed_gap""}",0.003871692987607283,0.3872,4,True
+RegionalBootstrapExpectedGapObserved,e_structure/output/empirical/regional_employer_bootstrap_intervals.csv,observed,"{""measure"": ""expected_gap""}",0.0009862067922977221,0.0986,4,True
+RegionalBootstrapExpectedGapLo,e_structure/output/empirical/regional_employer_bootstrap_intervals.csv,lo,"{""measure"": ""expected_gap""}",0.00082680001763415,0.0827,4,True
+RegionalBootstrapExpectedGapHi,e_structure/output/empirical/regional_employer_bootstrap_intervals.csv,hi,"{""measure"": ""expected_gap""}",0.0012716507862223483,0.1272,4,True
+RegionalBootstrapResidualGapObserved,e_structure/output/empirical/regional_employer_bootstrap_intervals.csv,observed,"{""measure"": ""residual_gap""}",0.0024504284383635977,0.2450,4,True
+RegionalBootstrapResidualAllPairsObserved,e_structure/output/empirical/regional_employer_bootstrap_intervals.csv,observed,"{""measure"": ""residual_all_pairs""}",9.562714851860296e-05,0.0096,4,True
+RegionalBootstrapResidualAllPairsLo,e_structure/output/empirical/regional_employer_bootstrap_intervals.csv,lo,"{""measure"": ""residual_all_pairs""}",-1.80650740614018e-05,-0.0018,4,True
+RegionalBootstrapResidualAllPairsHi,e_structure/output/empirical/regional_employer_bootstrap_intervals.csv,hi,"{""measure"": ""residual_all_pairs""}",0.00018514725732947398,0.0185,4,True
+EmployerBaselineNoneOrigins,e_structure/output/empirical/sensitivity.csv,origins,"{""sample"": ""Domestic named origins"", ""model"": ""Employer margins""}",930,930,0,False
+EmployerBaselineNoneMemberships,e_structure/output/empirical/sensitivity.csv,memberships,"{""sample"": ""Domestic named origins"", ""model"": ""Employer margins""}",278949,278949,0,False
+EmployerBaselineNoneObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""Domestic named origins"", ""model"": ""Employer margins""}",0.003436635230661317,0.3437,4,True
+EmployerBaselineNoneResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Domestic named origins"", ""model"": ""Employer margins""}",0.0030733824618618746,0.3073,4,True
+RegionalBaselineNoneResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""Domestic named origins"", ""model"": ""Employer × source region""}",0.0024504284383635986,0.2450,4,True
+EmployerMembershipOneOrigins,e_structure/output/empirical/sensitivity.csv,origins,"{""sample"": ""Exclude 1 largest doctoral sources by memberships"", ""model"": ""Employer margins""}",929,929,0,False
+EmployerMembershipOneMemberships,e_structure/output/empirical/sensitivity.csv,memberships,"{""sample"": ""Exclude 1 largest doctoral sources by memberships"", ""model"": ""Employer margins""}",269846,269846,0,False
+EmployerMembershipOneObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""Exclude 1 largest doctoral sources by memberships"", ""model"": ""Employer margins""}",0.0035258489662897113,0.3526,4,True
+EmployerMembershipOneResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Exclude 1 largest doctoral sources by memberships"", ""model"": ""Employer margins""}",0.0031786684785909316,0.3179,4,True
+RegionalMembershipOneResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""Exclude 1 largest doctoral sources by memberships"", ""model"": ""Employer × source region""}",0.002570719875623997,0.2571,4,True
+EmployerMembershipFiveOrigins,e_structure/output/empirical/sensitivity.csv,origins,"{""sample"": ""Exclude 5 largest doctoral sources by memberships"", ""model"": ""Employer margins""}",925,925,0,False
+EmployerMembershipFiveMemberships,e_structure/output/empirical/sensitivity.csv,memberships,"{""sample"": ""Exclude 5 largest doctoral sources by memberships"", ""model"": ""Employer margins""}",241867,241867,0,False
+EmployerMembershipFiveObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""Exclude 5 largest doctoral sources by memberships"", ""model"": ""Employer margins""}",0.003965725391714071,0.3966,4,True
+EmployerMembershipFiveResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Exclude 5 largest doctoral sources by memberships"", ""model"": ""Employer margins""}",0.003681706713809004,0.3682,4,True
+RegionalMembershipFiveResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""Exclude 5 largest doctoral sources by memberships"", ""model"": ""Employer × source region""}",0.0031206746410778322,0.3121,4,True
+EmployerMembershipTenOrigins,e_structure/output/empirical/sensitivity.csv,origins,"{""sample"": ""Exclude 10 largest doctoral sources by memberships"", ""model"": ""Employer margins""}",920,920,0,False
+EmployerMembershipTenMemberships,e_structure/output/empirical/sensitivity.csv,memberships,"{""sample"": ""Exclude 10 largest doctoral sources by memberships"", ""model"": ""Employer margins""}",214245,214245,0,False
+EmployerMembershipTenObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""Exclude 10 largest doctoral sources by memberships"", ""model"": ""Employer margins""}",0.00453169157464536,0.4532,4,True
+EmployerMembershipTenResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Exclude 10 largest doctoral sources by memberships"", ""model"": ""Employer margins""}",0.004188025913148006,0.4188,4,True
+RegionalMembershipTenResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""Exclude 10 largest doctoral sources by memberships"", ""model"": ""Employer × source region""}",0.003353685645973763,0.3354,4,True
+EmployerMembershipTwentyOrigins,e_structure/output/empirical/sensitivity.csv,origins,"{""sample"": ""Exclude 20 largest doctoral sources by memberships"", ""model"": ""Employer margins""}",910,910,0,False
+EmployerMembershipTwentyMemberships,e_structure/output/empirical/sensitivity.csv,memberships,"{""sample"": ""Exclude 20 largest doctoral sources by memberships"", ""model"": ""Employer margins""}",171431,171431,0,False
+EmployerMembershipTwentyObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""Exclude 20 largest doctoral sources by memberships"", ""model"": ""Employer margins""}",0.0037245406445321518,0.3725,4,True
+EmployerMembershipTwentyResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Exclude 20 largest doctoral sources by memberships"", ""model"": ""Employer margins""}",0.003507100251935012,0.3507,4,True
+RegionalMembershipTwentyResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""Exclude 20 largest doctoral sources by memberships"", ""model"": ""Employer × source region""}",0.003055423209422292,0.3055,4,True
+EmployerContributionOneOrigins,e_structure/output/empirical/sensitivity.csv,origins,"{""sample"": ""Exclude top 1 source"", ""model"": ""Employer margins""}",929,929,0,False
+EmployerContributionOneMemberships,e_structure/output/empirical/sensitivity.csv,memberships,"{""sample"": ""Exclude top 1 source"", ""model"": ""Employer margins""}",269846,269846,0,False
+EmployerContributionOneObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""Exclude top 1 source"", ""model"": ""Employer margins""}",0.0035258489662897113,0.3526,4,True
+EmployerContributionOneResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Exclude top 1 source"", ""model"": ""Employer margins""}",0.0031786684785909316,0.3179,4,True
+RegionalContributionOneResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""Exclude top 1 source"", ""model"": ""Employer × source region""}",0.002570719875623997,0.2571,4,True
+EmployerContributionFiveOrigins,e_structure/output/empirical/sensitivity.csv,origins,"{""sample"": ""Exclude top 5 sources"", ""model"": ""Employer margins""}",925,925,0,False
+EmployerContributionFiveMemberships,e_structure/output/empirical/sensitivity.csv,memberships,"{""sample"": ""Exclude top 5 sources"", ""model"": ""Employer margins""}",241867,241867,0,False
+EmployerContributionFiveObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""Exclude top 5 sources"", ""model"": ""Employer margins""}",0.003965725391714071,0.3966,4,True
+EmployerContributionFiveResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Exclude top 5 sources"", ""model"": ""Employer margins""}",0.003681706713809004,0.3682,4,True
+RegionalContributionFiveResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""Exclude top 5 sources"", ""model"": ""Employer × source region""}",0.0031206746410778322,0.3121,4,True
+EmployerContributionTenOrigins,e_structure/output/empirical/sensitivity.csv,origins,"{""sample"": ""Exclude top 10 sources"", ""model"": ""Employer margins""}",920,920,0,False
+EmployerContributionTenMemberships,e_structure/output/empirical/sensitivity.csv,memberships,"{""sample"": ""Exclude top 10 sources"", ""model"": ""Employer margins""}",214697,214697,0,False
+EmployerContributionTenObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""Exclude top 10 sources"", ""model"": ""Employer margins""}",0.0037464076251089596,0.3746,4,True
+EmployerContributionTenResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Exclude top 10 sources"", ""model"": ""Employer margins""}",0.0035012323466965343,0.3501,4,True
+RegionalContributionTenResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""Exclude top 10 sources"", ""model"": ""Employer × source region""}",0.002989006512283842,0.2989,4,True
+EmployerContributionTwentyOrigins,e_structure/output/empirical/sensitivity.csv,origins,"{""sample"": ""Exclude top 20 sources"", ""model"": ""Employer margins""}",910,910,0,False
+EmployerContributionTwentyMemberships,e_structure/output/empirical/sensitivity.csv,memberships,"{""sample"": ""Exclude top 20 sources"", ""model"": ""Employer margins""}",171431,171431,0,False
+EmployerContributionTwentyObservedGap,e_structure/output/empirical/sensitivity.csv,observed_gap,"{""sample"": ""Exclude top 20 sources"", ""model"": ""Employer margins""}",0.0037245406445321518,0.3725,4,True
+EmployerContributionTwentyResidualGap,e_structure/output/empirical/sensitivity.csv,residual_gap,"{""sample"": ""Exclude top 20 sources"", ""model"": ""Employer margins""}",0.003507100251935012,0.3507,4,True
+RegionalContributionTwentyResidualGap,e_structure/output/empirical/regional_sensitivity.csv,residual_gap,"{""sample"": ""Exclude top 20 sources"", ""model"": ""Employer × source region""}",0.003055423209422292,0.3055,4,True
+EmployerBootstrapLoChangeRounded,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerBootstrapLoChange""}",-6.314170612275271,-6.3,1,False
+EmployerBootstrapHiChangeRounded,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerBootstrapHiChange""}",10.243695314112733,10.2,1,False
+RegionalBootstrapLoChangeRounded,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalBootstrapLoChange""}",-6.15352378357975,-6.2,1,False
+RegionalBootstrapHiChangeRounded,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalBootstrapHiChange""}",9.499704261323473,9.5,1,False
+EmployerLinguisticsMaterialsInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerLinguisticsMaterialsInteraction""}",0.5274182975448,0.5274,4,False
+RegionalLinguisticsMaterialsInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalLinguisticsMaterialsInteraction""}",0.38887668863356,0.3889,4,False
+EmployerAsianStudiesAstronomyInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerAsianStudiesAstronomyInteraction""}",0.76173292510787,0.7617,4,False
+RegionalAsianStudiesAstronomyInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalAsianStudiesAstronomyInteraction""}",0.44483200157549,0.4448,4,False
+EmployerLinguisticsSpeechInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerLinguisticsSpeechInteraction""}",-0.2845632094768,-0.2846,4,False
+RegionalLinguisticsSpeechInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalLinguisticsSpeechInteraction""}",-0.07478028554463001,-0.0748,4,False
+EmployerAgriculturalEconomicsInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerAgriculturalEconomicsInteraction""}",-0.14946413065203,-0.1495,4,False
+RegionalAgriculturalEconomicsInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalAgriculturalEconomicsInteraction""}",-0.09524798363741,-0.0952,4,False
+EmployerBiochemistryPharmaceuticalInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerBiochemistryPharmaceuticalInteraction""}",0.00031303227366755523,0.0003,4,False
+RegionalBiochemistryPharmaceuticalInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalBiochemistryPharmaceuticalInteraction""}",0.03147611097566,0.0315,4,False
+HighestOnePairInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""HighestOnePairInteraction""}",2.62959658708373,2.6296,4,False
+LowestOnePairInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""LowestOnePairInteraction""}",-1.02688734185973,-1.0269,4,False
+HighestTwoPairInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""HighestTwoPairInteraction""}",2.1400305721129698,2.1400,4,False
+LowestTwoPairInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""LowestTwoPairInteraction""}",-1.01564600821422,-1.0156,4,False
+HighestThreePairInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""HighestThreePairInteraction""}",2.11591336672615,2.1159,4,False
+LowestThreePairInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""LowestThreePairInteraction""}",-0.9926169667229199,-0.9926,4,False
+HighestFourPairInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""HighestFourPairInteraction""}",2.0362986475396,2.0363,4,False
+LowestFourPairInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""LowestFourPairInteraction""}",-0.98674704312141,-0.9867,4,False
+HighestFivePairInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""HighestFivePairInteraction""}",1.99515490116468,1.9952,4,False
+LowestFivePairInteraction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""LowestFivePairInteraction""}",-0.9627758495275701,-0.9628,4,False
+IidVarianceRatio,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""IidVarianceRatio""}",4.1225609338268745,4.12,2,False
+GeographicVarianceRatio,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicVarianceRatio""}",1.5277622978501473,1.53,2,False
+IidSystemExposureMean,f_perturbations/output/empirical/shock_scenarios.csv,aggregate_expected,"{""scenario"": ""Independent sources""}",0.05000000000000002,5.000,3,True
+IidSystemExposureSd,f_perturbations/output/empirical/shock_scenarios.csv,aggregate_sd,"{""scenario"": ""Independent sources""}",0.02325080761250793,2.325,3,True
+FixedSystemExposureMean,f_perturbations/output/empirical/shock_scenarios.csv,aggregate_expected,"{""scenario"": ""Fixed number of sources""}",0.049462365591397855,4.946,3,True
+FixedSystemExposureSd,f_perturbations/output/empirical/shock_scenarios.csv,aggregate_sd,"{""scenario"": ""Fixed number of sources""}",0.0220240028860561,2.202,3,True
+GeographicSystemExposureMean,f_perturbations/output/empirical/shock_scenarios.csv,aggregate_expected,"{""scenario"": ""Region correlated""}",0.05000000000000002,5.000,3,True
+GeographicSystemExposureSd,f_perturbations/output/empirical/shock_scenarios.csv,aggregate_sd,"{""scenario"": ""Region correlated""}",0.05287070361169866,5.287,3,True
+SystemsSystemExposureMean,f_perturbations/output/empirical/shock_scenarios.csv,aggregate_expected,"{""scenario"": ""System correlated""}",0.05000000000000002,5.000,3,True
+SystemsSystemExposureSd,f_perturbations/output/empirical/shock_scenarios.csv,aggregate_sd,"{""scenario"": ""System correlated""}",0.02584240107825109,2.584,3,True
+HeterogeneousSystemExposureMean,f_perturbations/output/empirical/shock_scenarios.csv,aggregate_expected,"{""scenario"": ""Heterogeneous independent sources""}",0.10200466751986935,10.200,3,True
+HeterogeneousSystemExposureSd,f_perturbations/output/empirical/shock_scenarios.csv,aggregate_sd,"{""scenario"": ""Heterogeneous independent sources""}",0.03376117489000458,3.376,3,True
+SingleSourcePairComparisons,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""SingleSourcePairComparisons""}",26040.0,26040,0,False
+DoctoralMembershipsWithRegion,b_prepare/output/empirical/hiring/geography_coverage.csv,share,"{""criterion"": ""source region mapped""}",0.9827889685928252,98.28,2,True
+NaturalSciencesWithinResidualMean,h_figures/output/empirical/domain_residual_summary.csv,mean_pp,"{""model"": ""Employer margins"", ""domain_pair"": ""Natural Sciences × Natural Sciences""}",0.0019487962650706757,0.0019,4,False
+NaturalSciencesWithinResidualLow,h_figures/output/empirical/domain_residual_summary.csv,p05_pp,"{""model"": ""Employer margins"", ""domain_pair"": ""Natural Sciences × Natural Sciences""}",-0.4370036300605855,-0.4370,4,False
+NaturalSciencesWithinResidualHigh,h_figures/output/empirical/domain_residual_summary.csv,p95_pp,"{""model"": ""Employer margins"", ""domain_pair"": ""Natural Sciences × Natural Sciences""}",0.5223155415238276,0.5223,4,False
+BerkeleyNaturalSciencesAboveRegionalInterval,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""BerkeleyNaturalSciencesAboveRegionalInterval""}",0.09178063287321997,0.09,2,False
+BerkeleyMedicineEmployerShortfall,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""BerkeleyMedicineEmployerShortfall""}",1.9197752191459403,1.92,2,False
+BerkeleyMedicineRegionalShortfall,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""BerkeleyMedicineRegionalShortfall""}",1.1287301119290902,1.13,2,False
+EmployerDiagonalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""EmployerDiagonalError""}",-0.80443531411763,-0.8044,4,False
+RegionalDiagonalError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""RegionalDiagonalError""}",-0.67820075401699,-0.6782,4,False
+NationalMeanOverlapRecovered,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""NationalMeanOverlapRecovered""}",97.98301787736355,98,0,False
+UniformMeanOverlapRelativeError,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""UniformMeanOverlapRelativeError""}",-90.73979397389321,-90.7,1,False
+SelfStatusResidualReduction,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""SelfStatusResidualReduction""}",2.3534647077664173,2.35,2,False
+SelfStatusResidualGap,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""SelfStatusResidualGap""}",0.30010514902872,0.3001,4,False
+TopTwentyMembershipShareRemoved,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""TopTwentyMembershipShareRemoved""}",38.543963233422595,38.5,1,False
+GeographicToIidExposureSdRatio,i_report/output/empirical/manuscript_values.csv,estimate,"{""quantity"": ""GeographicToIidExposureSdRatio""}",2.27392977021824,2.27,2,False

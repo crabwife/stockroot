@@ -6,6 +6,1113 @@
   "insert_input": true,
   "macros": [
     {
+      "name": "Fields",
+      "source": "i_report/output/empirical/key_results.csv",
+      "where": {
+        "quantity": "fields"
+      },
+      "column": "estimate",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "FieldMemberships",
+      "source": "i_report/output/empirical/key_results.csv",
+      "where": {
+        "quantity": "field_memberships"
+      },
+      "column": "estimate",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "Employers",
+      "source": "i_report/output/empirical/key_results.csv",
+      "where": {
+        "quantity": "employers"
+      },
+      "column": "estimate",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "Origins",
+      "source": "i_report/output/empirical/key_results.csv",
+      "where": {
+        "quantity": "origins"
+      },
+      "column": "estimate",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "WithinPairs",
+      "source": "i_report/output/empirical/key_results.csv",
+      "where": {
+        "quantity": "within_pairs"
+      },
+      "column": "estimate",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "BetweenPairs",
+      "source": "i_report/output/empirical/key_results.csv",
+      "where": {
+        "quantity": "between_pairs"
+      },
+      "column": "estimate",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerMeanOverlapErrorRounded",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMeanOverlapAbsoluteError"
+      },
+      "column": "estimate",
+      "decimals": 3,
+      "percent": false
+    },
+    {
+      "name": "AbsolutePairErrorReduction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "AbsolutePairErrorReduction"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "ObservedMeanOverlap",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "measure": "All pairs"
+      },
+      "column": "observed",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "ObservedDiagonal",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "measure": "Average field concentration"
+      },
+      "column": "observed",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMeanOverlapExpected",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "measure": "All pairs"
+      },
+      "column": "expected",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerDiagonalExpected",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "measure": "Average field concentration"
+      },
+      "column": "expected",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalMeanOverlapExpected",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer × source region",
+        "measure": "All pairs"
+      },
+      "column": "expected",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalDiagonalExpected",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer × source region",
+        "measure": "Average field concentration"
+      },
+      "column": "expected",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "ObservedMeanOverlapFraction",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "measure": "All pairs"
+      },
+      "column": "observed",
+      "decimals": 7,
+      "percent": false
+    },
+    {
+      "name": "UniformMeanOverlapExpected",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Uniform labels",
+        "measure": "All pairs"
+      },
+      "column": "expected",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "NationalMeanOverlapExpected",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "National margins",
+        "measure": "All pairs"
+      },
+      "column": "expected",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "NationalMeanOverlapNullLo",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "National margins",
+        "measure": "All pairs"
+      },
+      "column": "null_lo",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "NationalMeanOverlapNullHi",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "National margins",
+        "measure": "All pairs"
+      },
+      "column": "null_hi",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "NationalMeanOverlapPReference",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "National margins",
+        "measure": "All pairs"
+      },
+      "column": "p_reference",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "NationalToEmployerMeanErrorReduction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "NationalToEmployerMeanErrorReduction"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "EmployerMeanOverlapNullLo",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "measure": "All pairs"
+      },
+      "column": "null_lo",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMeanOverlapNullHi",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "measure": "All pairs"
+      },
+      "column": "null_hi",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMeanOverlapPReference",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "measure": "All pairs"
+      },
+      "column": "p_reference",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RmsPairErrorReduction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RmsPairErrorReduction"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "EmployerUnrecoveredDomainGap",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerUnrecoveredDomainGap"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "RegionalDomainGapResidual",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer × source region",
+        "measure": "Within minus between"
+      },
+      "column": "residual",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "DomainGapErrorReduction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "DomainGapErrorReduction"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "MeanOverlapErrorFactor",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "MeanOverlapErrorFactor"
+      },
+      "column": "estimate",
+      "decimals": 2,
+      "percent": false
+    },
+    {
+      "name": "EmployerDomainGapError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerDomainGapError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerMeanOverlapResidual",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "measure": "All pairs"
+      },
+      "column": "residual",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalMeanOverlapResidual",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer × source region",
+        "measure": "All pairs"
+      },
+      "column": "residual",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "MeanOverlapErrorReduction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "MeanOverlapErrorReduction"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "EmployerAbsolutePairError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerAbsolutePairError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalAbsolutePairError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalAbsolutePairError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerRmsPairError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerRmsPairError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalRmsPairError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalRmsPairError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerMeanOverlapError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMeanOverlapError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "ObservedWithinOverlap",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "measure": "Within domains"
+      },
+      "column": "observed",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithinOverlapExpected",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "measure": "Within domains"
+      },
+      "column": "expected",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithinOverlapError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerWithinOverlapError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "ObservedBetweenOverlap",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "measure": "Between domains"
+      },
+      "column": "observed",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerBetweenOverlapExpected",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "measure": "Between domains"
+      },
+      "column": "expected",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerBetweenOverlapError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerBetweenOverlapError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "ObservedDomainGap",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "measure": "Within minus between"
+      },
+      "column": "observed",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerDomainGapExpected",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "measure": "Within minus between"
+      },
+      "column": "expected",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalMeanOverlapError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMeanOverlapError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalWithinOverlapExpected",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer × source region",
+        "measure": "Within domains"
+      },
+      "column": "expected",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalWithinOverlapError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalWithinOverlapError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "WithinOverlapErrorReduction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "WithinOverlapErrorReduction"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "RegionalBetweenOverlapExpected",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer × source region",
+        "measure": "Between domains"
+      },
+      "column": "expected",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalBetweenOverlapError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalBetweenOverlapError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "BetweenOverlapErrorReduction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "BetweenOverlapErrorReduction"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "RegionalDomainGapExpected",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer × source region",
+        "measure": "Within minus between"
+      },
+      "column": "expected",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalDomainGapError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalDomainGapError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerPairsAll",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerPairsAll"
+      },
+      "column": "estimate",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerMedianRankAll",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMedianRankAll"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMedianRankAll",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMedianRankAll"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerPairsWithin",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerPairsWithin"
+      },
+      "column": "estimate",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerMedianRankWithin",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMedianRankWithin"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMedianRankWithin",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMedianRankWithin"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerPairsBetween",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerPairsBetween"
+      },
+      "column": "estimate",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerMedianRankBetween",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMedianRankBetween"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMedianRankBetween",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMedianRankBetween"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerPairsBetweenCutoff",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerPairsBetweenCutoff"
+      },
+      "column": "estimate",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerMedianRankBetweenCutoff",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMedianRankBetweenCutoff"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMedianRankBetweenCutoff",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMedianRankBetweenCutoff"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerPairsAdjusted",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerPairsAdjusted"
+      },
+      "column": "estimate",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerMedianRankAdjusted",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMedianRankAdjusted"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMedianRankAdjusted",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMedianRankAdjusted"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerPairsAdjustedBetweenCutoff",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerPairsAdjustedBetweenCutoff"
+      },
+      "column": "estimate",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerMedianRankAdjustedBetweenCutoff",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMedianRankAdjustedBetweenCutoff"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMedianRankAdjustedBetweenCutoff",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMedianRankAdjustedBetweenCutoff"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerMinRankAll",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMinRankAll"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerMaxRankAll",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMaxRankAll"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMinRankAll",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMinRankAll"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMaxRankAll",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMaxRankAll"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerMinRankWithin",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMinRankWithin"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerMaxRankWithin",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMaxRankWithin"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMinRankWithin",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMinRankWithin"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMaxRankWithin",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMaxRankWithin"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerMinRankBetween",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMinRankBetween"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerMaxRankBetween",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMaxRankBetween"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMinRankBetween",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMinRankBetween"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMaxRankBetween",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMaxRankBetween"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerMinRankBetweenCutoff",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMinRankBetweenCutoff"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerMaxRankBetweenCutoff",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMaxRankBetweenCutoff"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMinRankBetweenCutoff",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMinRankBetweenCutoff"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMaxRankBetweenCutoff",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMaxRankBetweenCutoff"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerMinRankAdjusted",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMinRankAdjusted"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerMaxRankAdjusted",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMaxRankAdjusted"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMinRankAdjusted",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMinRankAdjusted"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMaxRankAdjusted",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMaxRankAdjusted"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerMinRankAdjustedBetweenCutoff",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMinRankAdjustedBetweenCutoff"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerMaxRankAdjustedBetweenCutoff",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMaxRankAdjustedBetweenCutoff"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMinRankAdjustedBetweenCutoff",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMinRankAdjustedBetweenCutoff"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMaxRankAdjustedBetweenCutoff",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMaxRankAdjustedBetweenCutoff"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "AdjustedRankAgreement",
+      "source": "e_structure/output/empirical/adjusted_rank_comparison.csv",
+      "where": {},
+      "column": "spearman",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerSplitCount",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerSplitCount"
+      },
+      "column": "estimate",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerMedianRankAdjustedBetweenCutoffRounded",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMedianRankAdjustedBetweenCutoff"
+      },
+      "column": "estimate",
+      "decimals": 2,
+      "percent": false
+    },
+    {
+      "name": "RegionalMedianRankAdjustedBetweenCutoffRounded",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMedianRankAdjustedBetweenCutoff"
+      },
+      "column": "estimate",
+      "decimals": 2,
+      "percent": false
+    },
+    {
+      "name": "ObservedSingleSourceRms",
+      "source": "f_perturbations/output/empirical/single_source_spread.csv",
+      "where": {
+        "model": "Observed"
+      },
+      "column": "rms_pair_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerSingleSourceRms",
+      "source": "f_perturbations/output/empirical/single_source_spread.csv",
+      "where": {
+        "model": "Employer margins"
+      },
+      "column": "rms_pair_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalSingleSourceRms",
+      "source": "f_perturbations/output/empirical/single_source_spread.csv",
+      "where": {
+        "model": "Employer × source region"
+      },
+      "column": "rms_pair_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerSingleSourceRmsRatio",
+      "source": "f_perturbations/output/empirical/single_source_spread.csv",
+      "where": {
+        "model": "Employer margins"
+      },
+      "column": "observed_over_reference_rms",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalSingleSourceRmsRatio",
+      "source": "f_perturbations/output/empirical/single_source_spread.csv",
+      "where": {
+        "model": "Employer × source region"
+      },
+      "column": "observed_over_reference_rms",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "BerkeleySystemExposure",
+      "source": "f_perturbations/output/empirical/single_source_focal_spread.csv",
+      "where": {
+        "domain": "Medicine and Health",
+        "model": "Observed"
+      },
+      "column": "system_exposure",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "BerkeleyNaturalSciencesRms",
+      "source": "f_perturbations/output/empirical/single_source_focal_spread.csv",
+      "where": {
+        "domain": "Natural Sciences",
+        "model": "Observed"
+      },
+      "column": "rms_pair_gap",
+      "decimals": 2,
+      "percent": true
+    },
+    {
       "name": "BerkeleyMedicineRms",
       "source": "f_perturbations/output/empirical/single_source_focal_spread.csv",
       "where": {
@@ -15,6 +1122,4241 @@
       "column": "rms_pair_gap",
       "decimals": 2,
       "percent": true
+    },
+    {
+      "name": "BerkeleyEducationRms",
+      "source": "f_perturbations/output/empirical/single_source_focal_spread.csv",
+      "where": {
+        "domain": "Education",
+        "model": "Observed"
+      },
+      "column": "rms_pair_gap",
+      "decimals": 2,
+      "percent": true
+    },
+    {
+      "name": "BerkeleySocialSciencesRms",
+      "source": "f_perturbations/output/empirical/single_source_focal_spread.csv",
+      "where": {
+        "domain": "Social Sciences",
+        "model": "Observed"
+      },
+      "column": "rms_pair_gap",
+      "decimals": 2,
+      "percent": true
+    },
+    {
+      "name": "BerkeleyEducationExposure",
+      "source": "f_perturbations/output/empirical/single_source_example.csv",
+      "where": {
+        "domain": "Education",
+        "model": "Employer margins"
+      },
+      "column": "observed",
+      "decimals": 2,
+      "percent": true
+    },
+    {
+      "name": "BerkeleyMedicineandHealthExposure",
+      "source": "f_perturbations/output/empirical/single_source_example.csv",
+      "where": {
+        "domain": "Medicine and Health",
+        "model": "Employer margins"
+      },
+      "column": "observed",
+      "decimals": 2,
+      "percent": true
+    },
+    {
+      "name": "BerkeleySocialSciencesExposure",
+      "source": "f_perturbations/output/empirical/single_source_example.csv",
+      "where": {
+        "domain": "Social Sciences",
+        "model": "Employer margins"
+      },
+      "column": "observed",
+      "decimals": 2,
+      "percent": true
+    },
+    {
+      "name": "IidVarianceObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidVarianceObserved"
+      },
+      "column": "estimate",
+      "decimals": 3,
+      "percent": false
+    },
+    {
+      "name": "IidVarianceEmployer",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidVarianceEmployer"
+      },
+      "column": "estimate",
+      "decimals": 3,
+      "percent": false
+    },
+    {
+      "name": "IidVarianceRegional",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidVarianceRegional"
+      },
+      "column": "estimate",
+      "decimals": 3,
+      "percent": false
+    },
+    {
+      "name": "FixedVarianceObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedVarianceObserved"
+      },
+      "column": "estimate",
+      "decimals": 3,
+      "percent": false
+    },
+    {
+      "name": "FixedVarianceEmployer",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedVarianceEmployer"
+      },
+      "column": "estimate",
+      "decimals": 3,
+      "percent": false
+    },
+    {
+      "name": "FixedVarianceRegional",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedVarianceRegional"
+      },
+      "column": "estimate",
+      "decimals": 3,
+      "percent": false
+    },
+    {
+      "name": "GeographicVarianceObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicVarianceObserved"
+      },
+      "column": "estimate",
+      "decimals": 3,
+      "percent": false
+    },
+    {
+      "name": "GeographicVarianceEmployer",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicVarianceEmployer"
+      },
+      "column": "estimate",
+      "decimals": 3,
+      "percent": false
+    },
+    {
+      "name": "GeographicVarianceRegional",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicVarianceRegional"
+      },
+      "column": "estimate",
+      "decimals": 3,
+      "percent": false
+    },
+    {
+      "name": "IidTenMeanObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenMeanObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidTenMeanEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenMeanEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidTenMeanEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenMeanEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidTenMeanRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenMeanRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidTenMeanRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenMeanRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidTenHalfObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenHalfObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidTenHalfEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenHalfEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidTenHalfEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenHalfEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidTenHalfRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenHalfRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidTenHalfRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenHalfRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidTenAllObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenAllObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidTenAllEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenAllEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidTenAllEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenAllEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidTenAllRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenAllRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidTenAllRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenAllRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedTenMeanObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenMeanObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedTenMeanEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenMeanEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedTenMeanEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenMeanEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedTenMeanRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenMeanRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedTenMeanRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenMeanRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedTenHalfObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenHalfObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedTenHalfEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenHalfEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedTenHalfEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenHalfEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedTenHalfRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenHalfRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedTenHalfRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenHalfRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedTenAllObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenAllObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedTenAllEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenAllEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedTenAllEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenAllEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedTenAllRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenAllRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedTenAllRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenAllRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenMeanObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenMeanObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenMeanEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenMeanEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenMeanEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenMeanEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenMeanRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenMeanRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenMeanRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenMeanRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenHalfObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenHalfObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenHalfEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenHalfEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenHalfEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenHalfEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenHalfRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenHalfRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenHalfRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenHalfRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenAllObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenAllObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenAllEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenAllEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenAllEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenAllEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenAllRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenAllRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenAllRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenAllRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidTenAllErrorReduction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenAllErrorReduction"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "IidTenAllEmployerSe",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenAllEmployerSe"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidTenAllRegionalSe",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidTenAllRegionalSe"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedTenAllErrorReduction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenAllErrorReduction"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "FixedTenAllEmployerSe",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenAllEmployerSe"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedTenAllRegionalSe",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedTenAllRegionalSe"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenAllErrorReduction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenAllErrorReduction"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenAllEmployerSe",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenAllEmployerSe"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicTenAllRegionalSe",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicTenAllRegionalSe"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFifteenAllErrorReduction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFifteenAllErrorReduction"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "GeographicFifteenAllEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFifteenAllEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFifteenAllRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFifteenAllRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFifteenAllEmployerSe",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFifteenAllEmployerSe"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFifteenAllRegionalSe",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFifteenAllRegionalSe"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFiveHalfObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFiveHalfObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFiveHalfEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFiveHalfEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFiveHalfEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFiveHalfEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFiveHalfRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFiveHalfRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFiveHalfRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFiveHalfRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFiveAllObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFiveAllObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFiveAllEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFiveAllEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFiveAllEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFiveAllEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFiveAllRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFiveAllRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFiveAllRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFiveAllRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFiveHalfObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFiveHalfObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFiveHalfEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFiveHalfEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFiveHalfEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFiveHalfEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFiveHalfRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFiveHalfRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFiveHalfRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFiveHalfRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFiveAllObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFiveAllObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFiveAllEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFiveAllEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFiveAllEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFiveAllEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFiveAllRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFiveAllRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFiveAllRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFiveAllRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFiveHalfObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFiveHalfObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFiveHalfEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFiveHalfEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFiveHalfEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFiveHalfEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFiveHalfRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFiveHalfRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFiveHalfRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFiveHalfRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFiveAllObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFiveAllObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFiveAllEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFiveAllEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFiveAllEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFiveAllEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFiveAllRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFiveAllRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFiveAllRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFiveAllRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFifteenHalfObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFifteenHalfObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFifteenHalfEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFifteenHalfEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFifteenHalfEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFifteenHalfEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFifteenHalfRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFifteenHalfRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFifteenHalfRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFifteenHalfRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFifteenAllObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFifteenAllObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFifteenAllEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFifteenAllEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFifteenAllEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFifteenAllEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFifteenAllRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFifteenAllRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFifteenAllRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFifteenAllRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFifteenHalfObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFifteenHalfObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFifteenHalfEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFifteenHalfEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFifteenHalfEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFifteenHalfEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFifteenHalfRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFifteenHalfRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFifteenHalfRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFifteenHalfRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFifteenAllObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFifteenAllObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFifteenAllEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFifteenAllEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFifteenAllEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFifteenAllEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFifteenAllRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFifteenAllRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFifteenAllRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFifteenAllRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFifteenHalfObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFifteenHalfObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFifteenHalfEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFifteenHalfEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFifteenHalfEmployerError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFifteenHalfEmployerError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFifteenHalfRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFifteenHalfRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFifteenHalfRegionalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFifteenHalfRegionalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFifteenAllObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFifteenAllObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFifteenAllEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFifteenAllEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFifteenAllRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFifteenAllRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFiveMeanObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFiveMeanObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFiveMeanEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFiveMeanEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFiveMeanRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFiveMeanRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFiveMeanObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFiveMeanObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFiveMeanEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFiveMeanEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFiveMeanRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFiveMeanRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFiveMeanObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFiveMeanObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFiveMeanEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFiveMeanEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFiveMeanRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFiveMeanRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFifteenMeanObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFifteenMeanObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFifteenMeanEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFifteenMeanEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidFifteenMeanRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidFifteenMeanRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFifteenMeanObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFifteenMeanObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFifteenMeanEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFifteenMeanEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "FixedFifteenMeanRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "FixedFifteenMeanRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFifteenMeanObserved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFifteenMeanObserved"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFifteenMeanEmployerExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFifteenMeanEmployerExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "GeographicFifteenMeanRegionalExpected",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicFifteenMeanRegionalExpected"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalShockMatchedObservedSystemExposure",
+      "source": "f_perturbations/output/empirical/matched_quantiles.csv",
+      "where": {
+        "scenario": "Region correlated",
+        "model": "Empirical",
+        "bin": "22"
+      },
+      "column": "system_pct",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "RegionalShockMatchedObservedDisparity",
+      "source": "f_perturbations/output/empirical/matched_quantiles.csv",
+      "where": {
+        "scenario": "Region correlated",
+        "model": "Empirical",
+        "bin": "22"
+      },
+      "column": "median_pp",
+      "decimals": 2,
+      "percent": false
+    },
+    {
+      "name": "RegionalShockMatchedEmployerDisparity",
+      "source": "f_perturbations/output/empirical/matched_quantiles.csv",
+      "where": {
+        "scenario": "Region correlated",
+        "model": "E",
+        "bin": "22"
+      },
+      "column": "median_pp",
+      "decimals": 2,
+      "percent": false
+    },
+    {
+      "name": "RegionalShockMatchedRegionalDisparity",
+      "source": "f_perturbations/output/empirical/matched_quantiles.csv",
+      "where": {
+        "scenario": "Region correlated",
+        "model": "ER",
+        "bin": "22"
+      },
+      "column": "median_pp",
+      "decimals": 2,
+      "percent": false
+    },
+    {
+      "name": "RegionalVarianceShortfallIndependent",
+      "source": "f_perturbations/output/empirical/resolution_variance.csv",
+      "where": {
+        "model": "ER",
+        "gamma": "0.0"
+      },
+      "column": "underestimate_pct",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "RegionalVarianceShortfallIntermediate",
+      "source": "f_perturbations/output/empirical/resolution_variance.csv",
+      "where": {
+        "model": "ER",
+        "gamma": "0.35"
+      },
+      "column": "underestimate_pct",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerDomainGapResidual",
+      "source": "d_null_models/output/empirical/null_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "measure": "Within minus between"
+      },
+      "column": "residual",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMinEmployerOmission",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMinEmployerOmission"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMinEmployerOmission",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMinEmployerOmission"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerMaxEmployerOmission",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMaxEmployerOmission"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalMaxEmployerOmission",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMaxEmployerOmission"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerMinEmployerOmissionChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMinEmployerOmissionChange"
+      },
+      "column": "estimate",
+      "decimals": 2,
+      "percent": false
+    },
+    {
+      "name": "RegionalMinEmployerOmissionChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMinEmployerOmissionChange"
+      },
+      "column": "estimate",
+      "decimals": 2,
+      "percent": false
+    },
+    {
+      "name": "EmployerMaxEmployerOmissionChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerMaxEmployerOmissionChange"
+      },
+      "column": "estimate",
+      "decimals": 2,
+      "percent": false
+    },
+    {
+      "name": "RegionalMaxEmployerOmissionChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalMaxEmployerOmissionChange"
+      },
+      "column": "estimate",
+      "decimals": 2,
+      "percent": false
+    },
+    {
+      "name": "EmployerBootstrapResidualGapLo",
+      "source": "e_structure/output/empirical/employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "residual_gap"
+      },
+      "column": "lo",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalBootstrapResidualGapLo",
+      "source": "e_structure/output/empirical/regional_employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "residual_gap"
+      },
+      "column": "lo",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerBootstrapResidualGapHi",
+      "source": "e_structure/output/empirical/employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "residual_gap"
+      },
+      "column": "hi",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalBootstrapResidualGapHi",
+      "source": "e_structure/output/empirical/regional_employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "residual_gap"
+      },
+      "column": "hi",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerFiveEmployersResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude five largest employers",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalFiveEmployersResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Exclude five largest employers",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerDomesticObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Domestic named origins",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerDomesticExpectedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Domestic named origins",
+        "model": "Employer margins"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerDomesticResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Domestic named origins",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalDomesticExpectedGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Domestic named origins",
+        "model": "Employer × source region"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalDomesticResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Domestic named origins",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerInternationalObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Named international included",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerInternationalExpectedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Named international included",
+        "model": "Employer margins"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerInternationalResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Named international included",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalInternationalExpectedGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Named international included",
+        "model": "Employer × source region"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalInternationalResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Named international included",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerAllOriginsObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "All reported origin IDs",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerAllOriginsExpectedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "All reported origin IDs",
+        "model": "Employer margins"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerAllOriginsResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "All reported origin IDs",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalAllOriginsExpectedGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "All reported origin IDs",
+        "model": "Employer × source region"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalAllOriginsResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "All reported origin IDs",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerEmployerOriginsObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "US employers as origins",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerEmployerOriginsExpectedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "US employers as origins",
+        "model": "Employer margins"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerEmployerOriginsResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "US employers as origins",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalEmployerOriginsExpectedGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "US employers as origins",
+        "model": "Employer × source region"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalEmployerOriginsResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "US employers as origins",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerSelfHireObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude self-hires",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerSelfHireExpectedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude self-hires",
+        "model": "Employer margins"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerSelfHireResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude self-hires",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalSelfHireExpectedGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Exclude self-hires",
+        "model": "Employer × source region"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalSelfHireResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Exclude self-hires",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerGeographicSupportObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Geographic common support",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerGeographicSupportExpectedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Geographic common support",
+        "model": "Employer margins"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerGeographicSupportResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Geographic common support",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalGeographicSupportExpectedGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Geographic common support",
+        "model": "Employer × source region"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalGeographicSupportResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Geographic common support",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerFiveHundredObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "At least 500 memberships per field",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerFiveHundredExpectedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "At least 500 memberships per field",
+        "model": "Employer margins"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerFiveHundredResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "At least 500 memberships per field",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalFiveHundredExpectedGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "At least 500 memberships per field",
+        "model": "Employer × source region"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalFiveHundredResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "At least 500 memberships per field",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerThousandObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "At least 1,000 memberships per field",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerThousandExpectedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "At least 1,000 memberships per field",
+        "model": "Employer margins"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerThousandResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "At least 1,000 memberships per field",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalThousandExpectedGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "At least 1,000 memberships per field",
+        "model": "Employer × source region"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalThousandResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "At least 1,000 memberships per field",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerFiveEmployersObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude five largest employers",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerFiveEmployersExpectedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude five largest employers",
+        "model": "Employer margins"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalFiveEmployersExpectedGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Exclude five largest employers",
+        "model": "Employer × source region"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMergeSystemsObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Merge IPEDS systems at source end",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMergeSystemsExpectedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Merge IPEDS systems at source end",
+        "model": "Employer margins"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMergeSystemsResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Merge IPEDS systems at source end",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMergeAliasesObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Merge reviewed IPEDS campus aliases",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMergeAliasesExpectedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Merge reviewed IPEDS campus aliases",
+        "model": "Employer margins"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMergeAliasesResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Merge reviewed IPEDS campus aliases",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMergeCaliforniaObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Merge reviewed UC campuses at source end",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMergeCaliforniaExpectedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Merge reviewed UC campuses at source end",
+        "model": "Employer margins"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMergeCaliforniaResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Merge reviewed UC campuses at source end",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerSelfHireSensitivityChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerSelfHireSensitivityChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "RegionalSelfHireSensitivityChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalSelfHireSensitivityChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "EmployerTopTwentyResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 20 sources",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalTopTwentyResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 20 sources",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerTopTwentySensitivityChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerTopTwentySensitivityChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "RegionalTopTwentySensitivityChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalTopTwentySensitivityChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "EmployerWithoutHumanitiesResidualGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Humanities"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalWithoutHumanitiesResidualGap",
+      "source": "e_structure/output/empirical/regional_leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Humanities"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerHumanitiesSensitivityChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerHumanitiesSensitivityChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "RegionalHumanitiesSensitivityChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalHumanitiesSensitivityChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "EmployerFiveHundredSensitivityChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerFiveHundredSensitivityChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "RegionalFiveHundredSensitivityChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalFiveHundredSensitivityChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "EmployerThousandSensitivityChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerThousandSensitivityChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "RegionalThousandSensitivityChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalThousandSensitivityChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "EmployerAnyLabelTaxonomyGap",
+      "source": "e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv",
+      "where": {
+        "sample": "All fields with any shared taxonomy tag",
+        "measure": "Employer residual"
+      },
+      "column": "gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalAnyLabelTaxonomyGap",
+      "source": "e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv",
+      "where": {
+        "sample": "All fields with any shared taxonomy tag",
+        "measure": "Regional residual"
+      },
+      "column": "gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerAnyLabelSensitivityChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerAnyLabelSensitivityChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "RegionalAnyLabelSensitivityChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalAnyLabelSensitivityChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "EmployerCutoffTaxonomyGap",
+      "source": "e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv",
+      "where": {
+        "sample": "Edge coincidence ceiling ≤ 0.5",
+        "measure": "Employer residual"
+      },
+      "column": "gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalCutoffTaxonomyGap",
+      "source": "e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv",
+      "where": {
+        "sample": "Edge coincidence ceiling ≤ 0.5",
+        "measure": "Regional residual"
+      },
+      "column": "gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerCutoffSensitivityChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerCutoffSensitivityChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "RegionalCutoffSensitivityChange",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalCutoffSensitivityChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "SingleDomainTaxonomyWithinPairs",
+      "source": "e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv",
+      "where": {
+        "sample": "Single-domain primary",
+        "measure": "Observed"
+      },
+      "column": "within_pairs",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "SingleDomainTaxonomyBetweenPairs",
+      "source": "e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv",
+      "where": {
+        "sample": "Single-domain primary",
+        "measure": "Observed"
+      },
+      "column": "between_pairs",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "SingleDomainObservedTaxonomyGap",
+      "source": "e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv",
+      "where": {
+        "sample": "Single-domain primary",
+        "measure": "Observed"
+      },
+      "column": "gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "SingleDomainEmployerresidualTaxonomyGap",
+      "source": "e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv",
+      "where": {
+        "sample": "Single-domain primary",
+        "measure": "Employer residual"
+      },
+      "column": "gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "SingleDomainRegionalresidualTaxonomyGap",
+      "source": "e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv",
+      "where": {
+        "sample": "Single-domain primary",
+        "measure": "Regional residual"
+      },
+      "column": "gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "AnyLabelTaxonomyWithinPairs",
+      "source": "e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv",
+      "where": {
+        "sample": "All fields with any shared taxonomy tag",
+        "measure": "Observed"
+      },
+      "column": "within_pairs",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "AnyLabelTaxonomyBetweenPairs",
+      "source": "e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv",
+      "where": {
+        "sample": "All fields with any shared taxonomy tag",
+        "measure": "Observed"
+      },
+      "column": "between_pairs",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "AnyLabelObservedTaxonomyGap",
+      "source": "e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv",
+      "where": {
+        "sample": "All fields with any shared taxonomy tag",
+        "measure": "Observed"
+      },
+      "column": "gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "CutoffTaxonomyWithinPairs",
+      "source": "e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv",
+      "where": {
+        "sample": "Edge coincidence ceiling ≤ 0.5",
+        "measure": "Observed"
+      },
+      "column": "within_pairs",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "CutoffTaxonomyBetweenPairs",
+      "source": "e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv",
+      "where": {
+        "sample": "Edge coincidence ceiling ≤ 0.5",
+        "measure": "Observed"
+      },
+      "column": "between_pairs",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "CutoffObservedTaxonomyGap",
+      "source": "e_structure/output/empirical/taxonomy_and_edge_sensitivity.csv",
+      "where": {
+        "sample": "Edge coincidence ceiling ≤ 0.5",
+        "measure": "Observed"
+      },
+      "column": "gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutAppliedSciencesObservedGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Applied Sciences"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutAppliedSciencesExpectedGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Applied Sciences"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutAppliedSciencesResidualGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Applied Sciences"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalWithoutAppliedSciencesExpectedGap",
+      "source": "e_structure/output/empirical/regional_leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Applied Sciences"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalWithoutAppliedSciencesResidualGap",
+      "source": "e_structure/output/empirical/regional_leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Applied Sciences"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutEducationObservedGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Education"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutEducationExpectedGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Education"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutEducationResidualGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Education"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalWithoutEducationExpectedGap",
+      "source": "e_structure/output/empirical/regional_leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Education"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalWithoutEducationResidualGap",
+      "source": "e_structure/output/empirical/regional_leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Education"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutEngineeringObservedGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Engineering"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutEngineeringExpectedGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Engineering"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutEngineeringResidualGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Engineering"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalWithoutEngineeringExpectedGap",
+      "source": "e_structure/output/empirical/regional_leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Engineering"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalWithoutEngineeringResidualGap",
+      "source": "e_structure/output/empirical/regional_leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Engineering"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutHumanitiesObservedGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Humanities"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutHumanitiesExpectedGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Humanities"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalWithoutHumanitiesExpectedGap",
+      "source": "e_structure/output/empirical/regional_leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Humanities"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutMathematicsandComputingObservedGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Mathematics and Computing"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutMathematicsandComputingExpectedGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Mathematics and Computing"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutMathematicsandComputingResidualGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Mathematics and Computing"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalWithoutMathematicsandComputingExpectedGap",
+      "source": "e_structure/output/empirical/regional_leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Mathematics and Computing"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalWithoutMathematicsandComputingResidualGap",
+      "source": "e_structure/output/empirical/regional_leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Mathematics and Computing"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutMedicineandHealthObservedGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Medicine and Health"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutMedicineandHealthExpectedGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Medicine and Health"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutMedicineandHealthResidualGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Medicine and Health"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalWithoutMedicineandHealthExpectedGap",
+      "source": "e_structure/output/empirical/regional_leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Medicine and Health"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalWithoutMedicineandHealthResidualGap",
+      "source": "e_structure/output/empirical/regional_leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Medicine and Health"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutNaturalSciencesObservedGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Natural Sciences"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutNaturalSciencesExpectedGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Natural Sciences"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutNaturalSciencesResidualGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Natural Sciences"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalWithoutNaturalSciencesExpectedGap",
+      "source": "e_structure/output/empirical/regional_leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Natural Sciences"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalWithoutNaturalSciencesResidualGap",
+      "source": "e_structure/output/empirical/regional_leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Natural Sciences"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutSocialSciencesObservedGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Social Sciences"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutSocialSciencesExpectedGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Social Sciences"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerWithoutSocialSciencesResidualGap",
+      "source": "e_structure/output/empirical/leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Social Sciences"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalWithoutSocialSciencesExpectedGap",
+      "source": "e_structure/output/empirical/regional_leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Social Sciences"
+      },
+      "column": "expected_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalWithoutSocialSciencesResidualGap",
+      "source": "e_structure/output/empirical/regional_leave_domain_out.csv",
+      "where": {
+        "domain_omitted": "Social Sciences"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerBootstrapObservedGapObserved",
+      "source": "e_structure/output/empirical/employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "observed_gap"
+      },
+      "column": "observed",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerBootstrapObservedGapLo",
+      "source": "e_structure/output/empirical/employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "observed_gap"
+      },
+      "column": "lo",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerBootstrapObservedGapHi",
+      "source": "e_structure/output/empirical/employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "observed_gap"
+      },
+      "column": "hi",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerBootstrapExpectedGapObserved",
+      "source": "e_structure/output/empirical/employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "expected_gap"
+      },
+      "column": "observed",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerBootstrapExpectedGapLo",
+      "source": "e_structure/output/empirical/employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "expected_gap"
+      },
+      "column": "lo",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerBootstrapExpectedGapHi",
+      "source": "e_structure/output/empirical/employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "expected_gap"
+      },
+      "column": "hi",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerBootstrapResidualGapObserved",
+      "source": "e_structure/output/empirical/employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "residual_gap"
+      },
+      "column": "observed",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerBootstrapResidualAllPairsObserved",
+      "source": "e_structure/output/empirical/employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "residual_all_pairs"
+      },
+      "column": "observed",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerBootstrapResidualAllPairsLo",
+      "source": "e_structure/output/empirical/employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "residual_all_pairs"
+      },
+      "column": "lo",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerBootstrapResidualAllPairsHi",
+      "source": "e_structure/output/empirical/employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "residual_all_pairs"
+      },
+      "column": "hi",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalBootstrapObservedGapObserved",
+      "source": "e_structure/output/empirical/regional_employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "observed_gap"
+      },
+      "column": "observed",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalBootstrapObservedGapLo",
+      "source": "e_structure/output/empirical/regional_employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "observed_gap"
+      },
+      "column": "lo",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalBootstrapObservedGapHi",
+      "source": "e_structure/output/empirical/regional_employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "observed_gap"
+      },
+      "column": "hi",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalBootstrapExpectedGapObserved",
+      "source": "e_structure/output/empirical/regional_employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "expected_gap"
+      },
+      "column": "observed",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalBootstrapExpectedGapLo",
+      "source": "e_structure/output/empirical/regional_employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "expected_gap"
+      },
+      "column": "lo",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalBootstrapExpectedGapHi",
+      "source": "e_structure/output/empirical/regional_employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "expected_gap"
+      },
+      "column": "hi",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalBootstrapResidualGapObserved",
+      "source": "e_structure/output/empirical/regional_employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "residual_gap"
+      },
+      "column": "observed",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalBootstrapResidualAllPairsObserved",
+      "source": "e_structure/output/empirical/regional_employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "residual_all_pairs"
+      },
+      "column": "observed",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalBootstrapResidualAllPairsLo",
+      "source": "e_structure/output/empirical/regional_employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "residual_all_pairs"
+      },
+      "column": "lo",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalBootstrapResidualAllPairsHi",
+      "source": "e_structure/output/empirical/regional_employer_bootstrap_intervals.csv",
+      "where": {
+        "measure": "residual_all_pairs"
+      },
+      "column": "hi",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerBaselineNoneOrigins",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Domestic named origins",
+        "model": "Employer margins"
+      },
+      "column": "origins",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerBaselineNoneMemberships",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Domestic named origins",
+        "model": "Employer margins"
+      },
+      "column": "memberships",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerBaselineNoneObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Domestic named origins",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerBaselineNoneResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Domestic named origins",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalBaselineNoneResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Domestic named origins",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMembershipOneOrigins",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude 1 largest doctoral sources by memberships",
+        "model": "Employer margins"
+      },
+      "column": "origins",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerMembershipOneMemberships",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude 1 largest doctoral sources by memberships",
+        "model": "Employer margins"
+      },
+      "column": "memberships",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerMembershipOneObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude 1 largest doctoral sources by memberships",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMembershipOneResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude 1 largest doctoral sources by memberships",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalMembershipOneResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Exclude 1 largest doctoral sources by memberships",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMembershipFiveOrigins",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude 5 largest doctoral sources by memberships",
+        "model": "Employer margins"
+      },
+      "column": "origins",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerMembershipFiveMemberships",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude 5 largest doctoral sources by memberships",
+        "model": "Employer margins"
+      },
+      "column": "memberships",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerMembershipFiveObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude 5 largest doctoral sources by memberships",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMembershipFiveResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude 5 largest doctoral sources by memberships",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalMembershipFiveResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Exclude 5 largest doctoral sources by memberships",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMembershipTenOrigins",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude 10 largest doctoral sources by memberships",
+        "model": "Employer margins"
+      },
+      "column": "origins",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerMembershipTenMemberships",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude 10 largest doctoral sources by memberships",
+        "model": "Employer margins"
+      },
+      "column": "memberships",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerMembershipTenObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude 10 largest doctoral sources by memberships",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMembershipTenResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude 10 largest doctoral sources by memberships",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalMembershipTenResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Exclude 10 largest doctoral sources by memberships",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMembershipTwentyOrigins",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude 20 largest doctoral sources by memberships",
+        "model": "Employer margins"
+      },
+      "column": "origins",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerMembershipTwentyMemberships",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude 20 largest doctoral sources by memberships",
+        "model": "Employer margins"
+      },
+      "column": "memberships",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerMembershipTwentyObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude 20 largest doctoral sources by memberships",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerMembershipTwentyResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude 20 largest doctoral sources by memberships",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalMembershipTwentyResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Exclude 20 largest doctoral sources by memberships",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerContributionOneOrigins",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 1 source",
+        "model": "Employer margins"
+      },
+      "column": "origins",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerContributionOneMemberships",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 1 source",
+        "model": "Employer margins"
+      },
+      "column": "memberships",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerContributionOneObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 1 source",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerContributionOneResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 1 source",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalContributionOneResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 1 source",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerContributionFiveOrigins",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 5 sources",
+        "model": "Employer margins"
+      },
+      "column": "origins",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerContributionFiveMemberships",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 5 sources",
+        "model": "Employer margins"
+      },
+      "column": "memberships",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerContributionFiveObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 5 sources",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerContributionFiveResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 5 sources",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalContributionFiveResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 5 sources",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerContributionTenOrigins",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 10 sources",
+        "model": "Employer margins"
+      },
+      "column": "origins",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerContributionTenMemberships",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 10 sources",
+        "model": "Employer margins"
+      },
+      "column": "memberships",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerContributionTenObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 10 sources",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerContributionTenResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 10 sources",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalContributionTenResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 10 sources",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerContributionTwentyOrigins",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 20 sources",
+        "model": "Employer margins"
+      },
+      "column": "origins",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerContributionTwentyMemberships",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 20 sources",
+        "model": "Employer margins"
+      },
+      "column": "memberships",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "EmployerContributionTwentyObservedGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 20 sources",
+        "model": "Employer margins"
+      },
+      "column": "observed_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerContributionTwentyResidualGap",
+      "source": "e_structure/output/empirical/sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 20 sources",
+        "model": "Employer margins"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "RegionalContributionTwentyResidualGap",
+      "source": "e_structure/output/empirical/regional_sensitivity.csv",
+      "where": {
+        "sample": "Exclude top 20 sources",
+        "model": "Employer × source region"
+      },
+      "column": "residual_gap",
+      "decimals": 4,
+      "percent": true
+    },
+    {
+      "name": "EmployerBootstrapLoChangeRounded",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerBootstrapLoChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "EmployerBootstrapHiChangeRounded",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerBootstrapHiChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "RegionalBootstrapLoChangeRounded",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalBootstrapLoChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "RegionalBootstrapHiChangeRounded",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalBootstrapHiChange"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "EmployerLinguisticsMaterialsInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerLinguisticsMaterialsInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalLinguisticsMaterialsInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalLinguisticsMaterialsInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerAsianStudiesAstronomyInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerAsianStudiesAstronomyInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalAsianStudiesAstronomyInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalAsianStudiesAstronomyInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerLinguisticsSpeechInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerLinguisticsSpeechInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalLinguisticsSpeechInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalLinguisticsSpeechInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerAgriculturalEconomicsInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerAgriculturalEconomicsInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalAgriculturalEconomicsInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalAgriculturalEconomicsInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "EmployerBiochemistryPharmaceuticalInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerBiochemistryPharmaceuticalInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalBiochemistryPharmaceuticalInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalBiochemistryPharmaceuticalInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "HighestOnePairInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "HighestOnePairInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "LowestOnePairInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "LowestOnePairInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "HighestTwoPairInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "HighestTwoPairInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "LowestTwoPairInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "LowestTwoPairInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "HighestThreePairInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "HighestThreePairInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "LowestThreePairInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "LowestThreePairInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "HighestFourPairInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "HighestFourPairInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "LowestFourPairInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "LowestFourPairInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "HighestFivePairInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "HighestFivePairInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "LowestFivePairInteraction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "LowestFivePairInteraction"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "IidVarianceRatio",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "IidVarianceRatio"
+      },
+      "column": "estimate",
+      "decimals": 2,
+      "percent": false
+    },
+    {
+      "name": "GeographicVarianceRatio",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicVarianceRatio"
+      },
+      "column": "estimate",
+      "decimals": 2,
+      "percent": false
+    },
+    {
+      "name": "IidSystemExposureMean",
+      "source": "f_perturbations/output/empirical/shock_scenarios.csv",
+      "where": {
+        "scenario": "Independent sources"
+      },
+      "column": "aggregate_expected",
+      "decimals": 3,
+      "percent": true
+    },
+    {
+      "name": "IidSystemExposureSd",
+      "source": "f_perturbations/output/empirical/shock_scenarios.csv",
+      "where": {
+        "scenario": "Independent sources"
+      },
+      "column": "aggregate_sd",
+      "decimals": 3,
+      "percent": true
+    },
+    {
+      "name": "FixedSystemExposureMean",
+      "source": "f_perturbations/output/empirical/shock_scenarios.csv",
+      "where": {
+        "scenario": "Fixed number of sources"
+      },
+      "column": "aggregate_expected",
+      "decimals": 3,
+      "percent": true
+    },
+    {
+      "name": "FixedSystemExposureSd",
+      "source": "f_perturbations/output/empirical/shock_scenarios.csv",
+      "where": {
+        "scenario": "Fixed number of sources"
+      },
+      "column": "aggregate_sd",
+      "decimals": 3,
+      "percent": true
+    },
+    {
+      "name": "GeographicSystemExposureMean",
+      "source": "f_perturbations/output/empirical/shock_scenarios.csv",
+      "where": {
+        "scenario": "Region correlated"
+      },
+      "column": "aggregate_expected",
+      "decimals": 3,
+      "percent": true
+    },
+    {
+      "name": "GeographicSystemExposureSd",
+      "source": "f_perturbations/output/empirical/shock_scenarios.csv",
+      "where": {
+        "scenario": "Region correlated"
+      },
+      "column": "aggregate_sd",
+      "decimals": 3,
+      "percent": true
+    },
+    {
+      "name": "SystemsSystemExposureMean",
+      "source": "f_perturbations/output/empirical/shock_scenarios.csv",
+      "where": {
+        "scenario": "System correlated"
+      },
+      "column": "aggregate_expected",
+      "decimals": 3,
+      "percent": true
+    },
+    {
+      "name": "SystemsSystemExposureSd",
+      "source": "f_perturbations/output/empirical/shock_scenarios.csv",
+      "where": {
+        "scenario": "System correlated"
+      },
+      "column": "aggregate_sd",
+      "decimals": 3,
+      "percent": true
+    },
+    {
+      "name": "HeterogeneousSystemExposureMean",
+      "source": "f_perturbations/output/empirical/shock_scenarios.csv",
+      "where": {
+        "scenario": "Heterogeneous independent sources"
+      },
+      "column": "aggregate_expected",
+      "decimals": 3,
+      "percent": true
+    },
+    {
+      "name": "HeterogeneousSystemExposureSd",
+      "source": "f_perturbations/output/empirical/shock_scenarios.csv",
+      "where": {
+        "scenario": "Heterogeneous independent sources"
+      },
+      "column": "aggregate_sd",
+      "decimals": 3,
+      "percent": true
+    },
+    {
+      "name": "SingleSourcePairComparisons",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "SingleSourcePairComparisons"
+      },
+      "column": "estimate",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "DoctoralMembershipsWithRegion",
+      "source": "b_prepare/output/empirical/hiring/geography_coverage.csv",
+      "where": {
+        "criterion": "source region mapped"
+      },
+      "column": "share",
+      "decimals": 2,
+      "percent": true
+    },
+    {
+      "name": "NaturalSciencesWithinResidualMean",
+      "source": "h_figures/output/empirical/domain_residual_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "domain_pair": "Natural Sciences × Natural Sciences"
+      },
+      "column": "mean_pp",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "NaturalSciencesWithinResidualLow",
+      "source": "h_figures/output/empirical/domain_residual_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "domain_pair": "Natural Sciences × Natural Sciences"
+      },
+      "column": "p05_pp",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "NaturalSciencesWithinResidualHigh",
+      "source": "h_figures/output/empirical/domain_residual_summary.csv",
+      "where": {
+        "model": "Employer margins",
+        "domain_pair": "Natural Sciences × Natural Sciences"
+      },
+      "column": "p95_pp",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "BerkeleyNaturalSciencesAboveRegionalInterval",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "BerkeleyNaturalSciencesAboveRegionalInterval"
+      },
+      "column": "estimate",
+      "decimals": 2,
+      "percent": false
+    },
+    {
+      "name": "BerkeleyMedicineEmployerShortfall",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "BerkeleyMedicineEmployerShortfall"
+      },
+      "column": "estimate",
+      "decimals": 2,
+      "percent": false
+    },
+    {
+      "name": "BerkeleyMedicineRegionalShortfall",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "BerkeleyMedicineRegionalShortfall"
+      },
+      "column": "estimate",
+      "decimals": 2,
+      "percent": false
+    },
+    {
+      "name": "EmployerDiagonalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "EmployerDiagonalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "RegionalDiagonalError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "RegionalDiagonalError"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "NationalMeanOverlapRecovered",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "NationalMeanOverlapRecovered"
+      },
+      "column": "estimate",
+      "decimals": 0,
+      "percent": false
+    },
+    {
+      "name": "UniformMeanOverlapRelativeError",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "UniformMeanOverlapRelativeError"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "SelfStatusResidualReduction",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "SelfStatusResidualReduction"
+      },
+      "column": "estimate",
+      "decimals": 2,
+      "percent": false
+    },
+    {
+      "name": "SelfStatusResidualGap",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "SelfStatusResidualGap"
+      },
+      "column": "estimate",
+      "decimals": 4,
+      "percent": false
+    },
+    {
+      "name": "TopTwentyMembershipShareRemoved",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "TopTwentyMembershipShareRemoved"
+      },
+      "column": "estimate",
+      "decimals": 1,
+      "percent": false
+    },
+    {
+      "name": "GeographicToIidExposureSdRatio",
+      "source": "i_report/output/empirical/manuscript_values.csv",
+      "where": {
+        "quantity": "GeographicToIidExposureSdRatio"
+      },
+      "column": "estimate",
+      "decimals": 2,
+      "percent": false
     }
   ]
 }
