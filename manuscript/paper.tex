@@ -62,6 +62,11 @@
 }
 
 \input{../j_report/output/results.tex}
+\input{../i_report/output/empirical/ranked_fields.tex}
+\newcommand{\SlugCount}[1]{\pgfmathprintnumber[fixed,precision=0,1000 sep={{,}}]{#1}}
+\newcommand{\SlugSigned}[1]{\ifdim#1pt>0pt +\fi#1}
+\newcommand{\SlugPositive}[1]{\expandafter\SlugStripMinus#1\relax}
+\def\SlugStripMinus#1#2\relax{\ifx-#1#2\else#1#2\fi}
 
 \begin{document}
 
@@ -69,7 +74,7 @@
 
 \begin{abstract}
 
-In systems with many sources and many sinks, the concentration of supply does not necessarily identify the structure of shared dependencies. I investigate this distinction in the U.S. faculty hiring network. I examine how 107 U.S.\ faculty employment fields share doctoral institutions. A randomization preserving each employer's field composition and doctoral-source totals reproduces mean cross-field overlap to within 0.002 percentage points. Preserving each field's source-region composition within employers slightly worsens mean agreement while reducing mean absolute error across field pairs by 25.8\%. After I remove each field's general tendency toward overlap, pair-specific deviations recur across disjoint sets of employers, including among fields in different domains. Under hypothetical disturbances to individual doctoral institutions, the observed network shows about twice the root-mean-square disparity in exposure across domains as the regional reference, despite identical system-wide exposure for each disturbance. The regional reference recovers more of the observed disparity variance as disturbances become more correlated within regions. The detail needed to characterize shared dependencies therefore depends on both which sources are disturbed together and which aspect of exposure is measured.\end{abstract}
+In systems with many sources and many sinks, the concentration of supply does not necessarily identify the structure of shared dependencies. I investigate this distinction in the U.S. faculty hiring network. I examine how \Fields{} U.S.\ faculty employment fields share doctoral institutions. A randomization preserving each employer's field composition and doctoral-source totals reproduces mean cross-field overlap to within \EmployerMeanOverlapErrorRounded{} percentage points. Preserving each field's source-region composition within employers slightly worsens mean agreement while reducing mean absolute error across field pairs by \AbsolutePairErrorReduction{}\%. After I remove each field's general tendency toward overlap, pair-specific deviations recur across disjoint sets of employers, including among fields in different domains. Under hypothetical disturbances to individual doctoral institutions, the observed network shows about twice the root-mean-square disparity in exposure across domains as the regional reference, despite identical system-wide exposure for each disturbance. The regional reference recovers more of the observed disparity variance as disturbances become more correlated within regions. The detail needed to characterize shared dependencies therefore depends on both which sources are disturbed together and which aspect of exposure is measured.\end{abstract}
 
 
 \section{Introduction}\label{sec:introduction}
@@ -101,14 +106,14 @@ I measure shared doctoral sources as the probability that two independently draw
 Appendix~\ref{app:methods} gives the formal mathematical definitions and derivations of these methods and Appendix~\ref{app:notation} provides a glossary of variables. All analysis was performed in Python and code is available in PDP structure on \href{https://github.com/crabwife/stockroot}{GitHub}. GitHub-integrated large language models and coding agents (ChatGPT 6.2 Sol, 6.3 Astra) with access to the works of Edward Tufte were used to brainstorm and generate TikZ figures and the code for the more complex figures, to correct and improve data handling and analysis code, and to serve as adversarial readers; \href{https://github.com/crabwife/slug}{Sam's LaTeX Utility Goblin} was used to create live references to numerical data and statistics in the manuscript.}
 
 \subsection{Data and population}\label{subsec:data}
-I use the field-level counts in \texttt{edge-lists.csv} from the public U.S. Faculty Hiring Networks release, version 2026.08 \citep{wapmanDataQuantifyingHierarchy2026}. The file reports faculty counts pooled over 2011--2020 by employment field, employing university, and doctoral institution. I use the country crosswalk to classify doctoral sources and treat an institution with a missing country as domestic if it is also a U.S. employer in the data. Restricting doctoral sources to U.S. institutions yields 278,949 faculty field memberships across 107 employment fields, 361 employing universities, and 930 doctoral institutions. A faculty member can contribute to multiple fields, so the unit of analysis is the faculty field membership.
+I use the field-level counts in \texttt{edge-lists.csv} from the public U.S. Faculty Hiring Networks release, version 2026.08 \citep{wapmanDataQuantifyingHierarchy2026}. The file reports faculty counts pooled over 2011--2020 by employment field, employing university, and doctoral institution. I use the country crosswalk to classify doctoral sources and treat an institution with a missing country as domestic if it is also a U.S. employer in the data. Restricting doctoral sources to U.S. institutions yields \SlugCount{\FieldMemberships} faculty field memberships across \Fields{} employment fields, \Employers{} employing universities, and \Origins{} doctoral institutions. A faculty member can contribute to multiple fields, so the unit of analysis is the faculty field membership.
 
-I use the disciplinary taxonomy of \citet{wapmanQuantifyingHierarchyDynamics2022a} to group fields into eight broader domains. All 107 fields enter the overlap matrix. For the primary comparison of within- and between-domain overlap, I use the 99 fields assigned to exactly one domain. These form 699 unordered pairs within domains and 4,152 pairs between domains.
+I use the disciplinary taxonomy of \citet{wapmanQuantifyingHierarchyDynamics2022a} to group fields into eight broader domains. All \Fields{} fields enter the overlap matrix. For the primary comparison of within- and between-domain overlap, I use the 99 fields assigned to exactly one domain. These form \WithinPairs{} unordered pairs within domains and \SlugCount{\BetweenPairs} pairs between domains.
 
-I link institutions to the 2020 Integrated Postsecondary Education Data System (IPEDS) directory using a reviewed crosswalk, followed by unique matches on institutional names, aliases, and normalized campus names~\citep{IPEDSDataCenter}. I use the eight IPEDS regions and the directory's university-system codes. I assign a region to 615 of the 930 doctoral sources, accounting for 98.28\% of memberships. I retain the remaining sources in the primary analysis. Their treatment differs between the placement randomization and the disturbance simulations (Sections~\ref{subsec:null-models} and~\ref{subsubsec:geo-linked-disturbances}).
+I link institutions to the 2020 Integrated Postsecondary Education Data System (IPEDS) directory using a reviewed crosswalk, followed by unique matches on institutional names, aliases, and normalized campus names~\citep{IPEDSDataCenter}. I use the eight IPEDS regions and the directory's university-system codes. I assign a region to 615 of the \Origins{} doctoral sources, accounting for \DoctoralMembershipsWithRegion{}\% of memberships. I retain the remaining sources in the primary analysis. Their treatment differs between the placement randomization and the disturbance simulations (Sections~\ref{subsec:null-models} and~\ref{subsubsec:geo-linked-disturbances}).
 
 \subsection{Representation of supply}\label{subsec:supply}
-I arrange the data into a faculty placement tensor $\mathcal{F} \in \mathbb{Z}_{\geq 0}^{F \times N \times J}$, with $F=107$ employment fields, $N=361$ employers, and $J=930$ doctoral institutions. The entry $\mathcal{F}_{fuj}$ counts faculty memberships in field $f$ at employer $u$ with a doctorate from institution $j$. In the employer-resolved network, employing universities are the sinks. After I sum over employers, fields are the sinks of the resulting bipartite network (Fig.~\ref{fig:supply-counts}). Its edge weights are
+I arrange the data into a faculty placement tensor $\mathcal{F} \in \mathbb{Z}_{\geq 0}^{F \times N \times J}$, with $F=\Fields{}$ employment fields, $N=\Employers{}$ employers, and $J=\Origins{}$ doctoral institutions. The entry $\mathcal{F}_{fuj}$ counts faculty memberships in field $f$ at employer $u$ with a doctorate from institution $j$. In the employer-resolved network, employing universities are the sinks. After I sum over employers, fields are the sinks of the resulting bipartite network (Fig.~\ref{fig:supply-counts}). Its edge weights are
 \begin{equation}
     U_{fj} = \sum_{u=1}^{N} \mathcal{F}_{fuj}.
     \label{eq:supply-counts}
@@ -213,7 +218,7 @@ I calculate $K_0$ analytically and use randomized networks to characterize varia
 
 \subsection{Relational statistics}\label{subsec:overlap-statistics}
 \paragraph{Mean cross-field overlap}\label{idea:mcfo}
-I average $K_{fg}$ over all 5,671 distinct unordered field pairs, counting each pair once ($f\prec g$). This gives mean cross-field overlap (MCFO), $\bar K$. Over the same pairs, I calculate the mean signed residual $\bar R$, the mean of $|R_{fg}|$, and the square root of the mean of $R_{fg}^2$. The last two measures quantify departures that can cancel in the signed mean.
+I average $K_{fg}$ over all \SlugCount{\EmployerPairsAll} distinct unordered field pairs, counting each pair once ($f\prec g$). This gives mean cross-field overlap (MCFO), $\bar K$. Over the same pairs, I calculate the mean signed residual $\bar R$, the mean of $|R_{fg}|$, and the square root of the mean of $R_{fg}^2$. The last two measures quantify departures that can cancel in the signed mean.
 
 \paragraph{Within- and between-domain overlap}\label{idea:intra-inter-domain}
 Among fields with a single domain label, I average overlap separately for the 699 within-domain pairs and the 4,152 between-domain pairs (Section~\ref{subsec:data}). I measure disciplinary disparity by their difference.\footnote{This quantity was described as $\Delta_G$ in my talk on 10 December.}
@@ -232,10 +237,10 @@ Some fields have systematically positive or negative residuals across many of th
     \widehat{\boldsymbol{\beta}} = \arg\min_{\boldsymbol{\beta}} \sum_{f \prec g}(R_{fg} - \beta_f - \beta_g)^2.
     \label{eq:pair-residual-field-effects}
 \end{equation}
-I fit the model separately under $\empnull$ and $\regnull$ and compute $\epsilon_{fg}=R_{fg}-\widehat{\beta}_f-\widehat{\beta}_g$. A positive value means that the overlap probability exceeds the sum of the null expectation and the two fitted field effects. In the full sample, I rank the 5,671 pairs by signed $\epsilon_{fg}$ under each null and compare the two rankings using Spearman's $\rho_{\mathrm S}$.
+I fit the model separately under $\empnull$ and $\regnull$ and compute $\epsilon_{fg}=R_{fg}-\widehat{\beta}_f-\widehat{\beta}_g$. A positive value means that the overlap probability exceeds the sum of the null expectation and the two fitted field effects. In the full sample, I rank the \SlugCount{\EmployerPairsAll} pairs by signed $\epsilon_{fg}$ under each null and compare the two rankings using Spearman's $\rho_{\mathrm S}$.
 
 \subsubsection{Reproducibility across employers}\label{subsec:employer-splits}
-I sort the 361 employers by membership count, pair adjacent ranks, and randomly assign employers in each pair to either $S_1$ or $S_2$. I assign the unpaired employer at random. I repeat the split 48 times, using identical partitions for both nulls.
+I sort the \Employers{} employers by membership count, pair adjacent ranks, and randomly assign employers in each pair to either $S_1$ or $S_2$. I assign the unpaired employer at random. I repeat the split 48 times, using identical partitions for both nulls.
 
 Within each subset, I reconstruct the field profiles and recompute both null expectations from that subset's margins. I retain fields with at least 80 memberships in each subset and fit the additive model to all distinct pairs of retained fields before applying any pair restrictions. I match residuals by field pair across subsets and compute Spearman's $\rho_{\mathrm S}$ separately for $R_{fg}$ and $\epsilon_{fg}$. I summarize the 48 correlations for each comparison by their median, interquartile range, and full range.
 
@@ -264,7 +269,7 @@ If each doctoral source is disturbed independently with the same probability $r$
 Fields that share more doctoral sources tend to be exposed together because a disturbance to a shared source contributes to both fields' exposure. Appendix~\ref{app:exposure-covariance} derives this identity and gives the covariance for dependent disturbances.
 
 \subsubsection{Domain and system exposure}\label{sec:subdomain-exposure}
-For exposure, I use all 107 fields. I allocate half the membership count of each of the eight dual-domain fields to each of its two domains. Within each domain $d$, I normalize the resulting counts to obtain its source shares $c_{dj}$ and compute $L_d=\sum_j c_{dj}Z_j$. Equivalently, $L_d$ is a weighted mean of field exposures, with weights proportional to the memberships allocated to $d$ (Appendix~\ref{app:domain-exposure}).
+For exposure, I use all \Fields{} fields. I allocate half the membership count of each of the eight dual-domain fields to each of its two domains. Within each domain $d$, I normalize the resulting counts to obtain its source shares $c_{dj}$ and compute $L_d=\sum_j c_{dj}Z_j$. Equivalently, $L_d$ is a weighted mean of field exposures, with weights proportional to the memberships allocated to $d$ (Appendix~\ref{app:domain-exposure}).
 
 For a given disturbance vector, membership-weighted system exposure is $L_{\mathrm{sys}}=\mathbf q^\top\mathbf Z$. Both $\empnull$ and $\regnull$ preserve $\mathbf q$, so any differences in domain exposure arise at the same total system exposure.
 
@@ -280,7 +285,7 @@ For a given disturbance vector, membership-weighted system exposure is $L_{\math
 \end{figure}
 
 \subsection{Disparity in exposure to individual source disturbances}\label{subsec:exposure-disparity}
-When only source $j$ is disturbed, domain $d$ has exposure $c_{dj}$ and the signed exposure difference between domains $d$ and $e$ is $c_{dj}-c_{ej}$. I compute the root-mean-square (RMS) difference over all $J=930$ sources and $P=\binom{D}{2}=28$ unordered domain pairs, weighting each of the 26,040 differences equally.
+When only source $j$ is disturbed, domain $d$ has exposure $c_{dj}$ and the signed exposure difference between domains $d$ and $e$ is $c_{dj}-c_{ej}$. I compute the root-mean-square (RMS) difference over all $J=\Origins{}$ sources and $P=\binom{D}{2}=28$ unordered domain pairs, weighting each of the \SlugCount{\SingleSourcePairComparisons} differences equally.
 
 Under each null, I take the square root of the expected squared disparity, calculated analytically, and report $\operatorname{RMS}/\operatorname{RMS}_0$ (Appendix~\ref{app:exposure-disparity}). For UC Berkeley, the largest source by membership count, I also calculate each domain's RMS difference from the other seven domains, holding the source fixed. For this comparison, I use the same order of averaging and taking the square root, and obtain central 95\% reference intervals from 999 draws per null.
 
@@ -360,7 +365,7 @@ Appendix~\ref{app:stat-inf-test} gives the formulas for the randomization tests 
 I use 1,999 randomized networks for each benchmark and for $\empnull$, and 999 for $\regnull$. For each scalar overlap statistic, I report the central 95\% of its simulated reference distribution. I calculate two-sided randomization probabilities by comparing absolute deviations from the analytic expectation, including the observed network in the count~\citep{phipsonPermutationPvaluesShould2010}.
 
 \paragraph{Multiple comparisons}\label{idea:pairwise-comparison}
-I standardize each residual by the root-mean-square deviation of the observed and randomized statistics from their common null expectation~\citep{myllymakiGlobalEnvelopeTests2017}. To account for dependence, I compare each absolute standardized residual with the maximum across the family of comparisons in each randomization~\citep{ResamplingBasedMultipleTesting}. I apply this procedure separately to the 5,671 field pairs and to the 36 domain-block means. I assess intradomain means against the latter maximum at the 0.05 level.
+I standardize each residual by the root-mean-square deviation of the observed and randomized statistics from their common null expectation~\citep{myllymakiGlobalEnvelopeTests2017}. To account for dependence, I compare each absolute standardized residual with the maximum across the family of comparisons in each randomization~\citep{ResamplingBasedMultipleTesting}. I apply this procedure separately to the \SlugCount{\EmployerPairsAll} field pairs and to the 36 domain-block means. I assess intradomain means against the latter maximum at the 0.05 level.
 
 \subsection{Sensitivity analyses}\label{subsec:sensitivity}
 
@@ -392,9 +397,9 @@ For each change in population, I rebuild the profiles, recalculate the null expe
       \toprule
       Network & Off-diagonal & Diagonal \\
       \midrule
-      Empirical & 1.1612\% & 2.1302\% \\
-      $\empnull$ & 1.1596\% & 1.3258\% \\
-      $\regnull$ & 1.1516\% & 1.4520\% \\
+      Empirical & \ObservedMeanOverlap{}\% & \ObservedDiagonal{}\% \\
+      $\empnull$ & \EmployerMeanOverlapExpected{}\% & \EmployerDiagonalExpected{}\% \\
+      $\regnull$ & \RegionalMeanOverlapExpected{}\% & \RegionalDiagonalExpected{}\% \\
       \bottomrule
     \end{tabular}
   \end{minipage}\hfill
@@ -403,19 +408,19 @@ For each change in population, I rebuild the profiles, recalculate the null expe
     \includegraphics[width=\linewidth]{../h_figures/output/empirical/mcfo_diagonal_gap.pdf}
   \end{minipage}
   \caption{\textbf{Employer conditioning recovers mean cross-field overlap.}
-    The employer-conditioned expectation is within 0.002 percentage points
-    of the empirical off-diagonal mean and 0.8044 percentage points below
-    the empirical diagonal mean. Under $\regnull$, the corresponding shortfalls are 0.0096 and 0.6782 percentage points. Rows and columns index employment fields. Shading represents the mean diagonal or off-diagonal entry of each kernel.}\label{fig:mcfo-diagonal-gap}
+    The employer-conditioned expectation is within \EmployerMeanOverlapErrorRounded{} percentage points
+    of the empirical off-diagonal mean and \SlugPositive{\EmployerDiagonalError} percentage points below
+    the empirical diagonal mean. Under $\regnull$, the corresponding shortfalls are \SlugPositive{\RegionalMeanOverlapError} and \SlugPositive{\RegionalDiagonalError} percentage points. Rows and columns index employment fields. Shading represents the mean diagonal or off-diagonal entry of each kernel.}\label{fig:mcfo-diagonal-gap}
 \end{figure} 
 
 \subsection{Recovery of MCFO}\label{subsec:mcfo-recovery}
-Across the $F = 107$ fields, there are $\binom{107}{2}=5{,}671$ distinct unordered field pairs $(f,g)$ with $f\prec g$. Evaluating the empirical overlap kernel gives $\bar{K}\approx 0.0116117$, or an approximately 1.1612\% chance of a shared doctoral source when drawing faculty from two distinct fields. Different permutations of empirical data increasingly recover this probability.
+Across the $F = \Fields{}$ fields, there are $\binom{107}{2}=\SlugCount{\EmployerPairsAll}$ distinct unordered field pairs $(f,g)$ with $f\prec g$. Evaluating the empirical overlap kernel gives $\bar{K}\approx \ObservedMeanOverlapFraction{}$, or an approximately \ObservedMeanOverlap{}\% chance of a shared doctoral source when drawing faculty from two distinct fields. Different permutations of empirical data increasingly recover this probability.
 
-Independently permuting source identities within fields preserves each field's concentration but obscures the systematic alignment of their doctoral-source profiles. Under this method of permutation, in which $\mathbb E_0[\widetilde K_{fg}]=1/J$ for $f\neq g$, the estimated null overlap is $\mathbb{E}_0[\overline{\widetilde K}] \approx 0.1075\%$, an empirical discrepancy of $-90.7\%$; the empirical value falls outside the conditional reference interval.
+Independently permuting source identities within fields preserves each field's concentration but obscures the systematic alignment of their doctoral-source profiles. Under this method of permutation, in which $\mathbb E_0[\widetilde K_{fg}]=1/J$ for $f\neq g$, the estimated null overlap is $\mathbb{E}_0[\overline{\widetilde K}] \approx \UniformMeanOverlapExpected{}\%$, an empirical discrepancy of $\UniformMeanOverlapRelativeError{}\%$; the empirical value falls outside the conditional reference interval.
 
-However, preserving national field sizes and doctoral-source totals in permutation yields an expected MCFO of 1.1378\%. Under this network, all fields have identical expected doctoral-origin profiles, given by the membership-weighted national source distribution. Although the expectation is approximately 98\% of the observed MCFO, the empirical value $\bar{K}$ falls outside the central 95\% conditional reference interval (1.1327--1.1428\%; $p=0.0005$).
+However, preserving national field sizes and doctoral-source totals in permutation yields an expected MCFO of \NationalMeanOverlapExpected{}\%. Under this network, all fields have identical expected doctoral-origin profiles, given by the membership-weighted national source distribution. Although the expectation is approximately \NationalMeanOverlapRecovered{}\% of the observed MCFO, the empirical value $\bar{K}$ falls outside the central 95\% conditional reference interval (\NationalMeanOverlapNullLo{}--\NationalMeanOverlapNullHi{}\%; $p=\NationalMeanOverlapPReference{}$).
 
-Conditioning additionally on employer-specific field and doctoral-source counts permits heterogeneity in expected source profiles across fields. In this permutation, the expected profile of each field is now a mixture of its employers' doctoral-source distributions, weighted by the representation of that field at each employer. This increases expected MCFO to 1.1596\%, reducing the absolute discrepancy from the national-margin expectation by 93.3\%. The empirical MCFO falls \emph{within} the central 95\% employer-conditioned reference interval (1.1551--1.1646\%; $p=0.5035$).
+Conditioning additionally on employer-specific field and doctoral-source counts permits heterogeneity in expected source profiles across fields. In this permutation, the expected profile of each field is now a mixture of its employers' doctoral-source distributions, weighted by the representation of that field at each employer. This increases expected MCFO to \EmployerMeanOverlapExpected{}\%, reducing the absolute discrepancy from the national-margin expectation by \NationalToEmployerMeanErrorReduction{}\%. The empirical MCFO falls \emph{within} the central 95\% employer-conditioned reference interval (\EmployerMeanOverlapNullLo{}--\EmployerMeanOverlapNullHi{}\%; $p=\EmployerMeanOverlapPReference{}$).
 
 The national distribution of doctoral production, then, recovers most of the magnitude of mean cross-field overlap, while accounting for its allocation across employers nearly eliminates the remaining discrepancy. Whether these constraints also recover the relational organization of the overlap kernel remains an open question. Further, it is notable that the regional expectation remains descriptively close to the empirical MCFO, but falls outside statistical agreement under the specified reference.
 
@@ -430,7 +435,7 @@ The agreement in MCFO under the employer-conditioned null discussed in Section~\
 \begin{table}[htbp]
     \centering
     \small
-    \caption{Magnitude of residual overlap across all 5,671
+    \caption{Magnitude of residual overlap across all \SlugCount{\EmployerPairsAll}
       distinct unordered field pairs. Residual statistics are
       expressed in percentage points. Relative improvement
       denotes the reduction in absolute error under $\regnull$
@@ -441,16 +446,16 @@ The agreement in MCFO under the employer-conditioned null discussed in Section~\
         Statistic & $\empnull$ & $\regnull$ & Improvement (\%) \\
         \midrule
         Mean signed residual
-            & $+0.0016$ & $+0.0096$ & $-513.5$ \\
+            & $\SlugSigned{\EmployerMeanOverlapResidual}$ & $\SlugSigned{\RegionalMeanOverlapResidual}$ & $\MeanOverlapErrorReduction{}$ \\
         Mean absolute residual
-            & 0.2583 & 0.1917 & 25.8 \\
+            & \EmployerAbsolutePairError{} & \RegionalAbsolutePairError{} & \AbsolutePairErrorReduction{} \\
         RMS residual
-            & 0.3784 & 0.2943 & 22.2 \\
+            & \EmployerRmsPairError{} & \RegionalRmsPairError{} & \RmsPairErrorReduction{} \\
         \bottomrule
     \end{tabular}
 \end{table}
 
-Geographic conditioning worsens recovery of MCFO while reducing the mean absolute and RMS residuals by 25.8\% and 22.2\%, respectively. Thus, recovery of mean overlap is not necessarily indicative of recovery of individual field-pair overlap. To investigate whether these discrepancies are organized along disciplinary boundaries, I utilize the intra/interdomain overlap statistics and disciplinary disparity defined in Section~\ref{subsec:overlap-statistics} and Appendix~\ref{app:relational-statistics}.
+Geographic conditioning worsens recovery of MCFO while reducing the mean absolute and RMS residuals by \AbsolutePairErrorReduction{}\% and \RmsPairErrorReduction{}\%, respectively. Thus, recovery of mean overlap is not necessarily indicative of recovery of individual field-pair overlap. To investigate whether these discrepancies are organized along disciplinary boundaries, I utilize the intra/interdomain overlap statistics and disciplinary disparity defined in Section~\ref{subsec:overlap-statistics} and Appendix~\ref{app:relational-statistics}.
 
 
 \begin{table}[h]
@@ -461,15 +466,15 @@ Geographic conditioning worsens recovery of MCFO while reducing the mean absolut
         \toprule
         Statistic & Empirical & \ \ \ Employer Null & \ \ \ Signed Error \\ 
         \midrule
-            MCFO $\bar{K}$ & 1.1612\% & 1.1596\% & $-0.0016$~pp \\
-            Intradomain overlap $\bar{K}_{(=)}$ & 1.4572\% & 1.1868\% &$-0.2704$~pp\\
-            Interdomain overlap $\bar{K}_{(\neq)}$ & 1.1135\% & 1.1505\% & $+0.0370$~pp \\
-            Disciplinary disparity $\Delta(K)$ \ \ \ & $0.3437$~pp & $0.0363$~pp & $-0.3073$~pp \\
+            MCFO $\bar{K}$ & \ObservedMeanOverlap{}\% & \EmployerMeanOverlapExpected{}\% & $\SlugSigned{\EmployerMeanOverlapError}$~pp \\
+            Intradomain overlap $\bar{K}_{(=)}$ & \ObservedWithinOverlap{}\% & \EmployerWithinOverlapExpected{}\% &$\SlugSigned{\EmployerWithinOverlapError}$~pp\\
+            Interdomain overlap $\bar{K}_{(\neq)}$ & \ObservedBetweenOverlap{}\% & \EmployerBetweenOverlapExpected{}\% & $\SlugSigned{\EmployerBetweenOverlapError}$~pp \\
+            Disciplinary disparity $\Delta(K)$ \ \ \ & $\ObservedDomainGap{}$~pp & $\EmployerDomainGapExpected{}$~pp & $\SlugSigned{\EmployerDomainGapError}$~pp \\
         \bottomrule
     \end{tabular}  
 \end{table}
 
-The results in Table~\ref{tab:domain-overlap} show that, as suspected, the low $\bar{R}$ is not the result of accurate reproduction but rather of two major errors in opposing directions. The employer-conditioned null heavily underestimates intradomain overlap while overestimating interdomain overlap, giving rise to a large error in $\Delta(K)$ of $-0.3073$~pp. Equivalently, the employer-conditioned null fails to account for 89.4\% of the empirical disparity.
+The results in Table~\ref{tab:domain-overlap} show that, as suspected, the low $\bar{R}$ is not the result of accurate reproduction but rather of two major errors in opposing directions. The employer-conditioned null heavily underestimates intradomain overlap while overestimating interdomain overlap, giving rise to a large error in $\Delta(K)$ of $\EmployerDomainGapError{}$~pp. Equivalently, the employer-conditioned null fails to account for \EmployerUnrecoveredDomainGap{}\% of the empirical disparity.
 
 Further, geographic conditioning only partially recovers the disparity. Using the regional shuffling methodology (Section~\ref{subsec:null-models}), I repeat the employer-conditioning procedure and find partial improvement.
 
@@ -482,34 +487,34 @@ Further, geographic conditioning only partially recovers the disparity. Using th
         Statistic & Empirical & \ \ \ Regional Null & \ \ \ Signed Error & \ \ \ \shortstack{Improvement over\\employer null (\%)} \\ 
         \midrule
             MCFO $\bar{K}$ 
-            & 1.1612\% 
-            & 1.1516\% 
-            & $-0.0096$~pp 
-            & $-513.5$\% \\
+            & \ObservedMeanOverlap{}\%
+            & \RegionalMeanOverlapExpected{}\%
+            & $\SlugSigned{\RegionalMeanOverlapError}$~pp
+            & $\MeanOverlapErrorReduction{}$\% \\
 
             Intradomain overlap $\bar{K}_{(=)}$ 
-            & 1.4572\% 
-            & 1.2326\% 
-            & $-0.2245$~pp
-            & $17.0$\% \\
+            & \ObservedWithinOverlap{}\%
+            & \RegionalWithinOverlapExpected{}\%
+            & $\SlugSigned{\RegionalWithinOverlapError}$~pp
+            & $\WithinOverlapErrorReduction{}$\% \\
 
             Interdomain overlap $\bar{K}_{(\neq)}$ 
-            & 1.1135\% 
-            & 1.1340\% 
-            & $+0.0205$~pp
-            & $44.5$\% \\
+            & \ObservedBetweenOverlap{}\%
+            & \RegionalBetweenOverlapExpected{}\%
+            & $\SlugSigned{\RegionalBetweenOverlapError}$~pp
+            & $\BetweenOverlapErrorReduction{}$\% \\
 
             Disciplinary disparity $\Delta(K)$ \ \ \ 
-            & $0.3437$~pp 
-            & $0.0986$~pp 
-            & $-0.2450$~pp
-            & $20.3$\% \\
+            & $\ObservedDomainGap{}$~pp
+            & $\RegionalDomainGapExpected{}$~pp
+            & $\SlugSigned{\RegionalDomainGapError}$~pp
+            & $\DomainGapErrorReduction{}$\% \\
 
         \bottomrule
     \end{tabular}  
 \end{table}
 
-The $\Delta(R)$ of the regional null is 0.2450~pp, an improvement of 20.3\% over that of the employer null. The improvement in recovery of individual field-pair overlaps therefore extends to their disciplinary organization. The absolute MCFO error increases by a factor of 6.13, although it remains small in absolute terms.
+The $\Delta(R)$ of the regional null is \RegionalDomainGapResidual{}~pp, an improvement of \DomainGapErrorReduction{}\% over that of the employer null. The improvement in recovery of individual field-pair overlaps therefore extends to their disciplinary organization. The absolute MCFO error increases by a factor of \MeanOverlapErrorFactor{}, although it remains small in absolute terms.
 
 \begin{figure}[htbp]
   \centering
@@ -525,7 +530,7 @@ The $\Delta(R)$ of the regional null is 0.2450~pp, an improvement of 20.3\% over
 
 Just as the MCFO $\bar{K}$ concealed finer-grained structural differences between $\bar{K}_{(=)}$ and $\bar{K}_{(\neq)}$, $\Delta(K)$ and $\Delta(R)$ conceal structural differences at the fineness of discipline-by-discipline comparison. Figure~\ref{fig:intradomain-overlap-residual} shows the differences in excess expected overlap. Humanities displays the strongest by far. Of the eight academic domains, seven exhibit statistically significant departures in mean intradomain overlap from their employer-conditioned expectations when evaluated against their maximum-statistic reference distribution (Section~\ref{subsec:statistical-inference}). Six domains exhibit excess intradomain overlap, while Medicine and Health exhibits significantly \emph{less} overlap than expected. Natural Sciences, however, remains consistent with the employer null.
 
-Even agreement at the level of individual domains can obscure substantial heterogeneity among constituent field pairs. Consider Natural Sciences, for which the mean intradomain residual under the employer-conditioned null is only 0.0019~pp, although the central 90\% of field-pair residuals span \([-0.4370,0.5223]\)~pp.
+Even agreement at the level of individual domains can obscure substantial heterogeneity among constituent field pairs. Consider Natural Sciences, for which the mean intradomain residual under the employer-conditioned null is only \NaturalSciencesWithinResidualMean{}~pp, although the central 90\% of field-pair residuals span \([\NaturalSciencesWithinResidualLow{},\NaturalSciencesWithinResidualHigh{}]\)~pp.
 
 \begin{figure}[htbp]
     \centering
@@ -561,7 +566,7 @@ Even agreement at the level of individual domains can obscure substantial hetero
 \subsection{Reproducibility of pair-specific structure}\label{subsec:pair-spec-repro}
 It appears, then, that the residual matrix is structured according to disciplinary categories. In keeping with the theme of increasing fineness of investigation, I next examine field pairs to identify any that repeatedly exhibit excess or deficient overlap across different groups of sinks. To do so, I employ the partitioning methodology described in Section~\ref{subsec:employer-splits}.
 
-All 107 fields satisfy the minimum membership requirement in both subsets, across all 48 partitions. Neither subset uses the other's employer-level doctoral-source distributions to determine its own expected overlap. For each partition, I compute Spearman's rank correlation between the two subsets' residuals:
+All \Fields{} fields satisfy the minimum membership requirement in both subsets, across all \EmployerSplitCount{} partitions. Neither subset uses the other's employer-level doctoral-source distributions to determine its own expected overlap. For each partition, I compute Spearman's rank correlation between the two subsets' residuals:
 \begin{equation}
     \rho_S \Big( \{R_{fg}^{(S_1)}\}_{f\prec g}, \{R_{fg}^{(S_2)}\}_{f\prec g} \Big).
     \label{eq:subset-spearman}
@@ -576,7 +581,7 @@ This high sink-split correlation is suggestive of intriguing field-pair dynamics
   \Bigr).
   \label{eq:field-effects-accounted}
 \end{equation}
-I find that even under this restriction, the correlation remains high; in fact, the persistence of the high correlation is strikingly consistent. I repeated the comparison and correlation calculation over 48 distinct sink splits:
+I find that even under this restriction, the correlation remains high; in fact, the persistence of the high correlation is strikingly consistent. I repeated the comparison and correlation calculation over \EmployerSplitCount{} distinct sink splits:
 \begin{table}[htbp]
   \raggedleft
   \caption{Field-pair residual rank correlations across 48 sink splits.
@@ -595,12 +600,12 @@ I find that even under this restriction, the correlation remains high; in fact, 
       \toprule
       Restriction & $n$ pairs & Med.\ $\rho_S^{\empnull}$ & Med.\ $\rho_S^{\regnull}$ \\
       \midrule
-      All fields                               & 5,671 & 0.8873 & 0.8522\\
-      Intradomain                              &   699 & 0.9362 & 0.9118\\
-      Interdomain                              & 4,152 & 0.8833 & 0.8433\\
-      Interdomain, cutoff                      & 4,141 & 0.8825 & 0.8423\\
-      All fields, $\epsilon_{fg}$              & 5,671 & 0.8922 & 0.8692\\
-      Interdomain, $\epsilon_{fg}$, cutoff     & 4,141 & 0.8855 & 0.8530\\
+      All fields                               & \SlugCount{\EmployerPairsAll} & \EmployerMedianRankAll{} & \RegionalMedianRankAll{}\\
+      Intradomain                              &   \EmployerPairsWithin{} & \EmployerMedianRankWithin{} & \RegionalMedianRankWithin{}\\
+      Interdomain                              & \SlugCount{\EmployerPairsBetween} & \EmployerMedianRankBetween{} & \RegionalMedianRankBetween{}\\
+      Interdomain, cutoff                      & \SlugCount{\EmployerPairsBetweenCutoff} & \EmployerMedianRankBetweenCutoff{} & \RegionalMedianRankBetweenCutoff{}\\
+      All fields, $\epsilon_{fg}$              & \SlugCount{\EmployerPairsAdjusted} & \EmployerMedianRankAdjusted{} & \RegionalMedianRankAdjusted{}\\
+      Interdomain, $\epsilon_{fg}$, cutoff     & \SlugCount{\EmployerPairsAdjustedBetweenCutoff} & \EmployerMedianRankAdjustedBetweenCutoff{} & \RegionalMedianRankAdjustedBetweenCutoff{}\\
       \bottomrule
     \end{tabular}
   \end{minipage}}\hfill
@@ -610,7 +615,7 @@ I find that even under this restriction, the correlation remains high; in fact, 
   \end{minipage}
 \end{table}
 
-Across the 48 partitions, the minimum all-field adjusted correlation is 0.8712 under $\empnull$ and 0.8519 under $\regnull$. In the full sample, the two nulls yield similar rankings of the 5,671 adjusted field-pair residuals ($\rho_S=0.9388$). In the most restrictive comparison (interdomain, cutoff applied, adjusted residual), the median, minimum, and maximum correlations are 0.8855, 0.8585, and 0.9049 under the employer null and 0.8530, 0.8314, and 0.8765 under the regional null, respectively. This evidence more strongly suggests that the pair-specific residual structure is reproducible and that its reproducibility cannot be attributed solely to shared domain membership, doubly identified faculty, or the effects of a single field. More broadly, the structure is at least partially an emergent property of the field pairs themselves.
+Across the \EmployerSplitCount{} partitions, the minimum all-field adjusted correlation is \EmployerMinRankAdjusted{} under $\empnull$ and \RegionalMinRankAdjusted{} under $\regnull$. In the full sample, the two nulls yield similar rankings of the \SlugCount{\EmployerPairsAll} adjusted field-pair residuals ($\rho_S=\AdjustedRankAgreement{}$). In the most restrictive comparison (interdomain, cutoff applied, adjusted residual), the median, minimum, and maximum correlations are \EmployerMedianRankAdjustedBetweenCutoff{}, \EmployerMinRankAdjustedBetweenCutoff{}, and \EmployerMaxRankAdjustedBetweenCutoff{} under the employer null and \RegionalMedianRankAdjustedBetweenCutoff{}, \RegionalMinRankAdjustedBetweenCutoff{}, and \RegionalMaxRankAdjustedBetweenCutoff{} under the regional null, respectively. This evidence more strongly suggests that the pair-specific residual structure is reproducible and that its reproducibility cannot be attributed solely to shared domain membership, doubly identified faculty, or the effects of a single field. More broadly, the structure is at least partially an emergent property of the field pairs themselves.
 
 This emergent property seems at least somewhat related to the similarity of the two fields, as seen in Table~\ref{tab:related-fields}. While this is a reasonable extrapolation, further analysis complicates this. Table~\ref{tab:field-relatedness-examples} shows that while superficial similarity is common among the field pairs with the highest adjusted residuals, it is not a requirement, nor is dissimilarity for lower adjusted residuals.
 
@@ -626,39 +631,39 @@ This emergent property seems at least somewhat related to the similarity of the 
         \midrule
 
         1 
-        & Asian Lang.\ $\times$ Asian Studies
-        & +2.6296
+        & \HighestOneRankedFields{}
+        & \SlugSigned{\HighestOnePairInteraction}
         %%
-        & Animal Sci.\ $\times$ Asian Studies
-        & -1.0269\\
+        & \LowestOneRankedFields{}
+        & \SlugSigned{\LowestOnePairInteraction}\\
         %%%%%%%%%%
         2
-        & Asian Studies $\times$ NME Lang.\ \& Cult.
-        & +2.1400
+        & \HighestTwoRankedFields{}
+        & \SlugSigned{\HighestTwoPairInteraction}
         %%
-        & Horticulture $\times$ NME Lang.\ \& Cult.
-        & -1.0156 \\
+        & \LowestTwoRankedFields{}
+        & \SlugSigned{\LowestTwoPairInteraction} \\
         %%%%%%%%%%
         3
-        & Asian Studies $\times$ Slavic Lang.\ \& Lit.
-        & +2.1159
+        & \HighestThreeRankedFields{}
+        & \SlugSigned{\HighestThreePairInteraction}
         %%
-        & Agronomy $\times$ NME Lang.\ \& Cult.
-        & -0.9926 \\
+        & \LowestThreeRankedFields{}
+        & \SlugSigned{\LowestThreePairInteraction} \\
         %%%%%%%%%%
         4
-        & Asian Lang.\ $\times$ Slavic Lang. \& Lit.
-        & +2.0363
+        & \HighestFourRankedFields{}
+        & \SlugSigned{\HighestFourPairInteraction}
         %%
-        & Animal Sci.\ $\times$ NME Lang.\ \& Cult.
-        & -0.9867 \\
+        & \LowestFourRankedFields{}
+        & \SlugSigned{\LowestFourPairInteraction} \\
         %%%%%%%%%%
         5
-        & Asian Lang.\ $\times$ NME Lang.\ \& Cult.
-        & +1.9952
+        & \HighestFiveRankedFields{}
+        & \SlugSigned{\HighestFivePairInteraction}
         %%
-        & Art Hist.\ \& Crit.\ $\times$ Horticulture
-        & -0.9628 \\
+        & \LowestFiveRankedFields{}
+        & \SlugSigned{\LowestFivePairInteraction} \\
 
         \bottomrule
     \end{tabular} 
@@ -680,15 +685,15 @@ This emergent property seems at least somewhat related to the similarity of the 
     Illustrative pattern & Field pair & $\epsilon_{fg}^\empnull$ (pp) & $\epsilon_{fg}^\regnull$ (pp) \\
     \midrule
     Dissimilar, positive
-      & Linguistics $\times$ Materials Engineering & $+0.5274$ & $+0.3889$ \\
-      & Asian Studies $\times$ Astronomy & $+0.7617$ & $+0.4448$ \\
+      & Linguistics $\times$ Materials Engineering & $\SlugSigned{\EmployerLinguisticsMaterialsInteraction}$ & $\SlugSigned{\RegionalLinguisticsMaterialsInteraction}$ \\
+      & Asian Studies $\times$ Astronomy & $\SlugSigned{\EmployerAsianStudiesAstronomyInteraction}$ & $\SlugSigned{\RegionalAsianStudiesAstronomyInteraction}$ \\
     \addlinespace
     Similar, negative
-      & Linguistics $\times$ Speech and Hearing Sciences & $-0.2846$ & $-0.0748$ \\
-      & Agricultural Economics $\times$ Economics & $-0.1495$ & $-0.0952$ \\
+      & Linguistics $\times$ Speech and Hearing Sciences & $\SlugSigned{\EmployerLinguisticsSpeechInteraction}$ & $\SlugSigned{\RegionalLinguisticsSpeechInteraction}$ \\
+      & Agricultural Economics $\times$ Economics & $\SlugSigned{\EmployerAgriculturalEconomicsInteraction}$ & $\SlugSigned{\RegionalAgriculturalEconomicsInteraction}$ \\
     \addlinespace
     Similar, near zero
-      & Biochemistry $\times$ Pharmaceutical Sciences & $+0.0003$ & $+0.0315$ \\
+      & Biochemistry $\times$ Pharmaceutical Sciences & $\SlugSigned{\EmployerBiochemistryPharmaceuticalInteraction}$ & $\SlugSigned{\RegionalBiochemistryPharmaceuticalInteraction}$ \\
     \bottomrule
   \end{tabular}
 \end{table}
@@ -696,7 +701,7 @@ This emergent property seems at least somewhat related to the similarity of the 
 Field similarity, as I employ it here, is entirely qualitative. However, these results suggest that the reproducibility of residual overlap cannot be attributed solely to shared domain membership, potential membership duplication, or additive field effects. Rather, substantial pair-specific structure persists across disjoint employer subsets. 
 
 \subsection{Exposure disparity under individual disturbances}\label{subsec:exposure-disparity-indiv}
-The organization of the network of doctoral-source dependencies affects how disturbances to sources are distributed across academia, even when total exposure $L_{\text{sys}}$ is held constant. When only one source is disturbed, the domain exposure is simply the share of that domain supplied by that source. Both the employer and regional nulls preserve each doctoral institution's total membership contribution, so $\tilde{L}_{\text{sys}} = L_{\text{sys}}$. This property allows direct comparison of differing distributions of exposure between null and observed data. Using the interdomain RMS disparity\footnote{The statistic is calculated across all 930 possible individual-source disturbances and 28 unordered domain pairs, for 26,040 exposure differences summarized in Table~\ref{tab:null-understimate-interdomain-rms}.} (Section~\ref{subsec:exposure-disparity}), I find that both nulls underestimate the empirical statistic:
+The organization of the network of doctoral-source dependencies affects how disturbances to sources are distributed across academia, even when total exposure $L_{\text{sys}}$ is held constant. When only one source is disturbed, the domain exposure is simply the share of that domain supplied by that source. Both the employer and regional nulls preserve each doctoral institution's total membership contribution, so $\tilde{L}_{\text{sys}} = L_{\text{sys}}$. This property allows direct comparison of differing distributions of exposure between null and observed data. Using the interdomain RMS disparity\footnote{The statistic is calculated across all \Origins{} possible individual-source disturbances and 28 unordered domain pairs, for \SlugCount{\SingleSourcePairComparisons} exposure differences summarized in Table~\ref{tab:null-understimate-interdomain-rms}.} (Section~\ref{subsec:exposure-disparity}), I find that both nulls underestimate the empirical statistic:
 
 \begin{table}[htbp]
   \centering
@@ -708,22 +713,22 @@ The organization of the network of doctoral-source dependencies affects how dist
     Network & RMS disparity~(pp) & Empirical/Reference \\
     \midrule
     Empirical
-    & 0.2546
+    & \ObservedSingleSourceRms{}
     & -- (1) \\
 
     Employer null
-    & 0.0694
-    & 3.6691 \\
+    & \EmployerSingleSourceRms{}
+    & \EmployerSingleSourceRmsRatio{} \\
 
     Regional null
-    & 0.1253
-    & 2.0314 \\
+    & \RegionalSingleSourceRms{}
+    & \RegionalSingleSourceRmsRatio{} \\
 
     \bottomrule
   \end{tabular}
 \end{table}
 
-Regional conditioning, then, improves the underestimation relative to the employer null but does not reproduce the empirical value. The empirical network exhibits approximately twice the RMS exposure disparity predicted even after accounting for the geographic composition of doctoral recruitment. Of course, this result has structural differences when analyzed domain by domain. To examine how this disparity varies across domains for a particular disturbance, I consider UC Berkeley, the largest network doctoral source by membership count. A disturbance to Berkeley yields an aggregate system exposure of 3.2633\% in all three networks.
+Regional conditioning, then, improves the underestimation relative to the employer null but does not reproduce the empirical value. The empirical network exhibits approximately twice the RMS exposure disparity predicted even after accounting for the geographic composition of doctoral recruitment. Of course, this result has structural differences when analyzed domain by domain. To examine how this disparity varies across domains for a particular disturbance, I consider UC Berkeley, the largest network doctoral source by membership count. A disturbance to Berkeley yields an aggregate system exposure of \BerkeleySystemExposure{}\% in all three networks.
 
 \begin{figure}[htbp]
   \centering
@@ -738,20 +743,20 @@ Regional conditioning, then, improves the underestimation relative to the employ
 \end{figure}
 
 The broader pattern of both nulls underestimating RMS exposure disparity
-following a disturbance to UC Berkeley persists through every domain, with the regional null consistently closer to the empirical value. The size of the underprediction varies across domains. In Natural Sciences, the empirical RMS gap is 1.45~pp, just 0.09~pp above the upper limit of the regional null's
-95\% RI. In Medicine and Health, the empirical gap is 2.44~pp, exceeding the employer and regional null estimates by 1.92~pp and 1.13~pp, respectively. Education and Medicine and Health have larger empirical RMS gaps to the other domains than Social Sciences does (2.36 and 2.44~pp versus 1.50~pp). Their own exposure to Berkeley is lower, at 1.37\% and 1.28\%, respectively, compared with 3.76\% in Social Sciences. A domain can have high exposure disparity \emph{because} it has relatively low exposure.
+following a disturbance to UC Berkeley persists through every domain, with the regional null consistently closer to the empirical value. The size of the underprediction varies across domains. In Natural Sciences, the empirical RMS gap is \BerkeleyNaturalSciencesRms{}~pp, just \BerkeleyNaturalSciencesAboveRegionalInterval{}~pp above the upper limit of the regional null's
+95\% RI. In Medicine and Health, the empirical gap is \BerkeleyMedicineRms{}~pp, exceeding the employer and regional null estimates by \BerkeleyMedicineEmployerShortfall{}~pp and \BerkeleyMedicineRegionalShortfall{}~pp, respectively. Education and Medicine and Health have larger empirical RMS gaps to the other domains than Social Sciences does (\BerkeleyEducationRms{} and \BerkeleyMedicineRms{}~pp versus \BerkeleySocialSciencesRms{}~pp). Their own exposure to Berkeley is lower, at \BerkeleyEducationExposure{}\% and \BerkeleyMedicineandHealthExposure{}\%, respectively, compared with \BerkeleySocialSciencesExposure{}\% in Social Sciences. A domain can have high exposure disparity \emph{because} it has relatively low exposure.
 
 \subsection{Compartmentalization under simultaneous disturbances}\label{subsec:compartment-simul-disturb}
 Section~\ref{subsec:exposure-disparity-indiv} reports results for a single disturbance, motivating an investigation into multiple simultaneous disturbances. I model five disturbance scenarios:
 \begin{itemize}\label{reference:summary-of-disturbance-types}
-    \item \textbf{IID}, in which every source may be disturbed with the same probability using IID draws from a Bernoulli distribution. $\mathbb{E}[L_{\text{sys}}] = 5.000\%, \sigma_{L_{\text{sys}}} = 2.325~\text{pp}$.
-    \item \textbf{Fixed-count}, in which a certain number of sources must be disturbed, but the set of disturbed sources is randomized. $\mathbb{E}[L_{\text{sys}}] = 4.946\%, \sigma_{L_{\text{sys}}} = 2.202~\text{pp}$.
-    \item \textbf{Geographically correlated}, in which sources in the same region have positively correlated disturbance outcomes. $\mathbb{E}[L_{\text{sys}}] = 5.000\%, \sigma_{L_{\text{sys}}} = 5.287~\text{pp}$.
-    \item \textbf{Systemically correlated}, in which sources in the same university system are disturbed together. $\mathbb{E}[L_{\text{sys}}] = 5.000\%, \sigma_{L_{\text{sys}}} = 2.584~\text{pp}$.
-    \item \textbf{Heterogeneous independence}, in which sources may be disturbed independently with different probabilities. $\mathbb{E}[L_{\text{sys}}] = 10.200\%, \sigma_{L_{\text{sys}}} = 3.376~\text{pp}$.
+    \item \textbf{IID}, in which every source may be disturbed with the same probability using IID draws from a Bernoulli distribution. $\mathbb{E}[L_{\text{sys}}] = \IidSystemExposureMean{}\%, \sigma_{L_{\text{sys}}} = \IidSystemExposureSd{}~\text{pp}$.
+    \item \textbf{Fixed-count}, in which a certain number of sources must be disturbed, but the set of disturbed sources is randomized. $\mathbb{E}[L_{\text{sys}}] = \FixedSystemExposureMean{}\%, \sigma_{L_{\text{sys}}} = \FixedSystemExposureSd{}~\text{pp}$.
+    \item \textbf{Geographically correlated}, in which sources in the same region have positively correlated disturbance outcomes. $\mathbb{E}[L_{\text{sys}}] = \GeographicSystemExposureMean{}\%, \sigma_{L_{\text{sys}}} = \GeographicSystemExposureSd{}~\text{pp}$.
+    \item \textbf{Systemically correlated}, in which sources in the same university system are disturbed together. $\mathbb{E}[L_{\text{sys}}] = \SystemsSystemExposureMean{}\%, \sigma_{L_{\text{sys}}} = \SystemsSystemExposureSd{}~\text{pp}$.
+    \item \textbf{Heterogeneous independence}, in which sources may be disturbed independently with different probabilities. $\mathbb{E}[L_{\text{sys}}] = \HeterogeneousSystemExposureMean{}\%, \sigma_{L_{\text{sys}}} = \HeterogeneousSystemExposureSd{}~\text{pp}$.
 \end{itemize}
 
-Notably, geographic correlation substantially increases variability in aggregate exposure despite leaving its expected value unchanged. The standard deviation of aggregate exposure is approximately 2.27 times that under IID disturbances. Additionally, heterogeneous disturbances produce much higher expected aggregate exposure. Although the average probability of disturbing an institution remains 5\% under my implementation, the institutions assigned higher disturbance probabilities supply disproportionately large shares of faculty memberships. Even before observing the model results, these summary statistics establish why the disturbance mechanism matters independently of the network's organization.
+Notably, geographic correlation substantially increases variability in aggregate exposure despite leaving its expected value unchanged. The standard deviation of aggregate exposure is approximately \GeographicToIidExposureSdRatio{} times that under IID disturbances. Additionally, heterogeneous disturbances produce much higher expected aggregate exposure. Although the average probability of disturbing an institution remains 5\% under my implementation, the institutions assigned higher disturbance probabilities supply disproportionately large shares of faculty memberships. Even before observing the model results, these summary statistics establish why the disturbance mechanism matters independently of the network's organization.
 
 Recall the mean pairwise exposure-disparity variance defined in \Eqref{eq:mean-pairwise-exposure-disparity-variance}. The greater observed RMS disparity established in Section~\ref{subsec:exposure-disparity-indiv} translates into greater variance in interdomain exposure differences under IID simultaneous disturbances.
 
@@ -762,9 +767,9 @@ Recall the mean pairwise exposure-disparity variance defined in \Eqref{eq:mean-p
     \toprule
     Disturbance scenario & Empirical variance & $\empnull$ & $\regnull$ \\
     \midrule
-    IID         & $2.864\times10^{-4}$ & $2.125\times10^{-5}$ & $6.947\times10^{-5}$ \\
-    Fixed count & $2.838\times10^{-4}$ & $2.106\times10^{-5}$ & $6.883\times10^{-5}$ \\
-    Geographic  & $4.088\times10^{-4}$ & $3.921\times10^{-5}$ & $2.676\times10^{-4}$ \\
+    IID         & $\IidVarianceObserved{}\times10^{-4}$ & $\IidVarianceEmployer{}\times10^{-5}$ & $\IidVarianceRegional{}\times10^{-5}$ \\
+    Fixed count & $\FixedVarianceObserved{}\times10^{-4}$ & $\FixedVarianceEmployer{}\times10^{-5}$ & $\FixedVarianceRegional{}\times10^{-5}$ \\
+    Geographic  & $\GeographicVarianceObserved{}\times10^{-4}$ & $\GeographicVarianceEmployer{}\times10^{-5}$ & $\GeographicVarianceRegional{}\times10^{-4}$ \\
     \bottomrule
   \end{tabular}\par
   \vspace{4pt}
@@ -773,7 +778,7 @@ Recall the mean pairwise exposure-disparity variance defined in \Eqref{eq:mean-p
   \label{tab:pairwise-exposure-variance}
 \end{table}
 
-The regional null still underestimates interdomain exposure-disparity variance under all three paired disturbance scenarios. But its performance greatly improves when the disturbances themselves are geographically correlated. Under IID and fixed-count disturbances, empirical interdomain exposure-disparity variance is approximately 4.12 times the regional reference, whereas under geographically correlated disturbances this ratio decreases to 1.53. The resolution at which a supply network must be characterized therefore depends on the dependence structure of the disturbances affecting it.
+The regional null still underestimates interdomain exposure-disparity variance under all three paired disturbance scenarios. But its performance greatly improves when the disturbances themselves are geographically correlated. Under IID and fixed-count disturbances, empirical interdomain exposure-disparity variance is approximately \IidVarianceRatio{} times the regional reference, whereas under geographically correlated disturbances this ratio decreases to \GeographicVarianceRatio{}. The resolution at which a supply network must be characterized therefore depends on the dependence structure of the disturbances affecting it.
 
 Additionally, recall that $N_\ell^{(b)}$ (defined in \Eqref{eq:threshold-exceedance}) counts how many domains reach some specified exposure threshold $\ell$ in disturbance draw $b$. Three statistics of $N_\ell$ are of particular importance: 
 \begin{itemize}
@@ -792,25 +797,25 @@ The following results were obtained at $\ell = 10\%$.
       & Regional null & Error \\
     \midrule
     IID & $\mathbb{E}[N_\ell]$
-      & 0.3433 & 0.2508 & $-0.0926$ & 0.2691 & $-0.0743$ \\
+      & \IidTenMeanObserved{} & \IidTenMeanEmployerExpected{} & $\SlugSigned{\IidTenMeanEmployerError}$ & \IidTenMeanRegionalExpected{} & $\SlugSigned{\IidTenMeanRegionalError}$ \\
     & $\Pr(N_\ell \geq 4)$
-      & 3.6083\% & 3.2707\% & $-0.3377$ & 3.5591\% & $-0.0493$ \\
+      & \IidTenHalfObserved{}\% & \IidTenHalfEmployerExpected{}\% & $\SlugSigned{\IidTenHalfEmployerError}$ & \IidTenHalfRegionalExpected{}\% & $\SlugSigned{\IidTenHalfRegionalError}$ \\
     & $\Pr(N_\ell = 8)$
-      & 0.4333\% & 1.6206\% & $+1.1873$ & 1.1071\% & $+0.6738$ \\
+      & \IidTenAllObserved{}\% & \IidTenAllEmployerExpected{}\% & $\SlugSigned{\IidTenAllEmployerError}$ & \IidTenAllRegionalExpected{}\% & $\SlugSigned{\IidTenAllRegionalError}$ \\
     \addlinespace
     Fixed count & $\mathbb{E}[N_\ell]$
-      & 0.2972 & 0.1906 & $-0.1066$ & 0.2125 & $-0.0847$ \\
+      & \FixedTenMeanObserved{} & \FixedTenMeanEmployerExpected{} & $\SlugSigned{\FixedTenMeanEmployerError}$ & \FixedTenMeanRegionalExpected{} & $\SlugSigned{\FixedTenMeanRegionalError}$ \\
     & $\Pr(N_\ell \geq 4)$
-      & 2.7833\% & 2.5466\% & $-0.2367$ & 2.7888\% & $+0.0054$ \\
+      & \FixedTenHalfObserved{}\% & \FixedTenHalfEmployerExpected{}\% & $\SlugSigned{\FixedTenHalfEmployerError}$ & \FixedTenHalfRegionalExpected{}\% & $\SlugSigned{\FixedTenHalfRegionalError}$ \\
     & $\Pr(N_\ell = 8)$
-      & 0.1833\% & 1.0374\% & $+0.8541$ & 0.6247\% & $+0.4414$ \\
+      & \FixedTenAllObserved{}\% & \FixedTenAllEmployerExpected{}\% & $\SlugSigned{\FixedTenAllEmployerError}$ & \FixedTenAllRegionalExpected{}\% & $\SlugSigned{\FixedTenAllRegionalError}$ \\
     \addlinespace
     Geographic & $\mathbb{E}[N_\ell]$
-      & 0.8787 & 0.8611 & $-0.0175$ & 0.8480 & $-0.0306$ \\
+      & \GeographicTenMeanObserved{} & \GeographicTenMeanEmployerExpected{} & $\SlugSigned{\GeographicTenMeanEmployerError}$ & \GeographicTenMeanRegionalExpected{} & $\SlugSigned{\GeographicTenMeanRegionalError}$ \\
     & $\Pr(N_\ell \geq 4)$
-      & 10.9667\% & 10.8389\% & $-0.1278$ & 10.8424\% & $-0.1242$ \\
+      & \GeographicTenHalfObserved{}\% & \GeographicTenHalfEmployerExpected{}\% & $\SlugSigned{\GeographicTenHalfEmployerError}$ & \GeographicTenHalfRegionalExpected{}\% & $\SlugSigned{\GeographicTenHalfRegionalError}$ \\
     & $\Pr(N_\ell = 8)$
-      & 7.8917\% & 9.4250\% & $+1.5333$ & 8.0433\% & $+0.1517$ \\
+      & \GeographicTenAllObserved{}\% & \GeographicTenAllEmployerExpected{}\% & $\SlugSigned{\GeographicTenAllEmployerError}$ & \GeographicTenAllRegionalExpected{}\% & $\SlugSigned{\GeographicTenAllRegionalError}$ \\
     \bottomrule
   \end{tabular}\par
   \vspace{4pt}
@@ -826,7 +831,7 @@ The following results were obtained at $\ell = 10\%$.
 
 At the 10\% threshold, the empirical network has a greater expected number of exposed domains than either null predicts, while all three networks roughly agree on the probability of at least four domains meeting the threshold. Interestingly, however, both null networks \emph{overpredict} the probability of an academia-wide disturbance. High exposure, then, is not necessarily less common in the empirical network. Instead, it is less likely to be experienced simultaneously across academia.
 
-The error improvement is also notable. For $\Pr(N_{10\%} = 8)$, the null errors, improvement, and Monte Carlo standard errors are described in Table~\ref{tab:all-domain-error-reduction}. Geographic conditioning eliminates roughly half of the error under IID and fixed-count disturbances. It eliminates approximately 90\% of the error under geographically correlated disturbances. Because the regional null `knows' which source regions supply which sinks, it more easily reproduces scenarios in which entire regions tend to be disturbed at once. But when institutions are disturbed independently, knowing which region supplies a domain is less informative than knowing the exact institutions supplying it. Under geographically correlated disturbances, increasing the exposure threshold to 15\% yields a 98.8\% reduction in absolute error. The remaining regional-null discrepancy is smaller than one paired Monte Carlo standard error, indicating close agreement at the resolution of the simulation.
+The error improvement is also notable. For $\Pr(N_{10\%} = 8)$, the null errors, improvement, and Monte Carlo standard errors are described in Table~\ref{tab:all-domain-error-reduction}. Geographic conditioning eliminates roughly half of the error under IID and fixed-count disturbances. It eliminates approximately 90\% of the error under geographically correlated disturbances. Because the regional null `knows' which source regions supply which sinks, it more easily reproduces scenarios in which entire regions tend to be disturbed at once. But when institutions are disturbed independently, knowing which region supplies a domain is less informative than knowing the exact institutions supplying it. Under geographically correlated disturbances, increasing the exposure threshold to 15\% yields a \GeographicFifteenAllErrorReduction{}\% reduction in absolute error. The remaining regional-null discrepancy is smaller than one paired Monte Carlo standard error, indicating close agreement at the resolution of the simulation.
 
 \begin{table}[htbp]
     \centering
@@ -845,15 +850,15 @@ The error improvement is also notable. For $\Pr(N_{10\%} = 8)$, the null errors,
         \midrule
         \multicolumn{6}{@{}l}{\textit{Threshold $\ell=10\%$}} \\
         IID
-            & 43.3 & $+1.1873$ & $+0.6738$ & 0.0942 & 0.0730 \\
+            & \IidTenAllErrorReduction{} & $\SlugSigned{\IidTenAllEmployerError}$ & $\SlugSigned{\IidTenAllRegionalError}$ & \IidTenAllEmployerSe{} & \IidTenAllRegionalSe{} \\
         Fixed count
-            & 48.3 & $+0.8541$ & $+0.4414$ & 0.0793 & 0.0590 \\
+            & \FixedTenAllErrorReduction{} & $\SlugSigned{\FixedTenAllEmployerError}$ & $\SlugSigned{\FixedTenAllRegionalError}$ & \FixedTenAllEmployerSe{} & \FixedTenAllRegionalSe{} \\
         Geographic
-            & 90.1 & $+1.5333$ & $+0.1517$ & 0.1084 & 0.0532 \\
+            & \GeographicTenAllErrorReduction{} & $\SlugSigned{\GeographicTenAllEmployerError}$ & $\SlugSigned{\GeographicTenAllRegionalError}$ & \GeographicTenAllEmployerSe{} & \GeographicTenAllRegionalSe{} \\
         \addlinespace
         \multicolumn{6}{@{}l}{\textit{Threshold $\ell=15\%$}} \\
         Geographic
-            & 98.8 & $+3.0526$ & $+0.0358$ & 0.1552 & 0.0437 \\
+            & \GeographicFifteenAllErrorReduction{} & $\SlugSigned{\GeographicFifteenAllEmployerError}$ & $\SlugSigned{\GeographicFifteenAllRegionalError}$ & \GeographicFifteenAllEmployerSe{} & \GeographicFifteenAllRegionalSe{} \\
         \bottomrule
     \end{tabular}
     \vspace{4pt}
@@ -874,7 +879,7 @@ I find that residual disciplinary organization is generally not sensitive to the
 
 The first method of sensitivity analysis involved removing each sink one by one to assess if any specific sink heavily defined the network; the most extreme change in any direction was less than 1.6\%; not one single-sink removal under either null preserved less than 99\% of the original disparity.
 
-This result is strengthened by employer-block bootstrapping, in which I reassemble the full network tensor $\mathcal{F}$ by treating each sink slice $\mathcal{F}_{:u:}$ as an indivisible block and drawing 361 such blocks with replacement, after which I repeat the transformation described in \Eqref{eq:supply-transformation} and recompute the conditional expectation for each resampled network. By the 63.2\% rule, each bootstrapped network has an expected 228 distinct sinks, representing a much greater omission proportion (133/361) than that of single-sink checks. I repeat this approach 999 times and obtain the central 95\% bootstrap interval (BI). The original $\Delta(R)$ remains well within the interval under both nulls. Notably, the bootstrap distribution remains relatively close to the original estimate despite substantial reweighting of the employer population. The relative deviations of the BI endpoints are $-6.3\%$ to $+10.2\%$ under the employer null and $-6.2\%$ to $+9.5\%$ under the regional null. Despite this substantial reweighting of the sink population, the central 95\% BIs remain within approximately 10\% of the full-network residual disparity under both ensembles.
+This result is strengthened by employer-block bootstrapping, in which I reassemble the full network tensor $\mathcal{F}$ by treating each sink slice $\mathcal{F}_{:u:}$ as an indivisible block and drawing 361 such blocks with replacement, after which I repeat the transformation described in \Eqref{eq:supply-transformation} and recompute the conditional expectation for each resampled network. By the 63.2\% rule, each bootstrapped network has an expected 228 distinct sinks, representing a much greater omission proportion (133/361) than that of single-sink checks. I repeat this approach 999 times and obtain the central 95\% bootstrap interval (BI). The original $\Delta(R)$ remains well within the interval under both nulls. Notably, the bootstrap distribution remains relatively close to the original estimate despite substantial reweighting of the employer population. The relative deviations of the BI endpoints are $\EmployerBootstrapLoChangeRounded{}\%$ to $\SlugSigned{\EmployerBootstrapHiChangeRounded}\%$ under the employer null and $\RegionalBootstrapLoChangeRounded{}\%$ to $\SlugSigned{\RegionalBootstrapHiChangeRounded}\%$ under the regional null. Despite this substantial reweighting of the sink population, the central 95\% BIs remain within approximately 10\% of the full-network residual disparity under both ensembles.
 
 
 \begin{table}[htbp]
@@ -891,33 +896,33 @@ This result is strengthened by employer-block bootstrapping, in which I reassemb
         Statistic & $\empnull$ & $\regnull$ \\
         \midrule
         Full-network $\Delta(R)$
-            & 0.3073 & 0.2450 \\
+            & \EmployerDomainGapResidual{} & \RegionalDomainGapResidual{} \\
         \addlinespace
         \multicolumn{3}{@{}l}{\textit{Individual sink omissions}} \\
         Minimum $\Delta(R)$
-            & 0.3044 & 0.2431 \\
+            & \EmployerMinEmployerOmission{} & \RegionalMinEmployerOmission{} \\
         Maximum $\Delta(R)$
-            & 0.3122 & 0.2484 \\
+            & \EmployerMaxEmployerOmission{} & \RegionalMaxEmployerOmission{} \\
         Maximum relative decrease
-            & $-0.96\%$ & $-0.80\%$ \\
+            & $\SlugSigned{\EmployerMinEmployerOmissionChange}\%$ & $\SlugSigned{\RegionalMinEmployerOmissionChange}\%$ \\
         Maximum relative increase
-            & $+1.59\%$ & $+1.38\%$ \\
+            & $\SlugSigned{\EmployerMaxEmployerOmissionChange}\%$ & $\SlugSigned{\RegionalMaxEmployerOmissionChange}\%$ \\
         \addlinespace
         \multicolumn{3}{@{}l}{\textit{Employer-block bootstrap}} \\
         2.5th percentile
-            & 0.2879 & 0.2300 \\
+            & \EmployerBootstrapResidualGapLo{} & \RegionalBootstrapResidualGapLo{} \\
         97.5th percentile
-            & 0.3388 & 0.2683 \\
+            & \EmployerBootstrapResidualGapHi{} & \RegionalBootstrapResidualGapHi{} \\
         \addlinespace
         Exclude five largest sinks
-            & 0.3085 & 0.2446 \\
+            & \EmployerFiveEmployersResidualGap{} & \RegionalFiveEmployersResidualGap{} \\
         \bottomrule
     \end{tabular}
 \end{table}
 
-Self-hiring occurs more frequently than expected under degree-preserving network randomization and varies substantially across academic domains~\citep{wapmanQuantifyingHierarchyDynamics2022a}. Self-hiring could contribute to residual disciplinary overlap if universities disproportionately retain their own graduates within particular groups of fields. To assess whether differential self-hiring contributes to the observed disciplinary disparity, I repeat both null analyses after excluding all self-hires. I find that removing self-hires only slightly increases the disparity under both nulls, indicating that these self-loops are unnecessary for the residual disciplinary organization to occur. Retaining self-hires but conditioning additionally on their allocation across fields within each employer reduces the employer-conditioned residual disparity by only 2.35\%, from 0.3073 to 0.3001~pp.
+Self-hiring occurs more frequently than expected under degree-preserving network randomization and varies substantially across academic domains~\citep{wapmanQuantifyingHierarchyDynamics2022a}. Self-hiring could contribute to residual disciplinary overlap if universities disproportionately retain their own graduates within particular groups of fields. To assess whether differential self-hiring contributes to the observed disciplinary disparity, I repeat both null analyses after excluding all self-hires. I find that removing self-hires only slightly increases the disparity under both nulls, indicating that these self-loops are unnecessary for the residual disciplinary organization to occur. Retaining self-hires but conditioning additionally on their allocation across fields within each employer reduces the employer-conditioned residual disparity by only \SelfStatusResidualReduction{}\%, from \EmployerDomainGapResidual{} to \SelfStatusResidualGap{}~pp.
 
-Another plausible explanation for observed disciplinary disparity is that a handful of major doctoral institutions disproportionately supply particular academic domains. If the disparity depends primarily on these institutions, removing them should heavily diminish $\Delta(R)$ under both nulls. To assess this, I rank all 930 sources by weighted degree $s_j$ and exclude the largest 1, 5, 10, and 20 sources (Fig.~\ref{fig:source-exclusion-disparity}). Contrary to this hypothesis, $\Delta(R)$ actually \emph{increases} under this protocol through the removal of 10 sources, then decreases when 20 are removed but remains higher than when none are removed. This result occurs in spite of the fact that removing those 20 sources excludes 38.5\% of the entire network's membership mass. This could suggest that the largest sources supply faculty across academia, and removing them causes more specialized sources to increasingly influence the entire network's character.
+Another plausible explanation for observed disciplinary disparity is that a handful of major doctoral institutions disproportionately supply particular academic domains. If the disparity depends primarily on these institutions, removing them should heavily diminish $\Delta(R)$ under both nulls. To assess this, I rank all \Origins{} sources by weighted degree $s_j$ and exclude the largest 1, 5, 10, and 20 sources (Fig.~\ref{fig:source-exclusion-disparity}). Contrary to this hypothesis, $\Delta(R)$ actually \emph{increases} under this protocol through the removal of 10 sources, then decreases when 20 are removed but remains higher than when none are removed. This result occurs in spite of the fact that removing those 20 sources excludes \TopTwentyMembershipShareRemoved{}\% of the entire network's membership mass. This could suggest that the largest sources supply faculty across academia, and removing them causes more specialized sources to increasingly influence the entire network's character.
 
 \begin{figure}[htbp]
   \centering
@@ -934,7 +939,7 @@ Another plausible explanation for observed disciplinary disparity is that a hand
   \end{minipage}
 \end{figure}
 
-The residual disciplinary disparity is considerably more sensitive to disciplinary composition than to institutional composition. Although omitting any individual domain leaves a positive residual disparity, excluding Humanities reduces it by 58.1\% under employer conditioning and 56.3\% under regional conditioning. Excluding any other individual domain produces substantially smaller reductions or increases in the disparity (Table~\ref{tab:domain-omission-sensitivity}).
+The residual disciplinary disparity is considerably more sensitive to disciplinary composition than to institutional composition. Although omitting any individual domain leaves a positive residual disparity, excluding Humanities reduces it by \SlugPositive{\EmployerHumanitiesSensitivityChange}\% under employer conditioning and \SlugPositive{\RegionalHumanitiesSensitivityChange}\% under regional conditioning. Excluding any other individual domain produces substantially smaller reductions or increases in the disparity (Table~\ref{tab:domain-omission-sensitivity}).
 
 Field size similarly influences the magnitude of the disparity. Restricting the analysis to fields containing at least 1,000 memberships reduces \(\Delta(R)\) by approximately half under both ensembles. Alternative disciplinary classifications and restrictions on potential membership coincidence produce smaller reductions.
 
@@ -959,27 +964,27 @@ Notably, the employer and regional ensembles exhibit similar relative sensitivit
             & $\empnull$ & $\regnull$ & $\empnull$ & $\regnull$ \\
         \midrule
         Primary analysis
-            & 0.3073 & 0.2450 & -- & -- \\
+            & \EmployerDomainGapResidual{} & \RegionalDomainGapResidual{} & -- & -- \\
         \addlinespace
         \multicolumn{5}{@{}l}{\textit{Institutional composition}} \\
         Exclude self-hires
-            & 0.3147 & 0.2530 & +2.4 & +3.3 \\
+            & \EmployerSelfHireResidualGap{} & \RegionalSelfHireResidualGap{} & \SlugSigned{\EmployerSelfHireSensitivityChange} & \SlugSigned{\RegionalSelfHireSensitivityChange} \\
         Exclude 20 largest sources
-            & 0.3507 & 0.3055 & +14.1 & +24.7 \\
+            & \EmployerTopTwentyResidualGap{} & \RegionalTopTwentyResidualGap{} & \SlugSigned{\EmployerTopTwentySensitivityChange} & \SlugSigned{\RegionalTopTwentySensitivityChange} \\
         \addlinespace
         \multicolumn{5}{@{}l}{\textit{Disciplinary composition}} \\
         Exclude Humanities
-            & 0.1289 & 0.1071 & -58.1 & -56.3 \\
+            & \EmployerWithoutHumanitiesResidualGap{} & \RegionalWithoutHumanitiesResidualGap{} & \SlugSigned{\EmployerHumanitiesSensitivityChange} & \SlugSigned{\RegionalHumanitiesSensitivityChange} \\
         Minimum 500 memberships
-            & 0.2471 & 0.1990 & -19.6 & -18.8 \\
+            & \EmployerFiveHundredResidualGap{} & \RegionalFiveHundredResidualGap{} & \SlugSigned{\EmployerFiveHundredSensitivityChange} & \SlugSigned{\RegionalFiveHundredSensitivityChange} \\
         Minimum 1,000 memberships
-            & 0.1553 & 0.1242 & -49.5 & -49.3 \\
+            & \EmployerThousandResidualGap{} & \RegionalThousandResidualGap{} & \SlugSigned{\EmployerThousandSensitivityChange} & \SlugSigned{\RegionalThousandSensitivityChange} \\
         \addlinespace
         \multicolumn{5}{@{}l}{\textit{Field-pair definitions}} \\
         Any shared domain label
-            & 0.2702 & 0.2173 & -12.1 & -11.3 \\
+            & \EmployerAnyLabelTaxonomyGap{} & \RegionalAnyLabelTaxonomyGap{} & \SlugSigned{\EmployerAnyLabelSensitivityChange} & \SlugSigned{\RegionalAnyLabelSensitivityChange} \\
         Coincidence cutoff
-            & 0.2642 & 0.2102 & -14.0 & -14.2 \\
+            & \EmployerCutoffTaxonomyGap{} & \RegionalCutoffTaxonomyGap{} & \SlugSigned{\EmployerCutoffSensitivityChange} & \SlugSigned{\RegionalCutoffSensitivityChange} \\
         \bottomrule
     \end{tabular}
 \end{table}
@@ -1023,11 +1028,11 @@ These results are a story of analysis of the same network at increasingly fine r
     \label{fig:relational-resolution}
 \end{figure}
 
-\paragraph{A model can nail the mean but miss the grain.} The U.S.\ faculty hiring network can be reproduced in average overlap with high consistency in null models while differing greatly in which sinks share which sources; preserving the disciplinary composition and doctoral-source totals of each employer recovers mean cross-field overlap to within 0.002 percentage points. Further conditioning on source region moves that mean slightly farther from the observed value while reducing mean absolute error across field pairs by 25.8\%. 
+\paragraph{A model can nail the mean but miss the grain.} The U.S.\ faculty hiring network can be reproduced in average overlap with high consistency in null models while differing greatly in which sinks share which sources; preserving the disciplinary composition and doctoral-source totals of each employer recovers mean cross-field overlap to within \EmployerMeanOverlapErrorRounded{} percentage points. Further conditioning on source region moves that mean slightly farther from the observed value while reducing mean absolute error across field pairs by \AbsolutePairErrorReduction{}\%.
 
 These comparisons distinguish several levels of agreement, from the concentration of doctoral production to the overlap of particular fields (Fig.~\ref{fig:relational-resolution}). The choice of statistic, then, impacts what we conclude a network model has recovered. I find that overlap and residual disparity are effective statistics to understand the faculty hiring network. 
 
-\paragraph{What pairs share.} Fields in the same domain share doctoral sources more often than either reference predicts; disciplinary boundaries account for part of this organization. Even among fields in different domains, the ranking of pair-specific deviations is similar across disjoint sets of employers after removing each field's general tendency to share sources. The median rank correlation for this comparison is 0.89 under the employer-conditioned reference and 0.85 under the regional reference. Thus, which fields share unusually many or few doctoral sources is a reproducible feature of the observed hiring network, including across conventional disciplinary boundaries. 
+\paragraph{What pairs share.} Fields in the same domain share doctoral sources more often than either reference predicts; disciplinary boundaries account for part of this organization. Even among fields in different domains, the ranking of pair-specific deviations is similar across disjoint sets of employers after removing each field's general tendency to share sources. The median rank correlation for this comparison is \EmployerMedianRankAdjustedBetweenCutoffRounded{} under the employer-conditioned reference and \RegionalMedianRankAdjustedBetweenCutoffRounded{} under the regional reference. Thus, which fields share unusually many or few doctoral sources is a reproducible feature of the observed hiring network, including across conventional disciplinary boundaries.
 
 Under independent source disturbances, some pairs of fields reach high exposure together more often than their individual exposure probabilities would suggest (Fig.~\ref{fig:domain-exposure}). The employer-conditioned reference yields a denser set of displayed connections. For example, several associations involving Medicine and Health cross the display threshold under employer conditioning, whereas its associations fall below that threshold in both the observed and regionally conditioned networks. The domain-level exceedance results show a related pattern. At the 10\% exposure threshold, more domains reach high exposure on average in the observed network than either reference predicts, yet all eight domains reach it together less often. High exposure can therefore be more common across individual domains while being less synchronized across academia as a whole. 
 
@@ -1040,7 +1045,7 @@ That pair effects organize into a group-level pattern after accounting for both 
     \label{fig:domain-exposure}
 \end{figure}
 
-\paragraph{More often, less together.} The same set of disturbed doctoral sources yields exactly the same system-wide exposure in all three networks because their pooled source shares are identical. What differs is the spread of exposure across domains (Fig.~\ref{fig:matched-exposure-regional}). In the bin centered at 17.2\% system-wide exposure under geographically correlated disturbances, median interdomain disparity is 4.73 percentage points in the observed network, 1.62 under employer conditioning, and 4.68 under regional conditioning. In this part of the distribution, preserving the regional composition of recruitment recovers much of the observed disparity. System-wide exposure alone leaves that disparity undetermined.
+\paragraph{More often, less together.} The same set of disturbed doctoral sources yields exactly the same system-wide exposure in all three networks because their pooled source shares are identical. What differs is the spread of exposure across domains (Fig.~\ref{fig:matched-exposure-regional}). In the bin centered at \RegionalShockMatchedObservedSystemExposure{}\% system-wide exposure under geographically correlated disturbances, median interdomain disparity is \RegionalShockMatchedObservedDisparity{} percentage points in the observed network, \RegionalShockMatchedEmployerDisparity{} under employer conditioning, and \RegionalShockMatchedRegionalDisparity{} under regional conditioning. In this part of the distribution, preserving the regional composition of recruitment recovers much of the observed disparity. System-wide exposure alone leaves that disparity undetermined.
 
 \begin{figure}[htbp]
     \includegraphics[width = \linewidth]{../h_figures/output/empirical/matched_exposure_regional.pdf}
@@ -1048,7 +1053,7 @@ That pair effects organize into a group-level pattern after accounting for both 
     \label{fig:matched-exposure-regional}     
 \end{figure}
 
-\paragraph{Shared shocks} The value of preserving source regions increases as institutions within a region are more likely to be disturbed together (Fig.~\ref{fig:disturbance-resolution}). When disturbances are independent, the regional reference underestimates interdomain disparity variance by about 76\%. That error falls to 35\% at the intermediate correlation used above and to less than 1\% when sources within each region are disturbed together. In the latter case, a domain's total dependence on a region determines its exposure to disturbances shared by that region. The heatmaps show that the exposure threshold matters as well. At the intermediate correlation, the regional reference closely reproduces the probability that all eight domains reach 15\% exposure even while it substantially underestimates disparity variance. Agreement about an academia-wide event can coexist with substantial error in how exposure varies across domains.
+\paragraph{Shared shocks} The value of preserving source regions increases as institutions within a region are more likely to be disturbed together (Fig.~\ref{fig:disturbance-resolution}). When disturbances are independent, the regional reference underestimates interdomain disparity variance by about \RegionalVarianceShortfallIndependent{}\%. That error falls to \RegionalVarianceShortfallIntermediate{}\% at the intermediate correlation used above and to less than 1\% when sources within each region are disturbed together. In the latter case, a domain's total dependence on a region determines its exposure to disturbances shared by that region. The heatmaps show that the exposure threshold matters as well. At the intermediate correlation, the regional reference closely reproduces the probability that all eight domains reach 15\% exposure even while it substantially underestimates disparity variance. Agreement about an academia-wide event can coexist with substantial error in how exposure varies across domains.
 
 \begin{figure}[htbp]
     \includegraphics[width = \linewidth]{../h_figures/output/empirical/disturbance_resolution.pdf}
@@ -1526,45 +1531,45 @@ The estimated difference in event probabilities and its Monte Carlo standard err
     \midrule
     \multicolumn{7}{@{}l}{\textbf{5\% exposure threshold}} \\
     IID & $\Pr(N_\ell \geq 4)$
-      & 46.3167\% & 45.1930\% & $-1.1236$ & 45.4742\% & $-0.8424$ \\
+      & \IidFiveHalfObserved{}\% & \IidFiveHalfEmployerExpected{}\% & $\SlugSigned{\IidFiveHalfEmployerError}$ & \IidFiveHalfRegionalExpected{}\% & $\SlugSigned{\IidFiveHalfRegionalError}$ \\
     & $\Pr(N_\ell = 8)$
-      & 21.0500\% & 37.4774\% & $+16.4274$ & 32.0810\% & $+11.0310$ \\
+      & \IidFiveAllObserved{}\% & \IidFiveAllEmployerExpected{}\% & $\SlugSigned{\IidFiveAllEmployerError}$ & \IidFiveAllRegionalExpected{}\% & $\SlugSigned{\IidFiveAllRegionalError}$ \\
     Fixed count & $\Pr(N_\ell \geq 4)$
-      & 45.7083\% & 44.7367\% & $-0.9716$ & 44.9343\% & $-0.7741$ \\
+      & \FixedFiveHalfObserved{}\% & \FixedFiveHalfEmployerExpected{}\% & $\SlugSigned{\FixedFiveHalfEmployerError}$ & \FixedFiveHalfRegionalExpected{}\% & $\SlugSigned{\FixedFiveHalfRegionalError}$ \\
     & $\Pr(N_\ell = 8)$
-      & 19.3667\% & 37.1659\% & $+17.7993$ & 31.5831\% & $+12.2165$ \\
+      & \FixedFiveAllObserved{}\% & \FixedFiveAllEmployerExpected{}\% & $\SlugSigned{\FixedFiveAllEmployerError}$ & \FixedFiveAllRegionalExpected{}\% & $\SlugSigned{\FixedFiveAllRegionalError}$ \\
     Geographic & $\Pr(N_\ell \geq 4)$
-      & 31.1833\% & 30.4035\% & $-0.7798$ & 30.8052\% & $-0.3781$ \\
+      & \GeographicFiveHalfObserved{}\% & \GeographicFiveHalfEmployerExpected{}\% & $\SlugSigned{\GeographicFiveHalfEmployerError}$ & \GeographicFiveHalfRegionalExpected{}\% & $\SlugSigned{\GeographicFiveHalfRegionalError}$ \\
     & $\Pr(N_\ell = 8)$
-      & 17.7750\% & 25.6907\% & $+7.9157$ & 22.3442\% & $+4.5692$ \\
+      & \GeographicFiveAllObserved{}\% & \GeographicFiveAllEmployerExpected{}\% & $\SlugSigned{\GeographicFiveAllEmployerError}$ & \GeographicFiveAllRegionalExpected{}\% & $\SlugSigned{\GeographicFiveAllRegionalError}$ \\
     \midrule
     \multicolumn{7}{@{}l}{\textbf{10\% exposure threshold}} \\
     IID & $\Pr(N_\ell \geq 4)$
-      & 3.6083\% & 3.2707\% & $-0.3377$ & 3.5591\% & $-0.0493$ \\
+      & \IidTenHalfObserved{}\% & \IidTenHalfEmployerExpected{}\% & $\SlugSigned{\IidTenHalfEmployerError}$ & \IidTenHalfRegionalExpected{}\% & $\SlugSigned{\IidTenHalfRegionalError}$ \\
     & $\Pr(N_\ell = 8)$
-      & 0.4333\% & 1.6206\% & $+1.1872$ & 1.1071\% & $+0.6738$ \\
+      & \IidTenAllObserved{}\% & \IidTenAllEmployerExpected{}\% & $\SlugSigned{\IidTenAllEmployerError}$ & \IidTenAllRegionalExpected{}\% & $\SlugSigned{\IidTenAllRegionalError}$ \\
     Fixed count & $\Pr(N_\ell \geq 4)$
-      & 2.7833\% & 2.5467\% & $-0.2367$ & 2.7887\% & $+0.0054$ \\
+      & \FixedTenHalfObserved{}\% & \FixedTenHalfEmployerExpected{}\% & $\SlugSigned{\FixedTenHalfEmployerError}$ & \FixedTenHalfRegionalExpected{}\% & $\SlugSigned{\FixedTenHalfRegionalError}$ \\
     & $\Pr(N_\ell = 8)$
-      & 0.1833\% & 1.0374\% & $+0.8541$ & 0.6247\% & $+0.4414$ \\
+      & \FixedTenAllObserved{}\% & \FixedTenAllEmployerExpected{}\% & $\SlugSigned{\FixedTenAllEmployerError}$ & \FixedTenAllRegionalExpected{}\% & $\SlugSigned{\FixedTenAllRegionalError}$ \\
     Geographic & $\Pr(N_\ell \geq 4)$
-      & 10.9667\% & 10.8389\% & $-0.1278$ & 10.8424\% & $-0.1242$ \\
+      & \GeographicTenHalfObserved{}\% & \GeographicTenHalfEmployerExpected{}\% & $\SlugSigned{\GeographicTenHalfEmployerError}$ & \GeographicTenHalfRegionalExpected{}\% & $\SlugSigned{\GeographicTenHalfRegionalError}$ \\
     & $\Pr(N_\ell = 8)$
-      & 7.8917\% & 9.4250\% & $+1.5333$ & 8.0433\% & $+0.1517$ \\
+      & \GeographicTenAllObserved{}\% & \GeographicTenAllEmployerExpected{}\% & $\SlugSigned{\GeographicTenAllEmployerError}$ & \GeographicTenAllRegionalExpected{}\% & $\SlugSigned{\GeographicTenAllRegionalError}$ \\
     \midrule
     \multicolumn{7}{@{}l}{\textbf{15\% exposure threshold}} \\
     IID & $\Pr(N_\ell \geq 4)$
-      & 0.0583\% & 0.0500\% & $-0.0083$ & 0.0630\% & $+0.0047$ \\
+      & \IidFifteenHalfObserved{}\% & \IidFifteenHalfEmployerExpected{}\% & $\SlugSigned{\IidFifteenHalfEmployerError}$ & \IidFifteenHalfRegionalExpected{}\% & $\SlugSigned{\IidFifteenHalfRegionalError}$ \\
     & $\Pr(N_\ell = 8)$
-      & 0.0000\% & 0.0186\% & $+0.0186$ & 0.0000\% & $0.0000$ \\
+      & \IidFifteenAllObserved{}\% & \IidFifteenAllEmployerExpected{}\% & $\SlugSigned{\IidFifteenAllEmployerError}$ & \IidFifteenAllRegionalExpected{}\% & $\SlugSigned{\IidFifteenAllRegionalError}$ \\
     Fixed count & $\Pr(N_\ell \geq 4)$
-      & 0.0417\% & 0.0290\% & $-0.0127$ & 0.0387\% & $-0.0029$ \\
+      & \FixedFifteenHalfObserved{}\% & \FixedFifteenHalfEmployerExpected{}\% & $\SlugSigned{\FixedFifteenHalfEmployerError}$ & \FixedFifteenHalfRegionalExpected{}\% & $\SlugSigned{\FixedFifteenHalfRegionalError}$ \\
     & $\Pr(N_\ell = 8)$
-      & 0.0000\% & 0.0000\% & $0.0000$ & 0.0000\% & $0.0000$ \\
+      & \FixedFifteenAllObserved{}\% & \FixedFifteenAllEmployerExpected{}\% & $\SlugSigned{\FixedFifteenAllEmployerError}$ & \FixedFifteenAllRegionalExpected{}\% & $\SlugSigned{\FixedFifteenAllRegionalError}$ \\
     Geographic & $\Pr(N_\ell \geq 4)$
-      & 7.3667\% & 7.2749\% & $-0.0917$ & 7.3247\% & $-0.0419$ \\
+      & \GeographicFifteenHalfObserved{}\% & \GeographicFifteenHalfEmployerExpected{}\% & $\SlugSigned{\GeographicFifteenHalfEmployerError}$ & \GeographicFifteenHalfRegionalExpected{}\% & $\SlugSigned{\GeographicFifteenHalfRegionalError}$ \\
     & $\Pr(N_\ell = 8)$
-      & 3.4333\% & 6.4859\% & $+3.0526$ & 3.4691\% & $+0.0358$ \\
+      & \GeographicFifteenAllObserved{}\% & \GeographicFifteenAllEmployerExpected{}\% & $\SlugSigned{\GeographicFifteenAllEmployerError}$ & \GeographicFifteenAllRegionalExpected{}\% & $\SlugSigned{\GeographicFifteenAllRegionalError}$ \\
     \bottomrule
   \end{tabular}\par
   \vspace{4pt}
@@ -1579,17 +1584,17 @@ The estimated difference in event probabilities and its Monte Carlo standard err
     \toprule
     Threshold & Scenario & Empirical & $\empnull$ & $\regnull$ \\
     \midrule
-    $5\%$  & IID         & 3.5235 & 3.5651 & 3.5466 \\
-           & Fixed count & 3.4939 & 3.5396 & 3.5256 \\
-           & Geographic  & 2.4758 & 2.4055 & 2.4159 \\
+    $5\%$  & IID         & \IidFiveMeanObserved{} & \IidFiveMeanEmployerExpected{} & \IidFiveMeanRegionalExpected{} \\
+           & Fixed count & \FixedFiveMeanObserved{} & \FixedFiveMeanEmployerExpected{} & \FixedFiveMeanRegionalExpected{} \\
+           & Geographic  & \GeographicFiveMeanObserved{} & \GeographicFiveMeanEmployerExpected{} & \GeographicFiveMeanRegionalExpected{} \\
     \addlinespace
-    $10\%$ & IID         & 0.3433 & 0.2508 & 0.2691 \\
-           & Fixed count & 0.2972 & 0.1906 & 0.2125 \\
-           & Geographic  & 0.8787 & 0.8611 & 0.8480 \\
+    $10\%$ & IID         & \IidTenMeanObserved{} & \IidTenMeanEmployerExpected{} & \IidTenMeanRegionalExpected{} \\
+           & Fixed count & \FixedTenMeanObserved{} & \FixedTenMeanEmployerExpected{} & \FixedTenMeanRegionalExpected{} \\
+           & Geographic  & \GeographicTenMeanObserved{} & \GeographicTenMeanEmployerExpected{} & \GeographicTenMeanRegionalExpected{} \\
     \addlinespace
-    $15\%$ & IID         & 0.0166 & 0.0038 & 0.0055 \\
-           & Fixed count & 0.0116 & 0.0020 & 0.0036 \\
-           & Geographic  & 0.5420 & 0.5745 & 0.5396 \\
+    $15\%$ & IID         & \IidFifteenMeanObserved{} & \IidFifteenMeanEmployerExpected{} & \IidFifteenMeanRegionalExpected{} \\
+           & Fixed count & \FixedFifteenMeanObserved{} & \FixedFifteenMeanEmployerExpected{} & \FixedFifteenMeanRegionalExpected{} \\
+           & Geographic  & \GeographicFifteenMeanObserved{} & \GeographicFifteenMeanEmployerExpected{} & \GeographicFifteenMeanRegionalExpected{} \\
     \bottomrule
   \end{tabular}\par
   \vspace{4pt}
@@ -1619,31 +1624,31 @@ The estimated difference in event probabilities and its Monte Carlo standard err
             & $\Delta(K_0)$ & $\Delta(R)$ \\
         \midrule
         Domestic named sources
-            & 0.3437 & 0.0363 & 0.3073 & 0.0986 & 0.2450 \\
+            & \EmployerDomesticObservedGap{} & \EmployerDomesticExpectedGap{} & \EmployerDomesticResidualGap{} & \RegionalDomesticExpectedGap{} & \RegionalDomesticResidualGap{} \\
         Include named international sources
-            & 0.2665 & 0.0250 & 0.2415 & 0.0622 & 0.2042 \\
+            & \EmployerInternationalObservedGap{} & \EmployerInternationalExpectedGap{} & \EmployerInternationalResidualGap{} & \RegionalInternationalExpectedGap{} & \RegionalInternationalResidualGap{} \\
         All reported source IDs
-            & 0.2613 & 0.0241 & 0.2372 & 0.0602 & 0.2011 \\
+            & \EmployerAllOriginsObservedGap{} & \EmployerAllOriginsExpectedGap{} & \EmployerAllOriginsResidualGap{} & \RegionalAllOriginsExpectedGap{} & \RegionalAllOriginsResidualGap{} \\
         Sources within employer universe
-            & 0.3539 & 0.0382 & 0.3157 & 0.1036 & 0.2504 \\
+            & \EmployerEmployerOriginsObservedGap{} & \EmployerEmployerOriginsExpectedGap{} & \EmployerEmployerOriginsResidualGap{} & \RegionalEmployerOriginsExpectedGap{} & \RegionalEmployerOriginsResidualGap{} \\
         Exclude self-hires
-            & 0.3496 & 0.0349 & 0.3147 & 0.0966 & 0.2530 \\
+            & \EmployerSelfHireObservedGap{} & \EmployerSelfHireExpectedGap{} & \EmployerSelfHireResidualGap{} & \RegionalSelfHireExpectedGap{} & \RegionalSelfHireResidualGap{} \\
         Geographic common support
-            & 0.3549 & 0.0386 & 0.3163 & 0.1042 & 0.2507 \\
+            & \EmployerGeographicSupportObservedGap{} & \EmployerGeographicSupportExpectedGap{} & \EmployerGeographicSupportResidualGap{} & \RegionalGeographicSupportExpectedGap{} & \RegionalGeographicSupportResidualGap{} \\
         Minimum 500 memberships
-            & 0.2727 & 0.0256 & 0.2471 & 0.0736 & 0.1990 \\
+            & \EmployerFiveHundredObservedGap{} & \EmployerFiveHundredExpectedGap{} & \EmployerFiveHundredResidualGap{} & \RegionalFiveHundredExpectedGap{} & \RegionalFiveHundredResidualGap{} \\
         Minimum 1,000 memberships
-            & 0.1699 & 0.0146 & 0.1553 & 0.0457 & 0.1242 \\
+            & \EmployerThousandObservedGap{} & \EmployerThousandExpectedGap{} & \EmployerThousandResidualGap{} & \RegionalThousandExpectedGap{} & \RegionalThousandResidualGap{} \\
         Exclude five largest sinks
-            & 0.3505 & 0.0420 & 0.3085 & 0.1059 & 0.2446 \\
+            & \EmployerFiveEmployersObservedGap{} & \EmployerFiveEmployersExpectedGap{} & \EmployerFiveEmployersResidualGap{} & \RegionalFiveEmployersExpectedGap{} & \RegionalFiveEmployersResidualGap{} \\
         \addlinespace
         \multicolumn{6}{@{}l}{\textit{Alternative source resolution}} \\
         Merge IPEDS university systems
-            & 0.4160 & 0.0534 & 0.3626 & -- & -- \\
+            & \EmployerMergeSystemsObservedGap{} & \EmployerMergeSystemsExpectedGap{} & \EmployerMergeSystemsResidualGap{} & -- & -- \\
         Merge reviewed campus aliases
-            & 0.3437 & 0.0363 & 0.3073 & -- & -- \\
+            & \EmployerMergeAliasesObservedGap{} & \EmployerMergeAliasesExpectedGap{} & \EmployerMergeAliasesResidualGap{} & -- & -- \\
         Merge University of California campuses
-            & 0.3999 & 0.0507 & 0.3491 & -- & -- \\
+            & \EmployerMergeCaliforniaObservedGap{} & \EmployerMergeCaliforniaExpectedGap{} & \EmployerMergeCaliforniaResidualGap{} & -- & -- \\
         \bottomrule
     \end{tabular}
 \end{table}
@@ -1664,19 +1669,19 @@ The estimated difference in event probabilities and its Monte Carlo standard err
         Excluded & Sources & Memberships
             & $\Delta(K)$ (pp) & $\empnull$ & $\regnull$ \\
         \midrule
-        0 & 930 & 278,949 & 0.3437 & 0.3073 & 0.2450 \\
+        0 & \EmployerBaselineNoneOrigins{} & \SlugCount{\EmployerBaselineNoneMemberships} & \EmployerBaselineNoneObservedGap{} & \EmployerBaselineNoneResidualGap{} & \RegionalBaselineNoneResidualGap{} \\
         \addlinespace
         \multicolumn{6}{@{}l}{\textit{Ranked by membership count}} \\
-        1  & 929 & 269,846 & 0.3526 & 0.3179 & 0.2571 \\
-        5  & 925 & 241,867 & 0.3966 & 0.3682 & 0.3121 \\
-        10 & 920 & 214,245 & 0.4532 & 0.4188 & 0.3354 \\
-        20 & 910 & 171,431 & 0.3725 & 0.3507 & 0.3055 \\
+        1  & \EmployerMembershipOneOrigins{} & \SlugCount{\EmployerMembershipOneMemberships} & \EmployerMembershipOneObservedGap{} & \EmployerMembershipOneResidualGap{} & \RegionalMembershipOneResidualGap{} \\
+        5  & \EmployerMembershipFiveOrigins{} & \SlugCount{\EmployerMembershipFiveMemberships} & \EmployerMembershipFiveObservedGap{} & \EmployerMembershipFiveResidualGap{} & \RegionalMembershipFiveResidualGap{} \\
+        10 & \EmployerMembershipTenOrigins{} & \SlugCount{\EmployerMembershipTenMemberships} & \EmployerMembershipTenObservedGap{} & \EmployerMembershipTenResidualGap{} & \RegionalMembershipTenResidualGap{} \\
+        20 & \EmployerMembershipTwentyOrigins{} & \SlugCount{\EmployerMembershipTwentyMemberships} & \EmployerMembershipTwentyObservedGap{} & \EmployerMembershipTwentyResidualGap{} & \RegionalMembershipTwentyResidualGap{} \\
         \addlinespace
         \multicolumn{6}{@{}l}{\textit{Ranked by shared-source contribution}} \\
-        1  & 929 & 269,846 & 0.3526 & 0.3179 & 0.2571 \\
-        5  & 925 & 241,867 & 0.3966 & 0.3682 & 0.3121 \\
-        10 & 920 & 214,697 & 0.3746 & 0.3501 & 0.2989 \\
-        20 & 910 & 171,431 & 0.3725 & 0.3507 & 0.3055 \\
+        1  & \EmployerContributionOneOrigins{} & \SlugCount{\EmployerContributionOneMemberships} & \EmployerContributionOneObservedGap{} & \EmployerContributionOneResidualGap{} & \RegionalContributionOneResidualGap{} \\
+        5  & \EmployerContributionFiveOrigins{} & \SlugCount{\EmployerContributionFiveMemberships} & \EmployerContributionFiveObservedGap{} & \EmployerContributionFiveResidualGap{} & \RegionalContributionFiveResidualGap{} \\
+        10 & \EmployerContributionTenOrigins{} & \SlugCount{\EmployerContributionTenMemberships} & \EmployerContributionTenObservedGap{} & \EmployerContributionTenResidualGap{} & \RegionalContributionTenResidualGap{} \\
+        20 & \EmployerContributionTwentyOrigins{} & \SlugCount{\EmployerContributionTwentyMemberships} & \EmployerContributionTwentyObservedGap{} & \EmployerContributionTwentyResidualGap{} & \RegionalContributionTwentyResidualGap{} \\
         \bottomrule
     \end{tabular}
 \end{table}
@@ -1702,23 +1707,23 @@ The estimated difference in event probabilities and its Monte Carlo standard err
             & $\Delta(K_0)$ & $\Delta(R)$ \\
         \midrule
         None
-            & 0.3437 & 0.0363 & 0.3073 & 0.0986 & 0.2450 \\
+            & \ObservedDomainGap{} & \EmployerDomainGapExpected{} & \EmployerDomainGapResidual{} & \RegionalDomainGapExpected{} & \RegionalDomainGapResidual{} \\
         Applied Sciences
-            & 0.3481 & 0.0361 & 0.3121 & 0.0956 & 0.2526 \\
+            & \EmployerWithoutAppliedSciencesObservedGap{} & \EmployerWithoutAppliedSciencesExpectedGap{} & \EmployerWithoutAppliedSciencesResidualGap{} & \RegionalWithoutAppliedSciencesExpectedGap{} & \RegionalWithoutAppliedSciencesResidualGap{} \\
         Education
-            & 0.3234 & 0.0234 & 0.3000 & 0.0817 & 0.2417 \\
+            & \EmployerWithoutEducationObservedGap{} & \EmployerWithoutEducationExpectedGap{} & \EmployerWithoutEducationResidualGap{} & \RegionalWithoutEducationExpectedGap{} & \RegionalWithoutEducationResidualGap{} \\
         Engineering
-            & 0.3332 & 0.0423 & 0.2910 & 0.1109 & 0.2224 \\
+            & \EmployerWithoutEngineeringObservedGap{} & \EmployerWithoutEngineeringExpectedGap{} & \EmployerWithoutEngineeringResidualGap{} & \RegionalWithoutEngineeringExpectedGap{} & \RegionalWithoutEngineeringResidualGap{} \\
         Humanities
-            & 0.1463 & 0.0175 & 0.1289 & 0.0392 & 0.1071 \\
+            & \EmployerWithoutHumanitiesObservedGap{} & \EmployerWithoutHumanitiesExpectedGap{} & \EmployerWithoutHumanitiesResidualGap{} & \RegionalWithoutHumanitiesExpectedGap{} & \RegionalWithoutHumanitiesResidualGap{} \\
         Mathematics and Computing
-            & 0.3523 & 0.0374 & 0.3149 & 0.1038 & 0.2485 \\
+            & \EmployerWithoutMathematicsandComputingObservedGap{} & \EmployerWithoutMathematicsandComputingExpectedGap{} & \EmployerWithoutMathematicsandComputingResidualGap{} & \RegionalWithoutMathematicsandComputingExpectedGap{} & \RegionalWithoutMathematicsandComputingResidualGap{} \\
         Medicine and Health
-            & 0.4127 & 0.0580 & 0.3547 & 0.1304 & 0.2823 \\
+            & \EmployerWithoutMedicineandHealthObservedGap{} & \EmployerWithoutMedicineandHealthExpectedGap{} & \EmployerWithoutMedicineandHealthResidualGap{} & \RegionalWithoutMedicineandHealthExpectedGap{} & \RegionalWithoutMedicineandHealthResidualGap{} \\
         Natural Sciences
-            & 0.4713 & 0.0550 & 0.4163 & 0.1351 & 0.3362 \\
+            & \EmployerWithoutNaturalSciencesObservedGap{} & \EmployerWithoutNaturalSciencesExpectedGap{} & \EmployerWithoutNaturalSciencesResidualGap{} & \RegionalWithoutNaturalSciencesExpectedGap{} & \RegionalWithoutNaturalSciencesResidualGap{} \\
         Social Sciences
-            & 0.3741 & 0.0376 & 0.3365 & 0.1093 & 0.2647 \\
+            & \EmployerWithoutSocialSciencesObservedGap{} & \EmployerWithoutSocialSciencesExpectedGap{} & \EmployerWithoutSocialSciencesResidualGap{} & \RegionalWithoutSocialSciencesExpectedGap{} & \RegionalWithoutSocialSciencesResidualGap{} \\
         \bottomrule
     \end{tabular}
 \end{table}
@@ -1737,16 +1742,16 @@ The estimated difference in event probabilities and its Monte Carlo standard err
         Network & Statistic & Full sample & 2.5th & 97.5th \\
         \midrule
         Employer
-            & $\Delta(K)$   & 0.3437 & 0.3170 & 0.3872 \\
-            & $\Delta(K_0)$ & 0.0363 & 0.0249 & 0.0557 \\
-            & $\Delta(R)$   & 0.3073 & 0.2879 & 0.3388 \\
-            & $\bar{R}$     & 0.0016 & -0.0139 & 0.0148 \\
+            & $\Delta(K)$   & \EmployerBootstrapObservedGapObserved{} & \EmployerBootstrapObservedGapLo{} & \EmployerBootstrapObservedGapHi{} \\
+            & $\Delta(K_0)$ & \EmployerBootstrapExpectedGapObserved{} & \EmployerBootstrapExpectedGapLo{} & \EmployerBootstrapExpectedGapHi{} \\
+            & $\Delta(R)$   & \EmployerBootstrapResidualGapObserved{} & \EmployerBootstrapResidualGapLo{} & \EmployerBootstrapResidualGapHi{} \\
+            & $\bar{R}$     & \EmployerBootstrapResidualAllPairsObserved{} & \EmployerBootstrapResidualAllPairsLo{} & \EmployerBootstrapResidualAllPairsHi{} \\
         \addlinespace
         Regional
-            & $\Delta(K)$   & 0.3437 & 0.3170 & 0.3872 \\
-            & $\Delta(K_0)$ & 0.0986 & 0.0827 & 0.1272 \\
-            & $\Delta(R)$   & 0.2450 & 0.2300 & 0.2683 \\
-            & $\bar{R}$     & 0.0096 & -0.0018 & 0.0185 \\
+            & $\Delta(K)$   & \RegionalBootstrapObservedGapObserved{} & \RegionalBootstrapObservedGapLo{} & \RegionalBootstrapObservedGapHi{} \\
+            & $\Delta(K_0)$ & \RegionalBootstrapExpectedGapObserved{} & \RegionalBootstrapExpectedGapLo{} & \RegionalBootstrapExpectedGapHi{} \\
+            & $\Delta(R)$   & \RegionalBootstrapResidualGapObserved{} & \RegionalBootstrapResidualGapLo{} & \RegionalBootstrapResidualGapHi{} \\
+            & $\bar{R}$     & \RegionalBootstrapResidualAllPairsObserved{} & \RegionalBootstrapResidualAllPairsLo{} & \RegionalBootstrapResidualAllPairsHi{} \\
         \bottomrule
     \end{tabular}
 \end{table}
@@ -1775,11 +1780,11 @@ The estimated difference in event probabilities and its Monte Carlo standard err
             & & & & $\empnull$ & $\regnull$ \\
         \midrule
         Primary
-            & 699 & 4,152 & 0.3437 & 0.3073 & 0.2450 \\
+            & \SingleDomainTaxonomyWithinPairs{} & \SlugCount{\SingleDomainTaxonomyBetweenPairs} & \SingleDomainObservedTaxonomyGap{} & \SingleDomainEmployerresidualTaxonomyGap{} & \SingleDomainRegionalresidualTaxonomyGap{} \\
         Any shared label
-            & 905 & 4,766 & 0.3078 & 0.2702 & 0.2173 \\
+            & \AnyLabelTaxonomyWithinPairs{} & \SlugCount{\AnyLabelTaxonomyBetweenPairs} & \AnyLabelObservedTaxonomyGap{} & \EmployerAnyLabelTaxonomyGap{} & \RegionalAnyLabelTaxonomyGap{} \\
         Coincidence cutoff
-            & 662 & 4,141 & 0.2929 & 0.2642 & 0.2102 \\
+            & \CutoffTaxonomyWithinPairs{} & \SlugCount{\CutoffTaxonomyBetweenPairs} & \CutoffObservedTaxonomyGap{} & \EmployerCutoffTaxonomyGap{} & \RegionalCutoffTaxonomyGap{} \\
         \bottomrule
     \end{tabular}
 \end{table}
@@ -1789,7 +1794,7 @@ The estimated difference in event probabilities and its Monte Carlo standard err
     \small
     \setlength{\tabcolsep}{3pt}
     \caption{Minimum, median, and maximum Spearman rank correlations
-      across 48 size-balanced sink partitions under the
+      across \EmployerSplitCount{} size-balanced sink partitions under the
       employer-conditioned and geographically conditioned networks.
       Both networks use identical partitions and pair restrictions.}
     \label{tab:extended-partition-correlations}
@@ -1804,23 +1809,23 @@ The estimated difference in event probabilities and its Monte Carlo standard err
             & Min. & Med. & Max. \\
         \midrule
         All fields
-            & 0.8675 & 0.8873 & 0.9155
-            & 0.8287 & 0.8522 & 0.8768 \\
+            & \EmployerMinRankAll{} & \EmployerMedianRankAll{} & \EmployerMaxRankAll{}
+            & \RegionalMinRankAll{} & \RegionalMedianRankAll{} & \RegionalMaxRankAll{} \\
         Intradomain
-            & 0.9153 & 0.9362 & 0.9587
-            & 0.8724 & 0.9118 & 0.9404 \\
+            & \EmployerMinRankWithin{} & \EmployerMedianRankWithin{} & \EmployerMaxRankWithin{}
+            & \RegionalMinRankWithin{} & \RegionalMedianRankWithin{} & \RegionalMaxRankWithin{} \\
         Interdomain
-            & 0.8641 & 0.8833 & 0.9116
-            & 0.8145 & 0.8433 & 0.8742 \\
+            & \EmployerMinRankBetween{} & \EmployerMedianRankBetween{} & \EmployerMaxRankBetween{}
+            & \RegionalMinRankBetween{} & \RegionalMedianRankBetween{} & \RegionalMaxRankBetween{} \\
         Interdomain, cutoff
-            & 0.8632 & 0.8825 & 0.9110
-            & 0.8133 & 0.8423 & 0.8735 \\
+            & \EmployerMinRankBetweenCutoff{} & \EmployerMedianRankBetweenCutoff{} & \EmployerMaxRankBetweenCutoff{}
+            & \RegionalMinRankBetweenCutoff{} & \RegionalMedianRankBetweenCutoff{} & \RegionalMaxRankBetweenCutoff{} \\
         All fields, $\epsilon_{fg}$
-            & 0.8712 & 0.8922 & 0.9116
-            & 0.8519 & 0.8692 & 0.8900 \\
+            & \EmployerMinRankAdjusted{} & \EmployerMedianRankAdjusted{} & \EmployerMaxRankAdjusted{}
+            & \RegionalMinRankAdjusted{} & \RegionalMedianRankAdjusted{} & \RegionalMaxRankAdjusted{} \\
         Interdomain, $\epsilon_{fg}$, cutoff
-            & 0.8585 & 0.8855 & 0.9049
-            & 0.8314 & 0.8530 & 0.8765 \\
+            & \EmployerMinRankAdjustedBetweenCutoff{} & \EmployerMedianRankAdjustedBetweenCutoff{} & \EmployerMaxRankAdjustedBetweenCutoff{}
+            & \RegionalMinRankAdjustedBetweenCutoff{} & \RegionalMedianRankAdjustedBetweenCutoff{} & \RegionalMaxRankAdjustedBetweenCutoff{} \\
         \bottomrule
     \end{tabular}
 \end{table}
