@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  16 DEC 2026 14:21
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  16 DEC 2026 17:49
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -561,30 +561,30 @@ Package footmisc Info: Declaring symbol style wiley on input line 566.
 Package footmisc Info: Declaring symbol style lamport-robust on input line 577.
 Package footmisc Info: Declaring symbol style lamport* on input line 597.
 Package footmisc Info: Declaring symbol style lamport*-robust on input line 618.
-) (../j_report/output/results.tex) (/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
+) (../j_report/output/results.tex) (../i_report/output/empirical/ranked_fields.tex) (/usr/local/texlive/2026/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count339
 ) (./paper.aux)
 \openout1 = `paper.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 66.
-LaTeX Font Info:    ... okay on input line 66.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 66.
-LaTeX Font Info:    ... okay on input line 66.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 66.
-LaTeX Font Info:    ... okay on input line 66.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 66.
-LaTeX Font Info:    ... okay on input line 66.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 66.
-LaTeX Font Info:    ... okay on input line 66.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 66.
-LaTeX Font Info:    ... okay on input line 66.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 66.
-LaTeX Font Info:    ... okay on input line 66.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 66.
-LaTeX Font Info:    ... okay on input line 66.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 66.
-LaTeX Font Info:    ... okay on input line 66.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 71.
+LaTeX Font Info:    ... okay on input line 71.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 71.
+LaTeX Font Info:    ... okay on input line 71.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 71.
+LaTeX Font Info:    ... okay on input line 71.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 71.
+LaTeX Font Info:    ... okay on input line 71.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 71.
+LaTeX Font Info:    ... okay on input line 71.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 71.
+LaTeX Font Info:    ... okay on input line 71.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 71.
+LaTeX Font Info:    ... okay on input line 71.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 71.
+LaTeX Font Info:    ... okay on input line 71.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 71.
+LaTeX Font Info:    ... okay on input line 71.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -652,13 +652,13 @@ LaTeX Font Info:    ... okay on input line 66.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 66.
-Package microtype Info: Applying patch `item' on input line 66.
-Package microtype Info: Applying patch `toc' on input line 66.
-Package microtype Info: Applying patch `eqnum' on input line 66.
-Package microtype Info: Applying patch `footnote' on input line 66.
-Package microtype Info: Applying patch `verbatim' on input line 66.
-LaTeX Info: Redefining \microtypesetup on input line 66.
+LaTeX Info: Redefining \microtypecontext on input line 71.
+Package microtype Info: Applying patch `item' on input line 71.
+Package microtype Info: Applying patch `toc' on input line 71.
+Package microtype Info: Applying patch `eqnum' on input line 71.
+Package microtype Info: Applying patch `footnote' on input line 71.
+Package microtype Info: Applying patch `verbatim' on input line 71.
+LaTeX Info: Redefining \microtypesetup on input line 71.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -672,14 +672,14 @@ Package microtype Info: No adjustment of character kerning.
 (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-ptm.cfg
 File: mt-ptm.cfg 2006/04/20 v1.7 microtype config. file: Times (RS)
 )
-LaTeX Info: Redefining \celsius on input line 66.
-Package gensymb Info: Faking symbols for \degree and \celsius on input line 66.
+LaTeX Info: Redefining \celsius on input line 71.
+Package gensymb Info: Faking symbols for \degree and \celsius on input line 71.
 
 
 Package gensymb Warning: Not defining \perthousand.
 
-LaTeX Info: Redefining \ohm on input line 66.
-Package gensymb Info: Using \Omega for \ohm on input line 66.
+LaTeX Info: Redefining \ohm on input line 71.
+Package gensymb Info: Using \Omega for \ohm on input line 71.
 
 Package gensymb Warning: Not defining \micro.
 
@@ -708,7 +708,7 @@ Package grfext Info: Graphics extension search list:
  (/usr/local/texlive/2026/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Live
 ))
-Package hyperref Info: Link coloring OFF on input line 66.
+Package hyperref Info: Link coloring OFF on input line 71.
  (./paper.out) (./paper.out)
 \@outlinefile=\write4
 \openout4 = `paper.out'.
@@ -716,13 +716,13 @@ Package hyperref Info: Link coloring OFF on input line 66.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msa on input line 69.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 74.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 69.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 74.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 ) (/usr/local/texlive/2026/texmf-dist/tex/latex/microtype/mt-msb.cfg
@@ -735,10 +735,10 @@ Package microtype Info: Loading generic protrusion settings for font family
 <../h_figures/output/schematics/15_fixed_supply_overlap.pdf, id=175, 375.804pt x 144.54pt>
 File: ../h_figures/output/schematics/15_fixed_supply_overlap.pdf Graphic file (type pdf)
 <use ../h_figures/output/schematics/15_fixed_supply_overlap.pdf>
-Package pdftex.def Info: ../h_figures/output/schematics/15_fixed_supply_overlap.pdf  used on input line 83.
+Package pdftex.def Info: ../h_figures/output/schematics/15_fixed_supply_overlap.pdf  used on input line 88.
 (pdftex.def)             Requested size: 328.82706pt x 126.47878pt.
 
-Underfull \hbox (badness 1565) in paragraph at lines 86--86
+Underfull \hbox (badness 1565) in paragraph at lines 91--91
 []\T1/ptm/m/n/10 (+20) Figure 1: []\T1/ptm/b/n/10 (+20) Identical ag-gre-
  []
 
@@ -746,69 +746,57 @@ Underfull \hbox (badness 1565) in paragraph at lines 86--86
 
 
 {/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc}{/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc} <../h_figures/output/schematics/15_fixed_supply_overlap.pdf>]
-<../h_figures/output/schematics/17_placement_aggregation.pdf, id=234, 650.43pt x 289.08pt>
+Underfull \vbox (badness 5274) has occurred while \output is active []
+
+ [2]
+<../h_figures/output/schematics/17_placement_aggregation.pdf, id=251, 650.43pt x 289.08pt>
 File: ../h_figures/output/schematics/17_placement_aggregation.pdf Graphic file (type pdf)
 <use ../h_figures/output/schematics/17_placement_aggregation.pdf>
-Package pdftex.def Info: ../h_figures/output/schematics/17_placement_aggregation.pdf  used on input line 130.
+Package pdftex.def Info: ../h_figures/output/schematics/17_placement_aggregation.pdf  used on input line 135.
 (pdftex.def)             Requested size: 328.82706pt x 146.14964pt.
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-[2]
-<../h_figures/output/schematics/18_field_overlap_projection.pdf, id=258, 650.43pt x 289.08pt>
+<../h_figures/output/schematics/18_field_overlap_projection.pdf, id=255, 650.43pt x 289.08pt>
 File: ../h_figures/output/schematics/18_field_overlap_projection.pdf Graphic file (type pdf)
 <use ../h_figures/output/schematics/18_field_overlap_projection.pdf>
-Package pdftex.def Info: ../h_figures/output/schematics/18_field_overlap_projection.pdf  used on input line 155.
+Package pdftex.def Info: ../h_figures/output/schematics/18_field_overlap_projection.pdf  used on input line 160.
 (pdftex.def)             Requested size: 328.82706pt x 146.14964pt.
-<../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf, id=260, 626.58089pt x 231.64337pt>
+<../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf, id=257, 626.58089pt x 231.64337pt>
 File: ../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf Graphic file (type pdf)
 <use ../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf>
-Package pdftex.def Info: ../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf  used on input line 189.
+Package pdftex.def Info: ../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf  used on input line 194.
 (pdftex.def)             Requested size: 328.82706pt x 121.56863pt.
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-[3 <../h_figures/output/schematics/17_placement_aggregation.pdf> <../h_figures/output/schematics/18_field_overlap_projection.pdf>] [4 <../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf>] [5]
-<../h_figures/output/schematics/21_source_disturbance_exposure.pdf, id=417, 534.79799pt x 249.3315pt>
+ [3 <../h_figures/output/schematics/17_placement_aggregation.pdf> <../h_figures/output/schematics/18_field_overlap_projection.pdf>] [4 <../h_figures/output/schematics/20_same_aggregate_different_structure_row.pdf>] [5]
+<../h_figures/output/schematics/21_source_disturbance_exposure.pdf, id=416, 534.79799pt x 249.3315pt>
 File: ../h_figures/output/schematics/21_source_disturbance_exposure.pdf Graphic file (type pdf)
 <use ../h_figures/output/schematics/21_source_disturbance_exposure.pdf>
-Package pdftex.def Info: ../h_figures/output/schematics/21_source_disturbance_exposure.pdf  used on input line 275.
+Package pdftex.def Info: ../h_figures/output/schematics/21_source_disturbance_exposure.pdf  used on input line 280.
 (pdftex.def)             Requested size: 328.82706pt x 153.3056pt.
 
-Underfull \hbox (badness 4120) in paragraph at lines 278--278
+Underfull \hbox (badness 4120) in paragraph at lines 283--283
 []\T1/ptm/m/n/10 (+20) Figure 5: []\T1/ptm/b/n/10 (+20) Field and do-
  []
 
-
-Underfull \vbox (badness 1297) has occurred while \output is active []
-
- [6 <../h_figures/output/schematics/21_source_disturbance_exposure.pdf>] [7]
-<../h_figures/output/empirical/mcfo_diagonal_gap.pdf, id=505, 250.53552pt x 125.19475pt>
+[6 <../h_figures/output/schematics/21_source_disturbance_exposure.pdf>] [7]
+<../h_figures/output/empirical/mcfo_diagonal_gap.pdf, id=504, 250.53552pt x 125.19475pt>
 File: ../h_figures/output/empirical/mcfo_diagonal_gap.pdf Graphic file (type pdf)
 <use ../h_figures/output/empirical/mcfo_diagonal_gap.pdf>
-Package pdftex.def Info: ../h_figures/output/empirical/mcfo_diagonal_gap.pdf  used on input line 403.
+Package pdftex.def Info: ../h_figures/output/empirical/mcfo_diagonal_gap.pdf  used on input line 408.
 (pdftex.def)             Requested size: 230.18251pt x 115.02582pt.
-
-Underfull \vbox (badness 1789) has occurred while \output is active []
-
  [8] [9 <../h_figures/output/empirical/mcfo_diagonal_gap.pdf>]
 <../h_figures/output/empirical/intradomain_overlap_residual.pdf, id=558, 521.54805pt x 165.6185pt>
 File: ../h_figures/output/empirical/intradomain_overlap_residual.pdf Graphic file (type pdf)
 <use ../h_figures/output/empirical/intradomain_overlap_residual.pdf>
-Package pdftex.def Info: ../h_figures/output/empirical/intradomain_overlap_residual.pdf  used on input line 516.
+Package pdftex.def Info: ../h_figures/output/empirical/intradomain_overlap_residual.pdf  used on input line 521.
 (pdftex.def)             Requested size: 469.75499pt x 149.17404pt.
 <../h_figures/output/empirical/domain_residual_matrix.pdf, id=561, 469.755pt x 314.37451pt>
 File: ../h_figures/output/empirical/domain_residual_matrix.pdf Graphic file (type pdf)
 <use ../h_figures/output/empirical/domain_residual_matrix.pdf>
-Package pdftex.def Info: ../h_figures/output/empirical/domain_residual_matrix.pdf  used on input line 533.
+Package pdftex.def Info: ../h_figures/output/empirical/domain_residual_matrix.pdf  used on input line 538.
 (pdftex.def)             Requested size: 469.75499pt x 314.37373pt.
  [10] [11 <../h_figures/output/empirical/intradomain_overlap_residual.pdf> <../h_figures/output/empirical/domain_residual_matrix.pdf>]
 <../h_figures/output/empirical/employer_split_ranges.pdf, id=607, 220.11209pt x 138.8668pt>
 File: ../h_figures/output/empirical/employer_split_ranges.pdf Graphic file (type pdf)
 <use ../h_figures/output/empirical/employer_split_ranges.pdf>
-Package pdftex.def Info: ../h_figures/output/empirical/employer_split_ranges.pdf  used on input line 609.
+Package pdftex.def Info: ../h_figures/output/empirical/employer_split_ranges.pdf  used on input line 614.
 (pdftex.def)             Requested size: 201.9912pt x 127.4348pt.
 
 
@@ -818,43 +806,43 @@ LaTeX Warning: `h' float specifier changed to `ht'.
 <../h_figures/output/empirical/single_source_focal_rms_disparity.pdf, id=641, 521.54805pt x 146.1056pt>
 File: ../h_figures/output/empirical/single_source_focal_rms_disparity.pdf Graphic file (type pdf)
 <use ../h_figures/output/empirical/single_source_focal_rms_disparity.pdf>
-Package pdftex.def Info: ../h_figures/output/empirical/single_source_focal_rms_disparity.pdf  used on input line 730.
+Package pdftex.def Info: ../h_figures/output/empirical/single_source_focal_rms_disparity.pdf  used on input line 735.
 (pdftex.def)             Requested size: 469.75499pt x 131.5986pt.
 
 Underfull \vbox (badness 1168) has occurred while \output is active []
 
  [13]
-LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 747.
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 752.
  (/usr/local/texlive/2026/texmf-dist/tex/latex/psnfss/ts1ptm.fd
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 ) [14 <../h_figures/output/empirical/single_source_focal_rms_disparity.pdf>]
 Underfull \vbox (badness 1062) has occurred while \output is active []
 
  [15]
-Underfull \hbox (badness 1502) in paragraph at lines 928--928
+Underfull \hbox (badness 1502) in paragraph at lines 933--933
 []\T1/ptm/m/n/10 (+20) Figure 10: []\T1/ptm/b/n/10 (+20) Excluding ma-
  []
 
 <../h_figures/output/empirical/source_exclusion_disparity.pdf, id=688, 362.55402pt x 147.18942pt>
 File: ../h_figures/output/empirical/source_exclusion_disparity.pdf Graphic file (type pdf)
 <use ../h_figures/output/empirical/source_exclusion_disparity.pdf>
-Package pdftex.def Info: ../h_figures/output/empirical/source_exclusion_disparity.pdf  used on input line 933.
+Package pdftex.def Info: ../h_figures/output/empirical/source_exclusion_disparity.pdf  used on input line 938.
 (pdftex.def)             Requested size: 328.82706pt x 133.50462pt.
 [16] [17 <../h_figures/output/empirical/source_exclusion_disparity.pdf>] [18]
 <../h_figures/output/empirical/domain_coexposure.pdf, id=747, 469.755pt x 189.3474pt>
 File: ../h_figures/output/empirical/domain_coexposure.pdf Graphic file (type pdf)
 <use ../h_figures/output/empirical/domain_coexposure.pdf>
-Package pdftex.def Info: ../h_figures/output/empirical/domain_coexposure.pdf  used on input line 1037.
+Package pdftex.def Info: ../h_figures/output/empirical/domain_coexposure.pdf  used on input line 1042.
 (pdftex.def)             Requested size: 469.75499pt x 189.34692pt.
 <../h_figures/output/empirical/matched_exposure_regional.pdf, id=749, 469.755pt x 180.675pt>
 File: ../h_figures/output/empirical/matched_exposure_regional.pdf Graphic file (type pdf)
 <use ../h_figures/output/empirical/matched_exposure_regional.pdf>
-Package pdftex.def Info: ../h_figures/output/empirical/matched_exposure_regional.pdf  used on input line 1046.
+Package pdftex.def Info: ../h_figures/output/empirical/matched_exposure_regional.pdf  used on input line 1051.
 (pdftex.def)             Requested size: 469.75499pt x 180.67455pt.
 <../h_figures/output/empirical/disturbance_resolution.pdf, id=751, 469.755pt x 189.3474pt>
 File: ../h_figures/output/empirical/disturbance_resolution.pdf Graphic file (type pdf)
 <use ../h_figures/output/empirical/disturbance_resolution.pdf>
-Package pdftex.def Info: ../h_figures/output/empirical/disturbance_resolution.pdf  used on input line 1054.
+Package pdftex.def Info: ../h_figures/output/empirical/disturbance_resolution.pdf  used on input line 1059.
 (pdftex.def)             Requested size: 469.75499pt x 189.34692pt.
  [19 <../h_figures/output/empirical/domain_coexposure.pdf>] [20 <../h_figures/output/empirical/matched_exposure_regional.pdf> <../h_figures/output/empirical/disturbance_resolution.pdf>] (./paper.bbl [21]) [22] [23] [24] [25] [26] [27] [28] [29
 
@@ -869,15 +857,15 @@ Package rerunfilecheck Info: File `paper.out' has not changed.
 (rerunfilecheck)             Checksum: 0C7E9A3D7C5B2EE843E4566332F3A817;8417.
  ) 
 Here is how much of TeX's memory you used:
- 27328 strings out of 467525
- 515136 string characters out of 5418982
+ 27880 strings out of 467525
+ 531025 string characters out of 5418982
  966987 words of memory out of 5000000
- 55209 multiletter control sequences out of 15000+600000
- 707385 words of font info for 311 fonts, out of 8000000 for 9000
+ 55748 multiletter control sequences out of 15000+600000
+ 707965 words of font info for 317 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 84i,15n,104p,1438b,827s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,15n,104p,1498b,823s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmib10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmmib7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1000.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2026/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on paper.pdf (34 pages, 1356262 bytes).
+Output written on paper.pdf (34 pages, 1356962 bytes).
 PDF statistics:
  1177 PDF objects out of 1200 (max. 8388607)
  910 compressed objects within 10 object streams
